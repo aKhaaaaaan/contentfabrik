@@ -35,6 +35,12 @@ jobs:
         id: pause
         # Nutzer 19.11.2026: "Pause" im Steuerungsbot haelt auch den Nacht-Vorrat an
         run: python fabrik/zeitplan_pause.py || echo "pausiert=ja" >> "$GITHUB_OUTPUT"
+      - name: Langvideo-Thema festlegen (2 Tage vorher)
+        # Nutzer 28.11.2026: festes Thema, damit Codex genau das malt und der Vorrat das Skript vorab schreibt
+        if: steps.pause.outputs.pausiert != 'ja'
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python fabrik/langvideo.py festlegen || echo "Langvideo-Thema nicht festgelegt - der Bautag waehlt selbst"
       - name: Skripte schreiben und pruefen
         if: steps.pause.outputs.pausiert != 'ja'
         env:

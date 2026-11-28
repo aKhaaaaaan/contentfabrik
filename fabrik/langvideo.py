@@ -367,6 +367,53 @@ def vorschau_schreiben(heute=None):
         print('Langvideo-Vorschau:', kanal, v['termin'], v['fest'] or v['kandidaten'])
 
 
+FEST_VORLAUF_TAGE = 2  # Nutzer 28.11.2026: Thema 2 Tage vorher festlegen
+
+
+def festlegen(heute=None):
+    """Langvideo-Thema FEST_VORLAUF_TAGE vor dem ersten lang_tag waehlen (gleiche Regeln wie vorpruefung: Quellen
+    reichen, staerkster Trend des Tages) und als festes Langvideo-Thema (format 'lang') in die Warteschlange legen.
+    GEMESSEN 28.11.2026: der PC malte zwei Tage vorher Remotion/Selfie-3D, der Bau waehlte am Morgen ChatGPT Work -
+    keine Codex-Bilder. Ein festes Thema nimmt langvideo.vorpruefung (themen.lang_nehmen) und malt der PC
+    (codexbilder_vorrat.lang_themen, 'fest'). Nutzer 28.11.: "Ja mach das" (Trend am Bautag wird dafuer verpasst).
+    Liste der neuen Eintraege."""
+    import themen
+    heute = heute or datetime.date.today()
+    g = Path('verlauf/telegram-videos.json')
+    geliefert = json.loads(g.read_text(encoding='utf-8')) if g.exists() else []
+    neu = []
+    for kanal, tage in formate().items():
+        if not tage:
+            continue
+        tag = next((heute + datetime.timedelta(days=i) for i in range(1, FEST_VORLAUF_TAGE + 1)
+                    if (heute + datetime.timedelta(days=i)).weekday() == TAGE[tage[0]]), None)
+        p = Path('verlauf') / f'{kanal}.json'
+        verlauf = json.loads(p.read_text(encoding='utf-8')) if p.exists() else []
+        if not tag or not faellig(verlauf, tag, kanal) or themen.lang_nehmen(kanal) or offener_entwurf(kanal):
+            continue
+        profil = _profil(kanal)
+        reicht = (lambda t, k=kanal: quelle_reicht(t, k)) if profil.get('quelle') == 'wikipedia' else \
+            quellen_da if profil.get('nur_quellen') else None
+        t = thema(verlauf, geliefert, tag, _name(kanal), reicht, lambda l, k=kanal: trend_rangfolge(l, k))
+        if not t:
+            print(f'Langvideo {kanal} {tag}: kein festes Thema moeglich - der Bautag waehlt selbst')
+            continue
+        eintrag = {'kanal': kanal, 'thema': t, 'format': 'lang', 'id': f'langvideo-fest-{kanal}-{tag.isoformat()}',
+                   'eingang': datetime.datetime.now(datetime.timezone.utc).isoformat(), 'fuer': tag.isoformat(),
+                   'herkunft': 'langvideo.festlegen'}
+        if profil.get('nur_quellen'):  # KI-Themen brauchen Belege (test_warteschlange_quellen_0911)
+            import trends
+            eintrag['quellen'] = trends.thema_recherche(t)
+        liste = themen.laden()
+        themen.speichern(liste + [eintrag])
+        print(f'Langvideo {kanal} fuer {tag}: Thema festgelegt - {t}')
+        neu.append(eintrag)
+    return neu
+
+
+if __name__ == '__main__' and sys.argv[1:] == ['festlegen']:
+    festlegen()
+
 if __name__ == '__main__' and sys.argv[1:] == ['vorschau']:
     vorschau_schreiben()
 

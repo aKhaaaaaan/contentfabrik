@@ -553,6 +553,7 @@ def produzieren(kanal_pfad, kanal, thema, start, frei, themen, entwurf=''):
         liste = json.loads(pfad.read_text(encoding='utf-8')) if pfad.exists() else []
         liste = [e for e in liste if e.get('id') != bericht['id']]
         pfad.write_text(json.dumps((liste + [bericht])[-60:], indent=2, ensure_ascii=False), encoding='utf-8')
+    codex_gewartet = False  # Codex-Malwunsch hoechstens einmal je Lauf (codexbilder.nachmalen_lassen)
     # Neuer Versuch nur, wenn er noch sicher ins Zeitbudget passt
     while versuch < VERSUCHE_MAX + weiter_gekommen and (versuch == 0 or time.monotonic()
             + versuch_reserve(lang, basis, bau_basis) <= arbeit_ende):
@@ -716,9 +717,14 @@ def produzieren(kanal_pfad, kanal, thema, start, frei, themen, entwurf=''):
             # ab 26.11., sonst/ohne Release passiert nichts.
             try:
                 import codexbilder
-                codexbilder.holen(kanal, skript.get('kanal', ''), [skript.get('thema', ''), thema], ' '.join(
-                    [str(skript.get('thema', ''))] + [t.get('text', '') for t in skript.get('teile', [])]),
-                    videoformat=skript.get('videoformat', 'short'))
+                codex_text = ' '.join([str(skript.get('thema', ''))] + [t.get('text', '') for t in skript.get('teile', [])])
+                codex_themen = [skript.get('thema', ''), thema]
+                if not codexbilder.holen(kanal, skript.get('kanal', ''), codex_themen, codex_text,
+                                         videoformat=skript.get('videoformat', 'short')) \
+                        and skript.get('videoformat', 'short') != 'lang' and not codex_gewartet:
+                    # Nutzer 28.11.2026: PC an -> Malwunsch, einmal je Lauf bis 20 Min. warten (codexbilder)
+                    codex_gewartet = True
+                    codexbilder.nachmalen_lassen(kanal, skript.get('kanal', ''), codex_themen, codex_text)
             except Exception as e:
                 print('Codex-Bilder uebersprungen:', type(e).__name__)
             bau_start = time.monotonic()

@@ -14,6 +14,7 @@ import hashlib
 import json
 import os
 import re
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -120,3 +121,74 @@ def holen(kanal_slug, kanalname, thema, text, heute=None, repo=None, videoformat
                                       indent=1), encoding='utf-8')
         print(f'Codex-Bilder (vorab gemalt): {len(neu)} fuer diesen Text in der Bibliothek')
     return [b['id'] for b in neu]
+
+
+# Nutzer 28.11.2026 ("Ja mach das"): Gucci-Short ohne Codex-Bilder - das Vorratsskript entstand erst 30 Min. vor dem
+# Bau, der PC hatte nichts gemalt. Ist der PC an (Lebenszeichen: Release LEBT, Text = UTC-Zeit, alle 10 Min. erneuert),
+# legt der Bau einen Malwunsch ab (Release WUNSCH<kanal>, Text = JSON) und wartet hoechstens WARTEN_S auf die Bilder.
+LEBT = 'codex-pc'
+WUNSCH = 'codexwunsch-'
+PC_FRISCH_S = 20 * 60
+WARTEN_S = 20 * 60
+TAKT_S = 60
+
+
+def _schreiben(url, daten, methode='POST'):
+    kopf = {'Accept': 'application/vnd.github+json', 'User-Agent': 'contentfabrik',
+            'X-GitHub-Api-Version': '2022-11-28', 'Authorization': 'Bearer ' + os.environ['GITHUB_TOKEN']}
+    req = urllib.request.Request(url, data=json.dumps(daten).encode(), headers=kopf, method=methode)
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return json.loads(r.read() or b'{}')
+
+
+def pc_an(repo, jetzt=None):
+    """True, wenn der PC in den letzten PC_FRISCH_S ein Lebenszeichen hinterlassen hat."""
+    try:
+        rel = _holen(f'https://api.github.com/repos/{repo}/releases/tags/{LEBT}')
+        zeit = datetime.datetime.fromisoformat(str(rel.get('body', '')).strip())
+    except Exception:
+        return False
+    jetzt = jetzt or datetime.datetime.now(datetime.timezone.utc)
+    return 0 <= (jetzt - zeit).total_seconds() <= PC_FRISCH_S
+
+
+def wuenschen(kanal_slug, thema, text, repo):
+    """Malwunsch fuer genau dieses Thema ablegen (ein Wunsch je Kanal; ein alter wird ersetzt)."""
+    tag = WUNSCH + kanal_slug
+    inhalt = json.dumps({'thema': thema, 'text': text[:6000],
+                         'zeit': datetime.datetime.now(datetime.timezone.utc).isoformat()}, ensure_ascii=False)
+    try:
+        rel = _holen(f'https://api.github.com/repos/{repo}/releases/tags/{tag}')
+        _schreiben(f'https://api.github.com/repos/{repo}/releases/{rel["id"]}', {'body': inhalt}, 'PATCH')
+    except urllib.error.HTTPError as e:
+        if e.code != 404:
+            raise
+        _schreiben(f'https://api.github.com/repos/{repo}/releases',
+                   {'tag_name': tag, 'name': tag, 'prerelease': True, 'body': inhalt})
+
+
+def nachmalen_lassen(kanal_slug, kanalname, thema, text, repo=None, warten_s=WARTEN_S, takt_s=TAKT_S,
+                     schlafen=None):
+    """Keine Bilder da: PC an -> Wunsch ablegen und bis warten_s auf das Release warten. Liste der IDs (oft [])."""
+    import time
+    repo = repo or os.environ.get('GITHUB_REPOSITORY', 'aKhaaaaaan/contentfabrik')
+    schlafen = schlafen or time.sleep
+    if not aktiv() or not os.environ.get('GITHUB_TOKEN') or not pc_an(repo):
+        return []
+    themen = thema if isinstance(thema, (list, tuple)) else [thema]
+    try:
+        wuenschen(kanal_slug, next(t for t in themen if str(t or '').strip()), text, repo)
+    except Exception as e:  # Kuer - darf den Bau nie kippen
+        print('Codex-Malwunsch nicht abgelegt:', type(e).__name__)
+        return []
+    print(f'Codex-Malwunsch abgelegt - PC ist an, warte bis {warten_s // 60} Min. auf die Bilder', flush=True)
+    gewartet = 0
+    while gewartet < warten_s:
+        schlafen(takt_s)
+        gewartet += takt_s
+        neu = holen(kanal_slug, kanalname, thema, text, repo=repo)
+        if neu:
+            print(f'Codex-Bilder nach {gewartet // 60} Min. Warten da', flush=True)
+            return neu
+    print('Codex-Bilder nicht rechtzeitig fertig - Bau ohne sie', flush=True)
+    return []

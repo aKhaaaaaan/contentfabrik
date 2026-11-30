@@ -230018,6 +230018,1269 @@
         "zweitpruefer_modell": "openai/gpt-oss-120b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "46381304885.1:business-origin-stories",
+      "run_id": "46381304885",
+      "run_attempt": "1",
+      "kanal": "business-origin-stories",
+      "datum_utc": "2026-11-30T09:05:51.943609+00:00",
+      "ereignis": "workflow_dispatch",
+      "commit": "2a62f15d1c5dc1fb2bb51fa9d5c5be1af5a5fb0c",
+      "produktionsversion": "83b3865d63413ba1b42243822ed645ce166760298bc08a09ad186da26df57ae4",
+      "videoformat": "short",
+      "thema": "KFC",
+      "titel": [
+        "A HIGHWAY BYPASSED HIM",
+        "SO HE FRANCHISED CHICKEN"
+      ],
+      "status": "gesendet",
+      "video_sha256": "ae74f9a15f9311b6c95ae66c5f1d9c682e64a3ea7d6e34620d41f57ea79a54fd",
+      "video_gebaut": true,
+      "ki_story_note": 8,
+      "ki_video_note": null,
+      "prompt_version": "2026-11-26.1",
+      "sperrgruende": [
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Bewertung hook fehlt oder ist ungueltig",
+        "Video-bild_passt 3/10 unter 7/10",
+        "Video-Bewertung dynamik fehlt oder ist ungueltig",
+        "Video-Bewertung text fehlt oder ist ungueltig",
+        "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+        "Video-Bewertung tempo fehlt oder ist ungueltig",
+        "Video-Bewertung inhalt fehlt oder ist ungueltig",
+        "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+        "Video-Bewertung regeln fehlt oder ist ungueltig",
+        "Video-Bewertung story fehlt oder ist ungueltig",
+        "Einstellung 6: Bild passt nicht zum Sprechtext (3/10): Die gezeigte Szene zeigt Männer in Anzügen in einer Werkstattumgebung, aber die konkrete Frage nach dem Verkauf eines Rezepts oder einer Alternative wird visuell nicht dargestellt.",
+        "Offenes Problem (schwer): Die gezeigte Szene zeigt Männer in Anzügen in einer Werkstattumgebung, aber die konkrete Frage nach dem Verkauf eines Rezepts oder einer Alternative wird visuell nicht dargestellt. Korrektur: Eine historische Illustration, die den Colonel zeigt, der überlegt oder Unterlagen zu seinem Rezept durchsieht."
+      ],
+      "einstellungen": 15,
+      "unterschiedliche_motive": 14,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "46381304885",
+        "kanal": "business-origin-stories",
+        "datum": "2026-11-30",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "bau_fortsetzen",
+            "skript_s": 0.0,
+            "bau_s": 922.3,
+            "pruefung_s": 31.4,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 1: Bild passt nicht zum Sprechtext (4/10): Die historische Illustration zeigt zwar einen Mann in einem passenden Stil, aber es fehlt jeglicher Hinweis auf die im gesprochenen Text erwähnte Autobahnumgehung oder das Restaurant.",
+              "Einstellung 4: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt keine geplante Autobahn, den Bypass oder den Verkauf von Immobilien im Jahr 1955, sondern lediglich eine Straßenszene mit mehreren Männern.",
+              "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Die gesprochene Frage 'So what could he sell instead?' wird nicht durch eine passende visuelle Szene von Verkaufsüberlegungen oder Rezepten erklärt.",
+              "Einstellung 9: Bild passt nicht zum Sprechtext (6/10): Der Text spricht von 600 KFC-Restaurants und der Entwicklung zum größten Fast-Food-Betrieb der USA im Jahr 1963, während das Bild lediglich eine allgemeine Küchenszene ohne Darstellung dieser Restaurantkette oder Größe zeigt.",
+              "Offenes Problem (schwer): Die historische Illustration zeigt zwar einen Mann in einem passenden Stil, aber es fehlt jeglicher Hinweis auf die im gesprochenen Text erwähnte Autobahnumgehung oder das Restaurant. Korrektur: Eine historische Illustration, die Colonel Sanders vor seinem Restaurant in Kentucky oder vor einer neu gebauten Autobahn zeigt.",
+              "Offenes Problem (schwer): Das Bild zeigt keine geplante Autobahn, den Bypass oder den Verkauf von Immobilien im Jahr 1955, sondern lediglich eine Straßenszene mit mehreren Männern. Korrektur: Eine historische Illustration oder Darstellung einer Straßenszene mit einer neuen Autobahn, die an einem Restaurant vorbeiführt.",
+              "Offenes Problem (schwer): Die gesprochene Frage 'So what could he sell instead?' wird nicht durch eine passende visuelle Szene von Verkaufsüberlegungen oder Rezepten erklärt. Korrektur: Eine historische Illustration, die Colonel Sanders beim Nachdenken über neue Geschäftsideen oder beim Betrachten seines Rezepts zeigt.",
+              "Offenes Problem (schwer): Der Text spricht von 600 KFC-Restaurants und der Entwicklung zum größten Fast-Food-Betrieb der USA im Jahr 1963, während das Bild lediglich eine allgemeine Küchenszene ohne Darstellung dieser Restaurantkette oder Größe zeigt. Korrektur: Eine historische Grafik oder Karte, die das Netzwerk von vielen KFC-Restaurants in den USA im Jahr 1963 zeigt."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 21.8,
+              "zeitmarken": 2.4,
+              "tempo": 1.25,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 0,
+              "stuecke_neu": 15,
+              "bilder_vereinfacht": 5,
+              "clips_und_stuecke": 759.2,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 15,
+                "motive": 13,
+                "motive_min": 7
+              },
+              "effekte": 10,
+              "rendern": 37.1,
+              "gesamt": 921.9,
+              "videolaenge_s": 47.5,
+              "abschnitte_s": [
+                6.26,
+                9.33,
+                7.26,
+                5.82,
+                3.82,
+                7.85,
+                7.11
+              ],
+              "woerter": 96,
+              "clips": {
+                "witz": 0,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:03.42",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 0,
+                "einstellung": 1,
+                "gesprochen": "So what did Colonel Sanders do next?",
+                "fest": false,
+                "text": "Die historische Illustration zeigt zwar einen Mann in einem passenden Stil, aber es fehlt jeglicher Hinweis auf die im gesprochenen Text erwähnte Autobahnumgehung oder das Restaurant. Korrektur: Eine historische Illustration, die Colonel Sanders vor seinem Restaurant in Kentucky oder vor einer neu gebauten Autobahn zeigt."
+              },
+              {
+                "zeit": "00:15.60",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 2,
+                "einstellung": 4,
+                "gesprochen": "In 1955, the planned Interstate 75",
+                "fest": false,
+                "text": "Das Bild zeigt keine geplante Autobahn, den Bypass oder den Verkauf von Immobilien im Jahr 1955, sondern lediglich eine Straßenszene mit mehreren Männern. Korrektur: Eine historische Illustration oder Darstellung einer Straßenszene mit einer neuen Autobahn, die an einem Restaurant vorbeiführt."
+              },
+              {
+                "zeit": "00:22.86",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 6,
+                "gesprochen": "So what could he sell instead?",
+                "fest": false,
+                "text": "Die gesprochene Frage 'So what could he sell instead?' wird nicht durch eine passende visuelle Szene von Verkaufsüberlegungen oder Rezepten erklärt. Korrektur: Eine historische Illustration, die Colonel Sanders beim Nachdenken über neue Geschäftsideen oder beim Betrachten seines Rezepts zeigt."
+              },
+              {
+                "zeit": "00:32.50",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 9,
+                "gesprochen": "By 1963, 600 KFC restaurants",
+                "fest": false,
+                "text": "Der Text spricht von 600 KFC-Restaurants und der Entwicklung zum größten Fast-Food-Betrieb der USA im Jahr 1963, während das Bild lediglich eine allgemeine Küchenszene ohne Darstellung dieser Restaurantkette oder Größe zeigt. Korrektur: Eine historische Grafik oder Karte, die das Netzwerk von vielen KFC-Restaurants in den USA im Jahr 1963 zeigt."
+              }
+            ],
+            "sekunden": 955.0,
+            "status": "geprueft"
+          },
+          {
+            "runde": 2,
+            "art": "korrektur",
+            "plan": {
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 0
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 2
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 3
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 5
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "offen": [],
+              "teile": [
+                0,
+                2,
+                3,
+                5
+              ],
+              "schwerpunkt": "bild",
+              "prompt_version": "2026-11-26.1"
+            },
+            "skript_s": 3.0,
+            "bau_s": 426.8,
+            "pruefung_s": 13.3,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 3/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 6: Bild passt nicht zum Sprechtext (3/10): Die gezeigte Szene zeigt Männer in Anzügen in einer Werkstattumgebung, aber die konkrete Frage nach dem Verkauf eines Rezepts oder einer Alternative wird visuell nicht dargestellt.",
+              "Offenes Problem (schwer): Die gezeigte Szene zeigt Männer in Anzügen in einer Werkstattumgebung, aber die konkrete Frage nach dem Verkauf eines Rezepts oder einer Alternative wird visuell nicht dargestellt. Korrektur: Eine historische Illustration, die den Colonel zeigt, der überlegt oder Unterlagen zu seinem Rezept durchsieht."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 20.3,
+              "zeitmarken": 2.3,
+              "tempo": 1.25,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 10,
+              "stuecke_neu": 5,
+              "bilder_vereinfacht": 1,
+              "clips_und_stuecke": 263.8,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 15,
+                "motive": 14,
+                "motive_min": 7
+              },
+              "effekte": 10,
+              "rendern": 39.2,
+              "gesamt": 426.5,
+              "videolaenge_s": 47.5,
+              "abschnitte_s": [
+                6.26,
+                9.33,
+                7.26,
+                5.82,
+                3.82,
+                7.85,
+                7.11
+              ],
+              "woerter": 96,
+              "clips": {
+                "witz": 0,
+                "archiv": 1
+              }
+            },
+            "kategorien": {
+              "bild_passt": 3
+            },
+            "probleme": [
+              {
+                "zeit": "00:22.86",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 6,
+                "gesprochen": "So what could he sell instead?",
+                "fest": false,
+                "text": "Die gezeigte Szene zeigt Männer in Anzügen in einer Werkstattumgebung, aber die konkrete Frage nach dem Verkauf eines Rezepts oder einer Alternative wird visuell nicht dargestellt. Korrektur: Eine historische Illustration, die den Colonel zeigt, der überlegt oder Unterlagen zu seinem Rezept durchsieht."
+              }
+            ],
+            "sekunden": 444.1,
+            "status": "geprueft",
+            "lernergebnis": {
+              "id": "46381304885-2",
+              "datum": "2026-11-30",
+              "vorher": null,
+              "nachher": null,
+              "vorher_gesperrt": true,
+              "nachher_gesperrt": true,
+              "sekunden": 444.1,
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 0
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 2
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 3
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 5
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "schwerpunkt": "bild",
+              "kategorien_vorher": {
+                "bild_passt": 2
+              },
+              "kategorien_nachher": {
+                "bild_passt": 3
+              },
+              "auswertbar": false,
+              "prompt_version": "2026-11-26.1",
+              "verbessert": false
+            }
+          },
+          {
+            "runde": 3,
+            "art": "korrektur",
+            "plan": {
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 3
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "offen": [],
+              "teile": [
+                3
+              ],
+              "schwerpunkt": "bild",
+              "prompt_version": "2026-11-26.1"
+            },
+            "skript_s": 5.0,
+            "bau_s": 156.6,
+            "pruefung_s": 9.9,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Die gezeigte Szene zeigt einen Offizier mit einer Suppenschüssel, was keinen Bezug zu Colonel Sanders oder dem Verkauf seiner Rezepte hat.",
+              "Offenes Problem (schwer): Die gezeigte Szene zeigt einen Offizier mit einer Suppenschüssel, was keinen Bezug zu Colonel Sanders oder dem Verkauf seiner Rezepte hat. Korrektur: Ein Bild von Colonel Sanders, der überlegt oder Pläne schmiedet, wie er sein Hähnchenrezept verkaufen kann."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 20.7,
+              "zeitmarken": 2.2,
+              "tempo": 1.25,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 14,
+              "stuecke_neu": 1,
+              "bilder_vereinfacht": 1,
+              "clips_und_stuecke": 82.1,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 15,
+                "motive": 14,
+                "motive_min": 7
+              },
+              "effekte": 10,
+              "rendern": 39.2,
+              "gesamt": 156.2,
+              "videolaenge_s": 47.5,
+              "abschnitte_s": [
+                6.26,
+                9.33,
+                7.26,
+                5.82,
+                3.82,
+                7.85,
+                7.11
+              ],
+              "woerter": 96,
+              "clips": {
+                "witz": 0,
+                "archiv": 1
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:22.86",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 6,
+                "gesprochen": "So what could he sell instead?",
+                "fest": false,
+                "text": "Die gezeigte Szene zeigt einen Offizier mit einer Suppenschüssel, was keinen Bezug zu Colonel Sanders oder dem Verkauf seiner Rezepte hat. Korrektur: Ein Bild von Colonel Sanders, der überlegt oder Pläne schmiedet, wie er sein Hähnchenrezept verkaufen kann."
+              }
+            ],
+            "sekunden": 172.4,
+            "status": "geprueft",
+            "lernergebnis": {
+              "id": "46381304885-3",
+              "datum": "2026-11-30",
+              "vorher": null,
+              "nachher": null,
+              "vorher_gesperrt": true,
+              "nachher_gesperrt": true,
+              "sekunden": 172.4,
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 3
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "schwerpunkt": "bild",
+              "kategorien_vorher": {
+                "bild_passt": 3
+              },
+              "kategorien_nachher": {
+                "bild_passt": 2
+              },
+              "auswertbar": false,
+              "prompt_version": "2026-11-26.1",
+              "verbessert": false
+            }
+          }
+        ],
+        "status": "gesendet",
+        "thema_eingabe": "KFC",
+        "grund": "",
+        "sekunden": 1656.1,
+        "upload_titel": "KFC – A HIGHWAY BYPASSED HIM: SO HE FRANCHISED CHICKEN"
+      },
+      "ki_pruefung": {
+        "note": null,
+        "kategorien": {
+          "bild_passt": 3
+        },
+        "staerken": [],
+        "probleme": [
+          {
+            "zeit": "00:22.86",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 3,
+            "einstellung": 6,
+            "gesprochen": "So what could he sell instead?",
+            "fest": false,
+            "text": "Die gezeigte Szene zeigt Männer in Anzügen in einer Werkstattumgebung, aber die konkrete Frage nach dem Verkauf eines Rezepts oder einer Alternative wird visuell nicht dargestellt. Korrektur: Eine historische Illustration, die den Colonel zeigt, der überlegt oder Unterlagen zu seinem Rezept durchsieht."
+          }
+        ],
+        "fazit": "Bild-Text-Pruefung nicht bestanden",
+        "technik": {
+          "dauer_s": 47.5,
+          "fps": 30.0,
+          "lufs": -14.0,
+          "befunde": []
+        },
+        "audio_pruefung": {
+          "ok": true,
+          "befunde": [],
+          "treffer": [
+            {
+              "von_s": 42.14,
+              "bis_s": 43.66,
+              "text": "like share and save this video",
+              "mittlere_wortwahrscheinlichkeit": 0.842
+            }
+          ],
+          "fenster": [
+            {
+              "name": "schluss",
+              "von_s": 27.5,
+              "bis_s": 48.0,
+              "erkannt": true
+            }
+          ],
+          "roh": {
+            "woerter": [
+              {
+                "w": "a",
+                "s": 0.0,
+                "e": 0.08,
+                "p": 0.49715447425842285
+              },
+              {
+                "w": "planned",
+                "s": 0.08,
+                "e": 0.36,
+                "p": 0.9751878976821899
+              },
+              {
+                "w": "highway",
+                "s": 0.36,
+                "e": 0.72,
+                "p": 0.9956029653549194
+              },
+              {
+                "w": "bypassed",
+                "s": 0.72,
+                "e": 1.7,
+                "p": 0.9757740199565887
+              },
+              {
+                "w": "his",
+                "s": 1.7,
+                "e": 1.82,
+                "p": 0.9989311099052429
+              },
+              {
+                "w": "restaurant.",
+                "s": 1.82,
+                "e": 2.02,
+                "p": 0.9975343942642212
+              },
+              {
+                "w": "So",
+                "s": 3.42,
+                "e": 3.68,
+                "p": 0.9822215437889099
+              },
+              {
+                "w": "what",
+                "s": 3.68,
+                "e": 3.9,
+                "p": 0.7495003938674927
+              },
+              {
+                "w": "did",
+                "s": 3.9,
+                "e": 4.08,
+                "p": 0.9976149797439575
+              },
+              {
+                "w": "Colonel",
+                "s": 4.08,
+                "e": 4.3,
+                "p": 0.9634355306625366
+              },
+              {
+                "w": "Sanders",
+                "s": 4.3,
+                "e": 4.74,
+                "p": 0.9862318634986877
+              },
+              {
+                "w": "do",
+                "s": 4.74,
+                "e": 5.22,
+                "p": 0.997769832611084
+              },
+              {
+                "w": "next?",
+                "s": 5.22,
+                "e": 5.42,
+                "p": 0.996574878692627
+              },
+              {
+                "w": "His",
+                "s": 6.62,
+                "e": 6.72,
+                "p": 0.9882586002349854
+              },
+              {
+                "w": "Corbin,",
+                "s": 6.72,
+                "e": 7.18,
+                "p": 0.8230331242084503
+              },
+              {
+                "w": "Kentucky",
+                "s": 7.4,
+                "e": 7.56,
+                "p": 0.9592568278312683
+              },
+              {
+                "w": "restaurant,",
+                "s": 7.56,
+                "e": 8.18,
+                "p": 0.8799694776535034
+              },
+              {
+                "w": "had",
+                "s": 8.72,
+                "e": 8.88,
+                "p": 0.9953413009643555
+              },
+              {
+                "w": "142",
+                "s": 8.88,
+                "e": 9.42,
+                "p": 0.9775699377059937
+              },
+              {
+                "w": "seats",
+                "s": 9.42,
+                "e": 10.64,
+                "p": 0.9996426105499268
+              },
+              {
+                "w": "by",
+                "s": 10.64,
+                "e": 11.1,
+                "p": 0.9723891615867615
+              },
+              {
+                "w": "1937",
+                "s": 11.1,
+                "e": 11.96,
+                "p": 0.969379186630249
+              },
+              {
+                "w": "and",
+                "s": 12.98,
+                "e": 13.36,
+                "p": 0.7364532947540283
+              },
+              {
+                "w": "generally",
+                "s": 13.36,
+                "e": 13.68,
+                "p": 0.9951269626617432
+              },
+              {
+                "w": "served",
+                "s": 13.68,
+                "e": 14.08,
+                "p": 0.9883726239204407
+              },
+              {
+                "w": "passing",
+                "s": 14.08,
+                "e": 14.48,
+                "p": 0.9850820302963257
+              },
+              {
+                "w": "travelers.",
+                "s": 14.48,
+                "e": 15.02,
+                "p": 0.62434983253479
+              },
+              {
+                "w": "In",
+                "s": 15.92,
+                "e": 16.0,
+                "p": 0.9973646998405457
+              },
+              {
+                "w": "1955,",
+                "s": 16.0,
+                "e": 17.0,
+                "p": 0.9875450730323792
+              },
+              {
+                "w": "the",
+                "s": 17.92,
+                "e": 18.02,
+                "p": 0.9910807013511658
+              },
+              {
+                "w": "planned",
+                "s": 18.02,
+                "e": 18.32,
+                "p": 0.9918262958526611
+              },
+              {
+                "w": "interstate",
+                "s": 18.32,
+                "e": 18.72,
+                "p": 0.6695106029510498
+              },
+              {
+                "w": "75",
+                "s": 18.72,
+                "e": 19.68,
+                "p": 0.9669893980026245
+              },
+              {
+                "w": "route",
+                "s": 19.68,
+                "e": 20.04,
+                "p": 0.8799718618392944
+              },
+              {
+                "w": "bypassed",
+                "s": 20.04,
+                "e": 20.86,
+                "p": 0.9952818751335144
+              },
+              {
+                "w": "his",
+                "s": 20.86,
+                "e": 20.94,
+                "p": 0.9975026249885559
+              },
+              {
+                "w": "properties.",
+                "s": 20.94,
+                "e": 21.24,
+                "p": 0.9966938495635986
+              },
+              {
+                "w": "He",
+                "s": 21.92,
+                "e": 21.98,
+                "p": 0.9946011304855347
+              },
+              {
+                "w": "sold",
+                "s": 21.98,
+                "e": 22.16,
+                "p": 0.9981337189674377
+              },
+              {
+                "w": "them.",
+                "s": 22.16,
+                "e": 22.4,
+                "p": 0.9990063309669495
+              },
+              {
+                "w": "So",
+                "s": 23.08,
+                "e": 23.48,
+                "p": 0.9772682785987854
+              },
+              {
+                "w": "what",
+                "s": 23.48,
+                "e": 23.66,
+                "p": 0.9490507245063782
+              },
+              {
+                "w": "could",
+                "s": 23.66,
+                "e": 23.8,
+                "p": 0.9961596727371216
+              },
+              {
+                "w": "he",
+                "s": 23.8,
+                "e": 23.88,
+                "p": 0.9973920583724976
+              },
+              {
+                "w": "sell",
+                "s": 23.88,
+                "e": 24.12,
+                "p": 0.9986139535903931
+              },
+              {
+                "w": "instead?",
+                "s": 24.12,
+                "e": 24.56,
+                "p": 0.9897382855415344
+              },
+              {
+                "w": "His",
+                "s": 25.56,
+                "e": 25.66,
+                "p": 0.9933770298957825
+              },
+              {
+                "w": "recipe",
+                "s": 25.66,
+                "e": 26.04,
+                "p": 0.9979808926582336
+              },
+              {
+                "w": "of",
+                "s": 26.04,
+                "e": 26.62,
+                "p": 0.9911621809005737
+              },
+              {
+                "w": "11",
+                "s": 26.62,
+                "e": 26.86,
+                "p": 0.9078459143638611
+              },
+              {
+                "w": "herbs",
+                "s": 26.86,
+                "e": 27.28,
+                "p": 0.9605122804641724
+              },
+              {
+                "w": "and",
+                "s": 27.28,
+                "e": 27.74,
+                "p": 0.9966818690299988
+              },
+              {
+                "w": "spices.",
+                "s": 27.74,
+                "e": 28.0,
+                "p": 0.9991833567619324
+              },
+              {
+                "w": "He",
+                "s": 28.0,
+                "e": 28.68,
+                "p": 0.47890040278434753
+              },
+              {
+                "w": "traveled",
+                "s": 28.68,
+                "e": 28.96,
+                "p": 0.7459540367126465
+              },
+              {
+                "w": "the",
+                "s": 28.96,
+                "e": 29.28,
+                "p": 0.892389178276062
+              },
+              {
+                "w": "U",
+                "s": 29.28,
+                "e": 29.46,
+                "p": 0.4179491400718689
+              },
+              {
+                "w": ".S.",
+                "s": 29.46,
+                "e": 29.68,
+                "p": 0.9952777922153473
+              },
+              {
+                "w": "on",
+                "s": 30.02,
+                "e": 30.14,
+                "p": 0.8590330481529236
+              },
+              {
+                "w": "his",
+                "s": 30.14,
+                "e": 30.28,
+                "p": 0.997566819190979
+              },
+              {
+                "w": "pages",
+                "s": 30.28,
+                "e": 30.38,
+                "p": 0.7623273730278015
+              },
+              {
+                "w": "4",
+                "s": 30.38,
+                "e": 30.76,
+                "p": 0.33609938621520996
+              },
+              {
+                "w": "cents",
+                "s": 30.76,
+                "e": 31.04,
+                "p": 0.9839729070663452
+              },
+              {
+                "w": "later",
+                "s": 31.04,
+                "e": 31.38,
+                "p": 0.8582056164741516
+              },
+              {
+                "w": "5",
+                "s": 31.38,
+                "e": 31.68,
+                "p": 0.48130694031715393
+              },
+              {
+                "w": "per",
+                "s": 31.68,
+                "e": 31.86,
+                "p": 0.8689674735069275
+              },
+              {
+                "w": "chicken.",
+                "s": 31.86,
+                "e": 32.06,
+                "p": 0.8999531269073486
+              },
+              {
+                "w": "By",
+                "s": 32.82,
+                "e": 32.94,
+                "p": 0.9610462784767151
+              },
+              {
+                "w": "1963,",
+                "s": 32.94,
+                "e": 33.96,
+                "p": 0.9813150763511658
+              },
+              {
+                "w": "600",
+                "s": 34.84,
+                "e": 35.26,
+                "p": 0.9795690178871155
+              },
+              {
+                "w": "KFC",
+                "s": 35.26,
+                "e": 35.96,
+                "p": 0.9209571778774261
+              },
+              {
+                "w": "restaurants",
+                "s": 35.96,
+                "e": 36.38,
+                "p": 0.9691351652145386
+              },
+              {
+                "w": "made",
+                "s": 36.38,
+                "e": 37.24,
+                "p": 0.9876008033752441
+              },
+              {
+                "w": "it",
+                "s": 37.24,
+                "e": 37.38,
+                "p": 0.9962508082389832
+              },
+              {
+                "w": "the",
+                "s": 37.38,
+                "e": 37.48,
+                "p": 0.9969450831413269
+              },
+              {
+                "w": "largest",
+                "s": 37.48,
+                "e": 37.8,
+                "p": 0.9891861081123352
+              },
+              {
+                "w": "U",
+                "s": 37.8,
+                "e": 38.24,
+                "p": 0.884135365486145
+              },
+              {
+                "w": ".S.",
+                "s": 38.24,
+                "e": 38.48,
+                "p": 0.998775988817215
+              },
+              {
+                "w": "fast",
+                "s": 38.74,
+                "e": 38.74,
+                "p": 0.9819966554641724
+              },
+              {
+                "w": "food",
+                "s": 38.74,
+                "e": 39.1,
+                "p": 0.9390577077865601
+              },
+              {
+                "w": "operation.",
+                "s": 39.1,
+                "e": 39.5,
+                "p": 0.9946973323822021
+              },
+              {
+                "w": "By",
+                "s": 40.42,
+                "e": 40.46,
+                "p": 0.8974032402038574
+              },
+              {
+                "w": "burst",
+                "s": 40.46,
+                "e": 40.8,
+                "p": 0.524255096912384
+              },
+              {
+                "w": "he",
+                "s": 40.8,
+                "e": 40.98,
+                "p": 0.8406392335891724
+              },
+              {
+                "w": "franchised,",
+                "s": 40.98,
+                "e": 41.7,
+                "p": 0.9656397700309753
+              },
+              {
+                "w": "like",
+                "s": 42.14,
+                "e": 42.18,
+                "p": 0.8578549027442932
+              },
+              {
+                "w": "share",
+                "s": 42.18,
+                "e": 42.4,
+                "p": 0.4472537934780121
+              },
+              {
+                "w": "and",
+                "s": 42.4,
+                "e": 42.88,
+                "p": 0.8149872422218323
+              },
+              {
+                "w": "save",
+                "s": 42.88,
+                "e": 43.12,
+                "p": 0.942527711391449
+              },
+              {
+                "w": "this",
+                "s": 43.12,
+                "e": 43.36,
+                "p": 0.9896728992462158
+              },
+              {
+                "w": "video.",
+                "s": 43.36,
+                "e": 43.66,
+                "p": 0.9984437823295593
+              },
+              {
+                "w": "Which",
+                "s": 44.24,
+                "e": 44.26,
+                "p": 0.9850055575370789
+              },
+              {
+                "w": "company",
+                "s": 44.26,
+                "e": 44.62,
+                "p": 0.9935763478279114
+              },
+              {
+                "w": "next?",
+                "s": 44.62,
+                "e": 45.02,
+                "p": 0.9419995546340942
+              },
+              {
+                "w": "Comment",
+                "s": 45.76,
+                "e": 45.8,
+                "p": 0.9900922179222107
+              },
+              {
+                "w": "and",
+                "s": 45.8,
+                "e": 46.16,
+                "p": 0.9895482063293457
+              },
+              {
+                "w": "follow",
+                "s": 46.16,
+                "e": 46.42,
+                "p": 0.9865873456001282
+              },
+              {
+                "w": "for",
+                "s": 46.42,
+                "e": 46.78,
+                "p": 0.9806776642799377
+              },
+              {
+                "w": "more.",
+                "s": 46.78,
+                "e": 47.02,
+                "p": 0.9991124272346497
+              }
+            ],
+            "dauer_s": 47.488,
+            "sprache": "en"
+          },
+          "roh_key": "7db7abe8722903a443055a93f1ba97db84149165f8fd0ec0a2428528b705bb36",
+          "wiederverwendet": false,
+          "bibliothek_version": "1.2.1",
+          "erkennungsmodell": "base.en",
+          "einzelpruefungen": [
+            {
+              "modell": "base.en",
+              "ok": true,
+              "befunde": []
+            }
+          ],
+          "version": 1,
+          "video_sha256": "ae74f9a15f9311b6c95ae66c5f1d9c682e64a3ea7d6e34620d41f57ea79a54fd",
+          "einstellungen": {
+            "modell": "base.en",
+            "device": "cpu",
+            "compute_type": "int8",
+            "language": "en",
+            "word_timestamps": true,
+            "vad_filter": true,
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "beam_size": 5
+          },
+          "videoformat": "short",
+          "dauer_s": 47.5,
+          "methode": "Unveraendertes ASR-Rohtranskript der fertigen MP4; keine Skriptangleichung"
+        },
+        "bildpruefung": {
+          "befunde": [],
+          "einstellungen": 15,
+          "motive": 14,
+          "motive_min": 7
+        },
+        "bildbezug": {
+          "version": "2026-10-15.1",
+          "video_sha256": "ae74f9a15f9311b6c95ae66c5f1d9c682e64a3ea7d6e34620d41f57ea79a54fd",
+          "videoformat": "short",
+          "ok": false,
+          "pruefung": [
+            {
+              "index": 0,
+              "gesehen": "Ein gemaltes Nahbild eines schockierten Mannes mit weitem Mund und aufgerissenen Augen, mit Textüberlagerung.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt eine klassische Schockreaktion als Eröffnungsszene (opening_reaction_shot), was zum emotionalen Ton der unerwarteten Umgehung der Autobahn passt.",
+              "erforderliches_bild": "Ein passender Eröffnungs-Reaktionsschuss ohne Mängel."
+            },
+            {
+              "index": 1,
+              "gesehen": "Ein gemaltes Porträt von Colonel Sanders im Kochoutfit mit Brille und Bart an einer roten Wand, auf der mehrere gerahmte Bilder und das Schild 'The Original CELEBRITY CHEF' hängen.",
+              "note": 9,
+              "passt": true,
+              "grund": "Die rhetorische Frage leitet über und das Bild zeigt direkt den Porträtierten Colonel Sanders in einem passenden Themenambiente.",
+              "erforderliches_bild": ""
+            },
+            {
+              "index": 2,
+              "gesehen": "In einem historischen Café oder Speiseraum sitzen mehrere Männer in Anzügen und Hüten an Holztischen und Bänken, während im Hintergrund durch offene Türen und Fenster eine Straße mit Autos zu sehen ist.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die Szene zeigt ein volles Restaurant bzw. Speiselokal mit vielen Sitzplätzen passend zur Erwähnung des Restaurants mit 142 Sitzplätzen.",
+              "erforderliches_bild": "Ein passendes historisches Restaurant mit Gästen und sichtbaren Sitzgelegenheiten."
+            },
+            {
+              "index": 3,
+              "gesehen": "Vier Personen (drei Männer, eine Frau) gehen in historischer Kleidung auf einer Straße an Geschäften und Oldtimern entlang.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die historische Straßenszene mit Reisenden auf der Straße passt gut zu den erwähnten Reisenden.",
+              "erforderliches_bild": ""
+            },
+            {
+              "index": 5,
+              "gesehen": "Ein älterer Mann übergibt Schlüsselbund an eine Frau an einer Tür.",
+              "note": 8,
+              "passt": true,
+              "grund": "Abstrakte Ereignisse wie der Verkauf von Immobilien und die Übergabe von Geschäften können durch eine passende illustrative Szene gezeigt werden, hier übergibt eine Person Schlüssel im historischen Stil.",
+              "erforderliches_bild": "nicht erforderlich"
+            },
+            {
+              "index": 6,
+              "gesehen": "Mehrere gut gekleidete Männer und eine Frau stehen in einer historischen Werkstatt oder Küche, schauen sich an und beraten, während an der Wand Töpfe und auf dem Tisch Werkzeuge liegen.",
+              "note": 3,
+              "passt": false,
+              "grund": "Die gezeigte Szene zeigt Männer in Anzügen in einer Werkstattumgebung, aber die konkrete Frage nach dem Verkauf eines Rezepts oder einer Alternative wird visuell nicht dargestellt.",
+              "erforderliches_bild": "Eine historische Illustration, die den Colonel zeigt, der überlegt oder Unterlagen zu seinem Rezept durchsieht."
+            },
+            {
+              "index": 7,
+              "gesehen": "In einer belebten Küche bereitet eine Frau Kräuter vor, während zwei Männer zuschauen.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt visuell die Zubereitung und Verwendung von Kräutern passend zum gesprochenen Satz 'His recipe of 11 herbs and spices'.",
+              "erforderliches_bild": "Kein Ersatz erforderlich."
+            },
+            {
+              "index": 8,
+              "gesehen": "Ein älterer Mann in einem hellen Hemd und eine Frau mit Schürze in einer Küche schütteln sich die Hände und halten dabei ein gebratenes Hähnchen.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die historische Illustration zeigt den Verkauf oder die Übergabe im Zusammenhang mit Hähnchen, was zur Erwähnung der Bezahlung pro Hähnchen passt.",
+              "erforderliches_bild": ""
+            },
+            {
+              "index": 9,
+              "gesehen": "Ein Mann im weißen Hemd bereitet in einer Küche frittiertes Hähnchen zu. Darüber befindet sich ein eingeblendeter Text mit der Aufschrift 'KFC RESTAURANTS'.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die gesprochenen Wörter erwähnen KFC-Restaurants und die Bildszene zeigt einen Koch bei der Zubereitung von Hähnchen in einer Küche im Stil einer Restaurantgeschichte.",
+              "erforderliches_bild": ""
+            },
+            {
+              "index": 10,
+              "gesehen": "In einem Restaurant bereiten zwei Mitarbeiter frittiertes Hähnchen in einer Großküche vor, im Hintergrund ist eine Stadtstraße zu sehen.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt eine große Fast-Food-Betriebsküche, was gut zu der Erwähnung der US-Fast-Food-Operation passt.",
+              "erforderliches_bild": "Keine Änderung erforderlich."
+            }
+          ],
+          "befunde": [
+            "Einstellung 6: Bild passt nicht zum Sprechtext (3/10): Die gezeigte Szene zeigt Männer in Anzügen in einer Werkstattumgebung, aber die konkrete Frage nach dem Verkauf eines Rezepts oder einer Alternative wird visuell nicht dargestellt."
+          ],
+          "modelle": [
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest"
+          ],
+          "einstellungen": 15,
+          "ausgenommen": [
+            11,
+            12,
+            13,
+            14
+          ],
+          "vorgeprueft": [
+            4
+          ],
+          "zitat_belegt": []
+        },
+        "bildbezug_pflicht": true,
+        "video_sha256": "ae74f9a15f9311b6c95ae66c5f1d9c682e64a3ea7d6e34620d41f57ea79a54fd",
+        "prompt_version": "2026-11-26.1"
+      },
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [],
+        "modell": "gemini-flash-lite-latest",
+        "zweitpruefer_modell": "openai/gpt-oss-120b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

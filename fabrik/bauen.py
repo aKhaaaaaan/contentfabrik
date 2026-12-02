@@ -1556,7 +1556,7 @@ def stockclips_erlaubt(s):
 # Nutzer 02.12.2026: "spricht langsam und leise und hat keine Emotionen, alles um 20% erhoehen" -> tempo, pegel
 # (Stimme im Mix) und staerke (Kontraste der kraft_regie) je x1.2. Steht in wahl -> neuer Ton-Schluessel, Skripte bleiben.
 KRAFT_STIMMEN = {'Business Origin Stories': {'anbieter': 'kokoro', 'stimme': 'bm_george', 'regie': 'kraft',
-                                             'tempo': 1.2, 'pegel': 1.2, 'staerke': 1.2,
+                                             'tempo': 1.2, 'pegel': 1.2, 'staerke': 1.2, 'lautheit': -11,
                                              'gewaehlt': '2026-11-15 Hoerprobe 6 (George Trailer + Sounddesign)'}}
 
 
@@ -1564,6 +1564,14 @@ def stimmpegel(s):
     """Lautstaerke der Erzaehlstimme im Mix aus erzaehlstimme.pegel (Standard 1.0, erlaubt 0.5-2.0)."""
     w = (erzaehlstimme(s) or {}).get('pegel', 1.0)
     return float(w) if isinstance(w, (int, float)) and not isinstance(w, bool) and 0.5 <= w <= 2.0 else 1.0
+
+
+def lautheit(s):
+    """Ziel-Lautheit (LUFS) des fertigen Videos. Plattformnorm -14; Nutzer 02.12. nach Hoerprobe Business: "noch
+    lauter geht" -> je Stimme 'lautheit' (erlaubt -16 bis -9). YouTube regelt lautere Videos auf -14 herunter,
+    TikTok/Instagram/Telegram spielen sie lauter ab."""
+    w = (erzaehlstimme(s) or {}).get('lautheit', -14)
+    return w if isinstance(w, (int, float)) and not isinstance(w, bool) and -16 <= w <= -9 else -14
 
 
 def erzaehlstimme(s):
@@ -3212,7 +3220,7 @@ def main(skript_pfad, aus, vorlage=None):
               '[v][md][fx]amix=inputs=3:duration=first:normalize=0,') if musik else
              (f'[1:a]aresample=48000,volume={stimm_pegel}[v];[{fx}:a]aresample=48000,volume={effekt_pegel}[fx];'
               '[v][fx]amix=inputs=2:duration=first:normalize=0,'))
-            + 'loudnorm=I=-14:TP=-1.5:LRA=11[a]',  # Plattformnorm (Konzept 4a, Punkt 6)
+            + f'loudnorm=I={lautheit(s)}:TP=-1.5:LRA=11[a]',  # Plattformnorm -14 (Konzept 4a, Punkt 6), je Stimme
             '-map', '0:v', '-map', '[a]',
             # 48 kHz Stereo: loudnorm rechnet intern hoch, und das Ergebnis
             # (96 kHz Mono) spielten Handy-Player nicht ab - gemeldet: „keine

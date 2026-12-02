@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       modus:
-        description: 'stimmen (Stimmen vergleichen), emotion (Uebertreibungsstufen je Kanal) oder tempo (KI: beschleunigt vs. natuerlich)'
+        description: 'stimmen (Stimmen vergleichen), emotion (Uebertreibungsstufen je Kanal) oder tempo (KI: beschleunigt vs. natuerlich), dramatik (Business: George gegen Gemini mit Regie)'
         default: stimmen
 jobs:
   proben:
@@ -37,6 +37,7 @@ jobs:
         run: |
           if [ "$MODUS" = emotion ]; then python fabrik/emotionsprobe.py proben
           elif [ "$MODUS" = tempo ]; then python fabrik/tempoprobe.py proben
+          elif [ "$MODUS" = dramatik ]; then python fabrik/dramatikprobe.py proben
           else python fabrik/stimmvergleich.py proben; fi
       - name: In Telegram schicken
         env:

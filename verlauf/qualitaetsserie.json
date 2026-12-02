@@ -234397,6 +234397,1641 @@
         "zweitpruefer_modell": "openai/gpt-oss-120b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "46820637006.1:business-origin-stories",
+      "run_id": "46820637006",
+      "run_attempt": "1",
+      "kanal": "business-origin-stories",
+      "datum_utc": "2026-12-02T06:38:00.481097+00:00",
+      "ereignis": "schedule",
+      "commit": "da24a103bd0486b3e3ff79d898e9c06011bdbf27",
+      "produktionsversion": "83b3865d63413ba1b42243822ed645ce166760298bc08a09ad186da26df57ae4",
+      "videoformat": "short",
+      "thema": "CoreWeave",
+      "titel": [
+        "CRYPTO CRASHED.",
+        "*COREWEAVE* KEPT THE *GPUS*"
+      ],
+      "status": "gesendet",
+      "video_sha256": "bfb39eb73f45e483b6a6e2327ed1137886c0049d0c4b4e20fcb66eeef8d97c92",
+      "video_gebaut": true,
+      "ki_story_note": 8,
+      "ki_video_note": null,
+      "prompt_version": "2026-11-26.1",
+      "sperrgruende": [
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Bewertung hook fehlt oder ist ungueltig",
+        "Video-bild_passt 2/10 unter 7/10",
+        "Video-Bewertung dynamik fehlt oder ist ungueltig",
+        "Video-Bewertung text fehlt oder ist ungueltig",
+        "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+        "Video-Bewertung tempo fehlt oder ist ungueltig",
+        "Video-Bewertung inhalt fehlt oder ist ungueltig",
+        "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+        "Video-Bewertung regeln fehlt oder ist ungueltig",
+        "Video-Bewertung story fehlt oder ist ungueltig",
+        "Einstellung 6: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine generelle Geschäftsszene und kein spezifisches Investment von 100 Millionen Dollar im Sommer 2022.",
+        "Einstellung 10: Bild passt nicht zum Sprechtext (3/10): Die Personen zeigen zwar einen überraschten Gesichtsausdruck ('Demand jumped'), aber die abgebildete Tresortür hat keinen Bezug zu Nvidia, Investitionen von 100 Millionen Dollar oder der Unternehmensbewertung von CoreWeave.",
+        "Einstellung 13: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt eine geschäftliche Besprechung, während im gesprochenen Text H100-Chips und Schulden erwähnt werden, die visuell nicht dargestellt sind.",
+        "Einstellung 14: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt einen Mann am Laptop, jedoch keine visuellen Belege für Schulden in Höhe von 2,3 Milliarden Dollar.",
+        "Offenes Problem (schwer): Das Bild zeigt eine generelle Geschäftsszene und kein spezifisches Investment von 100 Millionen Dollar im Sommer 2022. Korrektur: Ein realistisches oder historisches Bild, das Investitionen in Server oder Hardware im Jahr 2022 zeigt.",
+        "Offenes Problem (schwer): Die Personen zeigen zwar einen überraschten Gesichtsausdruck ('Demand jumped'), aber die abgebildete Tresortür hat keinen Bezug zu Nvidia, Investitionen von 100 Millionen Dollar oder der Unternehmensbewertung von CoreWeave. Korrektur: Eine realistische oder illustrierte Szene, die eine große Investition von Nvidia oder eine Unternehmensbewertung darstellt.",
+        "Offenes Problem (schwer): Das Bild zeigt eine geschäftliche Besprechung, während im gesprochenen Text H100-Chips und Schulden erwähnt werden, die visuell nicht dargestellt sind. Korrektur: Eine Darstellung von Servern oder Finanzdokumenten, die sich auf Chipherstellung oder Unternehmensschulden im Jahr 2023 bezieht.",
+        "Offenes Problem (schwer): Das Bild zeigt einen Mann am Laptop, jedoch keine visuellen Belege für Schulden in Höhe von 2,3 Milliarden Dollar. Korrektur: Eine realistische Darstellung von Finanzdokumenten oder Schlagzeilen, die die Verschuldung oder Finanzierung von 2,3 Milliarden Dollar belegen."
+      ],
+      "einstellungen": 18,
+      "unterschiedliche_motive": 18,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "46820637006",
+        "kanal": "business-origin-stories",
+        "datum": "2026-12-02",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "produktion",
+            "skript_s": 152.9,
+            "bau_s": 609.4,
+            "pruefung_s": 117.6,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 2: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine generische Lagerhalle mit Personen, aber es fehlt jeglicher Bezug zu Atlantic Crypto, Ethereum oder dem Jahr 2017.",
+              "Einstellung 3: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt zwar Server-Racks im Hintergrund, aber keine Krypto-Mining-Aktivität oder Grafikprozessoren im Sinne des Bergbaus von Ethereum.",
+              "Einstellung 5: Bild passt nicht zum Sprechtext (4/10): Die Szene zeigt einen Mann im Serverraum, bebildert jedoch nicht die spezifische Infrastruktur oder den genauen Übergang zur Cloud-Infrastruktur im Jahr 2019.",
+              "Einstellung 6: Bild passt nicht zum Sprechtext (3/10): Die Personen zeigen zwar Sorge oder Nachdenklichkeit, aber das genannte Ereignis (Investition von 100 Millionen Dollar in H100-Chips) oder eine konkrete Transaktion sind visuell nicht erkennbar.",
+              "Einstellung 7: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt zwar Serverränge und eine Person, aber keine Ausgaben von 100 Millionen Dollar oder spezifische H100-Chips sind zu sehen.",
+              "Einstellung 9: Bild passt nicht zum Sprechtext (5/10): Das Bild zeigt einen schockierten Lagermitarbeiter, was zwar vage zum plötzlichen Nachfragesprung passen könnte, aber die spezifische wirtschaftliche Nachfrage oder den Wertsprung nicht direkt darstellt.",
+              "Einstellung 10: Bild passt nicht zum Sprechtext (3/10): Die Szene zeigt abstrakt eine Geschaeftskooperation, aber weder Nvidia noch die konkrete Investition von 100 Millionen werden visuell dargestellt.",
+              "Einstellung 11: Bild passt nicht zum Sprechtext (3/10): Die Bewertung von zwei Milliarden Dollar wird durch die Personen in einer Serverhalle nicht konkret belegt.",
+              "Einstellung 12: Bild passt nicht zum Sprechtext (5/10): Das Bild zeigt einen Mann in einem Raum mit Servern und einem Laptop, was vage auf Cloud-Infrastruktur oder Rechenzentren hindeutet, aber die konkrete Umwandlung oder geschäftliche Entwicklung der Krypto-GPU-Bestände in ein Cloud-Geschäft wird nicht direkt visuell erklärt.",
+              "Einstellung 13: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich einen sitzenden Mann in einem Büro, aber keine H100-Chips oder einen Bezug zu den im Text genannten Schulden im August 2023.",
+              "Einstellung 14: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt eine geschäftliche Besprechung von Männern an einem Tisch, aber keine Schulden, Kredite oder finanzielle Dokumente im Zusammenhang mit $2.3 Milliarden.",
+              "Offenes Problem (schwer): Das Bild zeigt eine generische Lagerhalle mit Personen, aber es fehlt jeglicher Bezug zu Atlantic Crypto, Ethereum oder dem Jahr 2017. Korrektur: Ein historisches Foto oder eine Illustration von Krypto-Minern oder Servern aus dem Jahr 2017.",
+              "Offenes Problem (schwer): Das Bild zeigt zwar Server-Racks im Hintergrund, aber keine Krypto-Mining-Aktivität oder Grafikprozessoren im Sinne des Bergbaus von Ethereum. Korrektur: Ein realistisches Foto von GPU-Mining-Rigs in einem Rechenzentrum.",
+              "Offenes Problem (schwer): Die Szene zeigt einen Mann im Serverraum, bebildert jedoch nicht die spezifische Infrastruktur oder den genauen Übergang zur Cloud-Infrastruktur im Jahr 2019. Korrektur: Ein Bild von CoreWeave-Servern im Rechenzentrum aus dem Jahr 2019.",
+              "Offenes Problem (schwer): Die Personen zeigen zwar Sorge oder Nachdenklichkeit, aber das genannte Ereignis (Investition von 100 Millionen Dollar in H100-Chips) oder eine konkrete Transaktion sind visuell nicht erkennbar. Korrektur: Eine Darstellung einer Finanztransaktion, von Server-Hardware oder eine Grafik, die den Kauf von Millionen-Chips im Sommer 2022 symbolisiert.",
+              "Offenes Problem (schwer): Das Bild zeigt zwar Serverränge und eine Person, aber keine Ausgaben von 100 Millionen Dollar oder spezifische H100-Chips sind zu sehen. Korrektur: Ein realistisches Foto oder eine passendere Illustration, die den Kauf von Server-Chips oder finanzielle Investitionen darstellt.",
+              "Offenes Problem (schwer): Das Bild zeigt einen schockierten Lagermitarbeiter, was zwar vage zum plötzlichen Nachfragesprung passen könnte, aber die spezifische wirtschaftliche Nachfrage oder den Wertsprung nicht direkt darstellt. Korrektur: Eine grafische Darstellung oder eine Szene, die steigende Nachfrage oder Geschäftszahlen symbolisiert.",
+              "Offenes Problem (schwer): Die Szene zeigt abstrakt eine Geschaeftskooperation, aber weder Nvidia noch die konkrete Investition von 100 Millionen werden visuell dargestellt. Korrektur: Ein Dokument oder eine Grafik, die die Investition von Nvidia über 100 Millionen visuell belegt.",
+              "Offenes Problem (schwer): Die Bewertung von zwei Milliarden Dollar wird durch die Personen in einer Serverhalle nicht konkret belegt. Korrektur: Eine Infografik oder ein Dokument, das die Unternehmensbewertung von CoreWeave zeigt.",
+              "Offenes Problem (schwer): Das Bild zeigt einen Mann in einem Raum mit Servern und einem Laptop, was vage auf Cloud-Infrastruktur oder Rechenzentren hindeutet, aber die konkrete Umwandlung oder geschäftliche Entwicklung der Krypto-GPU-Bestände in ein Cloud-Geschäft wird nicht direkt visuell erklärt. Korrektur: Eine Darstellung von Serverräumen, die von Krypto-Mining zu Cloud-Computing umgerüstet wurden, oder Grafiken, die diese geschäftliche Transformation illustrieren.",
+              "Offenes Problem (schwer): Das Bild zeigt lediglich einen sitzenden Mann in einem Büro, aber keine H100-Chips oder einen Bezug zu den im Text genannten Schulden im August 2023. Korrektur: Ein realistisches Foto oder eine Grafik von H100-Chips oder Rechenzentrumshardware zur Erläuterung der Finanzierung.",
+              "Offenes Problem (schwer): Das Bild zeigt eine geschäftliche Besprechung von Männern an einem Tisch, aber keine Schulden, Kredite oder finanzielle Dokumente im Zusammenhang mit $2.3 Milliarden. Korrektur: Eine realistische oder illustrierte Darstellung von Finanzdokumenten, Verträgen oder Kreditverhandlungen über $2.3 Milliarden."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 55.0,
+              "zeitmarken": 4.3,
+              "tempo": 1.25,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 0,
+              "stuecke_neu": 18,
+              "bilder_vereinfacht": 9,
+              "clips_und_stuecke": 461.0,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 18,
+                "motive": 16,
+                "motive_min": 9
+              },
+              "effekte": 10,
+              "rendern": 73.1,
+              "gesamt": 608.9,
+              "videolaenge_s": 56.6,
+              "abschnitte_s": [
+                7.05,
+                7.03,
+                7.69,
+                8.6,
+                8.22,
+                12.02,
+                5.95
+              ],
+              "woerter": 102,
+              "clips": {
+                "witz": 0,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:07.05",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 1,
+                "einstellung": 2,
+                "gesprochen": "Atlantic Crypto began in 2017,",
+                "fest": false,
+                "text": "Das Bild zeigt eine generische Lagerhalle mit Personen, aber es fehlt jeglicher Bezug zu Atlantic Crypto, Ethereum oder dem Jahr 2017. Korrektur: Ein historisches Foto oder eine Illustration von Krypto-Minern oder Servern aus dem Jahr 2017."
+              },
+              {
+                "zeit": "00:10.57",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 1,
+                "einstellung": 3,
+                "gesprochen": "mining ethereum with graphics processing units.",
+                "fest": false,
+                "text": "Das Bild zeigt zwar Server-Racks im Hintergrund, aber keine Krypto-Mining-Aktivität oder Grafikprozessoren im Sinne des Bergbaus von Ethereum. Korrektur: Ein realistisches Foto von GPU-Mining-Rigs in einem Rechenzentrum."
+              },
+              {
+                "zeit": "00:17.93",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 2,
+                "einstellung": 5,
+                "gesprochen": "cloud computing infrastructure with that GPU inventory.",
+                "fest": false,
+                "text": "Die Szene zeigt einen Mann im Serverraum, bebildert jedoch nicht die spezifische Infrastruktur oder den genauen Übergang zur Cloud-Infrastruktur im Jahr 2019. Korrektur: Ein Bild von CoreWeave-Servern im Rechenzentrum aus dem Jahr 2019."
+              },
+              {
+                "zeit": "00:21.77",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 6,
+                "gesprochen": "In summer 2022, they spent around",
+                "fest": false,
+                "text": "Die Personen zeigen zwar Sorge oder Nachdenklichkeit, aber das genannte Ereignis (Investition von 100 Millionen Dollar in H100-Chips) oder eine konkrete Transaktion sind visuell nicht erkennbar. Korrektur: Eine Darstellung einer Finanztransaktion, von Server-Hardware oder eine Grafik, die den Kauf von Millionen-Chips im Sommer 2022 symbolisiert."
+              },
+              {
+                "zeit": "00:24.84",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 7,
+                "gesprochen": "$100 million on H100 chips.",
+                "fest": false,
+                "text": "Das Bild zeigt zwar Serverränge und eine Person, aber keine Ausgaben von 100 Millionen Dollar oder spezifische H100-Chips sind zu sehen. Korrektur: Ein realistisches Foto oder eine passendere Illustration, die den Kauf von Server-Chips oder finanzielle Investitionen darstellt."
+              },
+              {
+                "zeit": "00:30.37",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 9,
+                "gesprochen": "Demand jumped.",
+                "fest": false,
+                "text": "Das Bild zeigt einen schockierten Lagermitarbeiter, was zwar vage zum plötzlichen Nachfragesprung passen könnte, aber die spezifische wirtschaftliche Nachfrage oder den Wertsprung nicht direkt darstellt. Korrektur: Eine grafische Darstellung oder eine Szene, die steigende Nachfrage oder Geschäftszahlen symbolisiert."
+              },
+              {
+                "zeit": "00:31.94",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 10,
+                "gesprochen": "Nvidia invested $100 million, and",
+                "fest": false,
+                "text": "Die Szene zeigt abstrakt eine Geschaeftskooperation, aber weder Nvidia noch die konkrete Investition von 100 Millionen werden visuell dargestellt. Korrektur: Ein Dokument oder eine Grafik, die die Investition von Nvidia über 100 Millionen visuell belegt."
+              },
+              {
+                "zeit": "00:35.26",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 11,
+                "gesprochen": "CoreWeave was valued around $2 billion by May.",
+                "fest": false,
+                "text": "Die Bewertung von zwei Milliarden Dollar wird durch die Personen in einer Serverhalle nicht konkret belegt. Korrektur: Eine Infografik oder ein Dokument, das die Unternehmensbewertung von CoreWeave zeigt."
+              },
+              {
+                "zeit": "00:38.59",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 12,
+                "gesprochen": "That crypto-era GPU inventory became a cloud business.",
+                "fest": false,
+                "text": "Das Bild zeigt einen Mann in einem Raum mit Servern und einem Laptop, was vage auf Cloud-Infrastruktur oder Rechenzentren hindeutet, aber die konkrete Umwandlung oder geschäftliche Entwicklung der Krypto-GPU-Bestände in ein Cloud-Geschäft wird nicht direkt visuell erklärt. Korrektur: Eine Darstellung von Serverräumen, die von Krypto-Mining zu Cloud-Computing umgerüstet wurden, oder Grafiken, die diese geschäftliche Transformation illustrieren."
+              },
+              {
+                "zeit": "00:43.66",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 13,
+                "gesprochen": "By August 2023, H100 chips",
+                "fest": false,
+                "text": "Das Bild zeigt lediglich einen sitzenden Mann in einem Büro, aber keine H100-Chips oder einen Bezug zu den im Text genannten Schulden im August 2023. Korrektur: Ein realistisches Foto oder eine Grafik von H100-Chips oder Rechenzentrumshardware zur Erläuterung der Finanzierung."
+              },
+              {
+                "zeit": "00:47.13",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 14,
+                "gesprochen": "secured $2.3 billion in debt.",
+                "fest": false,
+                "text": "Das Bild zeigt eine geschäftliche Besprechung von Männern an einem Tisch, aber keine Schulden, Kredite oder finanzielle Dokumente im Zusammenhang mit $2.3 Milliarden. Korrektur: Eine realistische oder illustrierte Darstellung von Finanzdokumenten, Verträgen oder Kreditverhandlungen über $2.3 Milliarden."
+              }
+            ],
+            "sekunden": 881.1,
+            "status": "geprueft"
+          },
+          {
+            "runde": 2,
+            "art": "korrektur",
+            "plan": {
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 1
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 2
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 3
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 4
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 5
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "offen": [],
+              "teile": [
+                1,
+                3,
+                4,
+                5
+              ],
+              "schwerpunkt": "bild",
+              "prompt_version": "2026-11-26.1"
+            },
+            "skript_s": 2.3,
+            "bau_s": 380.3,
+            "pruefung_s": 47.1,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 2: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt fiktive Personen und Serverracks, aber keinen konkreten Bezug zum Jahr 2017 oder dem Mining von Ethereum von Atlantic Crypto.",
+              "Einstellung 3: Bild passt nicht zum Sprechtext (3/10): Die Personen stehen in einem Raum mit Serverracks, aber das Schürfen von Ethereum oder Grafikeinheiten wird nicht konkret dargestellt.",
+              "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt eine Geschäftssitzung, aber nicht das Ausgeben von 100 Millionen Dollar für H100-Chips.",
+              "Einstellung 9: Bild passt nicht zum Sprechtext (2/10): Die gesprochenen Wörter beschreiben einen Nachfragesprung, Investitionen und die Bewertung von CoreWeave, was nicht durch einen Lagerarbeiter mit Paketen dargestellt wird.",
+              "Einstellung 10: Bild passt nicht zum Sprechtext (2/10): Die gesprochenen Wörter erwähnen eine Investition von Nvidia und eine Firmenbewertung, zu sehen ist jedoch lediglich eine generische Handszene zweier Männer.",
+              "Einstellung 13: Bild passt nicht zum Sprechtext (3/10): Die gesprochenen Wörter erwähnen H100-Chips, aber im Bild ist lediglich ein genereller Computer bzw. eine Platine in einem Raum zu sehen, nicht aber spezifische H100-Grafikkarten oder die Erwähnung von Schulden.",
+              "Einstellung 14: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine Menschenmenge vor einem Schreibtisch, aber die konkrete Schuldenaufnahme von 2,3 Milliarden US-Dollar oder die H100-Chips werden nicht dargestellt.",
+              "Offenes Problem (schwer): Das Bild zeigt fiktive Personen und Serverracks, aber keinen konkreten Bezug zum Jahr 2017 oder dem Mining von Ethereum von Atlantic Crypto. Korrektur: Ein historisches Foto oder eine Dokumentation von Gründern mit frühen GPU-Mining-Rigs aus dem Jahr 2017.",
+              "Offenes Problem (schwer): Die Personen stehen in einem Raum mit Serverracks, aber das Schürfen von Ethereum oder Grafikeinheiten wird nicht konkret dargestellt. Korrektur: Grafik oder Aufnahme von Servern, die für Krypto-Mining eingesetzt werden.",
+              "Offenes Problem (schwer): Das Bild zeigt eine Geschäftssitzung, aber nicht das Ausgeben von 100 Millionen Dollar für H100-Chips. Korrektur: Ein Bild, das den Kauf oder die Lieferung von Servern oder Chips zeigt.",
+              "Offenes Problem (schwer): Die gesprochenen Wörter beschreiben einen Nachfragesprung, Investitionen und die Bewertung von CoreWeave, was nicht durch einen Lagerarbeiter mit Paketen dargestellt wird. Korrektur: Eine Grafik oder ein Foto, das das Wachstum, steigende Nachfrage oder Investoren für CoreWeave darstellt.",
+              "Offenes Problem (schwer): Die gesprochenen Wörter erwähnen eine Investition von Nvidia und eine Firmenbewertung, zu sehen ist jedoch lediglich eine generische Handszene zweier Männer. Korrektur: Eine realistische oder illustrierte Szene, die eine Finanzierung, eine Investition oder eine Unternehmensbewertung darstellt.",
+              "Offenes Problem (schwer): Die gesprochenen Wörter erwähnen H100-Chips, aber im Bild ist lediglich ein genereller Computer bzw. eine Platine in einem Raum zu sehen, nicht aber spezifische H100-Grafikkarten oder die Erwähnung von Schulden. Korrektur: Ein realistisches Foto oder eine Darstellung von Nvidia H100-Chips oder entsprechender Rechenzentrumshardware.",
+              "Offenes Problem (schwer): Das Bild zeigt eine Menschenmenge vor einem Schreibtisch, aber die konkrete Schuldenaufnahme von 2,3 Milliarden US-Dollar oder die H100-Chips werden nicht dargestellt. Korrektur: Eine realistische Darstellung von Finanzdokumenten oder Serverräumen, die auf die Schuldenfinanzierung hinweisen."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 54.4,
+              "zeitmarken": 4.1,
+              "tempo": 1.25,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 7,
+              "stuecke_neu": 11,
+              "bilder_vereinfacht": 5,
+              "clips_und_stuecke": 233.6,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 18,
+                "motive": 18,
+                "motive_min": 9
+              },
+              "effekte": 10,
+              "rendern": 72.5,
+              "gesamt": 379.9,
+              "videolaenge_s": 56.6,
+              "abschnitte_s": [
+                7.05,
+                7.03,
+                7.69,
+                8.6,
+                8.22,
+                12.02,
+                5.95
+              ],
+              "woerter": 102,
+              "clips": {
+                "witz": 0,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:07.05",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 1,
+                "einstellung": 2,
+                "gesprochen": "Atlantic Crypto began in 2017,",
+                "fest": false,
+                "text": "Das Bild zeigt fiktive Personen und Serverracks, aber keinen konkreten Bezug zum Jahr 2017 oder dem Mining von Ethereum von Atlantic Crypto. Korrektur: Ein historisches Foto oder eine Dokumentation von Gründern mit frühen GPU-Mining-Rigs aus dem Jahr 2017."
+              },
+              {
+                "zeit": "00:10.57",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 1,
+                "einstellung": 3,
+                "gesprochen": "mining ethereum with graphics processing units.",
+                "fest": false,
+                "text": "Die Personen stehen in einem Raum mit Serverracks, aber das Schürfen von Ethereum oder Grafikeinheiten wird nicht konkret dargestellt. Korrektur: Grafik oder Aufnahme von Servern, die für Krypto-Mining eingesetzt werden."
+              },
+              {
+                "zeit": "00:21.77",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 6,
+                "gesprochen": "In summer 2022, they spent around",
+                "fest": false,
+                "text": "Das Bild zeigt eine Geschäftssitzung, aber nicht das Ausgeben von 100 Millionen Dollar für H100-Chips. Korrektur: Ein Bild, das den Kauf oder die Lieferung von Servern oder Chips zeigt."
+              },
+              {
+                "zeit": "00:30.37",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 9,
+                "gesprochen": "Demand jumped.",
+                "fest": false,
+                "text": "Die gesprochenen Wörter beschreiben einen Nachfragesprung, Investitionen und die Bewertung von CoreWeave, was nicht durch einen Lagerarbeiter mit Paketen dargestellt wird. Korrektur: Eine Grafik oder ein Foto, das das Wachstum, steigende Nachfrage oder Investoren für CoreWeave darstellt."
+              },
+              {
+                "zeit": "00:31.94",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 10,
+                "gesprochen": "Nvidia invested $100 million, and",
+                "fest": false,
+                "text": "Die gesprochenen Wörter erwähnen eine Investition von Nvidia und eine Firmenbewertung, zu sehen ist jedoch lediglich eine generische Handszene zweier Männer. Korrektur: Eine realistische oder illustrierte Szene, die eine Finanzierung, eine Investition oder eine Unternehmensbewertung darstellt."
+              },
+              {
+                "zeit": "00:43.66",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 13,
+                "gesprochen": "By August 2023, H100 chips",
+                "fest": false,
+                "text": "Die gesprochenen Wörter erwähnen H100-Chips, aber im Bild ist lediglich ein genereller Computer bzw. eine Platine in einem Raum zu sehen, nicht aber spezifische H100-Grafikkarten oder die Erwähnung von Schulden. Korrektur: Ein realistisches Foto oder eine Darstellung von Nvidia H100-Chips oder entsprechender Rechenzentrumshardware."
+              },
+              {
+                "zeit": "00:47.13",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 14,
+                "gesprochen": "secured $2.3 billion in debt.",
+                "fest": false,
+                "text": "Das Bild zeigt eine Menschenmenge vor einem Schreibtisch, aber die konkrete Schuldenaufnahme von 2,3 Milliarden US-Dollar oder die H100-Chips werden nicht dargestellt. Korrektur: Eine realistische Darstellung von Finanzdokumenten oder Serverräumen, die auf die Schuldenfinanzierung hinweisen."
+              }
+            ],
+            "sekunden": 430.4,
+            "status": "geprueft",
+            "lernergebnis": {
+              "id": "46820637006-2",
+              "datum": "2026-12-02",
+              "vorher": null,
+              "nachher": null,
+              "vorher_gesperrt": true,
+              "nachher_gesperrt": true,
+              "sekunden": 430.4,
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 1
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 2
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 3
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 4
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 5
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "schwerpunkt": "bild",
+              "kategorien_vorher": {
+                "bild_passt": 2
+              },
+              "kategorien_nachher": {
+                "bild_passt": 2
+              },
+              "auswertbar": false,
+              "prompt_version": "2026-11-26.1",
+              "verbessert": false
+            }
+          },
+          {
+            "runde": 3,
+            "art": "korrektur",
+            "plan": {
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 1
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 3
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 4
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 5
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "offen": [],
+              "teile": [
+                1,
+                3,
+                4,
+                5
+              ],
+              "schwerpunkt": "bild",
+              "prompt_version": "2026-11-26.1"
+            },
+            "skript_s": 1.4,
+            "bau_s": 354.6,
+            "pruefung_s": 40.3,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 6: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine generelle Geschäftsszene und kein spezifisches Investment von 100 Millionen Dollar im Sommer 2022.",
+              "Einstellung 10: Bild passt nicht zum Sprechtext (3/10): Die Personen zeigen zwar einen überraschten Gesichtsausdruck ('Demand jumped'), aber die abgebildete Tresortür hat keinen Bezug zu Nvidia, Investitionen von 100 Millionen Dollar oder der Unternehmensbewertung von CoreWeave.",
+              "Einstellung 13: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt eine geschäftliche Besprechung, während im gesprochenen Text H100-Chips und Schulden erwähnt werden, die visuell nicht dargestellt sind.",
+              "Einstellung 14: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt einen Mann am Laptop, jedoch keine visuellen Belege für Schulden in Höhe von 2,3 Milliarden Dollar.",
+              "Offenes Problem (schwer): Das Bild zeigt eine generelle Geschäftsszene und kein spezifisches Investment von 100 Millionen Dollar im Sommer 2022. Korrektur: Ein realistisches oder historisches Bild, das Investitionen in Server oder Hardware im Jahr 2022 zeigt.",
+              "Offenes Problem (schwer): Die Personen zeigen zwar einen überraschten Gesichtsausdruck ('Demand jumped'), aber die abgebildete Tresortür hat keinen Bezug zu Nvidia, Investitionen von 100 Millionen Dollar oder der Unternehmensbewertung von CoreWeave. Korrektur: Eine realistische oder illustrierte Szene, die eine große Investition von Nvidia oder eine Unternehmensbewertung darstellt.",
+              "Offenes Problem (schwer): Das Bild zeigt eine geschäftliche Besprechung, während im gesprochenen Text H100-Chips und Schulden erwähnt werden, die visuell nicht dargestellt sind. Korrektur: Eine Darstellung von Servern oder Finanzdokumenten, die sich auf Chipherstellung oder Unternehmensschulden im Jahr 2023 bezieht.",
+              "Offenes Problem (schwer): Das Bild zeigt einen Mann am Laptop, jedoch keine visuellen Belege für Schulden in Höhe von 2,3 Milliarden Dollar. Korrektur: Eine realistische Darstellung von Finanzdokumenten oder Schlagzeilen, die die Verschuldung oder Finanzierung von 2,3 Milliarden Dollar belegen."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 54.5,
+              "zeitmarken": 4.2,
+              "tempo": 1.25,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 11,
+              "stuecke_neu": 7,
+              "bilder_vereinfacht": 3,
+              "clips_und_stuecke": 191.9,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 18,
+                "motive": 18,
+                "motive_min": 9
+              },
+              "effekte": 10,
+              "rendern": 72.1,
+              "gesamt": 354.2,
+              "videolaenge_s": 56.6,
+              "abschnitte_s": [
+                7.05,
+                7.03,
+                7.69,
+                8.6,
+                8.22,
+                12.02,
+                5.95
+              ],
+              "woerter": 102,
+              "clips": {
+                "witz": 0,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:21.77",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 6,
+                "gesprochen": "In summer 2022, they spent around",
+                "fest": false,
+                "text": "Das Bild zeigt eine generelle Geschäftsszene und kein spezifisches Investment von 100 Millionen Dollar im Sommer 2022. Korrektur: Ein realistisches oder historisches Bild, das Investitionen in Server oder Hardware im Jahr 2022 zeigt."
+              },
+              {
+                "zeit": "00:31.94",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 10,
+                "gesprochen": "Nvidia invested $100 million, and",
+                "fest": false,
+                "text": "Die Personen zeigen zwar einen überraschten Gesichtsausdruck ('Demand jumped'), aber die abgebildete Tresortür hat keinen Bezug zu Nvidia, Investitionen von 100 Millionen Dollar oder der Unternehmensbewertung von CoreWeave. Korrektur: Eine realistische oder illustrierte Szene, die eine große Investition von Nvidia oder eine Unternehmensbewertung darstellt."
+              },
+              {
+                "zeit": "00:43.66",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 13,
+                "gesprochen": "By August 2023, H100 chips",
+                "fest": false,
+                "text": "Das Bild zeigt eine geschäftliche Besprechung, während im gesprochenen Text H100-Chips und Schulden erwähnt werden, die visuell nicht dargestellt sind. Korrektur: Eine Darstellung von Servern oder Finanzdokumenten, die sich auf Chipherstellung oder Unternehmensschulden im Jahr 2023 bezieht."
+              },
+              {
+                "zeit": "00:47.13",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 14,
+                "gesprochen": "secured $2.3 billion in debt.",
+                "fest": false,
+                "text": "Das Bild zeigt einen Mann am Laptop, jedoch keine visuellen Belege für Schulden in Höhe von 2,3 Milliarden Dollar. Korrektur: Eine realistische Darstellung von Finanzdokumenten oder Schlagzeilen, die die Verschuldung oder Finanzierung von 2,3 Milliarden Dollar belegen."
+              }
+            ],
+            "sekunden": 397.2,
+            "status": "geprueft",
+            "lernergebnis": {
+              "id": "46820637006-3",
+              "datum": "2026-12-02",
+              "vorher": null,
+              "nachher": null,
+              "vorher_gesperrt": true,
+              "nachher_gesperrt": true,
+              "sekunden": 397.2,
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 1
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 3
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 4
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 5
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "schwerpunkt": "bild",
+              "kategorien_vorher": {
+                "bild_passt": 2
+              },
+              "kategorien_nachher": {
+                "bild_passt": 2
+              },
+              "auswertbar": false,
+              "prompt_version": "2026-11-26.1",
+              "verbessert": false
+            }
+          },
+          {
+            "runde": 4,
+            "art": "korrektur",
+            "status": "korrekturgrenze",
+            "sekunden": 0.0
+          }
+        ],
+        "status": "gesendet",
+        "trendcheck": "Claude-Redaktion (Plan vom 2026-12-02): Gucci: 3.51 Punkte - YouTube-Ausreisser 5.7x Kanalschnitt",
+        "thema_eingabe": "CoreWeave",
+        "grund": "",
+        "sekunden": 1790.1,
+        "upload_titel": "CRYPTO CRASHED. COREWEAVE KEPT THE GPUS"
+      },
+      "ki_pruefung": {
+        "note": null,
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "staerken": [],
+        "probleme": [
+          {
+            "zeit": "00:21.77",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 3,
+            "einstellung": 6,
+            "gesprochen": "In summer 2022, they spent around",
+            "fest": false,
+            "text": "Das Bild zeigt eine generelle Geschäftsszene und kein spezifisches Investment von 100 Millionen Dollar im Sommer 2022. Korrektur: Ein realistisches oder historisches Bild, das Investitionen in Server oder Hardware im Jahr 2022 zeigt."
+          },
+          {
+            "zeit": "00:31.94",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 4,
+            "einstellung": 10,
+            "gesprochen": "Nvidia invested $100 million, and",
+            "fest": false,
+            "text": "Die Personen zeigen zwar einen überraschten Gesichtsausdruck ('Demand jumped'), aber die abgebildete Tresortür hat keinen Bezug zu Nvidia, Investitionen von 100 Millionen Dollar oder der Unternehmensbewertung von CoreWeave. Korrektur: Eine realistische oder illustrierte Szene, die eine große Investition von Nvidia oder eine Unternehmensbewertung darstellt."
+          },
+          {
+            "zeit": "00:43.66",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 5,
+            "einstellung": 13,
+            "gesprochen": "By August 2023, H100 chips",
+            "fest": false,
+            "text": "Das Bild zeigt eine geschäftliche Besprechung, während im gesprochenen Text H100-Chips und Schulden erwähnt werden, die visuell nicht dargestellt sind. Korrektur: Eine Darstellung von Servern oder Finanzdokumenten, die sich auf Chipherstellung oder Unternehmensschulden im Jahr 2023 bezieht."
+          },
+          {
+            "zeit": "00:47.13",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 5,
+            "einstellung": 14,
+            "gesprochen": "secured $2.3 billion in debt.",
+            "fest": false,
+            "text": "Das Bild zeigt einen Mann am Laptop, jedoch keine visuellen Belege für Schulden in Höhe von 2,3 Milliarden Dollar. Korrektur: Eine realistische Darstellung von Finanzdokumenten oder Schlagzeilen, die die Verschuldung oder Finanzierung von 2,3 Milliarden Dollar belegen."
+          }
+        ],
+        "fazit": "Bild-Text-Pruefung nicht bestanden",
+        "technik": {
+          "dauer_s": 56.5,
+          "fps": 30.0,
+          "lufs": -14.0,
+          "befunde": []
+        },
+        "audio_pruefung": {
+          "ok": true,
+          "befunde": [],
+          "treffer": [
+            {
+              "von_s": 51.12,
+              "bis_s": 52.88,
+              "text": "like share and save this video",
+              "mittlere_wortwahrscheinlichkeit": 0.969
+            }
+          ],
+          "fenster": [
+            {
+              "name": "schluss",
+              "von_s": 36.5,
+              "bis_s": 57.0,
+              "erkannt": true
+            }
+          ],
+          "roh": {
+            "woerter": [
+              {
+                "w": "Crypto",
+                "s": 0.0,
+                "e": 0.32,
+                "p": 0.7112246751785278
+              },
+              {
+                "w": "crashed,",
+                "s": 0.32,
+                "e": 0.74,
+                "p": 0.9876132011413574
+              },
+              {
+                "w": "but",
+                "s": 1.18,
+                "e": 1.3,
+                "p": 0.9937551021575928
+              },
+              {
+                "w": "they",
+                "s": 1.3,
+                "e": 1.44,
+                "p": 0.9949221014976501
+              },
+              {
+                "w": "kept",
+                "s": 1.44,
+                "e": 1.7,
+                "p": 0.9964002370834351
+              },
+              {
+                "w": "huge",
+                "s": 1.7,
+                "e": 2.1,
+                "p": 0.9917668700218201
+              },
+              {
+                "w": "GPU",
+                "s": 2.1,
+                "e": 2.6,
+                "p": 0.9963072538375854
+              },
+              {
+                "w": "inventory.",
+                "s": 2.6,
+                "e": 3.26,
+                "p": 0.9880509376525879
+              },
+              {
+                "w": "So",
+                "s": 4.52,
+                "e": 4.58,
+                "p": 0.9554376602172852
+              },
+              {
+                "w": "how",
+                "s": 4.58,
+                "e": 4.76,
+                "p": 0.9115875363349915
+              },
+              {
+                "w": "did",
+                "s": 4.76,
+                "e": 4.96,
+                "p": 0.9976206421852112
+              },
+              {
+                "w": "that",
+                "s": 4.96,
+                "e": 5.18,
+                "p": 0.9956139326095581
+              },
+              {
+                "w": "become",
+                "s": 5.18,
+                "e": 5.68,
+                "p": 0.9899661540985107
+              },
+              {
+                "w": "CoreWeave?",
+                "s": 5.68,
+                "e": 6.48,
+                "p": 0.8261508146921793
+              },
+              {
+                "w": "Atlantic",
+                "s": 7.42,
+                "e": 7.8,
+                "p": 0.8837646842002869
+              },
+              {
+                "w": "Crypto",
+                "s": 7.8,
+                "e": 8.22,
+                "p": 0.9036217331886292
+              },
+              {
+                "w": "began",
+                "s": 8.22,
+                "e": 8.82,
+                "p": 0.98183673620224
+              },
+              {
+                "w": "in",
+                "s": 8.82,
+                "e": 9.06,
+                "p": 0.9980073571205139
+              },
+              {
+                "w": "2017,",
+                "s": 9.06,
+                "e": 10.44,
+                "p": 0.9956680536270142
+              },
+              {
+                "w": "mining",
+                "s": 10.98,
+                "e": 11.32,
+                "p": 0.9931007623672485
+              },
+              {
+                "w": "Ethereum",
+                "s": 11.32,
+                "e": 11.76,
+                "p": 0.5162230730056763
+              },
+              {
+                "w": "with",
+                "s": 11.76,
+                "e": 12.36,
+                "p": 0.9920933842658997
+              },
+              {
+                "w": "graphics",
+                "s": 12.36,
+                "e": 12.7,
+                "p": 0.9556393623352051
+              },
+              {
+                "w": "processing",
+                "s": 12.7,
+                "e": 13.26,
+                "p": 0.9834972620010376
+              },
+              {
+                "w": "units.",
+                "s": 13.26,
+                "e": 13.74,
+                "p": 0.9980133771896362
+              },
+              {
+                "w": "In",
+                "s": 14.44,
+                "e": 14.54,
+                "p": 0.9935749173164368
+              },
+              {
+                "w": "2019,",
+                "s": 14.54,
+                "e": 15.48,
+                "p": 0.9982524514198303
+              },
+              {
+                "w": "they",
+                "s": 16.1,
+                "e": 16.18,
+                "p": 0.993474543094635
+              },
+              {
+                "w": "became",
+                "s": 16.18,
+                "e": 16.52,
+                "p": 0.9948713779449463
+              },
+              {
+                "w": "CoreWeave,",
+                "s": 16.52,
+                "e": 17.28,
+                "p": 0.9912045399347941
+              },
+              {
+                "w": "providing",
+                "s": 17.52,
+                "e": 18.04,
+                "p": 0.996273398399353
+              },
+              {
+                "w": "cloud",
+                "s": 18.04,
+                "e": 18.44,
+                "p": 0.9617758393287659
+              },
+              {
+                "w": "computing",
+                "s": 18.44,
+                "e": 18.86,
+                "p": 0.9659057855606079
+              },
+              {
+                "w": "infrastructure",
+                "s": 18.86,
+                "e": 19.48,
+                "p": 0.9966338276863098
+              },
+              {
+                "w": "with",
+                "s": 19.73,
+                "e": 20.16,
+                "p": 0.9865524172782898
+              },
+              {
+                "w": "that",
+                "s": 20.16,
+                "e": 20.34,
+                "p": 0.9945473670959473
+              },
+              {
+                "w": "GPU",
+                "s": 20.34,
+                "e": 20.86,
+                "p": 0.9978099465370178
+              },
+              {
+                "w": "inventory.",
+                "s": 20.86,
+                "e": 21.46,
+                "p": 0.9962083101272583
+              },
+              {
+                "w": "In",
+                "s": 22.12,
+                "e": 22.26,
+                "p": 0.99623042345047
+              },
+              {
+                "w": "summer",
+                "s": 22.26,
+                "e": 22.46,
+                "p": 0.8017885088920593
+              },
+              {
+                "w": "2022,",
+                "s": 22.46,
+                "e": 23.6,
+                "p": 0.9717888832092285
+              },
+              {
+                "w": "they",
+                "s": 24.36,
+                "e": 24.56,
+                "p": 0.9943633079528809
+              },
+              {
+                "w": "spent",
+                "s": 24.56,
+                "e": 24.78,
+                "p": 0.995688259601593
+              },
+              {
+                "w": "around",
+                "s": 24.78,
+                "e": 25.18,
+                "p": 0.9908202290534973
+              },
+              {
+                "w": "dollar",
+                "s": 25.18,
+                "e": 25.38,
+                "p": 0.12793950736522675
+              },
+              {
+                "w": "100",
+                "s": 25.38,
+                "e": 25.98,
+                "p": 0.6229345798492432
+              },
+              {
+                "w": "million",
+                "s": 25.98,
+                "e": 26.44,
+                "p": 0.9289782643318176
+              },
+              {
+                "w": "on",
+                "s": 26.44,
+                "e": 26.8,
+                "p": 0.9919288158416748
+              },
+              {
+                "w": "H100",
+                "s": 26.8,
+                "e": 27.66,
+                "p": 0.8288974761962891
+              },
+              {
+                "w": "chips.",
+                "s": 27.66,
+                "e": 28.02,
+                "p": 0.9893378019332886
+              },
+              {
+                "w": "chips.",
+                "s": 28.02,
+                "e": 28.12,
+                "p": 0.4070085287094116
+              },
+              {
+                "w": "So",
+                "s": 29.14,
+                "e": 29.16,
+                "p": 0.9525400996208191
+              },
+              {
+                "w": "what",
+                "s": 29.16,
+                "e": 29.4,
+                "p": 0.8162444829940796
+              },
+              {
+                "w": "changed?",
+                "s": 29.4,
+                "e": 29.94,
+                "p": 0.9960566759109497
+              },
+              {
+                "w": "Demand",
+                "s": 30.74,
+                "e": 30.74,
+                "p": 0.9787784814834595
+              },
+              {
+                "w": "jumped.",
+                "s": 30.74,
+                "e": 31.18,
+                "p": 0.9833568334579468
+              },
+              {
+                "w": "Nvidia",
+                "s": 32.0,
+                "e": 32.26,
+                "p": 0.45310425758361816
+              },
+              {
+                "w": "invested",
+                "s": 32.26,
+                "e": 33.02,
+                "p": 0.9827651381492615
+              },
+              {
+                "w": "$100",
+                "s": 33.02,
+                "e": 33.92,
+                "p": 0.8896414935588837
+              },
+              {
+                "w": "million,",
+                "s": 33.92,
+                "e": 34.36,
+                "p": 0.7252073287963867
+              },
+              {
+                "w": "and",
+                "s": 34.84,
+                "e": 35.2,
+                "p": 0.9887816309928894
+              },
+              {
+                "w": "Coreweave",
+                "s": 35.2,
+                "e": 35.68,
+                "p": 0.7079651256402334
+              },
+              {
+                "w": "was",
+                "s": 35.68,
+                "e": 35.92,
+                "p": 0.9934157133102417
+              },
+              {
+                "w": "valued",
+                "s": 35.92,
+                "e": 36.34,
+                "p": 0.9963990449905396
+              },
+              {
+                "w": "around",
+                "s": 36.34,
+                "e": 36.86,
+                "p": 0.97307950258255
+              },
+              {
+                "w": "$2",
+                "s": 36.86,
+                "e": 37.38,
+                "p": 0.9872971773147583
+              },
+              {
+                "w": "billion",
+                "s": 37.38,
+                "e": 37.66,
+                "p": 0.925616443157196
+              },
+              {
+                "w": "by",
+                "s": 37.66,
+                "e": 38.0,
+                "p": 0.9913008809089661
+              },
+              {
+                "w": "May.",
+                "s": 38.0,
+                "e": 38.28,
+                "p": 0.9962806105613708
+              },
+              {
+                "w": "That",
+                "s": 39.02,
+                "e": 39.24,
+                "p": 0.9790048599243164
+              },
+              {
+                "w": "crypto",
+                "s": 39.24,
+                "e": 39.56,
+                "p": 0.6463810801506042
+              },
+              {
+                "w": "era",
+                "s": 39.56,
+                "e": 39.96,
+                "p": 0.6047645211219788
+              },
+              {
+                "w": "GPU",
+                "s": 39.96,
+                "e": 40.56,
+                "p": 0.512782096862793
+              },
+              {
+                "w": "inventory",
+                "s": 40.56,
+                "e": 41.22,
+                "p": 0.9773319363594055
+              },
+              {
+                "w": "became",
+                "s": 41.22,
+                "e": 41.86,
+                "p": 0.9847974181175232
+              },
+              {
+                "w": "a",
+                "s": 41.86,
+                "e": 42.08,
+                "p": 0.9958006739616394
+              },
+              {
+                "w": "cloud",
+                "s": 42.08,
+                "e": 42.34,
+                "p": 0.9775136709213257
+              },
+              {
+                "w": "business.",
+                "s": 42.34,
+                "e": 42.8,
+                "p": 0.994403600692749
+              },
+              {
+                "w": "By",
+                "s": 43.86,
+                "e": 43.96,
+                "p": 0.9916137456893921
+              },
+              {
+                "w": "August",
+                "s": 43.96,
+                "e": 44.2,
+                "p": 0.9882459044456482
+              },
+              {
+                "w": "2023,",
+                "s": 44.2,
+                "e": 45.64,
+                "p": 0.9607028067111969
+              },
+              {
+                "w": "H100",
+                "s": 46.12,
+                "e": 46.8,
+                "p": 0.8734961152076721
+              },
+              {
+                "w": "chips",
+                "s": 46.8,
+                "e": 47.26,
+                "p": 0.9720116257667542
+              },
+              {
+                "w": "secured",
+                "s": 47.26,
+                "e": 48.0,
+                "p": 0.9711189270019531
+              },
+              {
+                "w": "$2",
+                "s": 48.0,
+                "e": 48.6,
+                "p": 0.9908559024333954
+              },
+              {
+                "w": ".3",
+                "s": 48.6,
+                "e": 49.18,
+                "p": 0.9951780140399933
+              },
+              {
+                "w": "billion",
+                "s": 49.18,
+                "e": 49.4,
+                "p": 0.980117917060852
+              },
+              {
+                "w": "in",
+                "s": 49.4,
+                "e": 49.76,
+                "p": 0.9953246116638184
+              },
+              {
+                "w": "debt.",
+                "s": 49.76,
+                "e": 50.02,
+                "p": 0.9974216222763062
+              },
+              {
+                "w": "Be",
+                "s": 50.6,
+                "e": 50.74,
+                "p": 0.9799514412879944
+              },
+              {
+                "w": "sure",
+                "s": 50.74,
+                "e": 50.9,
+                "p": 0.9989963173866272
+              },
+              {
+                "w": "to",
+                "s": 50.9,
+                "e": 51.12,
+                "p": 0.9933586716651917
+              },
+              {
+                "w": "like,",
+                "s": 51.12,
+                "e": 51.3,
+                "p": 0.8308526277542114
+              },
+              {
+                "w": "share,",
+                "s": 51.74,
+                "e": 51.78,
+                "p": 0.9980850219726562
+              },
+              {
+                "w": "and",
+                "s": 52.02,
+                "e": 52.12,
+                "p": 0.9942966103553772
+              },
+              {
+                "w": "save",
+                "s": 52.12,
+                "e": 52.32,
+                "p": 0.9966832995414734
+              },
+              {
+                "w": "this",
+                "s": 52.32,
+                "e": 52.56,
+                "p": 0.992084264755249
+              },
+              {
+                "w": "video.",
+                "s": 52.56,
+                "e": 52.88,
+                "p": 0.999075174331665
+              },
+              {
+                "w": "Which",
+                "s": 52.88,
+                "e": 53.44,
+                "p": 0.399749755859375
+              },
+              {
+                "w": "company",
+                "s": 53.44,
+                "e": 53.78,
+                "p": 0.9908506274223328
+              },
+              {
+                "w": "next",
+                "s": 53.78,
+                "e": 54.36,
+                "p": 0.9835168719291687
+              },
+              {
+                "w": "comment",
+                "s": 54.36,
+                "e": 55.0,
+                "p": 0.19738204777240753
+              },
+              {
+                "w": "and",
+                "s": 55.0,
+                "e": 55.28,
+                "p": 0.9930232763290405
+              },
+              {
+                "w": "follow",
+                "s": 55.28,
+                "e": 55.62,
+                "p": 0.9897333979606628
+              },
+              {
+                "w": "for",
+                "s": 55.62,
+                "e": 55.92,
+                "p": 0.9686685800552368
+              },
+              {
+                "w": "more",
+                "s": 55.92,
+                "e": 56.18,
+                "p": 0.9980713725090027
+              }
+            ],
+            "dauer_s": 56.448,
+            "sprache": "en"
+          },
+          "roh_key": "0d88fd5fbd9b89f08631aa1df8fa0c5fbeca0e78a471c24304352af5acb71375",
+          "wiederverwendet": false,
+          "bibliothek_version": "1.2.1",
+          "erkennungsmodell": "small.en",
+          "einzelpruefungen": [
+            {
+              "modell": "base.en",
+              "ok": false,
+              "befunde": [
+                "Gesprochenes Liken, Teilen UND Speichern im schluss nicht sicher erkannt"
+              ]
+            },
+            {
+              "modell": "small.en",
+              "ok": true,
+              "befunde": []
+            }
+          ],
+          "version": 1,
+          "video_sha256": "bfb39eb73f45e483b6a6e2327ed1137886c0049d0c4b4e20fcb66eeef8d97c92",
+          "einstellungen": {
+            "modell": "small.en",
+            "device": "cpu",
+            "compute_type": "int8",
+            "language": "en",
+            "word_timestamps": true,
+            "vad_filter": true,
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "beam_size": 5
+          },
+          "videoformat": "short",
+          "dauer_s": 56.5,
+          "methode": "Unveraendertes ASR-Rohtranskript der fertigen MP4; keine Skriptangleichung"
+        },
+        "bildpruefung": {
+          "befunde": [],
+          "einstellungen": 18,
+          "motive": 18,
+          "motive_min": 9
+        },
+        "bildbezug": {
+          "version": "2026-10-15.1",
+          "video_sha256": "bfb39eb73f45e483b6a6e2327ed1137886c0049d0c4b4e20fcb66eeef8d97c92",
+          "videoformat": "short",
+          "ok": false,
+          "pruefung": [
+            {
+              "index": 0,
+              "gesehen": "In einem Lagerhaus steht ein Mann im Anzug mit Hut, der eine Platine in den Händen hält. Um ihn herum sind weitere Personen und Kistenstapel zu sehen, mit einem aufgesetzten Textoverlay 'GPU INVENTORY'.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die sichtbaren Personen in einer lagerähnlichen Umgebung mit einer GPU in den Händen passen thematisch gut zur Erwähnung des Lagerbestands an GPUs.",
+              "erforderliches_bild": "Ein passendes Bild ist bereits vorhanden."
+            },
+            {
+              "index": 1,
+              "gesehen": "In einem Serverraum stehen mehrere Personen in Anzügen und legerer Kleidung, die in der Mitte eine kleine Hardwarekomponente in den Händen halten.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt eine illustrative Darstellung von Personen in einem Server- oder Rechenzentrumskontext, passend zur Umbenennung oder Transformation hin zu einem GPU-Cloud-Infrastruktur-Unternehmen.",
+              "erforderliches_bild": "Kein Ersatz erforderlich."
+            },
+            {
+              "index": 2,
+              "gesehen": "Fünf Personen (vier Männer und eine Frau) stehen in einem Serverraum vor Computertischen und arbeiten an elektronischen Platinen und Server-Komponenten.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt Ingenieure oder Techniker, die an Hardware und GPUs arbeiten, was gut zum Thema Mining und Grafikprozessoren passt.",
+              "erforderliches_bild": "Ein passendes Bild von Personen, die an Servern oder GPU-Mining-Rigs arbeiten."
+            },
+            {
+              "index": 3,
+              "gesehen": "Ein Mann in einem Hemd arbeitet an einem elektronischen Gerät mit sichtbaren Lüftern in einem Innenraum.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die sichtbaren Grafikeinheiten beziehungsweise Hardware-Komponenten und das Arbeiten daran passen sehr gut zu dem gesprochenen Thema des Ethereum-Minings mit GPUs.",
+              "erforderliches_bild": "Nicht erforderlich."
+            },
+            {
+              "index": 4,
+              "gesehen": "Ein Mann im Hemd steht vor einem Server-Rack und greift in die Hardware, im Hintergrund ein offenes Fenster mit Strassenszenerie.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die gezeigte Arbeit an Server-Racks visualisiert passend den Aufbau und Betrieb von Cloud-Computing-Infrastruktur mit GPU-Beständen.",
+              "erforderliches_bild": "Keine Änderung erforderlich."
+            },
+            {
+              "index": 5,
+              "gesehen": "Ein Mann im Anzug und Hut steht vor einem großen Monitor, auf dem ein Diagramm mit Flussdiagramm-Symbolen und Verbindungslinien zu sehen ist, und erklärt es gestikulierend. Links sitzt ein weiterer Mann, rechts ein Dritter.",
+              "note": 8,
+              "passt": true,
+              "grund": "Der Sprecher im Anzug demonstriert passend zur Erwähnung der Cloud-Infrastruktur ein grafisches Diagramm mit Systemarchitektur und Verbindungen auf dem Bildschirm.",
+              "erforderliches_bild": "Ein passendes erklärendes Diagramm oder eine Präsentation zur Cloud-Infrastruktur."
+            },
+            {
+              "index": 6,
+              "gesehen": "Mehrere Personen sitzen an einem Konferenztisch in einem Büro mit großen Fenstern.",
+              "note": 3,
+              "passt": false,
+              "grund": "Das Bild zeigt eine generelle Geschäftsszene und kein spezifisches Investment von 100 Millionen Dollar im Sommer 2022.",
+              "erforderliches_bild": "Ein realistisches oder historisches Bild, das Investitionen in Server oder Hardware im Jahr 2022 zeigt."
+            },
+            {
+              "index": 7,
+              "gesehen": "Ein Mann im Anzug und Hut steht an einer Theke mit mehreren computerähnlichen Geräten und bedient diese, während einige Personen um ihn herumstehen.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die Szene zeigt eine Transaktion an einem Tresen, was zu den im Text erwähnten Investitionen und dem Geschäftskontext passt.",
+              "erforderliches_bild": "Passend"
+            },
+            {
+              "index": 8,
+              "gesehen": "Ein Mann und eine Frau stehen sich in einem Serverraum gegenüber und lächeln sich an, während sie sich die Hände schütteln.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die gesprochene Übergangsfrage 'So what changed?' setzt das Thema und die Szenerie fort; die dargestellten Personen in einem Rechenzentrum passen zu der Unternehmensgeschichte von CoreWeave.",
+              "erforderliches_bild": "Nicht erforderlich."
+            },
+            {
+              "index": 9,
+              "gesehen": "Ein Mann steht zwischen Kartons auf einer Straße vor Gebäuden, im Hintergrund ist ein Diagramm mit ansteigenden grünen und roten Linien zu sehen.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Diagramm mit stark ansteigenden Linien und Kurven visualisiert passend den Begriff Nachfragesprung (Demand jumped).",
+              "erforderliches_bild": ""
+            },
+            {
+              "index": 10,
+              "gesehen": "Mehrere Männer und Frauen im Anzug sitzen vor einer gigantischen Tresortür und schauen überrascht oder verblüfft nach oben.",
+              "note": 3,
+              "passt": false,
+              "grund": "Die Personen zeigen zwar einen überraschten Gesichtsausdruck ('Demand jumped'), aber die abgebildete Tresortür hat keinen Bezug zu Nvidia, Investitionen von 100 Millionen Dollar oder der Unternehmensbewertung von CoreWeave.",
+              "erforderliches_bild": "Eine realistische oder illustrierte Szene, die eine große Investition von Nvidia oder eine Unternehmensbewertung darstellt."
+            },
+            {
+              "index": 11,
+              "gesehen": "Eine Gruppe von Geschäftsleuten, darunter eine Frau und vier Männer in Anzügen sowie ein Mann in einer braunen Jacke, sitzt an einem großen Besprechungstisch mit Papierblättern und Dokumenten vor einem großen Fenster mit Stadtblick.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die gesprochene Textstelle erwähnt eine Firmenbewertung, und das Bild zeigt stimmig eine Vorstandssitzung bzw. Unternehmensbesprechung von Geschäftsleuten im Büro.",
+              "erforderliches_bild": "Nicht erforderlich."
+            },
+            {
+              "index": 12,
+              "gesehen": "In einem Serverraum arbeitet ein Mann im Anzug mit einer Kabelverbindung an einem Serverrack, begleitet von drei weiteren Männern im Hintergrund vor einem Fenster.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die gesprochenen Wörter erwähnen den Übergang von GPU-Beständen zu einem Cloud-Geschäft, was visuell durch die Arbeit an Serverracks und Hardware passend dargestellt wird.",
+              "erforderliches_bild": "Keines, das Bild passt."
+            },
+            {
+              "index": 13,
+              "gesehen": "Mehrere Personen sitzen an einem Konferenztisch und betrachten Dokumente in einem Büro mit großem Fenster.",
+              "note": 2,
+              "passt": false,
+              "grund": "Das Bild zeigt eine geschäftliche Besprechung, während im gesprochenen Text H100-Chips und Schulden erwähnt werden, die visuell nicht dargestellt sind.",
+              "erforderliches_bild": "Eine Darstellung von Servern oder Finanzdokumenten, die sich auf Chipherstellung oder Unternehmensschulden im Jahr 2023 bezieht."
+            },
+            {
+              "index": 14,
+              "gesehen": "Ein Mann sitzt an einem Holztisch vor einem Laptop in einem Raum mit Fenster und gerahmten Bildern an der Wand.",
+              "note": 3,
+              "passt": false,
+              "grund": "Das Bild zeigt einen Mann am Laptop, jedoch keine visuellen Belege für Schulden in Höhe von 2,3 Milliarden Dollar.",
+              "erforderliches_bild": "Eine realistische Darstellung von Finanzdokumenten oder Schlagzeilen, die die Verschuldung oder Finanzierung von 2,3 Milliarden Dollar belegen."
+            }
+          ],
+          "befunde": [
+            "Einstellung 6: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine generelle Geschäftsszene und kein spezifisches Investment von 100 Millionen Dollar im Sommer 2022.",
+            "Einstellung 10: Bild passt nicht zum Sprechtext (3/10): Die Personen zeigen zwar einen überraschten Gesichtsausdruck ('Demand jumped'), aber die abgebildete Tresortür hat keinen Bezug zu Nvidia, Investitionen von 100 Millionen Dollar oder der Unternehmensbewertung von CoreWeave.",
+            "Einstellung 13: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt eine geschäftliche Besprechung, während im gesprochenen Text H100-Chips und Schulden erwähnt werden, die visuell nicht dargestellt sind.",
+            "Einstellung 14: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt einen Mann am Laptop, jedoch keine visuellen Belege für Schulden in Höhe von 2,3 Milliarden Dollar."
+          ],
+          "modelle": [
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest"
+          ],
+          "einstellungen": 18,
+          "ausgenommen": [
+            15,
+            16,
+            17
+          ],
+          "vorgeprueft": [],
+          "zitat_belegt": []
+        },
+        "bildbezug_pflicht": true,
+        "video_sha256": "bfb39eb73f45e483b6a6e2327ed1137886c0049d0c4b4e20fcb66eeef8d97c92",
+        "prompt_version": "2026-11-26.1"
+      },
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [],
+        "modell": "gemini-flash-lite-latest",
+        "zweitpruefer_modell": "openai/gpt-oss-120b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

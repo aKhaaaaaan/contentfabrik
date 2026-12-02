@@ -1481,7 +1481,10 @@ def kokoro_ton(s, tempo, laengenziel):
     rate = 24000
     wahl = erzaehlstimme(s) or {}
     stimme = wahl['stimme'] if wahl.get('anbieter') == 'kokoro' else s.get('stimme', 'af_heart')
-    regie = kraft_regie([t['text'] for t in s['teile']]) if wahl.get('regie') == 'kraft' else None
+    regie = kraft_regie([t['text'] for t in s['teile']], wahl.get('staerke', 1.0)) if wahl.get('regie') == 'kraft' else None
+    schneller = wahl.get('tempo', 1.0) if wahl.get('anbieter') == 'kokoro' else 1.0
+    if schneller != 1.0:  # 02.12.: schneller heisst kuerzer - Untergrenze mitziehen, sonst bremst tempo_fuer zurueck
+        tempo, laengenziel = round(tempo * schneller, 3), (laengenziel[0] / schneller, laengenziel[1])
     pausen = sum(x['vor'] + x['nach'] for teil in regie for x in teil) if regie else .25 * len(s['teile'])
     # Gemessene Dauer einmal anpassen; keine Beschleunigung jenseits
     # natuerlicher Grenzen, feste Pausen bleiben in der Rechnung.
@@ -1542,8 +1545,17 @@ def stockclips_erlaubt(s):
 # Stimme Kokoro George ("passt zu Geschichten-Erzaehler") - mit mehr Kraft, Wahl "3". Hier statt im Kanalprofil:
 # kanaele/*.json steckt im profil_key (entwurf_cache) - eine Aenderung dort haette den geprueften Skript-Vorrat
 # verworfen. Nutzer 15.11.: "Moechte auch bei Business-Langvideos die Stimme haben" -> beide Formate.
+# Nutzer 02.12.2026: "spricht langsam und leise und hat keine Emotionen, alles um 20% erhoehen" -> tempo, pegel
+# (Stimme im Mix) und staerke (Kontraste der kraft_regie) je x1.2. Steht in wahl -> neuer Ton-Schluessel, Skripte bleiben.
 KRAFT_STIMMEN = {'Business Origin Stories': {'anbieter': 'kokoro', 'stimme': 'bm_george', 'regie': 'kraft',
+                                             'tempo': 1.2, 'pegel': 1.2, 'staerke': 1.2,
                                              'gewaehlt': '2026-11-15 Hoerprobe 6 (George Trailer + Sounddesign)'}}
+
+
+def stimmpegel(s):
+    """Lautstaerke der Erzaehlstimme im Mix aus erzaehlstimme.pegel (Standard 1.0, erlaubt 0.5-2.0)."""
+    w = (erzaehlstimme(s) or {}).get('pegel', 1.0)
+    return float(w) if isinstance(w, (int, float)) and not isinstance(w, bool) and 0.5 <= w <= 2.0 else 1.0
 
 
 def erzaehlstimme(s):
@@ -1559,7 +1571,7 @@ _KRAFT_ZAHL = re.compile(r'\$|\d|\b(?:million|billion|thousand)\b', re.I)
 _KRAFT_AUFRUF = re.compile(r'\b(?:like|share|save|follow|comment)\b', re.I)
 
 
-def kraft_regie(texte):
+def kraft_regie(texte, staerke=1.0):
     """Erzaehler-Regie fuer Kokoro (kann keine Gefuehle spielen, nur Rhythmus): je Teil eine Liste
     {text, faktor (x Grundtempo), vor/nach (Pause s)}. Hook langsamer, Spannungspause vor Wendung/Frage/Zahl, Mitte
     zuegig, Aufloesung gewichtig; Ausrufezeichen statt Punkt laesst Kokoro staerker betonen. Woerter bleiben gleich
@@ -1584,6 +1596,9 @@ def kraft_regie(texte):
                 faktor, vor, stark, effekt = min(faktor, .92), max(vor, .35), True, 'boom'
             if stark and satz.endswith('.'):
                 satz = satz[:-1] + '!'
+            if not aufruf:  # 02.12.: Kontraste (Tempo-Abweichung, Spannungspausen) verstaerken, Like-Aufruf bleibt
+                faktor, vor, nach = (round(1 + (faktor - 1) * staerke, 3), round(vor * staerke, 3),
+                                     round(nach * staerke, 3))
             teil.append({'text': satz, 'faktor': faktor, 'vor': vor, 'nach': nach, 'effekt': effekt})
         plan.append(teil)
     return plan
@@ -3165,6 +3180,9 @@ def main(skript_pfad, aus, vorlage=None):
     fx = 3 if musik else 2
     musik_pegel = max(0, min(0.15, float(s.get('musik_pegel', musik_standardpegel(s)))))
     effekt_pegel = max(0, min(1.0, float(s.get('effekt_pegel', 1.0))))
+    # 02.12.2026 Nutzer (Business): "spricht leise" -> Stimme je Kanal lauter gegenueber Musik/Effekten;
+    # die Gesamtlautheit bleibt bei loudnorm -14 (Plattformen regeln lautere Videos ohnehin herunter).
+    stimm_pegel = stimmpegel(s)
 
     with messen('rendern'):
         subprocess.run([
@@ -3180,11 +3198,11 @@ def main(skript_pfad, aus, vorlage=None):
             # leiser (Sidechain) - die Stimme bleibt immer klar verstaendlich.
             '-filter_complex',
             ((f'[2:a]{musik_kette(musik_pegel, sum(laengen), musikpausen)}[m];'
-              '[1:a]aresample=48000,asplit=2[v][sc];'
+              f'[1:a]aresample=48000,volume={stimm_pegel},asplit=2[v][sc];'
               '[m][sc]sidechaincompress=threshold=0.015:ratio=6:attack=15:release=350[md];'
               f'[{fx}:a]aresample=48000,volume={effekt_pegel}[fx];'
               '[v][md][fx]amix=inputs=3:duration=first:normalize=0,') if musik else
-             (f'[1:a]aresample=48000[v];[{fx}:a]aresample=48000,volume={effekt_pegel}[fx];'
+             (f'[1:a]aresample=48000,volume={stimm_pegel}[v];[{fx}:a]aresample=48000,volume={effekt_pegel}[fx];'
               '[v][fx]amix=inputs=2:duration=first:normalize=0,'))
             + 'loudnorm=I=-14:TP=-1.5:LRA=11[a]',  # Plattformnorm (Konzept 4a, Punkt 6)
             '-map', '0:v', '-map', '[a]',

@@ -1483,8 +1483,6 @@ def kokoro_ton(s, tempo, laengenziel):
     stimme = wahl['stimme'] if wahl.get('anbieter') == 'kokoro' else s.get('stimme', 'af_heart')
     regie = kraft_regie([t['text'] for t in s['teile']], wahl.get('staerke', 1.0)) if wahl.get('regie') == 'kraft' else None
     schneller = wahl.get('tempo', 1.0) if wahl.get('anbieter') == 'kokoro' else 1.0
-    if schneller != 1.0:  # 02.12.: schneller heisst kuerzer - Untergrenze mitziehen, sonst bremst tempo_fuer zurueck
-        tempo, laengenziel = round(tempo * schneller, 3), (laengenziel[0] / schneller, laengenziel[1])
     pausen = sum(x['vor'] + x['nach'] for teil in regie for x in teil) if regie else .25 * len(s['teile'])
     # Gemessene Dauer einmal anpassen; keine Beschleunigung jenseits
     # natuerlicher Grenzen, feste Pausen bleiben in der Rechnung.
@@ -1513,6 +1511,16 @@ def kokoro_ton(s, tempo, laengenziel):
         print(f'Ton {sum(laengen):.0f} s, Ziel {laengenziel} s - Tempo {tempo} -> {neu}')
         tempo = neu
     ton = np.concatenate(teile)
+    if schneller != 1.0:
+        # 02.12.: Hoerprobe Uniqlo lief schon vorher am Deckel 1.25 von tempo_fuer -> +20 % kam nicht an. Darum der
+        # fertige Ton per atempo (Tonhoehe bleibt, wie bei Gemini); Short wird entsprechend kuerzer.
+        roh = subprocess.run(['ffmpeg', '-loglevel', 'error', '-f', 'f32le', '-ar', str(rate), '-ac', '1', '-i', '-',
+                              '-filter:a', f'atempo={schneller:.3f}', '-f', 'f32le', '-'],
+                             input=ton.astype(np.float32).tobytes(), capture_output=True, check=True).stdout
+        ton = np.frombuffer(roh, dtype=np.float32).copy()
+        laengen = [x / schneller for x in laengen]
+        marken = [(art, int(p / schneller)) for art, p in marken]
+        tempo = round(tempo * schneller, 3)
     if regie:
         ton = kraft_klang(ton, rate)
         abstand, zuletzt = (KRAFT_LANG_ABSTAND_S if dramaturgie.videoformat(s) == 'lang' else 0) * rate, {}

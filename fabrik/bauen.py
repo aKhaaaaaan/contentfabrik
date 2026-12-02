@@ -171,6 +171,19 @@ def synth_klang(name, rate):
 MUSIK_PEGEL_LANG = 0.14
 
 
+# Nutzer 02.12.2026: Business "Dramatik fehlt"; Gemini kostet -> kostenlos ueber Musik, aber nur im Langvideo (Shorts:
+# Musik legt der Nutzer in TikTok). Begriffe am 02.12. bei Openverse geprueft (je 5-6 freie Treffer, CC0/CC BY).
+# Hier statt im Kanalprofil: kanaele/*.json und Skripte stecken im Vorrats-Schluessel.
+DRAMA_MUSIK = {'Business Origin Stories': ['dark cinematic tension', 'epic dramatic orchestral',
+                                           'dramatic cinematic trailer']}
+
+
+def musik_suchen(s):
+    if dramaturgie.videoformat(s) == 'lang' and s.get('kanal') in DRAMA_MUSIK:
+        return DRAMA_MUSIK[s['kanal']]
+    return s.get('musik_suche') or ['calm ambient background']
+
+
 def musik_an(s):
     return bool(s.get('musik', dramaturgie.videoformat(s) == 'lang'))
 
@@ -3173,12 +3186,12 @@ def main(skript_pfad, aus, vorlage=None):
     zeiten['bildpruefung'] = bildpruefung
     # Quellen je Video festhalten (Rechte-Regeln, Konzept 2c) - und fuer
     # die Beschreibung („Clips: Pixabay", Bitte von Pixabay).
-    musik_key = rendercache.signatur([s.get('musik_suche'), musik_an(s)])
+    musik_key = rendercache.signatur([musik_suchen(s), musik_an(s)])
     if cache.get('musik_key') == musik_key and 'musik' in cache \
             and (not cache['musik'] or Path(cache['musik']).is_file()):
         musik, musik_q = cache['musik'], cache.get('musik_quelle')
     else:
-        musik, musik_q = musik_holen(s.get('musik_suche') or ['calm ambient background']) \
+        musik, musik_q = musik_holen(musik_suchen(s)) \
             if musik_an(s) else (None, None)
     if not musik and musik_an(s):
         musik = audioqualitaet.musikbett(aus / 'musikbett.wav', technisch=bool(kanalprofil(s).get('musik_technisch')) or s.get('kanal') == 'AI Tools Explained')

@@ -1,45 +1,36 @@
 {
- "version": 1,
- "modelle": {
-  "18b3ef0930af7cca6de34adf:gemini-3.8-flash": {
-   "grund": "Netzwerk-Zeitlimit",
-   "bis": 1796294916.3389008
+  "version": 1,
+  "modelle": {
+    "8c1eba443c0e93c86dc53df7:groq:qwen/qwen3.8-27b": {
+      "grund": "Groq-Vision HTTP429",
+      "bis": 1796347128.3194058
+    },
+    "18b3ef0930af7cca6de34adf:gemini-3.6-flash": {
+      "grund": "Tageskontingent erschoepft",
+      "bis": 1796371200.0
+    },
+    "18b3ef0930af7cca6de34adf:gemini-3.5-flash": {
+      "grund": "Tageskontingent erschoepft",
+      "bis": 1796371200.0
+    },
+    "18b3ef0930af7cca6de34adf:gemini-3.8-flash": {
+      "grund": "Netzwerk-Zeitlimit",
+      "bis": 1796298358.3495357
+    }
   },
-  "18b3ef0930af7cca6de34adf:gemini-flash-latest": {
-   "grund": "voruebergehend ueberlastet",
-   "bis": 1796296053.1601524
-  },
-  "18b3ef0930af7cca6de34adf:gemini-3.6-flash": {
-   "grund": "voruebergehend ueberlastet",
-   "bis": 1796296048.7540493
-  },
-  "18b3ef0930af7cca6de34adf:gemini-3.5-flash": {
-   "grund": "voruebergehend ueberlastet",
-   "bis": 1796296049.8241296
-  },
-  "18b3ef0930af7cca6de34adf:gemini-3.5-flash-lite": {
-   "grund": "voruebergehend ueberlastet",
-   "bis": 1796295809.824468
-  },
-  "18b3ef0930af7cca6de34adf:gemini-3.1-flash-lite": {
-   "grund": "voruebergehend ueberlastet",
-   "bis": 1796295811.8905091
-  },
-  "8c1eba443c0e93c86dc53df7:groq:qwen/qwen3.8-27b": {
-   "grund": "Groq-Vision HTTP429",
-   "bis": 1796347128.3194058
+  "zeitlimits": {
+    "18b3ef0930af7cca6de34adf:gemini-3.8-flash": [
+      1796293515.1813967,
+      1796294736.3389008,
+      1796297184.9108837,
+      1796297818.3495357
+    ],
+    "18b3ef0930af7cca6de34adf:gemini-flash-latest": [
+      1796293547.774587,
+      1796297269.8805082
+    ],
+    "18b3ef0930af7cca6de34adf:gemini-3.5-flash": [
+      1796294766.3164775
+    ]
   }
- },
- "zeitlimits": {
-  "18b3ef0930af7cca6de34adf:gemini-3.8-flash": [
-   1796293515.1813967,
-   1796294736.3389008
-  ],
-  "18b3ef0930af7cca6de34adf:gemini-flash-latest": [
-   1796293547.774587
-  ],
-  "18b3ef0930af7cca6de34adf:gemini-3.5-flash": [
-   1796294766.3164775
-  ]
- }
 }

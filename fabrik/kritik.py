@@ -87,8 +87,10 @@ def technik(video, skript=None):
         laut = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', video, '-af', 'ebur128', '-f', 'null', '-'],
                               capture_output=True, text=True, check=True, timeout=120).stderr
         m = re.findall(r'I:\s+(-?[\d.]+) LUFS', laut)
-        if m and not -16.5 <= float(m[-1]) <= -11.5:
-            befunde.append(f'Lautheit {m[-1]} LUFS (Soll um -14)')
+        import bauen  # gleiches Ziel wie der Mix (Business -11 seit 02.12.; -14 fest sperrte am 03.12. jedes Video)
+        ziel = bauen.lautheit(skript or {})
+        if m and not ziel - 2.5 <= float(m[-1]) <= ziel + 2.5:
+            befunde.append(f'Lautheit {m[-1]} LUFS (Soll um {ziel})')
         if not m:
             befunde.append('Lautheit konnte nicht gemessen werden')
         return {'dauer_s': round(dauer, 1), 'fps': round(fps, 1), 'lufs': float(m[-1]) if m else None,

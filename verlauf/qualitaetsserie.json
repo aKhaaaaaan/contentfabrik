@@ -237131,6 +237131,139 @@
         "zweitpruefer_modell": "openai/gpt-oss-120b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "47085314819.1:business-origin-stories",
+      "run_id": "47085314819",
+      "run_attempt": "1",
+      "kanal": "business-origin-stories",
+      "datum_utc": "2026-12-03T10:37:15.702100+00:00",
+      "ereignis": "schedule",
+      "commit": "bcab0cc86bf3a70e9b0133050f617bdd9ad69984",
+      "produktionsversion": "b0b275a48d7a6cbc40d3151d0399c11f7b9f46e6e870cf75531019a2a26fbc0c",
+      "videoformat": "short",
+      "thema": "Salesforce",
+      "titel": [
+        "FIRED 1 IN 5 WORKERS",
+        "*SALESFORCE* KEPT GOING"
+      ],
+      "status": "gesperrt",
+      "video_sha256": "8eea61d8b1a3fea7009dad916e8b491a47d85a95a7c50786ad01cd467c2142a6",
+      "video_gebaut": true,
+      "ki_story_note": 8,
+      "ki_video_note": null,
+      "prompt_version": null,
+      "sperrgruende": [
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Einzelbewertungen fehlen",
+        "Lautheit -11.1 LUFS (Soll um -14)",
+        "Unabhaengige Endton-/CTA-Pruefung fehlt oder ist nicht bestanden"
+      ],
+      "einstellungen": 12,
+      "unterschiedliche_motive": 11,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "47085314819",
+        "kanal": "business-origin-stories",
+        "datum": "2026-12-03",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "bau_fortsetzen",
+            "skript_s": 0.0,
+            "bau_s": 796.9,
+            "pruefung_s": 3.1,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Einzelbewertungen fehlen",
+              "Lautheit -11.1 LUFS (Soll um -14)",
+              "Unabhaengige Endton-/CTA-Pruefung fehlt oder ist nicht bestanden"
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 45.8,
+              "zeitmarken": 4.0,
+              "tempo": 1.391,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 0,
+              "stuecke_neu": 12,
+              "bilder_vereinfacht": 6,
+              "clips_und_stuecke": 597.7,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 12,
+                "motive": 11,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 52.5,
+              "gesamt": 796.4,
+              "videolaenge_s": 38.3,
+              "abschnitte_s": [
+                6.29,
+                6.95,
+                5.05,
+                3.75,
+                3.67,
+                7.24,
+                5.35
+              ],
+              "woerter": 100,
+              "clips": {
+                "witz": 0,
+                "archiv": 0
+              }
+            },
+            "kategorien": {},
+            "probleme": [],
+            "sekunden": 801.0,
+            "status": "geprueft"
+          },
+          {
+            "runde": 2,
+            "art": "korrektur",
+            "status": "keine_korrektur",
+            "sekunden": 0.1
+          }
+        ],
+        "status": "gesperrt",
+        "thema_eingabe": "Salesforce",
+        "grund": "Keine weitere gezielte Korrektur moeglich",
+        "sekunden": 801.8,
+        "upload_titel": "FIRED 1 IN 5 WORKERS: SALESFORCE KEPT GOING"
+      },
+      "ki_pruefung": {
+        "note": null,
+        "staerken": [],
+        "probleme": [],
+        "fazit": "Technik-/Endton-Pruefung nicht bestanden",
+        "technik": {
+          "dauer_s": 38.3,
+          "fps": 29.9,
+          "lufs": -11.1,
+          "befunde": [
+            "Lautheit -11.1 LUFS (Soll um -14)"
+          ]
+        },
+        "audio_pruefung": null,
+        "bildpruefung": {
+          "befunde": [],
+          "einstellungen": 12,
+          "motive": 11,
+          "motive_min": 8
+        },
+        "video_sha256": "8eea61d8b1a3fea7009dad916e8b491a47d85a95a7c50786ad01cd467c2142a6"
+      },
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [],
+        "modell": "gemini-flash-lite-latest",
+        "zweitpruefer_modell": "openai/gpt-oss-120b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

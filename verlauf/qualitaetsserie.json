@@ -236032,6 +236032,972 @@
         "zweitpruefer_modell": "openai/gpt-oss-120b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "47066110053.1:ai-tools-explained",
+      "run_id": "47066110053",
+      "run_attempt": "1",
+      "kanal": "ai-tools-explained",
+      "datum_utc": "2026-12-03T08:33:08.849694+00:00",
+      "ereignis": "workflow_dispatch",
+      "commit": "0b7eb861516496dea42276e60bda60b799e26776",
+      "produktionsversion": "98fc31e377be2dd58cedafb659ff16645fe01480de24cd75841c3a0035dce06b",
+      "videoformat": "short",
+      "thema": "ChatGPT desktop app: the 1.7GB runtime folder behind the Codex features",
+      "titel": [
+        "*CHATGPT* HIDES 1.7GB",
+        "PYTHON, NODE, *LIBREOFFICE*"
+      ],
+      "status": "gesendet",
+      "video_sha256": "d5d91dd08bf81604d945408ba828ecd45a57483060d4b3fa93521be861fc8839",
+      "video_gebaut": true,
+      "ki_story_note": 8,
+      "ki_video_note": null,
+      "prompt_version": "2026-11-26.1",
+      "sperrgruende": [
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Bewertung hook fehlt oder ist ungueltig",
+        "Video-bild_passt 2/10 unter 7/10",
+        "Video-Bewertung dynamik fehlt oder ist ungueltig",
+        "Video-Bewertung text fehlt oder ist ungueltig",
+        "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+        "Video-Bewertung tempo fehlt oder ist ungueltig",
+        "Video-Bewertung inhalt fehlt oder ist ungueltig",
+        "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+        "Video-Bewertung regeln fehlt oder ist ungueltig",
+        "Video-Bewertung story fehlt oder ist ungueltig",
+        "Einstellung 0: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine symbolische Metapher eines riesigen Koffers, aber nicht die tatsächliche ChatGPT-Desktop-App, die Dateigröße oder die technischen Details der Software.",
+        "Einstellung 2: Bild passt nicht zum Sprechtext (2/10): Die gesprochene Frage bezieht sich auf den Inhalt des 1.7GB großen Runtime-Ordners der ChatGPT-Desktop-App, während im Bild lediglich Spielzeug-Laptops in einem Koffer zu sehen sind.",
+        "Einstellung 6: Bild passt nicht zum Sprechtext (4/10): Das Bild zeigt zwar Werkzeuge und einen Ordner, aber nicht konkret die 'Skills, in the documents folder' wie im Text erwähnt.",
+        "Einstellung 7: Bild passt nicht zum Sprechtext (6/10): Das Bild zeigt einen Mann mit einem Koffer und einer einladenden Geste, was lose zum Satz 'luggage is a toolbox' passt, aber die ChatGPT-Desktop-App oder den spezifischen technischen Kontext zeigt es nicht.",
+        "Offenes Problem (schwer): Das Bild zeigt eine symbolische Metapher eines riesigen Koffers, aber nicht die tatsächliche ChatGPT-Desktop-App, die Dateigröße oder die technischen Details der Software. Korrektur: Ein Screenshot der ChatGPT-Desktop-App oder der Verzeichnisstruktur mit dem 1.7GB großen Runtime-Ordner.",
+        "Offenes Problem (schwer): Die gesprochene Frage bezieht sich auf den Inhalt des 1.7GB großen Runtime-Ordners der ChatGPT-Desktop-App, während im Bild lediglich Spielzeug-Laptops in einem Koffer zu sehen sind. Korrektur: Ein Screenshot des geöffneten Dateisystems oder Ordners mit den spezifischen Unterordnern wie Python, Node.js und LibreOffice.",
+        "Offenes Problem (schwer): Das Bild zeigt zwar Werkzeuge und einen Ordner, aber nicht konkret die 'Skills, in the documents folder' wie im Text erwähnt. Korrektur: Ein Screenshot oder eine Grafik, die den Dokumentenordner mit den entsprechenden Skill-Dateien oder Ordnerstrukturen für Codex zeigt.",
+        "Offenes Problem (schwer): Das Bild zeigt einen Mann mit einem Koffer und einer einladenden Geste, was lose zum Satz 'luggage is a toolbox' passt, aber die ChatGPT-Desktop-App oder den spezifischen technischen Kontext zeigt es nicht. Korrektur: Ein Screenshot der ChatGPT Desktop-App oder des Ordnerinhalts mit den erwähnten Werkzeugen."
+      ],
+      "einstellungen": 8,
+      "unterschiedliche_motive": 8,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "47066110053",
+        "kanal": "ai-tools-explained",
+        "datum": "2026-12-03",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "bau_fortsetzen",
+            "skript_s": 0.0,
+            "bau_s": 279.4,
+            "pruefung_s": 19.9,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 0: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine symbolische Metapher eines riesigen Koffers, aber nicht die tatsächliche ChatGPT-Desktop-App, die Dateigröße oder die technischen Details der Software.",
+              "Einstellung 2: Bild passt nicht zum Sprechtext (2/10): Die gesprochene Frage bezieht sich auf den Inhalt des 1.7GB großen Runtime-Ordners der ChatGPT-Desktop-App, während im Bild lediglich Spielzeug-Laptops in einem Koffer zu sehen sind.",
+              "Einstellung 6: Bild passt nicht zum Sprechtext (4/10): Das Bild zeigt zwar Werkzeuge und einen Ordner, aber nicht konkret die 'Skills, in the documents folder' wie im Text erwähnt.",
+              "Einstellung 7: Bild passt nicht zum Sprechtext (6/10): Das Bild zeigt einen Mann mit einem Koffer und einer einladenden Geste, was lose zum Satz 'luggage is a toolbox' passt, aber die ChatGPT-Desktop-App oder den spezifischen technischen Kontext zeigt es nicht.",
+              "Offenes Problem (schwer): Das Bild zeigt eine symbolische Metapher eines riesigen Koffers, aber nicht die tatsächliche ChatGPT-Desktop-App, die Dateigröße oder die technischen Details der Software. Korrektur: Ein Screenshot der ChatGPT-Desktop-App oder der Verzeichnisstruktur mit dem 1.7GB großen Runtime-Ordner.",
+              "Offenes Problem (schwer): Die gesprochene Frage bezieht sich auf den Inhalt des 1.7GB großen Runtime-Ordners der ChatGPT-Desktop-App, während im Bild lediglich Spielzeug-Laptops in einem Koffer zu sehen sind. Korrektur: Ein Screenshot des geöffneten Dateisystems oder Ordners mit den spezifischen Unterordnern wie Python, Node.js und LibreOffice.",
+              "Offenes Problem (schwer): Das Bild zeigt zwar Werkzeuge und einen Ordner, aber nicht konkret die 'Skills, in the documents folder' wie im Text erwähnt. Korrektur: Ein Screenshot oder eine Grafik, die den Dokumentenordner mit den entsprechenden Skill-Dateien oder Ordnerstrukturen für Codex zeigt.",
+              "Offenes Problem (schwer): Das Bild zeigt einen Mann mit einem Koffer und einer einladenden Geste, was lose zum Satz 'luggage is a toolbox' passt, aber die ChatGPT-Desktop-App oder den spezifischen technischen Kontext zeigt es nicht. Korrektur: Ein Screenshot der ChatGPT Desktop-App oder des Ordnerinhalts mit den erwähnten Werkzeugen."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "gemini:Puck",
+              "stimme": 23.5,
+              "zeitmarken": 2.4,
+              "tempo": 1.218,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 0,
+              "stuecke_neu": 8,
+              "bilder_vereinfacht": 1,
+              "clips_und_stuecke": 75.6,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 8,
+                "motive": 8,
+                "motive_min": 4
+              },
+              "effekte": 9,
+              "rendern": 19.1,
+              "gesamt": 279.1,
+              "videolaenge_s": 25.0,
+              "abschnitte_s": [
+                4.26,
+                3.94,
+                5.18,
+                2.98,
+                5.04,
+                3.62
+              ],
+              "woerter": 57,
+              "clips": {
+                "witz": 0,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:00.00",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 0,
+                "einstellung": 0,
+                "gesprochen": "Your ChatGPT desktop app is hiding 1.7GB of luggage.",
+                "fest": false,
+                "text": "Das Bild zeigt eine symbolische Metapher eines riesigen Koffers, aber nicht die tatsächliche ChatGPT-Desktop-App, die Dateigröße oder die technischen Details der Software. Korrektur: Ein Screenshot der ChatGPT-Desktop-App oder der Verzeichnisstruktur mit dem 1.7GB großen Runtime-Ordner."
+              },
+              {
+                "zeit": "00:06.02",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 1,
+                "einstellung": 2,
+                "gesprochen": "So what's actually inside?",
+                "fest": false,
+                "text": "Die gesprochene Frage bezieht sich auf den Inhalt des 1.7GB großen Runtime-Ordners der ChatGPT-Desktop-App, während im Bild lediglich Spielzeug-Laptops in einem Koffer zu sehen sind. Korrektur: Ein Screenshot des geöffneten Dateisystems oder Ordners mit den spezifischen Unterordnern wie Python, Node.js und LibreOffice."
+              },
+              {
+                "zeit": "00:18.84",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 6,
+                "gesprochen": "Skills, in the documents folder.",
+                "fest": false,
+                "text": "Das Bild zeigt zwar Werkzeuge und einen Ordner, aber nicht konkret die 'Skills, in the documents folder' wie im Text erwähnt. Korrektur: Ein Screenshot oder eine Grafik, die den Dokumentenordner mit den entsprechenden Skill-Dateien oder Ordnerstrukturen für Codex zeigt."
+              },
+              {
+                "zeit": "00:21.40",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 7,
+                "gesprochen": "That luggage is a toolbox, owned by your ChatGPT desktop app.",
+                "fest": false,
+                "text": "Das Bild zeigt einen Mann mit einem Koffer und einer einladenden Geste, was lose zum Satz 'luggage is a toolbox' passt, aber die ChatGPT-Desktop-App oder den spezifischen technischen Kontext zeigt es nicht. Korrektur: Ein Screenshot der ChatGPT Desktop-App oder des Ordnerinhalts mit den erwähnten Werkzeugen."
+              }
+            ],
+            "sekunden": 303.1,
+            "status": "geprueft"
+          },
+          {
+            "runde": 2,
+            "art": "korrektur",
+            "plan": {
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 0
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 1
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 4
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 5
+                }
+              ],
+              "einstellungen": {
+                "stimme": "am_michael",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "offen": [],
+              "teile": [
+                0,
+                1,
+                4,
+                5
+              ],
+              "schwerpunkt": "bild",
+              "prompt_version": "2026-11-26.1"
+            },
+            "skript_s": 2.1,
+            "bau_s": 110.6,
+            "pruefung_s": 10.2,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 0: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine symbolische Metapher eines riesigen Koffers, aber nicht die tatsächliche ChatGPT-Desktop-App, die Dateigröße oder die technischen Details der Software.",
+              "Einstellung 1: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine Metapher für den Inhalt einer Anwendung durch Spielzeug-Laptops. Die im Audiokommentar erwähnten technischen Details (1,7 GB, Python, Node.js, LibreOffice, Codex-Runtime) sind nicht sichtbar.",
+              "Einstellung 6: Bild passt nicht zum Sprechtext (4/10): Das Bild zeigt zwar Werkzeuge und einen Ordner, aber nicht konkret die 'Skills, in the documents folder' wie im Text erwähnt.",
+              "Einstellung 7: Bild passt nicht zum Sprechtext (6/10): Das Bild zeigt einen Mann mit einem Koffer und einer einladenden Geste, was lose zum Satz 'luggage is a toolbox' passt, aber die ChatGPT-Desktop-App oder den spezifischen technischen Kontext zeigt es nicht.",
+              "Offenes Problem (schwer): Das Bild zeigt eine symbolische Metapher eines riesigen Koffers, aber nicht die tatsächliche ChatGPT-Desktop-App, die Dateigröße oder die technischen Details der Software. Korrektur: Ein Screenshot der ChatGPT-Desktop-App oder der Verzeichnisstruktur mit dem 1.7GB großen Runtime-Ordner.",
+              "Offenes Problem (schwer): Das Bild zeigt lediglich eine Metapher für den Inhalt einer Anwendung durch Spielzeug-Laptops. Die im Audiokommentar erwähnten technischen Details (1,7 GB, Python, Node.js, LibreOffice, Codex-Runtime) sind nicht sichtbar. Korrektur: Ein Screenshot der Verzeichnisstruktur des App-Ordners, in dem die installierten Komponenten wie Python, Node.js und die LibreOffice-Dateien aufgelistet sind.",
+              "Offenes Problem (schwer): Das Bild zeigt zwar Werkzeuge und einen Ordner, aber nicht konkret die 'Skills, in the documents folder' wie im Text erwähnt. Korrektur: Ein Screenshot oder eine Grafik, die den Dokumentenordner mit den entsprechenden Skill-Dateien oder Ordnerstrukturen für Codex zeigt.",
+              "Offenes Problem (schwer): Das Bild zeigt einen Mann mit einem Koffer und einer einladenden Geste, was lose zum Satz 'luggage is a toolbox' passt, aber die ChatGPT-Desktop-App oder den spezifischen technischen Kontext zeigt es nicht. Korrektur: Ein Screenshot der ChatGPT Desktop-App oder des Ordnerinhalts mit den erwähnten Werkzeugen."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": true,
+              "erzaehlstimme": "gemini:Puck",
+              "tempo": 1.218,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 3,
+              "stuecke_neu": 5,
+              "clips_und_stuecke": 83.6,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 8,
+                "motive": 8,
+                "motive_min": 4
+              },
+              "effekte": 9,
+              "rendern": 19.6,
+              "gesamt": 109.7,
+              "videolaenge_s": 25.0,
+              "abschnitte_s": [
+                4.26,
+                3.94,
+                5.18,
+                2.98,
+                5.04,
+                3.62
+              ],
+              "woerter": 57,
+              "clips": {
+                "witz": 1,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:00.00",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 0,
+                "einstellung": 0,
+                "gesprochen": "Your ChatGPT desktop app is hiding 1.7GB of luggage.",
+                "fest": false,
+                "text": "Das Bild zeigt eine symbolische Metapher eines riesigen Koffers, aber nicht die tatsächliche ChatGPT-Desktop-App, die Dateigröße oder die technischen Details der Software. Korrektur: Ein Screenshot der ChatGPT-Desktop-App oder der Verzeichnisstruktur mit dem 1.7GB großen Runtime-Ordner."
+              },
+              {
+                "zeit": "00:04.26",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 1,
+                "einstellung": 1,
+                "gesprochen": "Airline fees would be brutal.",
+                "fest": false,
+                "text": "Das Bild zeigt lediglich eine Metapher für den Inhalt einer Anwendung durch Spielzeug-Laptops. Die im Audiokommentar erwähnten technischen Details (1,7 GB, Python, Node.js, LibreOffice, Codex-Runtime) sind nicht sichtbar. Korrektur: Ein Screenshot der Verzeichnisstruktur des App-Ordners, in dem die installierten Komponenten wie Python, Node.js und die LibreOffice-Dateien aufgelistet sind."
+              },
+              {
+                "zeit": "00:18.84",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 6,
+                "gesprochen": "Skills, in the documents folder.",
+                "fest": false,
+                "text": "Das Bild zeigt zwar Werkzeuge und einen Ordner, aber nicht konkret die 'Skills, in the documents folder' wie im Text erwähnt. Korrektur: Ein Screenshot oder eine Grafik, die den Dokumentenordner mit den entsprechenden Skill-Dateien oder Ordnerstrukturen für Codex zeigt."
+              },
+              {
+                "zeit": "00:21.40",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 7,
+                "gesprochen": "That luggage is a toolbox, owned by your ChatGPT desktop app.",
+                "fest": false,
+                "text": "Das Bild zeigt einen Mann mit einem Koffer und einer einladenden Geste, was lose zum Satz 'luggage is a toolbox' passt, aber die ChatGPT-Desktop-App oder den spezifischen technischen Kontext zeigt es nicht. Korrektur: Ein Screenshot der ChatGPT Desktop-App oder des Ordnerinhalts mit den erwähnten Werkzeugen."
+              }
+            ],
+            "sekunden": 127.3,
+            "status": "geprueft",
+            "lernergebnis": {
+              "id": "47066110053-2",
+              "datum": "2026-12-03",
+              "vorher": null,
+              "nachher": null,
+              "vorher_gesperrt": true,
+              "nachher_gesperrt": true,
+              "sekunden": 127.3,
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 0
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 1
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 4
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 5
+                }
+              ],
+              "einstellungen": {
+                "stimme": "am_michael",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "schwerpunkt": "bild",
+              "kategorien_vorher": {
+                "bild_passt": 2
+              },
+              "kategorien_nachher": {
+                "bild_passt": 2
+              },
+              "auswertbar": false,
+              "prompt_version": "2026-11-26.1",
+              "verbessert": false
+            }
+          }
+        ],
+        "status": "gesendet",
+        "thema_eingabe": "ChatGPT: Me treating ChatGPT like my employee 😂💀 You too?",
+        "grund": "",
+        "sekunden": 458.2,
+        "upload_titel": "CHATGPT HIDES 1.7GB: PYTHON, NODE, LIBREOFFICE | AI Tool #54b"
+      },
+      "ki_pruefung": {
+        "note": null,
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "staerken": [],
+        "probleme": [
+          {
+            "zeit": "00:00.00",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 0,
+            "einstellung": 0,
+            "gesprochen": "Your ChatGPT desktop app is hiding 1.7GB of luggage.",
+            "fest": false,
+            "text": "Das Bild zeigt eine symbolische Metapher eines riesigen Koffers, aber nicht die tatsächliche ChatGPT-Desktop-App, die Dateigröße oder die technischen Details der Software. Korrektur: Ein Screenshot der ChatGPT-Desktop-App oder der Verzeichnisstruktur mit dem 1.7GB großen Runtime-Ordner."
+          },
+          {
+            "zeit": "00:06.02",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 1,
+            "einstellung": 2,
+            "gesprochen": "So what's actually inside?",
+            "fest": false,
+            "text": "Die gesprochene Frage bezieht sich auf den Inhalt des 1.7GB großen Runtime-Ordners der ChatGPT-Desktop-App, während im Bild lediglich Spielzeug-Laptops in einem Koffer zu sehen sind. Korrektur: Ein Screenshot des geöffneten Dateisystems oder Ordners mit den spezifischen Unterordnern wie Python, Node.js und LibreOffice."
+          },
+          {
+            "zeit": "00:18.84",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 4,
+            "einstellung": 6,
+            "gesprochen": "Skills, in the documents folder.",
+            "fest": false,
+            "text": "Das Bild zeigt zwar Werkzeuge und einen Ordner, aber nicht konkret die 'Skills, in the documents folder' wie im Text erwähnt. Korrektur: Ein Screenshot oder eine Grafik, die den Dokumentenordner mit den entsprechenden Skill-Dateien oder Ordnerstrukturen für Codex zeigt."
+          },
+          {
+            "zeit": "00:21.40",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 5,
+            "einstellung": 7,
+            "gesprochen": "That luggage is a toolbox, owned by your ChatGPT desktop app.",
+            "fest": false,
+            "text": "Das Bild zeigt einen Mann mit einem Koffer und einer einladenden Geste, was lose zum Satz 'luggage is a toolbox' passt, aber die ChatGPT-Desktop-App oder den spezifischen technischen Kontext zeigt es nicht. Korrektur: Ein Screenshot der ChatGPT Desktop-App oder des Ordnerinhalts mit den erwähnten Werkzeugen."
+          }
+        ],
+        "fazit": "Bild-Text-Pruefung nicht bestanden",
+        "technik": {
+          "dauer_s": 25.0,
+          "fps": 30.0,
+          "lufs": -14.0,
+          "befunde": []
+        },
+        "audio_pruefung": {
+          "ok": true,
+          "befunde": [],
+          "treffer": [
+            {
+              "von_s": 13.54,
+              "bis_s": 15.2,
+              "text": "like share and save this video",
+              "mittlere_wortwahrscheinlichkeit": 0.973
+            }
+          ],
+          "fenster": [
+            {
+              "name": "schluss",
+              "von_s": 5.0,
+              "bis_s": 25.5,
+              "erkannt": true
+            }
+          ],
+          "roh": {
+            "woerter": [
+              {
+                "w": "Your",
+                "s": 0.0,
+                "e": 0.12,
+                "p": 0.7084048986434937
+              },
+              {
+                "w": "chat",
+                "s": 0.12,
+                "e": 0.38,
+                "p": 0.6077762842178345
+              },
+              {
+                "w": "GPT",
+                "s": 0.38,
+                "e": 0.72,
+                "p": 0.8646638691425323
+              },
+              {
+                "w": "desktop",
+                "s": 0.72,
+                "e": 1.12,
+                "p": 0.8231122493743896
+              },
+              {
+                "w": "app",
+                "s": 1.12,
+                "e": 1.38,
+                "p": 0.9704406261444092
+              },
+              {
+                "w": "is",
+                "s": 1.38,
+                "e": 1.56,
+                "p": 0.9927414655685425
+              },
+              {
+                "w": "hiding",
+                "s": 1.56,
+                "e": 1.72,
+                "p": 0.9896432161331177
+              },
+              {
+                "w": "1",
+                "s": 1.72,
+                "e": 2.08,
+                "p": 0.9852682948112488
+              },
+              {
+                "w": ".7",
+                "s": 2.08,
+                "e": 2.66,
+                "p": 0.9955848753452301
+              },
+              {
+                "w": "gigabytes",
+                "s": 2.66,
+                "e": 3.26,
+                "p": 0.9513153731822968
+              },
+              {
+                "w": "of",
+                "s": 3.26,
+                "e": 3.54,
+                "p": 0.9987860321998596
+              },
+              {
+                "w": "luggage.",
+                "s": 3.54,
+                "e": 3.76,
+                "p": 0.9936530590057373
+              },
+              {
+                "w": "Airline",
+                "s": 4.26,
+                "e": 4.44,
+                "p": 0.9363548159599304
+              },
+              {
+                "w": "fees",
+                "s": 4.44,
+                "e": 4.64,
+                "p": 0.9980011582374573
+              },
+              {
+                "w": "would",
+                "s": 4.64,
+                "e": 4.88,
+                "p": 0.9958146214485168
+              },
+              {
+                "w": "be",
+                "s": 4.88,
+                "e": 5.02,
+                "p": 0.9990480542182922
+              },
+              {
+                "w": "brutal.",
+                "s": 5.02,
+                "e": 5.46,
+                "p": 0.9955860376358032
+              },
+              {
+                "w": "So",
+                "s": 6.04,
+                "e": 6.1,
+                "p": 0.9872139692306519
+              },
+              {
+                "w": "what's",
+                "s": 6.1,
+                "e": 6.46,
+                "p": 0.9244422316551208
+              },
+              {
+                "w": "actually",
+                "s": 6.46,
+                "e": 6.84,
+                "p": 0.9982602000236511
+              },
+              {
+                "w": "inside?",
+                "s": 6.84,
+                "e": 7.24,
+                "p": 0.9878664016723633
+              },
+              {
+                "w": "Inside",
+                "s": 8.2,
+                "e": 8.2,
+                "p": 0.9852214455604553
+              },
+              {
+                "w": "codecs",
+                "s": 8.2,
+                "e": 8.7,
+                "p": 0.6595357954502106
+              },
+              {
+                "w": "-primary",
+                "s": 8.7,
+                "e": 9.02,
+                "p": 0.6961085498332977
+              },
+              {
+                "w": "-runtime,",
+                "s": 9.02,
+                "e": 9.8,
+                "p": 0.7903650005658468
+              },
+              {
+                "w": "a",
+                "s": 10.08,
+                "e": 10.18,
+                "p": 0.9903072118759155
+              },
+              {
+                "w": "full",
+                "s": 10.18,
+                "e": 10.48,
+                "p": 0.975959837436676
+              },
+              {
+                "w": "Python,",
+                "s": 10.48,
+                "e": 10.72,
+                "p": 0.9634144902229309
+              },
+              {
+                "w": "a",
+                "s": 11.0,
+                "e": 11.1,
+                "p": 0.9955981373786926
+              },
+              {
+                "w": "full",
+                "s": 11.1,
+                "e": 11.4,
+                "p": 0.9907312989234924
+              },
+              {
+                "w": "Node",
+                "s": 11.4,
+                "e": 11.58,
+                "p": 0.8716731667518616
+              },
+              {
+                "w": ".js,",
+                "s": 11.58,
+                "e": 11.86,
+                "p": 0.9215691685676575
+              },
+              {
+                "w": "and",
+                "s": 12.04,
+                "e": 12.32,
+                "p": 0.9980378746986389
+              },
+              {
+                "w": "LibreOffice.",
+                "s": 12.32,
+                "e": 12.98,
+                "p": 0.7640794515609741
+              },
+              {
+                "w": "Please",
+                "s": 13.36,
+                "e": 13.54,
+                "p": 0.9959362745285034
+              },
+              {
+                "w": "like,",
+                "s": 13.54,
+                "e": 13.9,
+                "p": 0.8490216135978699
+              },
+              {
+                "w": "share,",
+                "s": 13.92,
+                "e": 14.28,
+                "p": 0.9950141310691833
+              },
+              {
+                "w": "and",
+                "s": 14.48,
+                "e": 14.52,
+                "p": 0.9988137483596802
+              },
+              {
+                "w": "save",
+                "s": 14.52,
+                "e": 14.78,
+                "p": 0.9970011115074158
+              },
+              {
+                "w": "this",
+                "s": 14.78,
+                "e": 14.96,
+                "p": 0.9979719519615173
+              },
+              {
+                "w": "video.",
+                "s": 14.96,
+                "e": 15.2,
+                "p": 0.9995162487030029
+              },
+              {
+                "w": "So",
+                "s": 15.68,
+                "e": 16.08,
+                "p": 0.3419763743877411
+              },
+              {
+                "w": "how",
+                "s": 16.08,
+                "e": 17.08,
+                "p": 0.8449522852897644
+              },
+              {
+                "w": "does",
+                "s": 17.08,
+                "e": 17.2,
+                "p": 0.9927660226821899
+              },
+              {
+                "w": "codecs",
+                "s": 17.2,
+                "e": 17.58,
+                "p": 0.9828632175922394
+              },
+              {
+                "w": "find",
+                "s": 17.58,
+                "e": 17.76,
+                "p": 0.9912814497947693
+              },
+              {
+                "w": "them?",
+                "s": 17.76,
+                "e": 17.94,
+                "p": 0.9974015951156616
+              },
+              {
+                "w": "Skills",
+                "s": 18.86,
+                "e": 18.86,
+                "p": 0.9457798004150391
+              },
+              {
+                "w": "in",
+                "s": 18.86,
+                "e": 19.48,
+                "p": 0.4740866720676422
+              },
+              {
+                "w": "the",
+                "s": 19.48,
+                "e": 19.64,
+                "p": 0.9973158240318298
+              },
+              {
+                "w": "Documents",
+                "s": 19.64,
+                "e": 20.06,
+                "p": 0.5337464213371277
+              },
+              {
+                "w": "folder.",
+                "s": 20.06,
+                "e": 20.42,
+                "p": 0.9872810244560242
+              },
+              {
+                "w": "That",
+                "s": 21.2,
+                "e": 21.44,
+                "p": 0.9555569291114807
+              },
+              {
+                "w": "luggage",
+                "s": 21.44,
+                "e": 21.78,
+                "p": 0.9882627129554749
+              },
+              {
+                "w": "is",
+                "s": 21.78,
+                "e": 22.12,
+                "p": 0.9979628324508667
+              },
+              {
+                "w": "a",
+                "s": 22.12,
+                "e": 22.22,
+                "p": 0.9979967474937439
+              },
+              {
+                "w": "toolbox,",
+                "s": 22.22,
+                "e": 22.7,
+                "p": 0.9404055178165436
+              },
+              {
+                "w": "all",
+                "s": 22.7,
+                "e": 23.12,
+                "p": 0.9965534210205078
+              },
+              {
+                "w": "done",
+                "s": 23.12,
+                "e": 23.36,
+                "p": 0.9953683614730835
+              },
+              {
+                "w": "by",
+                "s": 23.36,
+                "e": 23.6,
+                "p": 0.9964591860771179
+              },
+              {
+                "w": "your",
+                "s": 23.6,
+                "e": 23.72,
+                "p": 0.9967107772827148
+              },
+              {
+                "w": "chat",
+                "s": 23.72,
+                "e": 23.9,
+                "p": 0.8793713450431824
+              },
+              {
+                "w": "GPT",
+                "s": 23.9,
+                "e": 24.18,
+                "p": 0.9897956848144531
+              },
+              {
+                "w": "desktop",
+                "s": 24.18,
+                "e": 24.5,
+                "p": 0.9815394282341003
+              },
+              {
+                "w": "app.",
+                "s": 24.5,
+                "e": 24.76,
+                "p": 0.9973752498626709
+              }
+            ],
+            "dauer_s": 24.9173125,
+            "sprache": "en"
+          },
+          "roh_key": "bdaa1be3a6f737f11af70070f56f2e8e29ac709512bc4b194a7f3f9081abeeaf",
+          "wiederverwendet": false,
+          "bibliothek_version": "1.2.1",
+          "erkennungsmodell": "base.en",
+          "einzelpruefungen": [
+            {
+              "modell": "base.en",
+              "ok": true,
+              "befunde": []
+            }
+          ],
+          "version": 1,
+          "video_sha256": "d5d91dd08bf81604d945408ba828ecd45a57483060d4b3fa93521be861fc8839",
+          "einstellungen": {
+            "modell": "base.en",
+            "device": "cpu",
+            "compute_type": "int8",
+            "language": "en",
+            "word_timestamps": true,
+            "vad_filter": true,
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "beam_size": 5
+          },
+          "videoformat": "short",
+          "dauer_s": 25.0,
+          "methode": "Unveraendertes ASR-Rohtranskript der fertigen MP4; keine Skriptangleichung"
+        },
+        "bildpruefung": {
+          "befunde": [],
+          "einstellungen": 8,
+          "motive": 8,
+          "motive_min": 4
+        },
+        "bildbezug": {
+          "version": "2026-10-15.1",
+          "video_sha256": "d5d91dd08bf81604d945408ba828ecd45a57483060d4b3fa93521be861fc8839",
+          "videoformat": "short",
+          "ok": false,
+          "pruefung": [
+            {
+              "index": 0,
+              "gesehen": "Ein riesiger, überladener, orangefarbener Koffer mit Lederriemen und Schlössern steht in einem Raum, darauf der Text 'HIDING 1.7GB OF'.",
+              "note": 3,
+              "passt": false,
+              "grund": "Das Bild zeigt eine symbolische Metapher eines riesigen Koffers, aber nicht die tatsächliche ChatGPT-Desktop-App, die Dateigröße oder die technischen Details der Software.",
+              "erforderliches_bild": "Ein Screenshot der ChatGPT-Desktop-App oder der Verzeichnisstruktur mit dem 1.7GB großen Runtime-Ordner."
+            },
+            {
+              "index": 1,
+              "gesehen": "Eine übergroße, prall gefüllte orangefarbene Reisekoffer steht in einem Flughafenbereich mit Fenstern im Hintergrund und einem Flugzeug draußen.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt den im Satz erwähnten Koffer ('Airline fees would be brutal') im Kontext von Reisegepäck und Flughafen visuell ansprechend.",
+              "erforderliches_bild": "Kein Ersatz erforderlich."
+            },
+            {
+              "index": 2,
+              "gesehen": "Gezeigt wird ein geöffneter gelber Koffer mit drei kleinen Laptops in den Farben Blau, Grün und Weiß in Fächern sowie Papierkram daneben.",
+              "note": 2,
+              "passt": false,
+              "grund": "Die gesprochene Frage bezieht sich auf den Inhalt des 1.7GB großen Runtime-Ordners der ChatGPT-Desktop-App, während im Bild lediglich Spielzeug-Laptops in einem Koffer zu sehen sind.",
+              "erforderliches_bild": "Ein Screenshot des geöffneten Dateisystems oder Ordners mit den spezifischen Unterordnern wie Python, Node.js und LibreOffice."
+            },
+            {
+              "index": 3,
+              "gesehen": "Ein Screenshot eines Weblogs (Simon Willison's Weblog), der Text über den OpenAI Codex / ChatGPT Desktop-App und einen Verzeichnisbaum mit Python, Node.js und LibreOffice zeigt.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt visuell genau den Ordnerinhalt inklusive Python, Node.js und LibreOffice, der in der Textzeile angesprochen wird.",
+              "erforderliches_bild": "Kein Ersatz erforderlich, das Bild passt."
+            },
+            {
+              "index": 5,
+              "gesehen": "Ein Screenshot einer Webpage mit Quelltext, Dateipfaden und Artikelüberschriften, wobei ein Textkasten mit dem spezifischen Pfad 'codex-primary-runtime/.../documents' gelb markiert ist.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die gesprochene Frage 'So how does Codex find them?' bezieht sich auf den Ort, an dem die Fähigkeiten zu finden sind, und das Bild zeigt genau den Dateipfad mit dem Ordnernamen 'documents', wo laut Text die Skills liegen.",
+              "erforderliches_bild": "Kein Ersatz erforderlich."
+            },
+            {
+              "index": 6,
+              "gesehen": "Ein Laptop zeigt einen gelben Ordner auf dem Bildschirm, darunter Notizen auf einem Klemmbrett mit Zeichnungen von Werkzeugen wie Schraubenschlüssel und Schraubendreher.",
+              "note": 4,
+              "passt": false,
+              "grund": "Das Bild zeigt zwar Werkzeuge und einen Ordner, aber nicht konkret die 'Skills, in the documents folder' wie im Text erwähnt.",
+              "erforderliches_bild": "Ein Screenshot oder eine Grafik, die den Dokumentenordner mit den entsprechenden Skill-Dateien oder Ordnerstrukturen für Codex zeigt."
+            },
+            {
+              "index": 7,
+              "gesehen": "Ein Mann im schwarzen Rollkragenpullover und einer Lederjacke steht in einem Loft vor Fenstern mit Stadtblick. Er hält einen gelben Koffer in der Hand und streckt die andere Hand einladend nach vorne aus.",
+              "note": 6,
+              "passt": false,
+              "grund": "Das Bild zeigt einen Mann mit einem Koffer und einer einladenden Geste, was lose zum Satz 'luggage is a toolbox' passt, aber die ChatGPT-Desktop-App oder den spezifischen technischen Kontext zeigt es nicht.",
+              "erforderliches_bild": "Ein Screenshot der ChatGPT Desktop-App oder des Ordnerinhalts mit den erwähnten Werkzeugen."
+            }
+          ],
+          "befunde": [
+            "Einstellung 0: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine symbolische Metapher eines riesigen Koffers, aber nicht die tatsächliche ChatGPT-Desktop-App, die Dateigröße oder die technischen Details der Software.",
+            "Einstellung 2: Bild passt nicht zum Sprechtext (2/10): Die gesprochene Frage bezieht sich auf den Inhalt des 1.7GB großen Runtime-Ordners der ChatGPT-Desktop-App, während im Bild lediglich Spielzeug-Laptops in einem Koffer zu sehen sind.",
+            "Einstellung 6: Bild passt nicht zum Sprechtext (4/10): Das Bild zeigt zwar Werkzeuge und einen Ordner, aber nicht konkret die 'Skills, in the documents folder' wie im Text erwähnt.",
+            "Einstellung 7: Bild passt nicht zum Sprechtext (6/10): Das Bild zeigt einen Mann mit einem Koffer und einer einladenden Geste, was lose zum Satz 'luggage is a toolbox' passt, aber die ChatGPT-Desktop-App oder den spezifischen technischen Kontext zeigt es nicht."
+          ],
+          "modelle": [
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest"
+          ],
+          "einstellungen": 8,
+          "ausgenommen": [
+            4
+          ],
+          "vorgeprueft": [],
+          "zitat_belegt": []
+        },
+        "bildbezug_pflicht": true,
+        "video_sha256": "d5d91dd08bf81604d945408ba828ecd45a57483060d4b3fa93521be861fc8839",
+        "prompt_version": "2026-11-26.1"
+      },
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [],
+        "modell": "gemini-flash-lite-latest",
+        "zweitpruefer_modell": "openai/gpt-oss-120b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

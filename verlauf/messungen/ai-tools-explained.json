@@ -1,126 +1,5 @@
 [
   {
-    "id": "42187352585",
-    "kanal": "ai-tools-explained",
-    "datum": "2026-11-06",
-    "runden": [
-      {
-        "runde": 1,
-        "art": "produktion",
-        "status": "skriptfehler",
-        "exitcode": 3,
-        "grund": "Skriptqualitaet unter Freigabe",
-        "sperrgruende": [
-          "Skript-spannung 6/10 unter 7/10",
-          "Skript-ueberraschung 6/10 unter 7/10"
-        ],
-        "story_note": 7,
-        "story_schwaechen": [
-          "\"The $0 card lists limited access to Nano Banana Pro.\" - The term Nano Banana Pro is confusing and distracts from the clear breakdown of AI pricing tiers. Fix: Replace Nano Banana Pro with an accurate model reference like Gemini 1.5 Pro."
-        ],
-        "skript_probleme": [],
-        "sekunden": 297.9
-      },
-      {
-        "runde": 2,
-        "art": "produktion",
-        "skript_s": 278.0,
-        "bau_s": 273.3,
-        "pruefung_s": 36.7,
-        "note": null,
-        "sperrgruende": [
-          "Video-Note fehlt oder ist ungueltig",
-          "Video-Bewertung hook fehlt oder ist ungueltig",
-          "Video-bild_passt 3/10 unter 7/10",
-          "Video-Bewertung dynamik fehlt oder ist ungueltig",
-          "Video-Bewertung text fehlt oder ist ungueltig",
-          "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
-          "Video-Bewertung tempo fehlt oder ist ungueltig",
-          "Video-Bewertung inhalt fehlt oder ist ungueltig",
-          "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
-          "Video-Bewertung regeln fehlt oder ist ungueltig",
-          "Video-Bewertung story fehlt oder ist ungueltig",
-          "Einstellung 9: Bild passt nicht zum Sprechtext (3/10): Das gesprochene Zitat besagt 'Paid Pro says \"$20 if billed monthly.\"' und im hervorgehobenen Text steht zwar '$20 if billed monthly', aber unmittelbar darüber wird explizit '$17 Per month with annual subscription discount' genannt, was nicht genau mit dem rein monatlichen Preis übereinstimmt.",
-          "Einstellung 10: Bild passt nicht zum Sprechtext (3/10): Die gesprochenen Wörter erwähnen 'Prices per 1M tokens' und gpt-6-luna mit spezifischen Preisen, während das Bild gpt-6-cyber und gpt-5.6-sol sowie andere Dollarwerte zeigt.",
-          "Offenes Problem (schwer): Das gesprochene Zitat besagt 'Paid Pro says \"$20 if billed monthly.\"' und im hervorgehobenen Text steht zwar '$20 if billed monthly', aber unmittelbar darüber wird explizit '$17 Per month with annual subscription discount' genannt, was nicht genau mit dem rein monatlichen Preis übereinstimmt. Korrektur: Ein Screenshot der Preisübersicht, der den reinen monatlichen Tarif von 20 Dollar ohne ablenkende jährliche Rabatte zeigt.",
-          "Offenes Problem (schwer): Die gesprochenen Wörter erwähnen 'Prices per 1M tokens' und gpt-6-luna mit spezifischen Preisen, während das Bild gpt-6-cyber und gpt-5.6-sol sowie andere Dollarwerte zeigt. Korrektur: Ein Screenshot der OpenAI-Preisseite, die explizit gpt-6-luna und die Preise pro 1M Token zeigt."
-        ],
-        "messung": {
-          "stimme_wiederverwendet": false,
-          "erzaehlstimme": "gemini:Puck",
-          "stimme": 29.9,
-          "zeitmarken": 4.4,
-          "tempo": 1.15,
-          "stimme_ersatz": false,
-          "stuecke_wiederverwendet": 0,
-          "stuecke_neu": 15,
-          "clips_und_stuecke": 168.4,
-          "bildpruefung": {
-            "befunde": [],
-            "einstellungen": 15,
-            "motive": 15,
-            "motive_min": 8
-          },
-          "effekte": 10,
-          "rendern": 50.7,
-          "gesamt": 272.8,
-          "videolaenge_s": 45.0,
-          "abschnitte_s": [
-            5.42,
-            5.02,
-            5.08,
-            6.02,
-            6.28,
-            11.1,
-            6.09
-          ],
-          "woerter": 130,
-          "clips": {
-            "witz": 0,
-            "archiv": 0
-          }
-        },
-        "kategorien": {
-          "bild_passt": 3
-        },
-        "probleme": [
-          {
-            "zeit": "00:25.56",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 4,
-            "einstellung": 9,
-            "gesprochen": "Paid Pro says \"$20 if billed monthly.\"",
-            "fest": true,
-            "text": "Das gesprochene Zitat besagt 'Paid Pro says \"$20 if billed monthly.\"' und im hervorgehobenen Text steht zwar '$20 if billed monthly', aber unmittelbar darüber wird explizit '$17 Per month with annual subscription discount' genannt, was nicht genau mit dem rein monatlichen Preis übereinstimmt. Korrektur: Ein Screenshot der Preisübersicht, der den reinen monatlichen Tarif von 20 Dollar ohne ablenkende jährliche Rabatte zeigt."
-          },
-          {
-            "zeit": "00:27.82",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 5,
-            "einstellung": 10,
-            "gesprochen": "OpenAI's page flips it: \"Prices per 1M tokens.\"",
-            "fest": true,
-            "text": "Die gesprochenen Wörter erwähnen 'Prices per 1M tokens' und gpt-6-luna mit spezifischen Preisen, während das Bild gpt-6-cyber und gpt-5.6-sol sowie andere Dollarwerte zeigt. Korrektur: Ein Screenshot der OpenAI-Preisseite, die explizit gpt-6-luna und die Preise pro 1M Token zeigt."
-          }
-        ],
-        "sekunden": 588.0,
-        "status": "geprueft"
-      },
-      {
-        "runde": 3,
-        "art": "korrektur",
-        "status": "keine_korrektur",
-        "sekunden": 0.1
-      }
-    ],
-    "status": "gesendet",
-    "grund": "",
-    "sekunden": 925.5,
-    "upload_titel": "Free AI Tools? Who Bills Per Token? | AI Tool #27"
-  },
-  {
     "id": "42355295863",
     "kanal": "ai-tools-explained",
     "datum": "2026-11-07",
@@ -11432,5 +11311,157 @@
     "grund": "",
     "sekunden": 458.2,
     "upload_titel": "CHATGPT HIDES 1.7GB: PYTHON, NODE, LIBREOFFICE | AI Tool #54b"
+  },
+  {
+    "id": "47367562970",
+    "kanal": "ai-tools-explained",
+    "datum": "2026-12-04",
+    "runden": [
+      {
+        "runde": 1,
+        "art": "produktion",
+        "status": "skriptfehler",
+        "exitcode": 3,
+        "grund": "Skriptqualitaet unter Freigabe",
+        "sperrgruende": [
+          "Skript-Note 5/10 unter 7/10",
+          "Skript-hook 4/10 unter 7/10",
+          "Skript-spannung 6/10 unter 7/10",
+          "Skript-ueberraschung 5/10 unter 7/10",
+          "Skript-tempo 6/10 unter 7/10",
+          "Skript-aufloesung 4/10 unter 7/10",
+          "Skript-teilbarkeit 5/10 unter 6/10"
+        ],
+        "story_note": 5,
+        "story_schwaechen": [
+          "Der erste Satz ist vage und liefert keinen klaren Grund, sofort weiterzuschauen – ein konkreter Hook sollte sofort das Interesse wecken, z. B. eine provokante Frage oder ein unerwartetes Versprechen.",
+          "Die Geschichte endet, ohne die Ausgangsfrage \"Should you pay?\" eindeutig zu beantworten, sodass das Publikum das Gefühl hat, keine klare Auflösung erhalten zu haben."
+        ],
+        "skript_probleme": [],
+        "sekunden": 630.0
+      },
+      {
+        "runde": 2,
+        "art": "produktion",
+        "skript_s": 451.5,
+        "bau_s": 245.8,
+        "pruefung_s": 228.8,
+        "note": null,
+        "sperrgruende": [
+          "Video-Note fehlt oder ist ungueltig",
+          "Video-Bewertung hook fehlt oder ist ungueltig",
+          "Video-bild_passt 2/10 unter 7/10",
+          "Video-Bewertung dynamik fehlt oder ist ungueltig",
+          "Video-Bewertung text fehlt oder ist ungueltig",
+          "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+          "Video-Bewertung tempo fehlt oder ist ungueltig",
+          "Video-Bewertung inhalt fehlt oder ist ungueltig",
+          "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+          "Video-Bewertung regeln fehlt oder ist ungueltig",
+          "Video-Bewertung story fehlt oder ist ungueltig",
+          "Einstellung 2: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine metaphorische Darstellung (Karton, Papiere, Lupe), die zum Thema 'Inhalt prüfen' oder 'SEO' passen könnte, aber die spezifische technische Aussage, dass für Googles AI Mode ab dem 28. November kein spezielles Markup benötigt wird, nicht visualisiert. Es fehlt jede Bezugnahme auf ",
+          "Einstellung 6: Bild passt nicht zum Sprechtext (5/10): Der gesprochene Text 'Unique content, not recycled summaries' wird durch den sichtbaren Text im gelben Kasten ('unique, expert-led content') zwar thematisch gestreift, aber der Hauptfokus des Bildes liegt auf anderen Punkten wie 'Monitor visibility' und 'Explore agentic experiences'. Es fehlt eine d",
+          "Einstellung 7: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt physische Ordner in einem Schrank, was eine \u000fcbertragene Darstellung von Archivierung ist. Es fehlt jedoch jede visuelle Referenz zu Google, Suchmaschinen oder dem technischen Prozess des Indexierens, der im gesprochenen Text genannt wird. Es ist ein generisches Bild, das keinen Bezug",
+          "Einstellung 8: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt eine generische, stilisierte Figur, die eine Geste macht, aber keinerlei Bezug zu Google, Suchmaschinenoptimierung oder den spezifischen Ratschlägen des Sprechers. Es fehlt jede visuelle Information, die den Inhalt 'Google's advice' oder das 'GEO package' erklärt.",
+          "Offenes Problem (schwer): Das Bild zeigt eine metaphorische Darstellung (Karton, Papiere, Lupe), die zum Thema 'Inhalt prüfen' oder 'SEO' passen könnte, aber die spezifische technische Aussage, dass für Googles AI Mode ab dem 28. November kein spezielles Markup benötigt wird, nicht visualisiert. Es fehlt jede Bezugnahme auf die Software, das Datum oder die technische Funktion. Korrektur: Ein Screenshot der Google Search Console oder der Google-Entwicklerdokumentation, der die Einstellungen oder die Dokumentation für 'AI Mode' zeigt und bestätigt, dass keine zusätzlichen Markup-Tags erforderlich sind.",
+          "Offenes Problem (schwer): Der gesprochene Text 'Unique content, not recycled summaries' wird durch den sichtbaren Text im gelben Kasten ('unique, expert-led content') zwar thematisch gestreift, aber der Hauptfokus des Bildes liegt auf anderen Punkten wie 'Monitor visibility' und 'Explore agentic experiences'. Es fehlt eine direkte visuelle Hervorhebung oder ein Diagramm, das spezifisch den Aspekt des 'nicht recycelten Inhalts' als zentrales Thema dieser Zeile erklärt. Das Bild ist nur teilweise relevant. Korrektur: Ein Screenshot oder eine Grafik, die explizit den Begriff 'Unique Content' oder 'Original Content' hervorhebt, oder ein Vergleichsbild, das den Unterschied zwischen einzigartigem und recyceltem Inhalt visuell darstellt.",
+          "Offenes Problem (schwer): Das Bild zeigt physische Ordner in einem Schrank, was eine \u000fcbertragene Darstellung von Archivierung ist. Es fehlt jedoch jede visuelle Referenz zu Google, Suchmaschinen oder dem technischen Prozess des Indexierens, der im gesprochenen Text genannt wird. Es ist ein generisches Bild, das keinen Bezug zur spezifischen technischen Aussage herstellt. Korrektur: Ein Screenshot der Google Search Console mit dem Indexierungs-Status oder ein Diagramm, das den Prozess des Crawling und Indexierens durch Google darstellt.",
+          "Offenes Problem (schwer): Das Bild zeigt eine generische, stilisierte Figur, die eine Geste macht, aber keinerlei Bezug zu Google, Suchmaschinenoptimierung oder den spezifischen Ratschlägen des Sprechers. Es fehlt jede visuelle Information, die den Inhalt 'Google's advice' oder das 'GEO package' erklärt. Korrektur: Ein Screenshot der Google-Suchergebnisseite oder der Google-Search-Center-Website, der die spezifischen Empfehlungen oder Richtlinien für die Sichtbarkeit in KI-Übersichten (AI Overviews) anzeigt."
+        ],
+        "messung": {
+          "stimme_wiederverwendet": false,
+          "erzaehlstimme": "gemini:Puck",
+          "stimme": 27.4,
+          "zeitmarken": 3.3,
+          "tempo": 1.043,
+          "stimme_ersatz": false,
+          "stuecke_wiederverwendet": 0,
+          "stuecke_neu": 9,
+          "clips_und_stuecke": 111.5,
+          "bildpruefung": {
+            "befunde": [],
+            "einstellungen": 9,
+            "motive": 9,
+            "motive_min": 4
+          },
+          "effekte": 10,
+          "rendern": 33.2,
+          "gesamt": 245.4,
+          "videolaenge_s": 25.0,
+          "abschnitte_s": [
+            3.42,
+            2.68,
+            5.52,
+            3.0,
+            5.44,
+            2.12,
+            2.83
+          ],
+          "woerter": 60,
+          "clips": {
+            "witz": 0,
+            "archiv": 0
+          }
+        },
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "probleme": [
+          {
+            "zeit": "00:06.10",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 2,
+            "einstellung": 2,
+            "gesprochen": "As of November 28, Google's AI Mode needs no special markup.",
+            "fest": false,
+            "text": "Das Bild zeigt eine metaphorische Darstellung (Karton, Papiere, Lupe), die zum Thema 'Inhalt prüfen' oder 'SEO' passen könnte, aber die spezifische technische Aussage, dass für Googles AI Mode ab dem 28. November kein spezielles Markup benötigt wird, nicht visualisiert. Es fehlt jede Bezugnahme auf die Software, das Datum oder die technische Funktion. Korrektur: Ein Screenshot der Google Search Console oder der Google-Entwicklerdokumentation, der die Einstellungen oder die Dokumentation für 'AI Mode' zeigt und bestätigt, dass keine zusätzlichen Markup-Tags erforderlich sind."
+          },
+          {
+            "zeit": "00:17.40",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 4,
+            "einstellung": 6,
+            "gesprochen": "Unique content, not recycled summaries.",
+            "fest": true,
+            "text": "Der gesprochene Text 'Unique content, not recycled summaries' wird durch den sichtbaren Text im gelben Kasten ('unique, expert-led content') zwar thematisch gestreift, aber der Hauptfokus des Bildes liegt auf anderen Punkten wie 'Monitor visibility' und 'Explore agentic experiences'. Es fehlt eine direkte visuelle Hervorhebung oder ein Diagramm, das spezifisch den Aspekt des 'nicht recycelten Inhalts' als zentrales Thema dieser Zeile erklärt. Das Bild ist nur teilweise relevant. Korrektur: Ein Screenshot oder eine Grafik, die explizit den Begriff 'Unique Content' oder 'Original Content' hervorhebt, oder ein Vergleichsbild, das den Unterschied zwischen einzigartigem und recyceltem Inhalt visuell darstellt."
+          },
+          {
+            "zeit": "00:20.06",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 5,
+            "einstellung": 7,
+            "gesprochen": "Indexing isn't guaranteed, either.",
+            "fest": false,
+            "text": "Das Bild zeigt physische Ordner in einem Schrank, was eine \u000fcbertragene Darstellung von Archivierung ist. Es fehlt jedoch jede visuelle Referenz zu Google, Suchmaschinen oder dem technischen Prozess des Indexierens, der im gesprochenen Text genannt wird. Es ist ein generisches Bild, das keinen Bezug zur spezifischen technischen Aussage herstellt. Korrektur: Ein Screenshot der Google Search Console mit dem Indexierungs-Status oder ein Diagramm, das den Prozess des Crawling und Indexierens durch Google darstellt."
+          },
+          {
+            "zeit": "00:22.18",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 6,
+            "einstellung": 8,
+            "gesprochen": "Check Google's advice before unwrapping that GEO package.",
+            "fest": false,
+            "text": "Das Bild zeigt eine generische, stilisierte Figur, die eine Geste macht, aber keinerlei Bezug zu Google, Suchmaschinenoptimierung oder den spezifischen Ratschlägen des Sprechers. Es fehlt jede visuelle Information, die den Inhalt 'Google's advice' oder das 'GEO package' erklärt. Korrektur: Ein Screenshot der Google-Suchergebnisseite oder der Google-Search-Center-Website, der die spezifischen Empfehlungen oder Richtlinien für die Sichtbarkeit in KI-Übersichten (AI Overviews) anzeigt."
+          }
+        ],
+        "sekunden": 1299.9,
+        "status": "geprueft"
+      },
+      {
+        "runde": 3,
+        "art": "korrektur",
+        "status": "keine_korrektur",
+        "sekunden": 0.1
+      }
+    ],
+    "status": "gesendet",
+    "thema_eingabe": "Get cited by ChatGPT, Gemini and Google AI Mode? What Google really says about GEO - no secret trick",
+    "grund": "",
+    "sekunden": 1972.3,
+    "upload_titel": "GEO PACKAGE? GOOGLE SAYS: JUST SEO | AI Tool #55b"
   }
 ]

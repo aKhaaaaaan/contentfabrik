@@ -241595,6 +241595,1264 @@
         "zweitpruefer_modell": "openai/gpt-oss-120b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "47537635679.1:business-origin-stories",
+      "run_id": "47537635679",
+      "run_attempt": "1",
+      "kanal": "business-origin-stories",
+      "datum_utc": "2026-12-05T16:21:22.056033+00:00",
+      "ereignis": "workflow_dispatch",
+      "commit": "80a5df338a0deb4190e8ef473eaff9ea5e2266c4",
+      "produktionsversion": "72a8df013020c5f6e45a0f91f516cfb14d2754ef223516c0bf1ec26a96c0332f",
+      "videoformat": "short",
+      "thema": "Harley-Davidson",
+      "titel": [
+        "BIKE #1 COULDN'T CLIMB",
+        "*HARLEY-DAVIDSON* KEPT GOING"
+      ],
+      "status": "gesendet",
+      "video_sha256": "4d9af1bbc80f878c71c1215e53836bb1707d5370229c18651a4858420754a803",
+      "video_gebaut": true,
+      "ki_story_note": 8,
+      "ki_video_note": null,
+      "prompt_version": "2026-11-26.1",
+      "sperrgruende": [
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Bewertung hook fehlt oder ist ungueltig",
+        "Video-bild_passt 5/10 unter 7/10",
+        "Video-Bewertung dynamik fehlt oder ist ungueltig",
+        "Video-Bewertung text fehlt oder ist ungueltig",
+        "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+        "Video-Bewertung tempo fehlt oder ist ungueltig",
+        "Video-Bewertung inhalt fehlt oder ist ungueltig",
+        "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+        "Video-Bewertung regeln fehlt oder ist ungueltig",
+        "Video-Bewertung story fehlt oder ist ungueltig",
+        "Einstellung 5: Bild passt nicht zum Sprechtext (5/10): Die gesprochene Zeile erwähnt ein konkretes Rennen am 8. September 1904 in Milwaukee, zu sehen ist jedoch lediglich eine allgemeine Werkstattszene mit drei Männern ohne Rennbezug.",
+        "Offenes Problem (schwer): Die gesprochene Zeile erwähnt ein konkretes Rennen am 8. September 1904 in Milwaukee, zu sehen ist jedoch lediglich eine allgemeine Werkstattszene mit drei Männern ohne Rennbezug. Korrektur: Eine historische Illustration oder Darstellung des Motorradrennens in Milwaukee im Jahr 1904."
+      ],
+      "einstellungen": 11,
+      "unterschiedliche_motive": 11,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "47537635679",
+        "kanal": "business-origin-stories",
+        "datum": "2026-12-05",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "bau_fortsetzen",
+            "skript_s": 0.0,
+            "bau_s": 661.8,
+            "pruefung_s": 88.2,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 3/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 4: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt einen Arbeiter in einer Werkstatt mit Werkzeugen, aber es ist kein Motor oder Ole Evinrude zu sehen, der beim Bau des 405-ccm-Motors hilft.",
+              "Einstellung 5: Bild passt nicht zum Sprechtext (5/10): Die gesprochene Textzeile erwähnt das Rennen des Prototypen in Milwaukee am 8. September 1904, aber das Bild zeigt nur einen Mann in einer Werkstatttür, ohne eine Rennszene oder das spezifische Ereignis darzustellen.",
+              "Einstellung 7: Bild passt nicht zum Sprechtext (5/10): Die Szene zeigt zwei Personen mit Fahrrädern in einer Werkstatt, jedoch wird der konkrete Verkauf von drei Motorrädern durch den Händler Carl Lang im Jahr 1905 nicht dargestellt.",
+              "Offenes Problem (schwer): Das Bild zeigt einen Arbeiter in einer Werkstatt mit Werkzeugen, aber es ist kein Motor oder Ole Evinrude zu sehen, der beim Bau des 405-ccm-Motors hilft. Korrektur: Ein historisches Foto oder eine Illustration von zwei Männern, die in einer Werkstatt an einem frühen Motor oder Motorradmotor arbeiten.",
+              "Offenes Problem (schwer): Die gesprochene Textzeile erwähnt das Rennen des Prototypen in Milwaukee am 8. September 1904, aber das Bild zeigt nur einen Mann in einer Werkstatttür, ohne eine Rennszene oder das spezifische Ereignis darzustellen. Korrektur: Eine historische Illustration oder Darstellung des Motorrad-Prototypen beim Rennen in Milwaukee auf einer Straße mit Zuschauern.",
+              "Offenes Problem (schwer): Die Szene zeigt zwei Personen mit Fahrrädern in einer Werkstatt, jedoch wird der konkrete Verkauf von drei Motorrädern durch den Händler Carl Lang im Jahr 1905 nicht dargestellt. Korrektur: Eine historische Illustration, die einen Händler zeigt, der Motorräder an Kunden verkauft."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 49.3,
+              "zeitmarken": 3.9,
+              "tempo": 1.5,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 0,
+              "stuecke_neu": 11,
+              "bilder_vereinfacht": 1,
+              "clips_und_stuecke": 454.5,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 11,
+                "motive": 11,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 54.3,
+              "gesamt": 661.3,
+              "videolaenge_s": 42.5,
+              "abschnitte_s": [
+                7.12,
+                5.29,
+                5.28,
+                6.42,
+                4.62,
+                8.82,
+                4.96
+              ],
+              "woerter": 99,
+              "clips": {
+                "witz": 0,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 3
+            },
+            "probleme": [
+              {
+                "zeit": "00:12.41",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 2,
+                "einstellung": 4,
+                "gesprochen": "They built a 405 cc engine, with help from outboard pioneer Ole Evinrude.",
+                "fest": false,
+                "text": "Das Bild zeigt einen Arbeiter in einer Werkstatt mit Werkzeugen, aber es ist kein Motor oder Ole Evinrude zu sehen, der beim Bau des 405-ccm-Motors hilft. Korrektur: Ein historisches Foto oder eine Illustration von zwei Männern, die in einer Werkstatt an einem frühen Motor oder Motorradmotor arbeiten."
+              },
+              {
+                "zeit": "00:17.70",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 5,
+                "gesprochen": "On September 8, 1904, that",
+                "fest": false,
+                "text": "Die gesprochene Textzeile erwähnt das Rennen des Prototypen in Milwaukee am 8. September 1904, aber das Bild zeigt nur einen Mann in einer Werkstatttür, ohne eine Rennszene oder das spezifische Ereignis darzustellen. Korrektur: Eine historische Illustration oder Darstellung des Motorrad-Prototypen beim Rennen in Milwaukee auf einer Straße mit Zuschauern."
+              },
+              {
+                "zeit": "00:24.12",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 7,
+                "gesprochen": "In 1905, dealer Carl Lang sold three of the five bikes built there.",
+                "fest": false,
+                "text": "Die Szene zeigt zwei Personen mit Fahrrädern in einer Werkstatt, jedoch wird der konkrete Verkauf von drei Motorrädern durch den Händler Carl Lang im Jahr 1905 nicht dargestellt. Korrektur: Eine historische Illustration, die einen Händler zeigt, der Motorräder an Kunden verkauft."
+              }
+            ],
+            "sekunden": 753.1,
+            "status": "geprueft"
+          },
+          {
+            "runde": 2,
+            "art": "korrektur",
+            "plan": {
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 2
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 3
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 4
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "offen": [],
+              "teile": [
+                2,
+                3,
+                4
+              ],
+              "schwerpunkt": "bild",
+              "prompt_version": "2026-11-26.1"
+            },
+            "skript_s": 3.8,
+            "bau_s": 484.8,
+            "pruefung_s": 21.7,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 5/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 5: Bild passt nicht zum Sprechtext (5/10): Die gesprochene Zeile erwähnt ein konkretes Rennen am 8. September 1904 in Milwaukee, zu sehen ist jedoch lediglich eine allgemeine Werkstattszene mit drei Männern ohne Rennbezug.",
+              "Offenes Problem (schwer): Die gesprochene Zeile erwähnt ein konkretes Rennen am 8. September 1904 in Milwaukee, zu sehen ist jedoch lediglich eine allgemeine Werkstattszene mit drei Männern ohne Rennbezug. Korrektur: Eine historische Illustration oder Darstellung des Motorradrennens in Milwaukee im Jahr 1904."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 48.2,
+              "zeitmarken": 3.9,
+              "tempo": 1.5,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 8,
+              "stuecke_neu": 3,
+              "bilder_vereinfacht": 1,
+              "clips_und_stuecke": 284.3,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 11,
+                "motive": 11,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 58.3,
+              "gesamt": 483.8,
+              "videolaenge_s": 42.5,
+              "abschnitte_s": [
+                7.12,
+                5.29,
+                5.28,
+                6.42,
+                4.62,
+                8.82,
+                4.96
+              ],
+              "woerter": 99,
+              "clips": {
+                "witz": 1,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 5
+            },
+            "probleme": [
+              {
+                "zeit": "00:17.70",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 5,
+                "gesprochen": "On September 8, 1904, that",
+                "fest": false,
+                "text": "Die gesprochene Zeile erwähnt ein konkretes Rennen am 8. September 1904 in Milwaukee, zu sehen ist jedoch lediglich eine allgemeine Werkstattszene mit drei Männern ohne Rennbezug. Korrektur: Eine historische Illustration oder Darstellung des Motorradrennens in Milwaukee im Jahr 1904."
+              }
+            ],
+            "sekunden": 512.9,
+            "status": "geprueft",
+            "lernergebnis": {
+              "id": "47537635679-2",
+              "datum": "2026-12-05",
+              "vorher": null,
+              "nachher": null,
+              "vorher_gesperrt": true,
+              "nachher_gesperrt": true,
+              "sekunden": 512.9,
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 2
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 3
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 4
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "schwerpunkt": "bild",
+              "kategorien_vorher": {
+                "bild_passt": 3
+              },
+              "kategorien_nachher": {
+                "bild_passt": 5
+              },
+              "auswertbar": false,
+              "prompt_version": "2026-11-26.1",
+              "verbessert": false
+            }
+          },
+          {
+            "runde": 3,
+            "art": "korrektur",
+            "plan": {
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 3
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "offen": [],
+              "teile": [
+                3
+              ],
+              "schwerpunkt": "bild",
+              "prompt_version": "2026-11-26.1"
+            },
+            "skript_s": 6.2,
+            "bau_s": 420.0,
+            "pruefung_s": 18.8,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 3/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 5: Bild passt nicht zum Sprechtext (3/10): Die gezeigte Illustration zeigt einen Motorradfahrer in einer Gasse, aber sie belegt weder das konkrete Datum 1904 noch das genaue Rennen in Milwaukee, das im Text erwähnt wird.",
+              "Offenes Problem (schwer): Die gezeigte Illustration zeigt einen Motorradfahrer in einer Gasse, aber sie belegt weder das konkrete Datum 1904 noch das genaue Rennen in Milwaukee, das im Text erwähnt wird. Korrektur: Eine historische Illustration oder Darstellung des Prototyps von 1904 auf einer Rennstrecke in Milwaukee."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 48.4,
+              "zeitmarken": 3.9,
+              "tempo": 1.5,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 10,
+              "stuecke_neu": 1,
+              "bilder_vereinfacht": 1,
+              "clips_und_stuecke": 257.7,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 11,
+                "motive": 11,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 58.3,
+              "gesamt": 419.7,
+              "videolaenge_s": 42.5,
+              "abschnitte_s": [
+                7.12,
+                5.29,
+                5.28,
+                6.42,
+                4.62,
+                8.82,
+                4.96
+              ],
+              "woerter": 99,
+              "clips": {
+                "witz": 1,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 3
+            },
+            "probleme": [
+              {
+                "zeit": "00:17.70",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 5,
+                "gesprochen": "On September 8, 1904, that",
+                "fest": false,
+                "text": "Die gezeigte Illustration zeigt einen Motorradfahrer in einer Gasse, aber sie belegt weder das konkrete Datum 1904 noch das genaue Rennen in Milwaukee, das im Text erwähnt wird. Korrektur: Eine historische Illustration oder Darstellung des Prototyps von 1904 auf einer Rennstrecke in Milwaukee."
+              }
+            ],
+            "sekunden": 447.6,
+            "status": "geprueft",
+            "lernergebnis": {
+              "id": "47537635679-3",
+              "datum": "2026-12-05",
+              "vorher": null,
+              "nachher": null,
+              "vorher_gesperrt": true,
+              "nachher_gesperrt": true,
+              "sekunden": 447.6,
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 3
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "schwerpunkt": "bild",
+              "kategorien_vorher": {
+                "bild_passt": 5
+              },
+              "kategorien_nachher": {
+                "bild_passt": 3
+              },
+              "auswertbar": false,
+              "prompt_version": "2026-11-26.1",
+              "verbessert": false
+            }
+          }
+        ],
+        "status": "gesendet",
+        "trendcheck": "Claude-Redaktion (Plan vom 2026-12-05): TSMC: 3.51 Punkte - YouTube-Ausreisser 6.2x Kanalschnitt, Wikipedia +35 % gegenueber Vormonat",
+        "grund": "",
+        "sekunden": 1833.6,
+        "upload_titel": "BIKE #1 COULDN'T CLIMB: HARLEY-DAVIDSON KEPT GOING"
+      },
+      "ki_pruefung": {
+        "note": null,
+        "kategorien": {
+          "bild_passt": 5
+        },
+        "staerken": [],
+        "probleme": [
+          {
+            "zeit": "00:17.70",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 3,
+            "einstellung": 5,
+            "gesprochen": "On September 8, 1904, that",
+            "fest": false,
+            "text": "Die gesprochene Zeile erwähnt ein konkretes Rennen am 8. September 1904 in Milwaukee, zu sehen ist jedoch lediglich eine allgemeine Werkstattszene mit drei Männern ohne Rennbezug. Korrektur: Eine historische Illustration oder Darstellung des Motorradrennens in Milwaukee im Jahr 1904."
+          }
+        ],
+        "fazit": "Bild-Text-Pruefung nicht bestanden",
+        "technik": {
+          "dauer_s": 42.5,
+          "fps": 30.0,
+          "lufs": -11.1,
+          "befunde": []
+        },
+        "audio_pruefung": {
+          "ok": true,
+          "befunde": [],
+          "treffer": [
+            {
+              "von_s": 37.92,
+              "bis_s": 39.4,
+              "text": "like share and save this video",
+              "mittlere_wortwahrscheinlichkeit": 0.96
+            }
+          ],
+          "fenster": [
+            {
+              "name": "schluss",
+              "von_s": 22.5,
+              "bis_s": 43.0,
+              "erkannt": true
+            }
+          ],
+          "roh": {
+            "woerter": [
+              {
+                "w": "Harley",
+                "s": 0.0,
+                "e": 0.18,
+                "p": 0.7455081343650818
+              },
+              {
+                "w": "-Davidson's",
+                "s": 0.18,
+                "e": 0.82,
+                "p": 0.918533444404602
+              },
+              {
+                "w": "first",
+                "s": 0.82,
+                "e": 1.06,
+                "p": 0.9603796601295471
+              },
+              {
+                "w": "motorcycle",
+                "s": 1.06,
+                "e": 1.62,
+                "p": 0.971546471118927
+              },
+              {
+                "w": "couldn't",
+                "s": 1.62,
+                "e": 2.2,
+                "p": 0.9853664040565491
+              },
+              {
+                "w": "climb",
+                "s": 2.2,
+                "e": 2.4,
+                "p": 0.999681830406189
+              },
+              {
+                "w": "Milwaukee's",
+                "s": 2.4,
+                "e": 3.06,
+                "p": 0.8721444010734558
+              },
+              {
+                "w": "hills.",
+                "s": 3.06,
+                "e": 3.18,
+                "p": 0.9426342844963074
+              },
+              {
+                "w": "So",
+                "s": 4.38,
+                "e": 4.58,
+                "p": 0.9575367569923401
+              },
+              {
+                "w": "why",
+                "s": 4.58,
+                "e": 4.74,
+                "p": 0.9125612378120422
+              },
+              {
+                "w": "call",
+                "s": 4.74,
+                "e": 4.98,
+                "p": 0.9959905743598938
+              },
+              {
+                "w": "it",
+                "s": 4.98,
+                "e": 5.14,
+                "p": 0.9987824559211731
+              },
+              {
+                "w": "a",
+                "s": 5.14,
+                "e": 5.42,
+                "p": 0.9130009412765503
+              },
+              {
+                "w": "valuable",
+                "s": 5.42,
+                "e": 5.76,
+                "p": 0.8239657878875732
+              },
+              {
+                "w": "experiment?",
+                "s": 5.76,
+                "e": 6.22,
+                "p": 0.9970905780792236
+              },
+              {
+                "w": "Harley",
+                "s": 7.36,
+                "e": 7.7,
+                "p": 0.9576627016067505
+              },
+              {
+                "w": "and",
+                "s": 7.7,
+                "e": 7.92,
+                "p": 0.9712772369384766
+              },
+              {
+                "w": "Arthur",
+                "s": 7.92,
+                "e": 8.08,
+                "p": 0.9980360865592957
+              },
+              {
+                "w": "Davidson",
+                "s": 8.08,
+                "e": 8.5,
+                "p": 0.9421129822731018
+              },
+              {
+                "w": "finished",
+                "s": 8.5,
+                "e": 8.88,
+                "p": 0.9883898496627808
+              },
+              {
+                "w": "it",
+                "s": 8.88,
+                "e": 9.18,
+                "p": 0.9819053411483765
+              },
+              {
+                "w": "in",
+                "s": 9.18,
+                "e": 9.48,
+                "p": 0.9749676585197449
+              },
+              {
+                "w": "1903,",
+                "s": 9.48,
+                "e": 10.22,
+                "p": 0.987204909324646
+              },
+              {
+                "w": "still",
+                "s": 10.88,
+                "e": 11.12,
+                "p": 0.9451229572296143
+              },
+              {
+                "w": "needed",
+                "s": 11.12,
+                "e": 11.3,
+                "p": 0.9601348638534546
+              },
+              {
+                "w": "pedals",
+                "s": 11.3,
+                "e": 11.48,
+                "p": 0.9689300656318665
+              },
+              {
+                "w": "on",
+                "s": 11.48,
+                "e": 11.86,
+                "p": 0.9832494258880615
+              },
+              {
+                "w": "hills.",
+                "s": 11.86,
+                "e": 12.02,
+                "p": 0.9664970636367798
+              },
+              {
+                "w": "They",
+                "s": 12.8,
+                "e": 12.82,
+                "p": 0.9910029172897339
+              },
+              {
+                "w": "built",
+                "s": 12.82,
+                "e": 13.0,
+                "p": 0.9968656897544861
+              },
+              {
+                "w": "a",
+                "s": 13.0,
+                "e": 13.14,
+                "p": 0.9944942593574524
+              },
+              {
+                "w": "405",
+                "s": 13.14,
+                "e": 13.72,
+                "p": 0.96968013048172
+              },
+              {
+                "w": "CC",
+                "s": 13.72,
+                "e": 14.28,
+                "p": 0.18904024362564087
+              },
+              {
+                "w": "engine",
+                "s": 14.28,
+                "e": 14.8,
+                "p": 0.9661948680877686
+              },
+              {
+                "w": "with",
+                "s": 14.8,
+                "e": 15.3,
+                "p": 0.8289871215820312
+              },
+              {
+                "w": "help",
+                "s": 15.3,
+                "e": 15.46,
+                "p": 0.9974842071533203
+              },
+              {
+                "w": "from",
+                "s": 15.46,
+                "e": 15.68,
+                "p": 0.9984366297721863
+              },
+              {
+                "w": "outboard",
+                "s": 15.68,
+                "e": 16.08,
+                "p": 0.945360392332077
+              },
+              {
+                "w": "pioneer,",
+                "s": 16.08,
+                "e": 16.34,
+                "p": 0.6869086027145386
+              },
+              {
+                "w": "Ole",
+                "s": 16.8,
+                "e": 16.96,
+                "p": 0.3130854666233063
+              },
+              {
+                "w": "Evan",
+                "s": 16.96,
+                "e": 17.18,
+                "p": 0.8696169853210449
+              },
+              {
+                "w": "route.",
+                "s": 17.18,
+                "e": 17.38,
+                "p": 0.15333154797554016
+              },
+              {
+                "w": "On",
+                "s": 18.04,
+                "e": 18.12,
+                "p": 0.9839189648628235
+              },
+              {
+                "w": "September",
+                "s": 18.12,
+                "e": 18.28,
+                "p": 0.9862275719642639
+              },
+              {
+                "w": "8,",
+                "s": 18.28,
+                "e": 18.8,
+                "p": 0.9163997769355774
+              },
+              {
+                "w": "1904,",
+                "s": 20.22,
+                "e": 20.22,
+                "p": 0.9596164226531982
+              },
+              {
+                "w": "that",
+                "s": 20.52,
+                "e": 20.68,
+                "p": 0.7937339544296265
+              },
+              {
+                "w": "backyard",
+                "s": 20.68,
+                "e": 20.94,
+                "p": 0.6286150813102722
+              },
+              {
+                "w": "shed",
+                "s": 20.94,
+                "e": 21.22,
+                "p": 0.8261594176292419
+              },
+              {
+                "w": "prototype",
+                "s": 21.22,
+                "e": 21.64,
+                "p": 0.9543675184249878
+              },
+              {
+                "w": "raced",
+                "s": 21.64,
+                "e": 22.04,
+                "p": 0.9557645916938782
+              },
+              {
+                "w": "in",
+                "s": 22.04,
+                "e": 22.32,
+                "p": 0.9987922310829163
+              },
+              {
+                "w": "Milwaukee",
+                "s": 22.32,
+                "e": 22.6,
+                "p": 0.9924496412277222
+              },
+              {
+                "w": "and",
+                "s": 22.88,
+                "e": 23.16,
+                "p": 0.9397464394569397
+              },
+              {
+                "w": "finished",
+                "s": 23.16,
+                "e": 23.42,
+                "p": 0.9978150129318237
+              },
+              {
+                "w": "fourth.",
+                "s": 23.42,
+                "e": 23.64,
+                "p": 0.66326504945755
+              },
+              {
+                "w": "In",
+                "s": 24.42,
+                "e": 24.52,
+                "p": 0.9974833130836487
+              },
+              {
+                "w": "1905,",
+                "s": 24.52,
+                "e": 25.28,
+                "p": 0.9974448680877686
+              },
+              {
+                "w": "dealer",
+                "s": 25.78,
+                "e": 25.96,
+                "p": 0.3170146942138672
+              },
+              {
+                "w": "Carl",
+                "s": 25.96,
+                "e": 26.28,
+                "p": 0.7016348838806152
+              },
+              {
+                "w": "Lang",
+                "s": 26.28,
+                "e": 26.48,
+                "p": 0.7333441376686096
+              },
+              {
+                "w": "sold",
+                "s": 26.48,
+                "e": 26.96,
+                "p": 0.9772775173187256
+              },
+              {
+                "w": "three",
+                "s": 26.96,
+                "e": 27.24,
+                "p": 0.9716392755508423
+              },
+              {
+                "w": "of",
+                "s": 27.24,
+                "e": 27.32,
+                "p": 0.997612714767456
+              },
+              {
+                "w": "the",
+                "s": 27.32,
+                "e": 27.4,
+                "p": 0.9986692667007446
+              },
+              {
+                "w": "five",
+                "s": 27.4,
+                "e": 27.62,
+                "p": 0.9810784459114075
+              },
+              {
+                "w": "bikes",
+                "s": 27.62,
+                "e": 27.84,
+                "p": 0.9878119826316833
+              },
+              {
+                "w": "built",
+                "s": 27.84,
+                "e": 28.12,
+                "p": 0.9960178732872009
+              },
+              {
+                "w": "there.",
+                "s": 28.12,
+                "e": 28.4,
+                "p": 0.9937562942504883
+              },
+              {
+                "w": "year.",
+                "s": 28.4,
+                "e": 28.48,
+                "p": 0.13899923861026764
+              },
+              {
+                "w": "By",
+                "s": 29.16,
+                "e": 29.18,
+                "p": 0.938429594039917
+              },
+              {
+                "w": "1914",
+                "s": 29.18,
+                "e": 29.72,
+                "p": 0.9820080995559692
+              },
+              {
+                "w": "it",
+                "s": 29.72,
+                "e": 30.76,
+                "p": 0.5879668593406677
+              },
+              {
+                "w": "made",
+                "s": 30.76,
+                "e": 30.88,
+                "p": 0.9921882152557373
+              },
+              {
+                "w": "16",
+                "s": 30.88,
+                "e": 31.38,
+                "p": 0.979164719581604
+              },
+              {
+                "w": ",284",
+                "s": 31.38,
+                "e": 32.48,
+                "p": 0.8284388482570648
+              },
+              {
+                "w": "machines.",
+                "s": 32.48,
+                "e": 33.04,
+                "p": 0.9606298804283142
+              },
+              {
+                "w": "The",
+                "s": 34.26,
+                "e": 34.26,
+                "p": 0.9846836924552917
+              },
+              {
+                "w": "hill",
+                "s": 34.26,
+                "e": 34.4,
+                "p": 0.9034008383750916
+              },
+              {
+                "w": "failing",
+                "s": 34.4,
+                "e": 34.72,
+                "p": 0.6104364395141602
+              },
+              {
+                "w": "first",
+                "s": 34.72,
+                "e": 35.04,
+                "p": 0.9307191371917725
+              },
+              {
+                "w": "bike",
+                "s": 35.04,
+                "e": 35.34,
+                "p": 0.9906017780303955
+              },
+              {
+                "w": "was",
+                "s": 35.34,
+                "e": 35.74,
+                "p": 0.9910120964050293
+              },
+              {
+                "w": "just",
+                "s": 35.74,
+                "e": 35.98,
+                "p": 0.9910992980003357
+              },
+              {
+                "w": "a",
+                "s": 35.98,
+                "e": 36.1,
+                "p": 0.9961524605751038
+              },
+              {
+                "w": "learning",
+                "s": 36.1,
+                "e": 36.3,
+                "p": 0.9973202347755432
+              },
+              {
+                "w": "experiment.",
+                "s": 36.3,
+                "e": 36.82,
+                "p": 0.9979222416877747
+              },
+              {
+                "w": "Be",
+                "s": 37.56,
+                "e": 37.6,
+                "p": 0.9929070472717285
+              },
+              {
+                "w": "sure",
+                "s": 37.6,
+                "e": 37.8,
+                "p": 0.998539924621582
+              },
+              {
+                "w": "to",
+                "s": 37.8,
+                "e": 37.92,
+                "p": 0.9931944608688354
+              },
+              {
+                "w": "like,",
+                "s": 37.92,
+                "e": 38.1,
+                "p": 0.953170120716095
+              },
+              {
+                "w": "share",
+                "s": 38.28,
+                "e": 38.5,
+                "p": 0.9970575571060181
+              },
+              {
+                "w": "and",
+                "s": 38.5,
+                "e": 38.74,
+                "p": 0.8537272810935974
+              },
+              {
+                "w": "save",
+                "s": 38.74,
+                "e": 38.96,
+                "p": 0.9792180061340332
+              },
+              {
+                "w": "this",
+                "s": 38.96,
+                "e": 39.14,
+                "p": 0.9805970788002014
+              },
+              {
+                "w": "video,",
+                "s": 39.14,
+                "e": 39.4,
+                "p": 0.9982331991195679
+              },
+              {
+                "w": "which",
+                "s": 39.76,
+                "e": 39.86,
+                "p": 0.9877538084983826
+              },
+              {
+                "w": "company",
+                "s": 39.86,
+                "e": 40.16,
+                "p": 0.9861885905265808
+              },
+              {
+                "w": "next,",
+                "s": 40.16,
+                "e": 40.5,
+                "p": 0.9637567400932312
+              },
+              {
+                "w": "comment",
+                "s": 41.02,
+                "e": 41.14,
+                "p": 0.9692811965942383
+              },
+              {
+                "w": "and",
+                "s": 41.14,
+                "e": 41.44,
+                "p": 0.9861499667167664
+              },
+              {
+                "w": "follow",
+                "s": 41.44,
+                "e": 41.66,
+                "p": 0.9970455765724182
+              },
+              {
+                "w": "for",
+                "s": 41.66,
+                "e": 41.96,
+                "p": 0.97953861951828
+              },
+              {
+                "w": "more.",
+                "s": 41.96,
+                "e": 42.16,
+                "p": 0.998879611492157
+              }
+            ],
+            "dauer_s": 42.4106875,
+            "sprache": "en"
+          },
+          "roh_key": "d3d84c741b55197199d6dadd34973c102e619db16607bf04c5c68b0d21ebf5bd",
+          "wiederverwendet": false,
+          "bibliothek_version": "1.2.1",
+          "erkennungsmodell": "base.en",
+          "einzelpruefungen": [
+            {
+              "modell": "base.en",
+              "ok": true,
+              "befunde": []
+            }
+          ],
+          "version": 1,
+          "video_sha256": "4d9af1bbc80f878c71c1215e53836bb1707d5370229c18651a4858420754a803",
+          "einstellungen": {
+            "modell": "base.en",
+            "device": "cpu",
+            "compute_type": "int8",
+            "language": "en",
+            "word_timestamps": true,
+            "vad_filter": true,
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "beam_size": 5
+          },
+          "videoformat": "short",
+          "dauer_s": 42.5,
+          "methode": "Unveraendertes ASR-Rohtranskript der fertigen MP4; keine Skriptangleichung"
+        },
+        "bildpruefung": {
+          "befunde": [],
+          "einstellungen": 11,
+          "motive": 11,
+          "motive_min": 8
+        },
+        "bildbezug": {
+          "version": "2026-10-15.1",
+          "video_sha256": "4d9af1bbc80f878c71c1215e53836bb1707d5370229c18651a4858420754a803",
+          "videoformat": "short",
+          "ok": false,
+          "pruefung": [
+            {
+              "index": 0,
+              "gesehen": "Ein historisch anmutendes Gemälde zeigt einen Mann auf einem frühen Motorrad mit Pedalen und Hilfsmotor, der sich angestrengt an einem steilen Hügel hochkämpft, während im Hintergrund eine Stadt mit Fabrikschornsteinen zu sehen ist. Ein roter Overlay-Balken zeigt den Text 'COULDN'T CLIMB'.",
+              "note": 9,
+              "passt": true,
+              "grund": "Das Bild zeigt visuell und anschaulich das im Text erwähnte erste Motorrad von Harley-Davidson, das aufgrund seiner Schwächen beim Bergauf-Fahren mit Pedalen unterstützt werden musste.",
+              "erforderliches_bild": "keines"
+            },
+            {
+              "index": 1,
+              "gesehen": "In einem hölzernen Werkstattraum steht ein historisches motorisiertes Fahrrad mit Verbrennungsmotor, Kraftstofftank, Riemenantrieb und Sattel, während im Hintergrund Werkzeuge an einer Holzwand hängen.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt detailgetreu das frühe Motorradprojekt aus der Anfangszeit der Werkstatt, was zum Übergang des gedanklichen Experiments passt.",
+              "erforderliches_bild": "kein_bild_erforderlich"
+            },
+            {
+              "index": 2,
+              "gesehen": "Ein detailliertes historisches Gemälde eines frühen Motorradmotors mit einem großen Zylinder, Kühlrippen, Vergaser und Riemenantrieb in einer Werkstatt.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt einen historischen Motor und passt zum Thema des ersten Motorrads von Harley-Davidson aus dem Jahr 1903.",
+              "erforderliches_bild": "Nicht erforderlich."
+            },
+            {
+              "index": 3,
+              "gesehen": "Ein historisch gezeichnetes Bild zeigt einen Radfahrer auf einem Fahrrad mit sichtbaren Pedalen und Gangschaltung, während im Hintergrund Männer in Anzügen stehen.",
+              "note": 9,
+              "passt": true,
+              "grund": "Das Bild zeigt detailgetreu das historische Fahrrad mit Pedalen, was exakt zu den gesprochenen Worten 'It still needed pedals on hills.' passt.",
+              "erforderliches_bild": "keines"
+            },
+            {
+              "index": 4,
+              "gesehen": "In einer Werkstatt stehen drei Männer um einen auf einem Tisch montierten Motor, an dem ein dritter Mann arbeitet, im Hintergrund sind Werkzeuge und ein großes Fenster zu sehen.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt anschaulich den Bau und die Entwicklung eines Motors in einer Werkstatt passend zur Erwähnung des 405-cc-Motors.",
+              "erforderliches_bild": "Ein passendes Bild ist bereits vorhanden."
+            },
+            {
+              "index": 5,
+              "gesehen": "Drei Männer in einer historischen Werkstatt stehen vor einer Werkbank mit einem Motorenmodell; im Hintergrund hängen Werkzeuge an der Wand und Tageslicht fällt durch ein großes Fenster.",
+              "note": 5,
+              "passt": false,
+              "grund": "Die gesprochene Zeile erwähnt ein konkretes Rennen am 8. September 1904 in Milwaukee, zu sehen ist jedoch lediglich eine allgemeine Werkstattszene mit drei Männern ohne Rennbezug.",
+              "erforderliches_bild": "Eine historische Illustration oder Darstellung des Motorradrennens in Milwaukee im Jahr 1904."
+            },
+            {
+              "index": 6,
+              "gesehen": "Eine Gruppe von Menschen und Radfahrern steht vor einer hölzernen Scheune auf einer staubigen Straße, während ein Motorrad im Vordergrund vorbeifährt.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die historische Illustration zeigt passend zu den Worten das Prototypen-Motorrad vor einer hölzernen Scheune in einem zeitlich passenden Setting.",
+              "erforderliches_bild": "Keine Änderung erforderlich."
+            },
+            {
+              "index": 8,
+              "gesehen": "In einer historischen Werkstatt stehen zahlreiche Arbeiter und Arbeiterinnen an Fahrrädern und montieren oder prüfen diese.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die historische Illustration zeigt eine Fabrik bzw. Werkstatt mit Arbeitern, die viele Maschinen herstellen, passend zur Aussage, dass tausende Maschinen produziert wurden.",
+              "erforderliches_bild": "Historische Fabrikationsszene mit Arbeitern"
+            },
+            {
+              "index": 9,
+              "gesehen": "Eine historische Fabrikhalle im warmen Sonnenlicht gefüllt mit zahlreichen Oldtimer-Motorrädern.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die historischen Motorräder in einer Werkstatt passen gut zu der erzählten Geschichte über die Entwicklung und Produktion der ersten Motorräder von Harley-Davidson.",
+              "erforderliches_bild": ""
+            }
+          ],
+          "befunde": [
+            "Einstellung 5: Bild passt nicht zum Sprechtext (5/10): Die gesprochene Zeile erwähnt ein konkretes Rennen am 8. September 1904 in Milwaukee, zu sehen ist jedoch lediglich eine allgemeine Werkstattszene mit drei Männern ohne Rennbezug."
+          ],
+          "modelle": [
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-3.5-flash-lite",
+            "gemini-3.5-flash-lite",
+            "gemini-3.5-flash-lite"
+          ],
+          "einstellungen": 11,
+          "ausgenommen": [
+            10
+          ],
+          "vorgeprueft": [
+            7
+          ],
+          "zitat_belegt": []
+        },
+        "bildbezug_pflicht": true,
+        "video_sha256": "4d9af1bbc80f878c71c1215e53836bb1707d5370229c18651a4858420754a803",
+        "prompt_version": "2026-11-26.1"
+      },
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [],
+        "modell": "gemini-3.1-flash-lite",
+        "zweitpruefer_modell": "qwen/qwen3.8-27b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

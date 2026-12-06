@@ -1,262 +1,5 @@
 [
   {
-    "id": "42782285391",
-    "kanal": "business-origin-stories",
-    "datum": "2026-11-10",
-    "runden": [
-      {
-        "runde": 1,
-        "art": "bau_fortsetzen",
-        "skript_s": 0.0,
-        "bau_s": 356.4,
-        "baufehler": "AnbieterNichtVerfuegbar: Einstellung 5: Bildpruefung nicht verfuegbar (Gemini-Kontingent und Groq-Vision) - kein Video aus Ersatzbildern",
-        "status": "anbieterpause",
-        "sekunden": 447.8
-      },
-      {
-        "runde": 2,
-        "art": "bau_fortsetzen",
-        "skript_s": 0.0,
-        "bau_s": 624.8,
-        "pruefung_s": 39.5,
-        "note": null,
-        "sperrgruende": [
-          "Video-Note fehlt oder ist ungueltig",
-          "Video-Bewertung hook fehlt oder ist ungueltig",
-          "Video-bild_passt 3/10 unter 7/10",
-          "Video-Bewertung dynamik fehlt oder ist ungueltig",
-          "Video-Bewertung text fehlt oder ist ungueltig",
-          "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
-          "Video-Bewertung tempo fehlt oder ist ungueltig",
-          "Video-Bewertung inhalt fehlt oder ist ungueltig",
-          "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
-          "Video-Bewertung regeln fehlt oder ist ungueltig",
-          "Video-Bewertung story fehlt oder ist ungueltig",
-          "Einstellung 2: Bild passt nicht zum Sprechtext (4/10): Die gesprochenen Worte erwähnen den Verkauf an Toyota für 450.000 Yen. Die Abbildung zeigt eine Gruppe von Männern in einer Werkstatt, was zwar den Kontext eines Unternehmens oder Treffens anspielt, aber die konkrete wirtschaftliche Transaktion oder den Verkauf an Toyota nicht visuell darstellt.",
-          "Einstellung 8: Bild passt nicht zum Sprechtext (3/10): Die gesprochene Frage bezieht sich auf das Ende des Motorenvorrats und Hondas nächste Schritte, aber die Szene zeigt lediglich eine Strassenszene mit Personen und einer leeren Kiste ohne Bezug zum Motorenmangel.",
-          "Offenes Problem (schwer): Die gesprochenen Worte erwähnen den Verkauf an Toyota für 450.000 Yen. Die Abbildung zeigt eine Gruppe von Männern in einer Werkstatt, was zwar den Kontext eines Unternehmens oder Treffens anspielt, aber die konkrete wirtschaftliche Transaktion oder den Verkauf an Toyota nicht visuell darstellt. Korrektur: Eine Darstellung eines Geschäftsübergangs, von Verhandlungen oder von Akten und Geld in einem historischen japanischen Kontext.",
-          "Offenes Problem (schwer): Die gesprochene Frage bezieht sich auf das Ende des Motorenvorrats und Hondas nächste Schritte, aber die Szene zeigt lediglich eine Strassenszene mit Personen und einer leeren Kiste ohne Bezug zum Motorenmangel. Korrektur: Eine Darstellung von leeren Kisten oder Lagerräumen, die symbolisch den Mangel an Motoren verdeutlicht."
-        ],
-        "messung": {
-          "stimme_wiederverwendet": true,
-          "erzaehlstimme": "gemini:Fenrir",
-          "tempo": 1.013,
-          "stimme_ersatz": false,
-          "stuecke_wiederverwendet": 4,
-          "stuecke_neu": 9,
-          "clips_und_stuecke": 579.6,
-          "bildpruefung": {
-            "befunde": [],
-            "einstellungen": 13,
-            "motive": 13,
-            "motive_min": 8
-          },
-          "effekte": 10,
-          "rendern": 44.6,
-          "gesamt": 624.5,
-          "videolaenge_s": 45.0,
-          "abschnitte_s": [
-            5.48,
-            7.54,
-            7.32,
-            6.44,
-            4.8,
-            8.1,
-            5.34
-          ],
-          "woerter": 101,
-          "clips": {
-            "witz": 1,
-            "archiv": 0
-          }
-        },
-        "kategorien": {
-          "bild_passt": 3
-        },
-        "probleme": [
-          {
-            "zeit": "00:05.48",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 1,
-            "einstellung": 2,
-            "gesprochen": "He sold the salvageable remains to Toyota for ¥450,000.",
-            "fest": false,
-            "text": "Die gesprochenen Worte erwähnen den Verkauf an Toyota für 450.000 Yen. Die Abbildung zeigt eine Gruppe von Männern in einer Werkstatt, was zwar den Kontext eines Unternehmens oder Treffens anspielt, aber die konkrete wirtschaftliche Transaktion oder den Verkauf an Toyota nicht visuell darstellt. Korrektur: Eine Darstellung eines Geschäftsübergangs, von Verhandlungen oder von Akten und Geld in einem historischen japanischen Kontext."
-          },
-          {
-            "zeit": "00:26.78",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 4,
-            "einstellung": 8,
-            "gesprochen": "Then the supply of 500 engines ran out. So what did Honda do?",
-            "fest": false,
-            "text": "Die gesprochene Frage bezieht sich auf das Ende des Motorenvorrats und Hondas nächste Schritte, aber die Szene zeigt lediglich eine Strassenszene mit Personen und einer leeren Kiste ohne Bezug zum Motorenmangel. Korrektur: Eine Darstellung von leeren Kisten oder Lagerräumen, die symbolisch den Mangel an Motoren verdeutlicht."
-          }
-        ],
-        "sekunden": 664.3,
-        "status": "geprueft"
-      },
-      {
-        "runde": 3,
-        "art": "korrektur",
-        "plan": {
-          "aktionen": [
-            {
-              "art": "bild",
-              "variante": "illustration",
-              "index": 1
-            },
-            {
-              "art": "bild",
-              "variante": "illustration",
-              "index": 4
-            }
-          ],
-          "einstellungen": {
-            "stimme": "bm_george",
-            "tempo": 1.05,
-            "untertitel_profil": "ruhig",
-            "musik_pegel": null,
-            "effekt_pegel": null
-          },
-          "offen": [],
-          "teile": [
-            1,
-            4
-          ],
-          "schwerpunkt": "bild",
-          "prompt_version": "2026-10-29.2"
-        },
-        "skript_s": 3.4,
-        "bau_s": 346.3,
-        "pruefung_s": 30.9,
-        "note": null,
-        "sperrgruende": [
-          "Video-Note fehlt oder ist ungueltig",
-          "Video-Bewertung hook fehlt oder ist ungueltig",
-          "Video-bild_passt 2/10 unter 7/10",
-          "Video-Bewertung dynamik fehlt oder ist ungueltig",
-          "Video-Bewertung text fehlt oder ist ungueltig",
-          "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
-          "Video-Bewertung tempo fehlt oder ist ungueltig",
-          "Video-Bewertung inhalt fehlt oder ist ungueltig",
-          "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
-          "Video-Bewertung regeln fehlt oder ist ungueltig",
-          "Video-Bewertung story fehlt oder ist ungueltig",
-          "Einstellung 1: Bild passt nicht zum Sprechtext (4/10): Die historische Illustration zeigt zwar Fabrikarbeiter in einer Fabrikumgebung, aber nicht die konkrete Aktion des Verkaufs von Resten an Toyota oder den Bau von improvisierten motorisierten Fahrrädern aus Funkgeneratoren.",
-          "Einstellung 8: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen besorgten Mann in einem Lagerraum, aber nicht den Mangel an Motoren oder die Frage nach Hondas nächstem Schritt.",
-          "Offenes Problem (schwer): Die historische Illustration zeigt zwar Fabrikarbeiter in einer Fabrikumgebung, aber nicht die konkrete Aktion des Verkaufs von Resten an Toyota oder den Bau von improvisierten motorisierten Fahrrädern aus Funkgeneratoren. Korrektur: Eine historische Illustration, die Soichiro Honda bei der Arbeit an improvisierten motorisierten Fahrrädern in einer kleinen Werkstatt zeigt.",
-          "Offenes Problem (schwer): Das Bild zeigt einen besorgten Mann in einem Lagerraum, aber nicht den Mangel an Motoren oder die Frage nach Hondas nächstem Schritt. Korrektur: Eine historische Illustration oder Darstellung von leerem Vorrat an Generatoren oder der Werkstatt ohne Motoren."
-        ],
-        "messung": {
-          "stimme_wiederverwendet": true,
-          "erzaehlstimme": "gemini:Fenrir",
-          "tempo": 1.013,
-          "stimme_ersatz": false,
-          "stuecke_wiederverwendet": 11,
-          "stuecke_neu": 2,
-          "bilder_vereinfacht": 2,
-          "clips_und_stuecke": 171.5,
-          "bildpruefung": {
-            "befunde": [],
-            "einstellungen": 13,
-            "motive": 13,
-            "motive_min": 8
-          },
-          "effekte": 10,
-          "rendern": 44.0,
-          "gesamt": 346.1,
-          "videolaenge_s": 45.0,
-          "abschnitte_s": [
-            5.48,
-            7.54,
-            7.32,
-            6.44,
-            4.8,
-            8.1,
-            5.34
-          ],
-          "woerter": 101,
-          "clips": {
-            "witz": 1,
-            "archiv": 0
-          }
-        },
-        "kategorien": {
-          "bild_passt": 2
-        },
-        "probleme": [
-          {
-            "zeit": "00:03.60",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 0,
-            "einstellung": 1,
-            "gesprochen": "So what did Soichiro Honda do next?",
-            "fest": false,
-            "text": "Die historische Illustration zeigt zwar Fabrikarbeiter in einer Fabrikumgebung, aber nicht die konkrete Aktion des Verkaufs von Resten an Toyota oder den Bau von improvisierten motorisierten Fahrrädern aus Funkgeneratoren. Korrektur: Eine historische Illustration, die Soichiro Honda bei der Arbeit an improvisierten motorisierten Fahrrädern in einer kleinen Werkstatt zeigt."
-          },
-          {
-            "zeit": "00:26.78",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 4,
-            "einstellung": 8,
-            "gesprochen": "Then the supply of 500 engines ran out. So what did Honda do?",
-            "fest": false,
-            "text": "Das Bild zeigt einen besorgten Mann in einem Lagerraum, aber nicht den Mangel an Motoren oder die Frage nach Hondas nächstem Schritt. Korrektur: Eine historische Illustration oder Darstellung von leerem Vorrat an Generatoren oder der Werkstatt ohne Motoren."
-          }
-        ],
-        "sekunden": 380.6,
-        "status": "geprueft",
-        "lernergebnis": {
-          "id": "42782285391-3",
-          "datum": "2026-11-10",
-          "vorher": null,
-          "nachher": null,
-          "vorher_gesperrt": true,
-          "nachher_gesperrt": true,
-          "sekunden": 380.6,
-          "aktionen": [
-            {
-              "art": "bild",
-              "variante": "illustration",
-              "index": 1
-            },
-            {
-              "art": "bild",
-              "variante": "illustration",
-              "index": 4
-            }
-          ],
-          "einstellungen": {
-            "stimme": "bm_george",
-            "tempo": 1.05,
-            "untertitel_profil": "ruhig",
-            "musik_pegel": null,
-            "effekt_pegel": null
-          },
-          "schwerpunkt": "bild",
-          "kategorien_vorher": {
-            "bild_passt": 3
-          },
-          "kategorien_nachher": {
-            "bild_passt": 2
-          },
-          "auswertbar": false,
-          "prompt_version": "2026-10-29.2",
-          "verbessert": false
-        }
-      }
-    ],
-    "status": "gesendet",
-    "grund": "",
-    "sekunden": 1552.6,
-    "upload_titel": "HONDA'S BOMBED START FROM WAR-SURPLUS ENGINES"
-  },
-  {
     "id": "42986673792",
     "kanal": "business-origin-stories",
     "datum": "2026-11-11",
@@ -19865,5 +19608,621 @@
     "grund": "Videobau-Zeitlimit erreicht (Arbeiter beendet)",
     "sekunden": 6160.3,
     "upload_titel": "GUCCI LOST ITS FAMILY, THEN IT REBUILT ITSELF"
+  },
+  {
+    "id": "47668438411",
+    "kanal": "business-origin-stories",
+    "datum": "2026-12-06",
+    "runden": [
+      {
+        "runde": 1,
+        "art": "produktion",
+        "status": "skriptfehler",
+        "exitcode": 3,
+        "grund": "Skriptqualitaet unter Freigabe",
+        "sperrgruende": [
+          "Skript-Note 5/10 unter 7/10",
+          "Skript-hook 4/10 unter 7/10",
+          "Skript-spannung 5/10 unter 7/10",
+          "Skript-ueberraschung 6/10 unter 7/10",
+          "Skript-tempo 5/10 unter 7/10",
+          "Skript-aufloesung 6/10 unter 7/10",
+          "Skript-teilbarkeit 5/10 unter 6/10"
+        ],
+        "story_note": 5,
+        "story_schwaechen": [
+          "Das Intro ist zu neutral und nennt den Namen In-N-Out zu spät, was den Zuschauer nicht sofort packt.",
+          "Die Struktur wirkt wie ein bloßer Wikipedia-Eintrag ohne narrative Dringlichkeit oder emotionale Klammer.",
+          "Die Fakten sind korrekt, aber die erzählerische Verbindung zwischen dem Flugzeugabsturz und dem Erfolg der Kette bleibt zu mechanisch."
+        ],
+        "skript_probleme": [],
+        "sekunden": 157.7
+      },
+      {
+        "runde": 2,
+        "art": "produktion",
+        "skript_s": 492.0,
+        "bau_s": 175.6,
+        "baufehler": "AnbieterNichtVerfuegbar: Textanbieter lieferte keine nutzbare Antwort: Groq HTTP400: Modell lieferte keine gueltige Schema-Antwort",
+        "status": "anbieterpause",
+        "sekunden": 880.5
+      },
+      {
+        "runde": 3,
+        "art": "bau_fortsetzen",
+        "skript_s": 0.0,
+        "bau_s": 610.4,
+        "pruefung_s": 30.3,
+        "note": null,
+        "sperrgruende": [
+          "Video-Note fehlt oder ist ungueltig",
+          "Video-Bewertung hook fehlt oder ist ungueltig",
+          "Video-bild_passt 2/10 unter 7/10",
+          "Video-Bewertung dynamik fehlt oder ist ungueltig",
+          "Video-Bewertung text fehlt oder ist ungueltig",
+          "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+          "Video-Bewertung tempo fehlt oder ist ungueltig",
+          "Video-Bewertung inhalt fehlt oder ist ungueltig",
+          "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+          "Video-Bewertung regeln fehlt oder ist ungueltig",
+          "Video-Bewertung story fehlt oder ist ungueltig",
+          "Einstellung 0: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt eine generische, illustrierte Porträtfigur mit einem themenfremden und unpassenden Text-Overlay; es stellt weder den tatsächlichen Flugzeugabsturz noch die betroffenen Personen oder die In-N-Out-Unternehmensumgebung in einer Weise dar, die für die Erzählung relevant wäre.",
+          "Einstellung 1: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt lediglich eine generische Szene eines Kochs, der Burger zubereitet. Es gibt keinen Bezug zu den im Text genannten Personen (Rich Snyder, Guy Snyder, Lynsi Snyder) oder dem spezifischen historischen Kontext des Unternehmenswechsels.",
+          "Einstellung 2: Bild passt nicht zum Sprechtext (4/10): Die Abbildung zeigt lediglich eine generische Szene in einem Restaurant, die jedoch keinen historischen Bezug zu der erwähnten Person Rich, dem Todesfall seines Vaters oder der Anzahl der Restaurants im Jahr 1976 herstellt.",
+          "Einstellung 3: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt eine generische Szene einer Autofahrt in einer Wüstenlandschaft und hat keinen inhaltlichen Bezug zum Wachstum der In-N-Out-Filialen, das im Kommentar besprochen wird.",
+          "Einstellung 5: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich einen namenlosen, generischen Mann in einem Türrahmen. Es gibt keinen Bezug zu dem in der Erzählung erwähnten Wachstum der Restaurantkette, den Brüdern oder der geschäftlichen Expansion.",
+          "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt eine generische Gruppe von Menschen im Anzug in einem Büroflur und keinen Hinweis auf den genannten 'Brother Guy' oder eine geschäftliche Expansion.",
+          "Einstellung 8: Bild passt nicht zum Sprechtext (4/10): The image contains stylized, generated artwork featuring an abstract street scene rather than actual photographs or evidence of the 140 In-N-Out locations mentioned in the narration.",
+          "Offenes Problem (schwer): Das Bild zeigt eine generische, illustrierte Porträtfigur mit einem themenfremden und unpassenden Text-Overlay; es stellt weder den tatsächlichen Flugzeugabsturz noch die betroffenen Personen oder die In-N-Out-Unternehmensumgebung in einer Weise dar, die für die Erzählung relevant wäre. Korrektur: Historische Aufnahmen oder eine illustrierte Darstellung der Flugzeugabsturzstelle oder eine Porträtaufnahme der verstorbenen Präsidenten.",
+          "Offenes Problem (schwer): Das Bild zeigt lediglich eine generische Szene eines Kochs, der Burger zubereitet. Es gibt keinen Bezug zu den im Text genannten Personen (Rich Snyder, Guy Snyder, Lynsi Snyder) oder dem spezifischen historischen Kontext des Unternehmenswechsels. Korrektur: Ein Bild, das eine der genannten Personen (Rich Snyder, Guy Snyder oder Lynsi Snyder) in einem geschäftlichen Kontext oder vor einem In-N-Out-Restaurant zeigt.",
+          "Offenes Problem (schwer): Die Abbildung zeigt lediglich eine generische Szene in einem Restaurant, die jedoch keinen historischen Bezug zu der erwähnten Person Rich, dem Todesfall seines Vaters oder der Anzahl der Restaurants im Jahr 1976 herstellt. Korrektur: Ein historisches Foto oder eine Darstellung von Rich Snyder in einem In-N-Out Restaurant aus dem Jahr 1976.",
+          "Offenes Problem (schwer): Das Bild zeigt eine generische Szene einer Autofahrt in einer Wüstenlandschaft und hat keinen inhaltlichen Bezug zum Wachstum der In-N-Out-Filialen, das im Kommentar besprochen wird. Korrektur: Ein historisches Foto oder eine Grafik, die die Expansion der In-N-Out-Standorte oder eine Karte mit den Standorten unter der Führung von Rich zeigt.",
+          "Offenes Problem (schwer): Das Bild zeigt lediglich einen namenlosen, generischen Mann in einem Türrahmen. Es gibt keinen Bezug zu dem in der Erzählung erwähnten Wachstum der Restaurantkette, den Brüdern oder der geschäftlichen Expansion. Korrektur: Ein historisches Foto oder eine grafische Darstellung, die das Wachstum der Restaurantstandorte oder einen der genannten Präsidenten (Rich oder Guy) in einem geschäftlichen Kontext zeigt.",
+          "Offenes Problem (schwer): Das Bild zeigt eine generische Gruppe von Menschen im Anzug in einem Büroflur und keinen Hinweis auf den genannten 'Brother Guy' oder eine geschäftliche Expansion. Korrektur: Ein Bild von Guy Snyder oder eine grafische Darstellung, die das Wachstum der In-N-Out-Filialen in diesem Zeitraum veranschaulicht.",
+          "Offenes Problem (schwer): The image contains stylized, generated artwork featuring an abstract street scene rather than actual photographs or evidence of the 140 In-N-Out locations mentioned in the narration. Korrektur: A photo or archival record showing an In-N-Out restaurant with signage or a map indicating the count of 140 locations."
+        ],
+        "messung": {
+          "stimme_wiederverwendet": false,
+          "erzaehlstimme": "kokoro:bm_george",
+          "stimme": 33.1,
+          "zeitmarken": 2.3,
+          "tempo": 1.5,
+          "stimme_ersatz": false,
+          "stuecke_wiederverwendet": 0,
+          "stuecke_neu": 11,
+          "bilder_vereinfacht": 4,
+          "clips_und_stuecke": 475.5,
+          "bildpruefung": {
+            "befunde": [],
+            "einstellungen": 11,
+            "motive": 11,
+            "motive_min": 8
+          },
+          "effekte": 10,
+          "rendern": 29.9,
+          "gesamt": 609.5,
+          "videolaenge_s": 43.4,
+          "abschnitte_s": [
+            5.44,
+            5.8,
+            4.8,
+            5.74,
+            7.05,
+            6.16,
+            8.36
+          ],
+          "woerter": 101,
+          "clips": {
+            "witz": 2,
+            "archiv": 0
+          }
+        },
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "probleme": [
+          {
+            "zeit": "00:00.00",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 0,
+            "einstellung": 0,
+            "gesprochen": "In-N-Out lost its president in a plane crash.",
+            "fest": false,
+            "text": "Das Bild zeigt eine generische, illustrierte Porträtfigur mit einem themenfremden und unpassenden Text-Overlay; es stellt weder den tatsächlichen Flugzeugabsturz noch die betroffenen Personen oder die In-N-Out-Unternehmensumgebung in einer Weise dar, die für die Erzählung relevant wäre. Korrektur: Historische Aufnahmen oder eine illustrierte Darstellung der Flugzeugabsturzstelle oder eine Porträtaufnahme der verstorbenen Präsidenten."
+          },
+          {
+            "zeit": "00:03.34",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 0,
+            "einstellung": 1,
+            "gesprochen": "So who ran the burgers next?",
+            "fest": false,
+            "text": "Das Bild zeigt lediglich eine generische Szene eines Kochs, der Burger zubereitet. Es gibt keinen Bezug zu den im Text genannten Personen (Rich Snyder, Guy Snyder, Lynsi Snyder) oder dem spezifischen historischen Kontext des Unternehmenswechsels. Korrektur: Ein Bild, das eine der genannten Personen (Rich Snyder, Guy Snyder oder Lynsi Snyder) in einem geschäftlichen Kontext oder vor einem In-N-Out-Restaurant zeigt."
+          },
+          {
+            "zeit": "00:05.44",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 1,
+            "einstellung": 2,
+            "gesprochen": "Rich was 24 when his father died in 1976, leaving 18 restaurants.",
+            "fest": false,
+            "text": "Die Abbildung zeigt lediglich eine generische Szene in einem Restaurant, die jedoch keinen historischen Bezug zu der erwähnten Person Rich, dem Todesfall seines Vaters oder der Anzahl der Restaurants im Jahr 1976 herstellt. Korrektur: Ein historisches Foto oder eine Darstellung von Rich Snyder in einem In-N-Out Restaurant aus dem Jahr 1976."
+          },
+          {
+            "zeit": "00:11.23",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 2,
+            "einstellung": 3,
+            "gesprochen": "Under Rich, 18 restaurants became 93, reaching Las Vegas and Modesto.",
+            "fest": false,
+            "text": "Das Bild zeigt eine generische Szene einer Autofahrt in einer Wüstenlandschaft und hat keinen inhaltlichen Bezug zum Wachstum der In-N-Out-Filialen, das im Kommentar besprochen wird. Korrektur: Ein historisches Foto oder eine Grafik, die die Expansion der In-N-Out-Standorte oder eine Karte mit den Standorten unter der Führung von Rich zeigt."
+          },
+          {
+            "zeit": "00:21.78",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 4,
+            "einstellung": 5,
+            "gesprochen": "Could it keep growing?",
+            "fest": false,
+            "text": "Das Bild zeigt lediglich einen namenlosen, generischen Mann in einem Türrahmen. Es gibt keinen Bezug zu dem in der Erzählung erwähnten Wachstum der Restaurantkette, den Brüdern oder der geschäftlichen Expansion. Korrektur: Ein historisches Foto oder eine grafische Darstellung, die das Wachstum der Restaurantstandorte oder einen der genannten Präsidenten (Rich oder Guy) in einem geschäftlichen Kontext zeigt."
+          },
+          {
+            "zeit": "00:23.82",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 4,
+            "einstellung": 6,
+            "gesprochen": "Brother Guy became president in January 1994, expanding aggressively.",
+            "fest": false,
+            "text": "Das Bild zeigt eine generische Gruppe von Menschen im Anzug in einem Büroflur und keinen Hinweis auf den genannten 'Brother Guy' oder eine geschäftliche Expansion. Korrektur: Ein Bild von Guy Snyder oder eine grafische Darstellung, die das Wachstum der In-N-Out-Filialen in diesem Zeitraum veranschaulicht."
+          },
+          {
+            "zeit": "00:32.12",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 5,
+            "einstellung": 8,
+            "gesprochen": "Guy reached 140 locations.",
+            "fest": false,
+            "text": "The image contains stylized, generated artwork featuring an abstract street scene rather than actual photographs or evidence of the 140 In-N-Out locations mentioned in the narration. Korrektur: A photo or archival record showing an In-N-Out restaurant with signage or a map indicating the count of 140 locations."
+          }
+        ],
+        "sekunden": 642.3,
+        "status": "geprueft"
+      },
+      {
+        "runde": 4,
+        "art": "korrektur",
+        "plan": {
+          "aktionen": [
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 0
+            },
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 1
+            },
+            {
+              "art": "bild",
+              "variante": "karte",
+              "index": 2
+            },
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 4
+            },
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 5
+            }
+          ],
+          "einstellungen": {
+            "stimme": "bm_george",
+            "tempo": 1.05,
+            "untertitel_profil": "ruhig",
+            "musik_pegel": null,
+            "effekt_pegel": null
+          },
+          "offen": [],
+          "teile": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "schwerpunkt": "bild",
+          "prompt_version": "2026-11-26.1"
+        },
+        "skript_s": 3.9,
+        "bau_s": 421.2,
+        "pruefung_s": 34.2,
+        "note": null,
+        "sperrgruende": [
+          "Video-Note fehlt oder ist ungueltig",
+          "Video-Bewertung hook fehlt oder ist ungueltig",
+          "Video-bild_passt 2/10 unter 7/10",
+          "Video-Bewertung dynamik fehlt oder ist ungueltig",
+          "Video-Bewertung text fehlt oder ist ungueltig",
+          "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+          "Video-Bewertung tempo fehlt oder ist ungueltig",
+          "Video-Bewertung inhalt fehlt oder ist ungueltig",
+          "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+          "Video-Bewertung regeln fehlt oder ist ungueltig",
+          "Video-Bewertung story fehlt oder ist ungueltig",
+          "Einstellung 0: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen allgemeinen Restaurant-Innenraum und hat keinen Bezug zu einem Flugzeugabsturz oder einer spezifischen Nachricht über den Verlust eines Präsidenten.",
+          "Einstellung 2: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine Außenansicht eines Gebäudes, bietet aber keinen visuellen Bezug zu der erzählten Information über den Tod des Firmengründers oder die Anzahl der Restaurants im Jahr 1976.",
+          "Einstellung 5: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt den Flugzeugabsturz, aber die Erzählung fragt nach dem Wachstum des Unternehmens nach den Abstürzen. Das Bild illustriert das Ereignis des Absturzes selbst, bietet aber keinen visuellen Bezug zu der Frage nach dem Wachstum oder dem Übergang zur Führung durch Guy Snyder.",
+          "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen generischen Mann in einem Laden, es gibt jedoch keinen visuellen Bezug zu der Person 'Guy' oder zu einer aggressiven Expansionsstrategie.",
+          "Einstellung 8: Bild passt nicht zum Sprechtext (4/10): Die Abbildung zeigt zwar ein Restaurant, aber keinen direkten Bezug zur Zahl der Standorte oder zur Unternehmenshistorie von In-N-Out. Es handelt sich um ein generisches Bild ohne Kontext zu den '140 Standorten'.",
+          "Offenes Problem (schwer): Das Bild zeigt einen allgemeinen Restaurant-Innenraum und hat keinen Bezug zu einem Flugzeugabsturz oder einer spezifischen Nachricht über den Verlust eines Präsidenten. Korrektur: Ein Bild, das symbolisch oder historisch den Flugzeugabsturz oder eine entsprechende Nachrichtendarstellung illustriert.",
+          "Offenes Problem (schwer): Das Bild zeigt lediglich eine Außenansicht eines Gebäudes, bietet aber keinen visuellen Bezug zu der erzählten Information über den Tod des Firmengründers oder die Anzahl der Restaurants im Jahr 1976. Korrektur: Ein historisches Foto oder eine Grafik, die den Firmengründer oder eines der In-N-Out-Restaurants aus dieser Zeit darstellt.",
+          "Offenes Problem (schwer): Das Bild zeigt den Flugzeugabsturz, aber die Erzählung fragt nach dem Wachstum des Unternehmens nach den Abstürzen. Das Bild illustriert das Ereignis des Absturzes selbst, bietet aber keinen visuellen Bezug zu der Frage nach dem Wachstum oder dem Übergang zur Führung durch Guy Snyder. Korrektur: Ein Bild, das den Übergang der Geschäftsführung zeigt oder eine Grafik, die das Expansionstempo der Restaurantkette zu diesem Zeitpunkt verdeutlicht.",
+          "Offenes Problem (schwer): Das Bild zeigt einen generischen Mann in einem Laden, es gibt jedoch keinen visuellen Bezug zu der Person 'Guy' oder zu einer aggressiven Expansionsstrategie. Korrektur: Ein Bild, das den genannten Geschäftsmann Guy Snyder in einem geschäftlichen Kontext oder eine Karte der expandierenden Standorte zeigt.",
+          "Offenes Problem (schwer): Die Abbildung zeigt zwar ein Restaurant, aber keinen direkten Bezug zur Zahl der Standorte oder zur Unternehmenshistorie von In-N-Out. Es handelt sich um ein generisches Bild ohne Kontext zu den '140 Standorten'. Korrektur: Eine Infografik oder eine Karte, die die Verteilung von 140 In-N-Out-Standorten zeigt, oder Archivmaterial von einer Filialeröffnung mit einer Zahlentafel."
+        ],
+        "messung": {
+          "stimme_wiederverwendet": false,
+          "erzaehlstimme": "kokoro:bm_george",
+          "stimme": 21.7,
+          "zeitmarken": 2.2,
+          "tempo": 1.5,
+          "stimme_ersatz": false,
+          "stuecke_wiederverwendet": 4,
+          "stuecke_neu": 7,
+          "bilder_vereinfacht": 1,
+          "clips_und_stuecke": 216.2,
+          "bildpruefung": {
+            "befunde": [],
+            "einstellungen": 11,
+            "motive": 11,
+            "motive_min": 7
+          },
+          "effekte": 10,
+          "rendern": 29.7,
+          "gesamt": 420.3,
+          "videolaenge_s": 43.4,
+          "abschnitte_s": [
+            5.44,
+            5.8,
+            4.8,
+            5.74,
+            7.05,
+            6.16,
+            8.36
+          ],
+          "woerter": 101,
+          "clips": {
+            "witz": 4,
+            "archiv": 0
+          }
+        },
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "probleme": [
+          {
+            "zeit": "00:00.00",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 0,
+            "einstellung": 0,
+            "gesprochen": "In-N-Out lost its president in a plane crash.",
+            "fest": false,
+            "text": "Das Bild zeigt einen allgemeinen Restaurant-Innenraum und hat keinen Bezug zu einem Flugzeugabsturz oder einer spezifischen Nachricht über den Verlust eines Präsidenten. Korrektur: Ein Bild, das symbolisch oder historisch den Flugzeugabsturz oder eine entsprechende Nachrichtendarstellung illustriert."
+          },
+          {
+            "zeit": "00:05.44",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 1,
+            "einstellung": 2,
+            "gesprochen": "Rich was 24 when his father died in 1976, leaving 18 restaurants.",
+            "fest": false,
+            "text": "Das Bild zeigt lediglich eine Außenansicht eines Gebäudes, bietet aber keinen visuellen Bezug zu der erzählten Information über den Tod des Firmengründers oder die Anzahl der Restaurants im Jahr 1976. Korrektur: Ein historisches Foto oder eine Grafik, die den Firmengründer oder eines der In-N-Out-Restaurants aus dieser Zeit darstellt."
+          },
+          {
+            "zeit": "00:21.78",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 4,
+            "einstellung": 5,
+            "gesprochen": "Could it keep growing?",
+            "fest": false,
+            "text": "Das Bild zeigt den Flugzeugabsturz, aber die Erzählung fragt nach dem Wachstum des Unternehmens nach den Abstürzen. Das Bild illustriert das Ereignis des Absturzes selbst, bietet aber keinen visuellen Bezug zu der Frage nach dem Wachstum oder dem Übergang zur Führung durch Guy Snyder. Korrektur: Ein Bild, das den Übergang der Geschäftsführung zeigt oder eine Grafik, die das Expansionstempo der Restaurantkette zu diesem Zeitpunkt verdeutlicht."
+          },
+          {
+            "zeit": "00:23.82",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 4,
+            "einstellung": 6,
+            "gesprochen": "Brother Guy became president in January 1994, expanding aggressively.",
+            "fest": false,
+            "text": "Das Bild zeigt einen generischen Mann in einem Laden, es gibt jedoch keinen visuellen Bezug zu der Person 'Guy' oder zu einer aggressiven Expansionsstrategie. Korrektur: Ein Bild, das den genannten Geschäftsmann Guy Snyder in einem geschäftlichen Kontext oder eine Karte der expandierenden Standorte zeigt."
+          },
+          {
+            "zeit": "00:32.12",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 5,
+            "einstellung": 8,
+            "gesprochen": "Guy reached 140 locations.",
+            "fest": false,
+            "text": "Die Abbildung zeigt zwar ein Restaurant, aber keinen direkten Bezug zur Zahl der Standorte oder zur Unternehmenshistorie von In-N-Out. Es handelt sich um ein generisches Bild ohne Kontext zu den '140 Standorten'. Korrektur: Eine Infografik oder eine Karte, die die Verteilung von 140 In-N-Out-Standorten zeigt, oder Archivmaterial von einer Filialeröffnung mit einer Zahlentafel."
+          }
+        ],
+        "sekunden": 460.6,
+        "status": "geprueft",
+        "lernergebnis": {
+          "id": "47668438411-4",
+          "datum": "2026-12-06",
+          "vorher": null,
+          "nachher": null,
+          "vorher_gesperrt": true,
+          "nachher_gesperrt": true,
+          "sekunden": 460.6,
+          "aktionen": [
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 0
+            },
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 1
+            },
+            {
+              "art": "bild",
+              "variante": "karte",
+              "index": 2
+            },
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 4
+            },
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 5
+            }
+          ],
+          "einstellungen": {
+            "stimme": "bm_george",
+            "tempo": 1.05,
+            "untertitel_profil": "ruhig",
+            "musik_pegel": null,
+            "effekt_pegel": null
+          },
+          "schwerpunkt": "bild",
+          "kategorien_vorher": {
+            "bild_passt": 2
+          },
+          "kategorien_nachher": {
+            "bild_passt": 2
+          },
+          "auswertbar": false,
+          "prompt_version": "2026-11-26.1",
+          "verbessert": false
+        }
+      },
+      {
+        "runde": 5,
+        "art": "korrektur",
+        "plan": {
+          "aktionen": [
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 0
+            },
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 1
+            },
+            {
+              "art": "bild",
+              "variante": "illustration",
+              "index": 4
+            },
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 5
+            }
+          ],
+          "einstellungen": {
+            "stimme": "bm_george",
+            "tempo": 1.05,
+            "untertitel_profil": "ruhig",
+            "musik_pegel": null,
+            "effekt_pegel": null
+          },
+          "offen": [],
+          "teile": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "schwerpunkt": "bild",
+          "prompt_version": "2026-11-26.1"
+        },
+        "skript_s": 2.6,
+        "bau_s": 371.5,
+        "pruefung_s": 14.1,
+        "note": null,
+        "sperrgruende": [
+          "Video-Note fehlt oder ist ungueltig",
+          "Video-Bewertung hook fehlt oder ist ungueltig",
+          "Video-bild_passt 2/10 unter 7/10",
+          "Video-Bewertung dynamik fehlt oder ist ungueltig",
+          "Video-Bewertung text fehlt oder ist ungueltig",
+          "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+          "Video-Bewertung tempo fehlt oder ist ungueltig",
+          "Video-Bewertung inhalt fehlt oder ist ungueltig",
+          "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+          "Video-Bewertung regeln fehlt oder ist ungueltig",
+          "Video-Bewertung story fehlt oder ist ungueltig",
+          "Einstellung 0: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen allgemeinen Restaurant-Innenraum und hat keinen Bezug zu einem Flugzeugabsturz oder einer spezifischen Nachricht über den Verlust eines Präsidenten.",
+          "Einstellung 2: Bild passt nicht zum Sprechtext (3/10): Die gezeigte Szene ist eine abstrakte, stilisierte Darstellung eines Raums und einer Person, die in keinerlei Verbindung zum narrativen Kontext (Rich Snyder, der Tod des Vaters 1976 oder die Anzahl der Restaurants) steht.",
+          "Einstellung 6: Bild passt nicht zum Sprechtext (4/10): Das Bild zeigt zwar Mitarbeiter in einer Filiale, aber es gibt keinen visuellen Bezug zu der Person 'Guy' oder einer spezifischen Expansionsstrategie, die im Kommentar erwähnt wird.",
+          "Einstellung 9: Bild passt nicht zum Sprechtext (2/10): Das gezeigte Bild ist eine cartoonartige Darstellung einer frustriert aussehenden Person und steht in keinem direkten inhaltlichen Zusammenhang mit der Erwähnung von Lynsi Snyder oder der Eigentümerstruktur von In-N-Out.",
+          "Offenes Problem (schwer): Das Bild zeigt einen allgemeinen Restaurant-Innenraum und hat keinen Bezug zu einem Flugzeugabsturz oder einer spezifischen Nachricht über den Verlust eines Präsidenten. Korrektur: Ein Bild, das symbolisch oder historisch den Flugzeugabsturz oder eine entsprechende Nachrichtendarstellung illustriert.",
+          "Offenes Problem (schwer): Die gezeigte Szene ist eine abstrakte, stilisierte Darstellung eines Raums und einer Person, die in keinerlei Verbindung zum narrativen Kontext (Rich Snyder, der Tod des Vaters 1976 oder die Anzahl der Restaurants) steht. Korrektur: Ein historisches Foto von Rich Snyder oder eine archivierte Aufnahme der frühen In-N-Out-Filialen aus den 1970er Jahren.",
+          "Offenes Problem (schwer): Das Bild zeigt zwar Mitarbeiter in einer Filiale, aber es gibt keinen visuellen Bezug zu der Person 'Guy' oder einer spezifischen Expansionsstrategie, die im Kommentar erwähnt wird. Korrektur: Ein Foto von Guy Snyder oder ein Bild, das die Expansion oder die Eröffnung einer neuen Filiale in dieser Zeitperiode verdeutlicht.",
+          "Offenes Problem (schwer): Das gezeigte Bild ist eine cartoonartige Darstellung einer frustriert aussehenden Person und steht in keinem direkten inhaltlichen Zusammenhang mit der Erwähnung von Lynsi Snyder oder der Eigentümerstruktur von In-N-Out. Korrektur: Ein Foto von Lynsi Snyder oder ein Bild, das die aktuelle Geschäftsführung oder das Logo von In-N-Out im Kontext der heutigen Eigentümerschaft zeigt."
+        ],
+        "messung": {
+          "stimme_wiederverwendet": false,
+          "erzaehlstimme": "kokoro:bm_george",
+          "stimme": 19.4,
+          "zeitmarken": 2.2,
+          "tempo": 1.5,
+          "stimme_ersatz": false,
+          "stuecke_wiederverwendet": 6,
+          "stuecke_neu": 5,
+          "clips_und_stuecke": 142.2,
+          "bildpruefung": {
+            "befunde": [],
+            "einstellungen": 11,
+            "motive": 11,
+            "motive_min": 8
+          },
+          "effekte": 10,
+          "rendern": 32.2,
+          "gesamt": 371.2,
+          "videolaenge_s": 43.4,
+          "abschnitte_s": [
+            5.44,
+            5.8,
+            4.8,
+            5.74,
+            7.05,
+            6.16,
+            8.36
+          ],
+          "woerter": 101,
+          "clips": {
+            "witz": 5,
+            "archiv": 0
+          }
+        },
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "probleme": [
+          {
+            "zeit": "00:00.00",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 0,
+            "einstellung": 0,
+            "gesprochen": "In-N-Out lost its president in a plane crash.",
+            "fest": false,
+            "text": "Das Bild zeigt einen allgemeinen Restaurant-Innenraum und hat keinen Bezug zu einem Flugzeugabsturz oder einer spezifischen Nachricht über den Verlust eines Präsidenten. Korrektur: Ein Bild, das symbolisch oder historisch den Flugzeugabsturz oder eine entsprechende Nachrichtendarstellung illustriert."
+          },
+          {
+            "zeit": "00:05.44",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 1,
+            "einstellung": 2,
+            "gesprochen": "Rich was 24 when his father died in 1976, leaving 18 restaurants.",
+            "fest": false,
+            "text": "Die gezeigte Szene ist eine abstrakte, stilisierte Darstellung eines Raums und einer Person, die in keinerlei Verbindung zum narrativen Kontext (Rich Snyder, der Tod des Vaters 1976 oder die Anzahl der Restaurants) steht. Korrektur: Ein historisches Foto von Rich Snyder oder eine archivierte Aufnahme der frühen In-N-Out-Filialen aus den 1970er Jahren."
+          },
+          {
+            "zeit": "00:23.82",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 4,
+            "einstellung": 6,
+            "gesprochen": "Brother Guy became president in January 1994, expanding aggressively.",
+            "fest": false,
+            "text": "Das Bild zeigt zwar Mitarbeiter in einer Filiale, aber es gibt keinen visuellen Bezug zu der Person 'Guy' oder einer spezifischen Expansionsstrategie, die im Kommentar erwähnt wird. Korrektur: Ein Foto von Guy Snyder oder ein Bild, das die Expansion oder die Eröffnung einer neuen Filiale in dieser Zeitperiode verdeutlicht."
+          },
+          {
+            "zeit": "00:34.99",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 6,
+            "einstellung": 9,
+            "gesprochen": "Today, the chain that lost its president is owned by Lynsi Snyder.",
+            "fest": false,
+            "text": "Das gezeigte Bild ist eine cartoonartige Darstellung einer frustriert aussehenden Person und steht in keinem direkten inhaltlichen Zusammenhang mit der Erwähnung von Lynsi Snyder oder der Eigentümerstruktur von In-N-Out. Korrektur: Ein Foto von Lynsi Snyder oder ein Bild, das die aktuelle Geschäftsführung oder das Logo von In-N-Out im Kontext der heutigen Eigentümerschaft zeigt."
+          }
+        ],
+        "sekunden": 389.4,
+        "status": "geprueft",
+        "lernergebnis": {
+          "id": "47668438411-5",
+          "datum": "2026-12-06",
+          "vorher": null,
+          "nachher": null,
+          "vorher_gesperrt": true,
+          "nachher_gesperrt": true,
+          "sekunden": 389.4,
+          "aktionen": [
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 0
+            },
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 1
+            },
+            {
+              "art": "bild",
+              "variante": "illustration",
+              "index": 4
+            },
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 5
+            }
+          ],
+          "einstellungen": {
+            "stimme": "bm_george",
+            "tempo": 1.05,
+            "untertitel_profil": "ruhig",
+            "musik_pegel": null,
+            "effekt_pegel": null
+          },
+          "schwerpunkt": "bild",
+          "kategorien_vorher": {
+            "bild_passt": 2
+          },
+          "kategorien_nachher": {
+            "bild_passt": 2
+          },
+          "auswertbar": false,
+          "prompt_version": "2026-11-26.1",
+          "verbessert": false
+        }
+      }
+    ],
+    "status": "gesendet",
+    "trendcheck": "In-N-Out Burger: 8.18 Punkte - YouTube-Ausreisser 18.1x Kanalschnitt, Wikipedia -5 % gegenueber Vormonat, heute in Google News (Man awarded $21 million in disability lawsuit against In-N-Out Burger)",
+    "thema_eingabe": "In-N-Out Burger",
+    "grund": "",
+    "sekunden": 2610.6,
+    "upload_titel": "THE PRESIDENT DIED IN-N-OUT KEPT GROWING"
   }
 ]

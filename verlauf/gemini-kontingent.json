@@ -2,25 +2,32 @@
   "version": 1,
   "modelle": {
     "18b3ef0930af7cca6de34adf:gemini-3.8-flash": {
-      "grund": "Tageskontingent erschoepft",
-      "bis": 1796544000.0
-    },
-    "18b3ef0930af7cca6de34adf:gemini-3.5-flash": {
-      "grund": "Tageskontingent erschoepft",
-      "bis": 1796544000.0
-    },
-    "18b3ef0930af7cca6de34adf:gemini-3.6-flash": {
-      "grund": "Tageskontingent erschoepft",
-      "bis": 1796544000.0
-    },
-    "18b3ef0930af7cca6de34adf:gemini-flash-latest": {
-      "grund": "Tageskontingent erschoepft",
-      "bis": 1796544000.0
-    },
-    "18b3ef0930af7cca6de34adf:gemini-3-flash-preview": {
-      "grund": "voruebergehend ueberlastet",
-      "bis": 1796519905.4646654
+      "grund": "Netzwerk-Zeitlimit",
+      "bis": 1796551682.0506856
     }
   },
-  "zeitlimits": {}
+  "zeitlimits": {
+    "18b3ef0930af7cca6de34adf:gemini-3.8-flash": [
+      1796546683.61173,
+      1796546778.891006,
+      1796546990.0423386,
+      1796551142.0506856
+    ],
+    "18b3ef0930af7cca6de34adf:gemini-flash-latest": [
+      1796546715.6580453,
+      1796546810.1113596,
+      1796547021.1880038
+    ],
+    "18b3ef0930af7cca6de34adf:gemini-3.5-flash": [
+      1796546746.762129,
+      1796546842.1425762
+    ],
+    "18b3ef0930af7cca6de34adf:gemini-3.6-flash": [
+      1796547065.4810333
+    ],
+    "18b3ef0930af7cca6de34adf:gemini-3.1-flash-lite": [
+      1796549650.0677536,
+      1796549914.4459183
+    ]
+  }
 }

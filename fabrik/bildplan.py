@@ -957,7 +957,11 @@ def pruefen(daten, dauer, art='short'):
             minimum = max(minimum, ziel - toleranz)
     if len(material) < minimum:
         befunde.append(f'Zu wenig unterschiedliche Motive: {len(material)} statt mindestens {minimum}')
-    if abs(ende - dauer) > .15:
+    # 06.12.2026: Jede Einstellung wird beim Rendern auf ganze Frames gerundet (je hoechstens 1/60 s bei 30 fps).
+    # Langvideos mit 80-90 Einstellungen lagen dadurch 0,15-0,33 s neben der Messung und fielen beide durch
+    # (Laeufe 47545455268, 47629056147). Ein fehlendes Bild (>= 3 s) bleibt ein Befund. Shorts unveraendert.
+    toleranz = .15 + (len(shots) / 60 if art == 'lang' else 0)
+    if abs(ende - dauer) > toleranz:
         befunde.append('Bildablauf deckt nicht die ganze Videolaenge ab')
     return {'befunde': list(dict.fromkeys(befunde)), 'einstellungen': len(shots),
             'motive': len(material), 'motive_min': minimum}

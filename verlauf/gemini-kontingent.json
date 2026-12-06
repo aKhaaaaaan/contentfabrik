@@ -1,57 +1,48 @@
 {
- "version": 1,
- "modelle": {
-  "18b3ef0930af7cca6de34adf:gemini-3.6-flash": {
-   "grund": "Tageskontingent erschoepft",
-   "bis": 1796630400.0
+  "version": 1,
+  "modelle": {
+    "18b3ef0930af7cca6de34adf:gemini-3.6-flash": {
+      "grund": "Tageskontingent erschoepft",
+      "bis": 1796630400.0
+    },
+    "18b3ef0930af7cca6de34adf:gemini-3.5-flash": {
+      "grund": "Tageskontingent erschoepft",
+      "bis": 1796630400.0
+    },
+    "18b3ef0930af7cca6de34adf:gemini-flash-latest": {
+      "grund": "Tageskontingent erschoepft",
+      "bis": 1796630400.0
+    },
+    "18b3ef0930af7cca6de34adf:gemini-3.5-flash-lite": {
+      "grund": "Tageskontingent erschoepft",
+      "bis": 1796630400.0
+    },
+    "18b3ef0930af7cca6de34adf:gemini-flash-lite-latest": {
+      "grund": "Tageskontingent erschoepft",
+      "bis": 1796630400.0
+    },
+    "8c1eba443c0e93c86dc53df7:groq:qwen/qwen3.8-27b": {
+      "grund": "Groq-Vision HTTP429",
+      "bis": 1796613293.571042
+    },
+    "18b3ef0930af7cca6de34adf:gemini-3.8-flash": {
+      "grund": "voruebergehend ueberlastet",
+      "bis": 1796569521.0367222
+    }
   },
-  "18b3ef0930af7cca6de34adf:gemini-3.5-flash": {
-   "grund": "Tageskontingent erschoepft",
-   "bis": 1796630400.0
-  },
-  "18b3ef0930af7cca6de34adf:gemini-3.8-flash": {
-   "grund": "Netzwerk-Zeitlimit",
-   "bis": 1796566943.4662886
-  },
-  "18b3ef0930af7cca6de34adf:gemini-flash-latest": {
-   "grund": "Tageskontingent erschoepft",
-   "bis": 1796630400.0
-  },
-  "18b3ef0930af7cca6de34adf:gemini-3.5-flash-lite": {
-   "grund": "Tageskontingent erschoepft",
-   "bis": 1796630400.0
-  },
-  "18b3ef0930af7cca6de34adf:gemini-flash-lite-latest": {
-   "grund": "Tageskontingent erschoepft",
-   "bis": 1796630400.0
-  },
-  "8c1eba443c0e93c86dc53df7:groq:qwen/qwen3.8-27b": {
-   "grund": "Groq-Vision HTTP429",
-   "bis": 1796613293.571042
-  },
-  "18b3ef0930af7cca6de34adf:gemini-3.1-flash-lite": {
-   "grund": "Netzwerk-Zeitlimit",
-   "bis": 1796568193.8941789
+  "zeitlimits": {
+    "18b3ef0930af7cca6de34adf:gemini-3.8-flash": [
+      1796562270.4588583,
+      1796566763.4662886
+    ],
+    "18b3ef0930af7cca6de34adf:gemini-flash-latest": [
+      1796562372.4748783,
+      1796565917.6467853,
+      1796566839.0596306,
+      1796568178.9587743
+    ],
+    "18b3ef0930af7cca6de34adf:gemini-3.1-flash-lite": [
+      1796568133.8941789
+    ]
   }
- },
- "zeitlimits": {
-  "18b3ef0930af7cca6de34adf:gemini-3.8-flash": [
-   1796562270.4588583,
-   1796566763.4662886
-  ],
-  "18b3ef0930af7cca6de34adf:gemini-flash-lite-latest": [
-   1796561870.421646
-  ],
-  "18b3ef0930af7cca6de34adf:gemini-flash-latest": [
-   1796559762.2078984,
-   1796560286.8428905,
-   1796562372.4748783,
-   1796565917.6467853,
-   1796566839.0596306,
-   1796568178.9587743
-  ],
-  "18b3ef0930af7cca6de34adf:gemini-3.1-flash-lite": [
-   1796568133.8941789
-  ]
- }
 }

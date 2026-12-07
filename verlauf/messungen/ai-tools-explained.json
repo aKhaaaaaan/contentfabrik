@@ -1,122 +1,5 @@
 [
   {
-    "id": "42585619814",
-    "kanal": "ai-tools-explained",
-    "datum": "2026-11-09",
-    "runden": [
-      {
-        "runde": 1,
-        "art": "bau_fortsetzen",
-        "skript_s": 0.0,
-        "bau_s": 552.2,
-        "pruefung_s": 33.3,
-        "note": null,
-        "sperrgruende": [
-          "Video-Note fehlt oder ist ungueltig",
-          "Video-Bewertung hook fehlt oder ist ungueltig",
-          "Video-bild_passt 2/10 unter 7/10",
-          "Video-Bewertung dynamik fehlt oder ist ungueltig",
-          "Video-Bewertung text fehlt oder ist ungueltig",
-          "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
-          "Video-Bewertung tempo fehlt oder ist ungueltig",
-          "Video-Bewertung inhalt fehlt oder ist ungueltig",
-          "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
-          "Video-Bewertung regeln fehlt oder ist ungueltig",
-          "Video-Bewertung story fehlt oder ist ungueltig",
-          "Einstellung 3: Bild passt nicht zum Sprechtext (3/10): Die gezeigten Textk\"stchen mit Titeln erkl\"ren nicht die im Text erw\"hnte Fehlerquote oder das Quiz im Detail.",
-          "Einstellung 4: Bild passt nicht zum Sprechtext (2/10): Die gesprochenen Wörter erwähnen eine Fehlerquoten-Timeline, die den Signalverlust zeigt. Auf dem Bild ist jedoch nur ein generischer Aktienchart auf einem Laptop zu sehen, kein Diagramm zu Fehlern oder einer Zeitachse.",
-          "Einstellung 10: Bild passt nicht zum Sprechtext (2/10): Die gesprochenen Wörter erwähnen den Widerspruch zwischen Quiz-Januar und Label-Mai, während das Bild lediglich einen Mann in einem Büro zeigt, der ein Leuchtglas hält. Das Quiz oder die genannten Monate sind visuell nicht dargestellt.",
-          "Offenes Problem (schwer): Die gezeigten Textk\"stchen mit Titeln erkl\"ren nicht die im Text erw\"hnte Fehlerquote oder das Quiz im Detail. Korrektur: Ein Screenshot eines Quiz-Interfaces oder einer Grafik mit Fragen f\"r K\"nstliche Intelligenzen.",
-          "Offenes Problem (schwer): Die gesprochenen Wörter erwähnen eine Fehlerquoten-Timeline, die den Signalverlust zeigt. Auf dem Bild ist jedoch nur ein generischer Aktienchart auf einem Laptop zu sehen, kein Diagramm zu Fehlern oder einer Zeitachse. Korrektur: Ein echtes Diagramm, das die Fehlerquote oder den Zeitverlauf des KI-Wissensabbruchs darstellt.",
-          "Offenes Problem (schwer): Die gesprochenen Wörter erwähnen den Widerspruch zwischen Quiz-Januar und Label-Mai, während das Bild lediglich einen Mann in einem Büro zeigt, der ein Leuchtglas hält. Das Quiz oder die genannten Monate sind visuell nicht dargestellt. Korrektur: Eine Bildschirmansicht oder Grafik, die den Vergleich zwischen dem Quiz-Ergebnis Januar und dem Label Mai zeigt."
-        ],
-        "messung": {
-          "stimme_wiederverwendet": false,
-          "erzaehlstimme": "gemini:Puck",
-          "stimme": 21.7,
-          "zeitmarken": 4.6,
-          "tempo": 1.0,
-          "stimme_ersatz": false,
-          "stuecke_wiederverwendet": 0,
-          "stuecke_neu": 12,
-          "bilder_vereinfacht": 2,
-          "clips_und_stuecke": 396.1,
-          "bildpruefung": {
-            "befunde": [],
-            "einstellungen": 12,
-            "motive": 11,
-            "motive_min": 8
-          },
-          "effekte": 10,
-          "rendern": 46.3,
-          "gesamt": 551.1,
-          "videolaenge_s": 39.2,
-          "abschnitte_s": [
-            5.38,
-            5.3,
-            4.58,
-            7.06,
-            7.02,
-            5.16,
-            4.74
-          ],
-          "woerter": 104,
-          "clips": {
-            "witz": 1,
-            "archiv": 0
-          }
-        },
-        "kategorien": {
-          "bild_passt": 2
-        },
-        "probleme": [
-          {
-            "zeit": "00:10.68",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 2,
-            "einstellung": 3,
-            "gesprochen": "Pop quiz for robots.",
-            "fest": true,
-            "text": "Die gezeigten Textk\"stchen mit Titeln erkl\"ren nicht die im Text erw\"hnte Fehlerquote oder das Quiz im Detail. Korrektur: Ein Screenshot eines Quiz-Interfaces oder einer Grafik mit Fragen f\"r K\"nstliche Intelligenzen."
-          },
-          {
-            "zeit": "00:12.24",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 2,
-            "einstellung": 4,
-            "gesprochen": "The error rate timeline shows roughly when it loses signal.",
-            "fest": true,
-            "text": "Die gesprochenen Wörter erwähnen eine Fehlerquoten-Timeline, die den Signalverlust zeigt. Auf dem Bild ist jedoch nur ein generischer Aktienchart auf einem Laptop zu sehen, kein Diagramm zu Fehlern oder einer Zeitachse. Korrektur: Ein echtes Diagramm, das die Fehlerquote oder den Zeitverlauf des KI-Wissensabbruchs darstellt."
-          },
-          {
-            "zeit": "00:30.96",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 5,
-            "einstellung": 10,
-            "gesprochen": "Only an estimate: the quiz says January, the label says May.",
-            "fest": true,
-            "text": "Die gesprochenen Wörter erwähnen den Widerspruch zwischen Quiz-Januar und Label-Mai, während das Bild lediglich einen Mann in einem Büro zeigt, der ein Leuchtglas hält. Das Quiz oder die genannten Monate sind visuell nicht dargestellt. Korrektur: Eine Bildschirmansicht oder Grafik, die den Vergleich zwischen dem Quiz-Ergebnis Januar und dem Label Mai zeigt."
-          }
-        ],
-        "sekunden": 585.5,
-        "status": "geprueft"
-      },
-      {
-        "runde": 2,
-        "art": "korrektur",
-        "status": "keine_korrektur",
-        "sekunden": 0.1
-      }
-    ],
-    "status": "gesendet",
-    "grund": "",
-    "sekunden": 604.1,
-    "upload_titel": "OPUS 5'S MEMORY: STOPS EARLY? | AI Tool #30"
-  },
-  {
     "id": "42602390712",
     "kanal": "ai-tools-explained",
     "datum": "2026-11-09",
@@ -11762,5 +11645,222 @@
     "grund": "",
     "sekunden": 1262.9,
     "upload_titel": "PS5LM – PS5 RUNS YOUR AI MODEL: JAILBREAK REQUIRED | AI Tool #57b"
+  },
+  {
+    "id": "47779935165",
+    "kanal": "ai-tools-explained",
+    "datum": "2026-12-07",
+    "runden": [
+      {
+        "runde": 1,
+        "art": "bau_fortsetzen",
+        "skript_s": 0.0,
+        "bau_s": 339.6,
+        "pruefung_s": 20.3,
+        "note": null,
+        "sperrgruende": [
+          "Video-Note fehlt oder ist ungueltig",
+          "Video-Bewertung hook fehlt oder ist ungueltig",
+          "Video-bild_passt 3/10 unter 7/10",
+          "Video-Bewertung dynamik fehlt oder ist ungueltig",
+          "Video-Bewertung text fehlt oder ist ungueltig",
+          "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+          "Video-Bewertung tempo fehlt oder ist ungueltig",
+          "Video-Bewertung inhalt fehlt oder ist ungueltig",
+          "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+          "Video-Bewertung regeln fehlt oder ist ungueltig",
+          "Video-Bewertung story fehlt oder ist ungueltig",
+          "Einstellung 7: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt lediglich eine illustrierte Figur und eine rein textbasierte Zusammenfassung von Fristen des EU AI Act, während der gesprochene Satz 'Check each date, not one brutal deadline.' fordert, die einzelnen Daten zu prüfen. Eine konkrete visuelle Veranschaulichung der Überprüfung einzelner T",
+          "Offenes Problem (schwer): Das Bild zeigt lediglich eine illustrierte Figur und eine rein textbasierte Zusammenfassung von Fristen des EU AI Act, während der gesprochene Satz 'Check each date, not one brutal deadline.' fordert, die einzelnen Daten zu prüfen. Eine konkrete visuelle Veranschaulichung der Überprüfung einzelner Termine fehlt völlig. Korrektur: Eine nahaufnahme von Händen, die eine Checkliste oder Kalenderdaten abhaken oder vergleichen."
+        ],
+        "messung": {
+          "stimme_wiederverwendet": false,
+          "erzaehlstimme": "gemini:Puck",
+          "stimme": 24.7,
+          "zeitmarken": 2.6,
+          "tempo": 1.084,
+          "stimme_ersatz": false,
+          "stuecke_wiederverwendet": 0,
+          "stuecke_neu": 8,
+          "clips_und_stuecke": 211.5,
+          "bildpruefung": {
+            "befunde": [],
+            "einstellungen": 8,
+            "motive": 8,
+            "motive_min": 4
+          },
+          "effekte": 11,
+          "rendern": 19.0,
+          "gesamt": 339.2,
+          "videolaenge_s": 25.0,
+          "abschnitte_s": [
+            3.02,
+            1.88,
+            4.18,
+            2.72,
+            1.82,
+            4.48,
+            4.36,
+            2.54
+          ],
+          "woerter": 58,
+          "clips": {
+            "witz": 0,
+            "archiv": 0
+          }
+        },
+        "kategorien": {
+          "bild_passt": 3
+        },
+        "probleme": [
+          {
+            "zeit": "00:22.46",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 7,
+            "einstellung": 7,
+            "gesprochen": "Check each date, not one brutal deadline.",
+            "fest": false,
+            "text": "Das Bild zeigt lediglich eine illustrierte Figur und eine rein textbasierte Zusammenfassung von Fristen des EU AI Act, während der gesprochene Satz 'Check each date, not one brutal deadline.' fordert, die einzelnen Daten zu prüfen. Eine konkrete visuelle Veranschaulichung der Überprüfung einzelner Termine fehlt völlig. Korrektur: Eine nahaufnahme von Händen, die eine Checkliste oder Kalenderdaten abhaken oder vergleichen."
+          }
+        ],
+        "sekunden": 364.3,
+        "status": "geprueft"
+      },
+      {
+        "runde": 2,
+        "art": "korrektur",
+        "plan": {
+          "aktionen": [
+            {
+              "art": "bild",
+              "variante": "illustration",
+              "index": 7
+            }
+          ],
+          "einstellungen": {
+            "stimme": "am_michael",
+            "tempo": 1.05,
+            "untertitel_profil": "ruhig",
+            "musik_pegel": null,
+            "effekt_pegel": null
+          },
+          "offen": [],
+          "teile": [
+            7
+          ],
+          "schwerpunkt": "bild",
+          "prompt_version": "2026-11-26.1"
+        },
+        "skript_s": 2.4,
+        "bau_s": 92.6,
+        "pruefung_s": 7.4,
+        "note": null,
+        "sperrgruende": [
+          "Video-Note fehlt oder ist ungueltig",
+          "Video-Bewertung hook fehlt oder ist ungueltig",
+          "Video-bild_passt 3/10 unter 7/10",
+          "Video-Bewertung dynamik fehlt oder ist ungueltig",
+          "Video-Bewertung text fehlt oder ist ungueltig",
+          "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+          "Video-Bewertung tempo fehlt oder ist ungueltig",
+          "Video-Bewertung inhalt fehlt oder ist ungueltig",
+          "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+          "Video-Bewertung regeln fehlt oder ist ungueltig",
+          "Video-Bewertung story fehlt oder ist ungueltig",
+          "Einstellung 7: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine illustrierte Figur und eine Textsprechblase, aber keinen Bezug zu den konkreten Fristen und Daten des EU AI Acts, die im gesprochenen Text genannt werden.",
+          "Offenes Problem (schwer): Das Bild zeigt eine illustrierte Figur und eine Textsprechblase, aber keinen Bezug zu den konkreten Fristen und Daten des EU AI Acts, die im gesprochenen Text genannt werden. Korrektur: Eine Zeitleiste oder Übersicht mit den konkreten Daten und Fristen des EU AI Acts."
+        ],
+        "messung": {
+          "stimme_wiederverwendet": true,
+          "erzaehlstimme": "gemini:Puck",
+          "tempo": 1.084,
+          "stimme_ersatz": false,
+          "stuecke_wiederverwendet": 7,
+          "stuecke_neu": 1,
+          "clips_und_stuecke": 34.1,
+          "bildpruefung": {
+            "befunde": [],
+            "einstellungen": 8,
+            "motive": 8,
+            "motive_min": 4
+          },
+          "effekte": 11,
+          "rendern": 19.1,
+          "gesamt": 92.4,
+          "videolaenge_s": 25.0,
+          "abschnitte_s": [
+            3.02,
+            1.88,
+            4.18,
+            2.72,
+            1.82,
+            4.48,
+            4.36,
+            2.54
+          ],
+          "woerter": 58,
+          "clips": {
+            "witz": 0,
+            "archiv": 0
+          }
+        },
+        "kategorien": {
+          "bild_passt": 3
+        },
+        "probleme": [
+          {
+            "zeit": "00:22.46",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 7,
+            "einstellung": 7,
+            "gesprochen": "Check each date, not one brutal deadline.",
+            "fest": false,
+            "text": "Das Bild zeigt eine illustrierte Figur und eine Textsprechblase, aber keinen Bezug zu den konkreten Fristen und Daten des EU AI Acts, die im gesprochenen Text genannt werden. Korrektur: Eine Zeitleiste oder Übersicht mit den konkreten Daten und Fristen des EU AI Acts."
+          }
+        ],
+        "sekunden": 105.9,
+        "status": "geprueft",
+        "lernergebnis": {
+          "id": "47779935165-2",
+          "datum": "2026-12-07",
+          "vorher": null,
+          "nachher": null,
+          "vorher_gesperrt": true,
+          "nachher_gesperrt": true,
+          "sekunden": 105.9,
+          "aktionen": [
+            {
+              "art": "bild",
+              "variante": "illustration",
+              "index": 7
+            }
+          ],
+          "einstellungen": {
+            "stimme": "am_michael",
+            "tempo": 1.05,
+            "untertitel_profil": "ruhig",
+            "musik_pegel": null,
+            "effekt_pegel": null
+          },
+          "schwerpunkt": "bild",
+          "kategorien_vorher": {
+            "bild_passt": 3
+          },
+          "kategorien_nachher": {
+            "bild_passt": 3
+          },
+          "auswertbar": false,
+          "prompt_version": "2026-11-26.1",
+          "verbessert": false
+        }
+      }
+    ],
+    "status": "gesendet",
+    "thema_eingabe": "EU AI Act from 2 August 2026: what changed for businesses using AI - and what got postponed",
+    "grund": "",
+    "sekunden": 539.8,
+    "upload_titel": "AI ACT DEADLINE MOVED: NOT EVERYTHING DID | AI Tool #58b"
   }
 ]

@@ -1,310 +1,5 @@
 [
   {
-    "id": "43026986478",
-    "kanal": "business-origin-stories",
-    "datum": "2026-11-11",
-    "runden": [
-      {
-        "runde": 1,
-        "art": "bau_fortsetzen",
-        "skript_s": 0.0,
-        "bau_s": 141.4,
-        "baufehler": "AnbieterNichtVerfuegbar: Einstellung 2: Bildpruefung nicht verfuegbar (Gemini-Kontingent und Groq-Vision) - kein Video aus Ersatzbildern",
-        "status": "anbieterpause",
-        "sekunden": 239.1
-      },
-      {
-        "runde": 2,
-        "art": "bau_fortsetzen",
-        "skript_s": 0.0,
-        "bau_s": 378.4,
-        "pruefung_s": 48.4,
-        "note": null,
-        "sperrgruende": [
-          "Video-Note fehlt oder ist ungueltig",
-          "Video-Bewertung hook fehlt oder ist ungueltig",
-          "Video-bild_passt 2/10 unter 7/10",
-          "Video-Bewertung dynamik fehlt oder ist ungueltig",
-          "Video-Bewertung text fehlt oder ist ungueltig",
-          "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
-          "Video-Bewertung tempo fehlt oder ist ungueltig",
-          "Video-Bewertung inhalt fehlt oder ist ungueltig",
-          "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
-          "Video-Bewertung regeln fehlt oder ist ungueltig",
-          "Video-Bewertung story fehlt oder ist ungueltig",
-          "Einstellung 2: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt eine dramatische Szene mit einem Hubschrauber in der Wüste und einer geschockten Person, aber keinen Bezug zum Gründungsjahr 2021 oder der Gründerin Hélène Huby.",
-          "Einstellung 3: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen fiktiven Mann in einem Anzug in einer Werkstatt. Die im Text genannte Gründung durch Hélène Huby im Jahr 2021 wird dadurch weder inhaltlich noch personell dargestellt.",
-          "Einstellung 8: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt einen Astronauten in einem Raumschiff-Kontrollraum mit einem reinen Text-Overlay, aber nicht den konkreten Vertrag oder die Preisverleihung der ESA über 760 Millionen Euro.",
-          "Offenes Problem (schwer): Das Bild zeigt eine dramatische Szene mit einem Hubschrauber in der Wüste und einer geschockten Person, aber keinen Bezug zum Gründungsjahr 2021 oder der Gründerin Hélène Huby. Korrektur: Ein historisches Foto oder Archivbild aus dem Jahr 2021, das Hélène Huby oder die Gründung von The Exploration Company zeigt.",
-          "Offenes Problem (schwer): Das Bild zeigt einen fiktiven Mann in einem Anzug in einer Werkstatt. Die im Text genannte Gründung durch Hélène Huby im Jahr 2021 wird dadurch weder inhaltlich noch personell dargestellt. Korrektur: Eine historische oder illustrierte Szene, die Hélène Huby bei der Gründung des Unternehmens mit Ingenieuren zeigt.",
-          "Offenes Problem (schwer): Das Bild zeigt einen Astronauten in einem Raumschiff-Kontrollraum mit einem reinen Text-Overlay, aber nicht den konkreten Vertrag oder die Preisverleihung der ESA über 760 Millionen Euro. Korrektur: Ein Dokument oder eine Pressekonferenz, die die ESA-Vergabe von 760 Millionen Euro zeigt."
-        ],
-        "messung": {
-          "stimme_wiederverwendet": true,
-          "erzaehlstimme": "gemini:Fenrir",
-          "tempo": 1.0,
-          "stimme_ersatz": false,
-          "stuecke_wiederverwendet": 2,
-          "stuecke_neu": 10,
-          "bilder_vereinfacht": 4,
-          "clips_und_stuecke": 342.2,
-          "bildpruefung": {
-            "befunde": [],
-            "einstellungen": 12,
-            "motive": 11,
-            "motive_min": 8
-          },
-          "effekte": 10,
-          "rendern": 35.7,
-          "gesamt": 378.1,
-          "videolaenge_s": 37.7,
-          "abschnitte_s": [
-            5.74,
-            5.56,
-            4.74,
-            5.48,
-            4.5,
-            6.56,
-            5.1
-          ],
-          "woerter": 98,
-          "clips": {
-            "witz": 1,
-            "archiv": 0
-          }
-        },
-        "kategorien": {
-          "bild_passt": 2
-        },
-        "probleme": [
-          {
-            "zeit": "00:05.74",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 1,
-            "einstellung": 2,
-            "gesprochen": "Rewind to 2021.",
-            "fest": false,
-            "text": "Das Bild zeigt eine dramatische Szene mit einem Hubschrauber in der Wüste und einer geschockten Person, aber keinen Bezug zum Gründungsjahr 2021 oder der Gründerin Hélène Huby. Korrektur: Ein historisches Foto oder Archivbild aus dem Jahr 2021, das Hélène Huby oder die Gründung von The Exploration Company zeigt."
-          },
-          {
-            "zeit": "00:07.40",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 1,
-            "einstellung": 3,
-            "gesprochen": "Hélène Huby founded it with engineers she'd worked with at Airbus.",
-            "fest": false,
-            "text": "Das Bild zeigt einen fiktiven Mann in einem Anzug in einer Werkstatt. Die im Text genannte Gründung durch Hélène Huby im Jahr 2021 wird dadurch weder inhaltlich noch personell dargestellt. Korrektur: Eine historische oder illustrierte Szene, die Hélène Huby bei der Gründung des Unternehmens mit Ingenieuren zeigt."
-          },
-          {
-            "zeit": "00:26.02",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 5,
-            "einstellung": 8,
-            "gesprochen": "After that drop, ESA awarded 760 million",
-            "fest": false,
-            "text": "Das Bild zeigt einen Astronauten in einem Raumschiff-Kontrollraum mit einem reinen Text-Overlay, aber nicht den konkreten Vertrag oder die Preisverleihung der ESA über 760 Millionen Euro. Korrektur: Ein Dokument oder eine Pressekonferenz, die die ESA-Vergabe von 760 Millionen Euro zeigt."
-          }
-        ],
-        "sekunden": 426.8,
-        "status": "geprueft"
-      },
-      {
-        "runde": 3,
-        "art": "korrektur",
-        "plan": {
-          "aktionen": [
-            {
-              "art": "bild",
-              "variante": "illustration",
-              "index": 1
-            },
-            {
-              "art": "bild",
-              "variante": "illustration",
-              "index": 5
-            }
-          ],
-          "einstellungen": {
-            "stimme": "bm_george",
-            "tempo": 1.05,
-            "untertitel_profil": "ruhig",
-            "musik_pegel": null,
-            "effekt_pegel": null
-          },
-          "offen": [],
-          "teile": [
-            1,
-            5
-          ],
-          "schwerpunkt": "bild",
-          "prompt_version": "2026-10-29.2"
-        },
-        "skript_s": 6.0,
-        "bau_s": 335.0,
-        "pruefung_s": 106.5,
-        "note": null,
-        "sperrgruende": [
-          "Video-Note fehlt oder ist ungueltig",
-          "Video-Bewertung hook fehlt oder ist ungueltig",
-          "Video-bild_passt 2/10 unter 7/10",
-          "Video-Bewertung dynamik fehlt oder ist ungueltig",
-          "Video-Bewertung text fehlt oder ist ungueltig",
-          "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
-          "Video-Bewertung tempo fehlt oder ist ungueltig",
-          "Video-Bewertung inhalt fehlt oder ist ungueltig",
-          "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
-          "Video-Bewertung regeln fehlt oder ist ungueltig",
-          "Video-Bewertung story fehlt oder ist ungueltig",
-          "Einstellung 2: Bild passt nicht zum Sprechtext (2/10): Die gesprochene Phase erwähnt das Jahr 2021 und die Gründung durch Hélène Huby, aber das Bild zeigt nur einen Hubschrauber und eine verängstigte Frau im Western-Stil, was keinen direkten Bezug zur Gründung darstellt.",
-          "Einstellung 3: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen Fallschirm in der Luft, aber keinen Bezug zu Hälène Huby oder der Gründung mit Airbus-Ingenieuren im Jahr 2021.",
-          "Einstellung 4: Bild passt nicht zum Sprechtext (6/10): Das Bild zeigt ein Raumschiff (Raumkapsel) im Orbit um die Erde, was den ersten Teil der Aussage 'reusable spacecraft for orbit' visuell direkt belegt. Es fehlt jedoch eine Darstellung des Mondes, der im zweiten Teil der Aussage ('and the Moon') explizit genannt wird. Da nur ein Teil der genannten Z",
-          "Einstellung 6: Bild passt nicht zum Sprechtext (4/10): Das Bild zeigt einen Jeep am Fallschirm, was zwar thematisch zur Fallschirmprüfung passt, aber ein unlettered KI-generiertes Bild im Comic-Stil anstelle von echtem Testmaterial oder einer realistischen Darstellung der Raumkapsel-Fallschirme ist.",
-          "Einstellung 8: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eingeblendeten Text und Zahlen zur Finanzierung bzw. Auszeichnung, jedoch nicht die visuelle Darstellung oder Belegung der Handlung beziehungsweise der Raumfahrtagentur ESA im Zusammenhang mit dem Abwurf.",
-          "Offenes Problem (schwer): Die gesprochene Phase erwähnt das Jahr 2021 und die Gründung durch Hélène Huby, aber das Bild zeigt nur einen Hubschrauber und eine verängstigte Frau im Western-Stil, was keinen direkten Bezug zur Gründung darstellt. Korrektur: Ein historisches Foto oder eine Illustration, die die Gründerin Hélène Huby im Jahr 2021 bei der Gründung des Unternehmens zeigt.",
-          "Offenes Problem (schwer): Das Bild zeigt einen Fallschirm in der Luft, aber keinen Bezug zu Hälène Huby oder der Gründung mit Airbus-Ingenieuren im Jahr 2021. Korrektur: Ein Foto von Hälène Huby zusammen mit ihren Gründungsingenieuren.",
-          "Offenes Problem (schwer): Das Bild zeigt ein Raumschiff (Raumkapsel) im Orbit um die Erde, was den ersten Teil der Aussage 'reusable spacecraft for orbit' visuell direkt belegt. Es fehlt jedoch eine Darstellung des Mondes, der im zweiten Teil der Aussage ('and the Moon') explizit genannt wird. Da nur ein Teil der genannten Ziele (Orbit) sichtbar ist, ist die Übereinstimmung nur teilweise gegeben. Korrektur: Ein Bild, das eine Raumkapsel oder ein Raumschiff in der Erdumlaufbahn zeigt, idealerweise mit einer Darstellung des Mondes im Hintergrund oder einer Beschriftung, die die Mission zu Orbit und Mond verdeutlicht.",
-          "Offenes Problem (schwer): Das Bild zeigt einen Jeep am Fallschirm, was zwar thematisch zur Fallschirmprüfung passt, aber ein unlettered KI-generiertes Bild im Comic-Stil anstelle von echtem Testmaterial oder einer realistischen Darstellung der Raumkapsel-Fallschirme ist. Korrektur: Ein Foto oder Video vom tatsächlichen Testabwurf des Nyx-Raumschiffs und seiner geöffneten Fallschirme in der Wüste.",
-          "Offenes Problem (schwer): Das Bild zeigt lediglich eingeblendeten Text und Zahlen zur Finanzierung bzw. Auszeichnung, jedoch nicht die visuelle Darstellung oder Belegung der Handlung beziehungsweise der Raumfahrtagentur ESA im Zusammenhang mit dem Abwurf. Korrektur: Ein Foto oder eine Grafik, die die Verleihung oder offizielle Bekanntgabe durch die ESA bezüglich der 760 Millionen Euro für die Nyx-Flüge zeigt."
-        ],
-        "messung": {
-          "stimme_wiederverwendet": true,
-          "erzaehlstimme": "gemini:Fenrir",
-          "tempo": 1.0,
-          "stimme_ersatz": false,
-          "stuecke_wiederverwendet": 9,
-          "stuecke_neu": 3,
-          "clips_und_stuecke": 217.8,
-          "bildpruefung": {
-            "befunde": [],
-            "einstellungen": 12,
-            "motive": 10,
-            "motive_min": 8
-          },
-          "effekte": 10,
-          "rendern": 34.4,
-          "gesamt": 334.8,
-          "videolaenge_s": 37.7,
-          "abschnitte_s": [
-            5.74,
-            5.56,
-            4.74,
-            5.48,
-            4.5,
-            6.56,
-            5.1
-          ],
-          "woerter": 98,
-          "clips": {
-            "witz": 1,
-            "archiv": 0
-          }
-        },
-        "kategorien": {
-          "bild_passt": 2
-        },
-        "probleme": [
-          {
-            "zeit": "00:05.74",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 1,
-            "einstellung": 2,
-            "gesprochen": "Rewind to 2021.",
-            "fest": false,
-            "text": "Die gesprochene Phase erwähnt das Jahr 2021 und die Gründung durch Hélène Huby, aber das Bild zeigt nur einen Hubschrauber und eine verängstigte Frau im Western-Stil, was keinen direkten Bezug zur Gründung darstellt. Korrektur: Ein historisches Foto oder eine Illustration, die die Gründerin Hélène Huby im Jahr 2021 bei der Gründung des Unternehmens zeigt."
-          },
-          {
-            "zeit": "00:07.40",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 1,
-            "einstellung": 3,
-            "gesprochen": "Hélène Huby founded it with engineers she'd worked with at Airbus.",
-            "fest": false,
-            "text": "Das Bild zeigt einen Fallschirm in der Luft, aber keinen Bezug zu Hälène Huby oder der Gründung mit Airbus-Ingenieuren im Jahr 2021. Korrektur: Ein Foto von Hälène Huby zusammen mit ihren Gründungsingenieuren."
-          },
-          {
-            "zeit": "00:11.30",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 2,
-            "einstellung": 4,
-            "gesprochen": "Its main project, Nyx, is a reusable spacecraft for orbit and the Moon.",
-            "fest": false,
-            "text": "Das Bild zeigt ein Raumschiff (Raumkapsel) im Orbit um die Erde, was den ersten Teil der Aussage 'reusable spacecraft for orbit' visuell direkt belegt. Es fehlt jedoch eine Darstellung des Mondes, der im zweiten Teil der Aussage ('and the Moon') explizit genannt wird. Da nur ein Teil der genannten Ziele (Orbit) sichtbar ist, ist die Übereinstimmung nur teilweise gegeben. Korrektur: Ein Bild, das eine Raumkapsel oder ein Raumschiff in der Erdumlaufbahn zeigt, idealerweise mit einer Darstellung des Mondes im Hintergrund oder einer Beschriftung, die die Mission zu Orbit und Mond verdeutlicht."
-          },
-          {
-            "zeit": "00:21.52",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 4,
-            "einstellung": 6,
-            "gesprochen": "So did they open?",
-            "fest": false,
-            "text": "Das Bild zeigt einen Jeep am Fallschirm, was zwar thematisch zur Fallschirmprüfung passt, aber ein unlettered KI-generiertes Bild im Comic-Stil anstelle von echtem Testmaterial oder einer realistischen Darstellung der Raumkapsel-Fallschirme ist. Korrektur: Ein Foto oder Video vom tatsächlichen Testabwurf des Nyx-Raumschiffs und seiner geöffneten Fallschirme in der Wüste."
-          },
-          {
-            "zeit": "00:26.02",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 5,
-            "einstellung": 8,
-            "gesprochen": "After that drop, ESA awarded 760 million",
-            "fest": false,
-            "text": "Das Bild zeigt lediglich eingeblendeten Text und Zahlen zur Finanzierung bzw. Auszeichnung, jedoch nicht die visuelle Darstellung oder Belegung der Handlung beziehungsweise der Raumfahrtagentur ESA im Zusammenhang mit dem Abwurf. Korrektur: Ein Foto oder eine Grafik, die die Verleihung oder offizielle Bekanntgabe durch die ESA bezüglich der 760 Millionen Euro für die Nyx-Flüge zeigt."
-          }
-        ],
-        "sekunden": 447.6,
-        "status": "geprueft",
-        "lernergebnis": {
-          "id": "43026986478-3",
-          "datum": "2026-11-11",
-          "vorher": null,
-          "nachher": null,
-          "vorher_gesperrt": true,
-          "nachher_gesperrt": true,
-          "sekunden": 447.6,
-          "aktionen": [
-            {
-              "art": "bild",
-              "variante": "illustration",
-              "index": 1
-            },
-            {
-              "art": "bild",
-              "variante": "illustration",
-              "index": 5
-            }
-          ],
-          "einstellungen": {
-            "stimme": "bm_george",
-            "tempo": 1.05,
-            "untertitel_profil": "ruhig",
-            "musik_pegel": null,
-            "effekt_pegel": null
-          },
-          "schwerpunkt": "bild",
-          "kategorien_vorher": {
-            "bild_passt": 2
-          },
-          "kategorien_nachher": {
-            "bild_passt": 2
-          },
-          "auswertbar": false,
-          "prompt_version": "2026-10-29.2",
-          "verbessert": false
-        }
-      }
-    ],
-    "status": "gesendet",
-    "grund": "",
-    "sekunden": 1162.7,
-    "upload_titel": "A HELICOPTER DROP FOR EUROPE'S CAPSULE"
-  },
-  {
     "id": "43068923836",
     "kanal": "business-origin-stories",
     "datum": "2026-11-11",
@@ -19816,5 +19511,412 @@
     "grund": "Videobau-Zeitlimit erreicht (Arbeiter beendet)",
     "sekunden": 4.4,
     "upload_titel": "GUCCI LOST ITS FAMILY, THEN IT REBUILT ITSELF"
+  },
+  {
+    "id": "47779935165",
+    "kanal": "business-origin-stories",
+    "datum": "2026-12-07",
+    "runden": [
+      {
+        "runde": 1,
+        "art": "produktion",
+        "skript_s": 236.9,
+        "bau_s": 503.4,
+        "pruefung_s": 31.3,
+        "note": null,
+        "sperrgruende": [
+          "Video-Note fehlt oder ist ungueltig",
+          "Video-Bewertung hook fehlt oder ist ungueltig",
+          "Video-bild_passt 2/10 unter 7/10",
+          "Video-Bewertung dynamik fehlt oder ist ungueltig",
+          "Video-Bewertung text fehlt oder ist ungueltig",
+          "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+          "Video-Bewertung tempo fehlt oder ist ungueltig",
+          "Video-Bewertung inhalt fehlt oder ist ungueltig",
+          "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+          "Video-Bewertung regeln fehlt oder ist ungueltig",
+          "Video-Bewertung story fehlt oder ist ungueltig",
+          "Einstellung 1: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt einen Mann in historischer Kleidung vor einer Fabrik, was zum Thema Enzo Ferrari passt, aber die spezifische Frage 'So how did Ferrari happen?' nicht direkt erklärt.",
+          "Einstellung 3: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen leeren Raum und einen Mann, der durch Tore blickt, aber keinen Bezug zu einem Wettbewerbsverbot oder einer Namenssperre für vier Jahre.",
+          "Einstellung 5: Bild passt nicht zum Sprechtext (3/10): Die gesprochene Frage bezieht sich darauf, wie das Unternehmen überlebte und wie Rüstungsaufträge Kapital brachten, aber im Bild sind lediglich Männer in einer Werkstatt zu sehen.",
+          "Einstellung 7: Bild passt nicht zum Sprechtext (5/10): Das Bild zeigt eine Fabrik und Arbeiter, aber der Umzug nach Maranello oder das Jahr 1943 wird nicht visuell belegt.",
+          "Einstellung 8: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt zwar eine Gruppe von Menschen vor einem beschädigten Gebäude, aber es handelt sich um eine generische historische Illustration ohne direkten Bezug zu einer konkreten Fabrik oder dem Werk in Maranello.",
+          "Einstellung 9: Bild passt nicht zum Sprechtext (3/10): Die gesprochenen Wörter thematisieren, dass der Name des Unternehmens ab 1945 offiziell Ferrari lautete. Das Bild zeigt zwar ein rotes Auto, liefert aber keinen historischen oder kontextuellen Beleg für das genannte Jahr 1945 oder die Namensgebung.",
+          "Einstellung 10: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt Enzo Ferrari in einer Fabrikruine, aber weder den Rennwagen 125 S noch ein Rennergebnis aus dem Jahr 1947 wie im Text genannt.",
+          "Offenes Problem (schwer): Das Bild zeigt einen Mann in historischer Kleidung vor einer Fabrik, was zum Thema Enzo Ferrari passt, aber die spezifische Frage 'So how did Ferrari happen?' nicht direkt erklärt. Korrektur: Eine historische Darstellung von Enzo Ferrari oder den frühen Werksanlagen, die die Entstehungsgeschichte visuell untermauert.",
+          "Offenes Problem (schwer): Das Bild zeigt einen leeren Raum und einen Mann, der durch Tore blickt, aber keinen Bezug zu einem Wettbewerbsverbot oder einer Namenssperre für vier Jahre. Korrektur: Ein Dokument oder eine historische Illustration, die ein vertragliches Verbot oder die Namenssperre für das Unternehmen darstellt.",
+          "Offenes Problem (schwer): Die gesprochene Frage bezieht sich darauf, wie das Unternehmen überlebte und wie Rüstungsaufträge Kapital brachten, aber im Bild sind lediglich Männer in einer Werkstatt zu sehen. Korrektur: Eine historische Illustration oder Darstellung der Fabrik mit Arbeiten an Flugmotoren während des Krieges zur Veranschaulichung der lukrativen Verträge.",
+          "Offenes Problem (schwer): Das Bild zeigt eine Fabrik und Arbeiter, aber der Umzug nach Maranello oder das Jahr 1943 wird nicht visuell belegt. Korrektur: Eine historische Darstellung oder ein historisches Foto des Fabrikumzugs nach Maranello im Jahr 1943.",
+          "Offenes Problem (schwer): Das Bild zeigt zwar eine Gruppe von Menschen vor einem beschädigten Gebäude, aber es handelt sich um eine generische historische Illustration ohne direkten Bezug zu einer konkreten Fabrik oder dem Werk in Maranello. Korrektur: Eine historische Illustration oder ein Foto der Fabrik in Maranello mit sichtbaren Kriegsschäden.",
+          "Offenes Problem (schwer): Die gesprochenen Wörter thematisieren, dass der Name des Unternehmens ab 1945 offiziell Ferrari lautete. Das Bild zeigt zwar ein rotes Auto, liefert aber keinen historischen oder kontextuellen Beleg für das genannte Jahr 1945 oder die Namensgebung. Korrektur: Ein historisches Foto oder eine adäquate Darstellung des Fabrikgeländes in Maranello oder eines frühen Ferrari-Modells mit Bezug zur Namensgebung im Jahr 1945.",
+          "Offenes Problem (schwer): Das Bild zeigt Enzo Ferrari in einer Fabrikruine, aber weder den Rennwagen 125 S noch ein Rennergebnis aus dem Jahr 1947 wie im Text genannt. Korrektur: Ein Foto oder eine historische Illustration des Rennwagens Ferrari 125 S auf einer Rennstrecke im Jahr 1947."
+        ],
+        "messung": {
+          "stimme_wiederverwendet": false,
+          "erzaehlstimme": "kokoro:bm_george",
+          "stimme": 38.8,
+          "zeitmarken": 3.3,
+          "tempo": 1.5,
+          "stimme_ersatz": false,
+          "stuecke_wiederverwendet": 0,
+          "stuecke_neu": 12,
+          "bilder_vereinfacht": 3,
+          "clips_und_stuecke": 409.8,
+          "bildpruefung": {
+            "befunde": [],
+            "einstellungen": 12,
+            "motive": 12,
+            "motive_min": 8
+          },
+          "effekte": 10,
+          "rendern": 40.0,
+          "gesamt": 503.0,
+          "videolaenge_s": 38.0,
+          "abschnitte_s": [
+            5.2,
+            5.45,
+            3.39,
+            4.69,
+            5.38,
+            8.88,
+            4.96
+          ],
+          "woerter": 97,
+          "clips": {
+            "witz": 1,
+            "archiv": 0
+          }
+        },
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "probleme": [
+          {
+            "zeit": "00:03.18",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 0,
+            "einstellung": 1,
+            "gesprochen": "So how did Ferrari happen?",
+            "fest": false,
+            "text": "Das Bild zeigt einen Mann in historischer Kleidung vor einer Fabrik, was zum Thema Enzo Ferrari passt, aber die spezifische Frage 'So how did Ferrari happen?' nicht direkt erklärt. Korrektur: Eine historische Darstellung von Enzo Ferrari oder den frühen Werksanlagen, die die Entstehungsgeschichte visuell untermauert."
+          },
+          {
+            "zeit": "00:08.78",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 1,
+            "einstellung": 3,
+            "gesprochen": "A noncompete blocked the name for four years.",
+            "fest": false,
+            "text": "Das Bild zeigt einen leeren Raum und einen Mann, der durch Tore blickt, aber keinen Bezug zu einem Wettbewerbsverbot oder einer Namenssperre für vier Jahre. Korrektur: Ein Dokument oder eine historische Illustration, die ein vertragliches Verbot oder die Namenssperre für das Unternehmen darstellt."
+          },
+          {
+            "zeit": "00:14.04",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 3,
+            "einstellung": 5,
+            "gesprochen": "So how did it survive?",
+            "fest": false,
+            "text": "Die gesprochene Frage bezieht sich darauf, wie das Unternehmen überlebte und wie Rüstungsaufträge Kapital brachten, aber im Bild sind lediglich Männer in einer Werkstatt zu sehen. Korrektur: Eine historische Illustration oder Darstellung der Fabrik mit Arbeiten an Flugmotoren während des Krieges zur Veranschaulichung der lukrativen Verträge."
+          },
+          {
+            "zeit": "00:18.73",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 4,
+            "einstellung": 7,
+            "gesprochen": "In 1943 the factory moved to Maranello.",
+            "fest": false,
+            "text": "Das Bild zeigt eine Fabrik und Arbeiter, aber der Umzug nach Maranello oder das Jahr 1943 wird nicht visuell belegt. Korrektur: Eine historische Darstellung oder ein historisches Foto des Fabrikumzugs nach Maranello im Jahr 1943."
+          },
+          {
+            "zeit": "00:22.07",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 4,
+            "einstellung": 8,
+            "gesprochen": "Bombed twice, it's still Ferrari's home.",
+            "fest": false,
+            "text": "Das Bild zeigt zwar eine Gruppe von Menschen vor einem beschädigten Gebäude, aber es handelt sich um eine generische historische Illustration ohne direkten Bezug zu einer konkreten Fabrik oder dem Werk in Maranello. Korrektur: Eine historische Illustration oder ein Foto der Fabrik in Maranello mit sichtbaren Kriegsschäden."
+          },
+          {
+            "zeit": "00:24.11",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 5,
+            "einstellung": 9,
+            "gesprochen": "By 1945 the name was Ferrari.",
+            "fest": false,
+            "text": "Die gesprochenen Wörter thematisieren, dass der Name des Unternehmens ab 1945 offiziell Ferrari lautete. Das Bild zeigt zwar ein rotes Auto, liefert aber keinen historischen oder kontextuellen Beleg für das genannte Jahr 1945 oder die Namensgebung. Korrektur: Ein historisches Foto oder eine adäquate Darstellung des Fabrikgeländes in Maranello oder eines frühen Ferrari-Modells mit Bezug zur Namensgebung im Jahr 1945."
+          },
+          {
+            "zeit": "00:27.68",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 5,
+            "einstellung": 10,
+            "gesprochen": "Its 125 S won races in 1947. Be",
+            "fest": false,
+            "text": "Das Bild zeigt Enzo Ferrari in einer Fabrikruine, aber weder den Rennwagen 125 S noch ein Rennergebnis aus dem Jahr 1947 wie im Text genannt. Korrektur: Ein Foto oder eine historische Illustration des Rennwagens Ferrari 125 S auf einer Rennstrecke im Jahr 1947."
+          }
+        ],
+        "sekunden": 775.7,
+        "status": "geprueft"
+      },
+      {
+        "runde": 2,
+        "art": "korrektur",
+        "plan": {
+          "aktionen": [
+            {
+              "art": "bild",
+              "variante": "illustration",
+              "index": 0
+            },
+            {
+              "art": "bild",
+              "variante": "illustration",
+              "index": 1
+            },
+            {
+              "art": "bild",
+              "variante": "illustration",
+              "index": 3
+            },
+            {
+              "art": "bild",
+              "variante": "illustration",
+              "index": 4
+            },
+            {
+              "art": "bild",
+              "variante": "illustration",
+              "index": 5
+            }
+          ],
+          "einstellungen": {
+            "stimme": "bm_george",
+            "tempo": 1.05,
+            "untertitel_profil": "ruhig",
+            "musik_pegel": null,
+            "effekt_pegel": null
+          },
+          "offen": [],
+          "teile": [
+            0,
+            1,
+            3,
+            4,
+            5
+          ],
+          "schwerpunkt": "bild",
+          "prompt_version": "2026-11-26.1"
+        },
+        "skript_s": 2.3,
+        "bau_s": 593.4,
+        "pruefung_s": 32.7,
+        "note": null,
+        "sperrgruende": [
+          "Video-Note fehlt oder ist ungueltig",
+          "Video-Bewertung hook fehlt oder ist ungueltig",
+          "Video-bild_passt 3/10 unter 7/10",
+          "Video-Bewertung dynamik fehlt oder ist ungueltig",
+          "Video-Bewertung text fehlt oder ist ungueltig",
+          "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+          "Video-Bewertung tempo fehlt oder ist ungueltig",
+          "Video-Bewertung inhalt fehlt oder ist ungueltig",
+          "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+          "Video-Bewertung regeln fehlt oder ist ungueltig",
+          "Video-Bewertung story fehlt oder ist ungueltig",
+          "Einstellung 0: Bild passt nicht zum Sprechtext (4/10): Das Bild zeigt einen Mann mit Aktentasche vor Fabriktoren, was wage zur Thematik von Enzo Ferrari passt, aber die spezifische Erwähnung des Verbots, seinen Namen auf Autos zu setzen, wird nicht visuell erklärt.",
+          "Einstellung 1: Bild passt nicht zum Sprechtext (4/10): Die historische Illustration zeigt zwar Personen und die Montage eines Autoteils oder Rahmens, aber der genaue Inhalt der Frage wie die Namensentstehung von Ferrari wird hierbei rein visuell nicht direkt erklärt.",
+          "Einstellung 3: Bild passt nicht zum Sprechtext (3/10): Die Szene zeigt eine historische Büroszene und Personen an einer Tür, aber kein Verbot oder Hindernis bezüglich des Namens 'Ferrari' oder eines Wettbewerbsverbots.",
+          "Einstellung 5: Bild passt nicht zum Sprechtext (3/10): Die gesprochene Frage und die Erwähnung von Kriegsausrüstung und Flugzeugmotoren wird nicht gezeigt; stattdessen ist nur ein Werkstattbesitzer zu sehen.",
+          "Einstellung 7: Bild passt nicht zum Sprechtext (3/10): Die gesprochene Zeile erwähnt die Verlegung der Fabrik nach Maranello im Jahr 1943. Das Bild zeigt jedoch eine Gruppe von Geschäftsleuten bei der Kartenbesprechung und stellt keine Fabrik oder deren Standort dar.",
+          "Einstellung 8: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt einen Mann vor einer beschädigten Wand, aber nicht die bombardierte Fabrik in Maranello als historisches oder konkretes Gebäude.",
+          "Einstellung 9: Bild passt nicht zum Sprechtext (4/10): Die historische Namensänderung oder das Unternehmen Ferrari im Jahr 1945 wird durch einen bloßen Handschlag zweier Geschäftsleute nicht hinreichend spezifisch erklärt.",
+          "Offenes Problem (schwer): Das Bild zeigt einen Mann mit Aktentasche vor Fabriktoren, was wage zur Thematik von Enzo Ferrari passt, aber die spezifische Erwähnung des Verbots, seinen Namen auf Autos zu setzen, wird nicht visuell erklärt. Korrektur: Eine historische Illustration oder Szene, die zeigt, wie Namensschilder von Autos entfernt werden oder ein Dokument bezüglich des Namensverbots.",
+          "Offenes Problem (schwer): Die historische Illustration zeigt zwar Personen und die Montage eines Autoteils oder Rahmens, aber der genaue Inhalt der Frage wie die Namensentstehung von Ferrari wird hierbei rein visuell nicht direkt erklärt. Korrektur: Eine historische Szene, in der Enzo Ferrari an einem Alfa Romeo oder dem Logo arbeitet oder Dokumente aus der Gründungszeit betrachtet.",
+          "Offenes Problem (schwer): Die Szene zeigt eine historische Büroszene und Personen an einer Tür, aber kein Verbot oder Hindernis bezüglich des Namens 'Ferrari' oder eines Wettbewerbsverbots. Korrektur: Ein historisches Dokument oder eine vertragliche Vereinbarung, die ein Wettbewerbsverbot darstellt.",
+          "Offenes Problem (schwer): Die gesprochene Frage und die Erwähnung von Kriegsausrüstung und Flugzeugmotoren wird nicht gezeigt; stattdessen ist nur ein Werkstattbesitzer zu sehen. Korrektur: Historische Dokumente oder Fabrikfotos, die die Produktion von Flugzeugmotoren während des Krieges zeigen.",
+          "Offenes Problem (schwer): Die gesprochene Zeile erwähnt die Verlegung der Fabrik nach Maranello im Jahr 1943. Das Bild zeigt jedoch eine Gruppe von Geschäftsleuten bei der Kartenbesprechung und stellt keine Fabrik oder deren Standort dar. Korrektur: Ein historisches Foto oder eine Illustration des Fabrikgebäudes in Maranello aus dem Jahr 1943.",
+          "Offenes Problem (schwer): Das Bild zeigt einen Mann vor einer beschädigten Wand, aber nicht die bombardierte Fabrik in Maranello als historisches oder konkretes Gebäude. Korrektur: Eine historische oder illustrierte Ansicht des Fabrikgebäudes in Maranello nach den Bombardierungen.",
+          "Offenes Problem (schwer): Die historische Namensänderung oder das Unternehmen Ferrari im Jahr 1945 wird durch einen bloßen Handschlag zweier Geschäftsleute nicht hinreichend spezifisch erklärt. Korrektur: Ein historisches Dokument, Firmenlogo oder Werksfoto von 1945 mit dem Namen Ferrari."
+        ],
+        "messung": {
+          "stimme_wiederverwendet": false,
+          "erzaehlstimme": "kokoro:bm_george",
+          "stimme": 37.6,
+          "zeitmarken": 3.2,
+          "tempo": 1.5,
+          "stimme_ersatz": false,
+          "stuecke_wiederverwendet": 3,
+          "stuecke_neu": 9,
+          "bilder_vereinfacht": 2,
+          "clips_und_stuecke": 383.3,
+          "bildpruefung": {
+            "befunde": [],
+            "einstellungen": 12,
+            "motive": 12,
+            "motive_min": 8
+          },
+          "effekte": 10,
+          "rendern": 40.0,
+          "gesamt": 593.0,
+          "videolaenge_s": 38.0,
+          "abschnitte_s": [
+            5.2,
+            5.45,
+            3.39,
+            4.69,
+            5.38,
+            8.88,
+            4.96
+          ],
+          "woerter": 97,
+          "clips": {
+            "witz": 1,
+            "archiv": 0
+          }
+        },
+        "kategorien": {
+          "bild_passt": 3
+        },
+        "probleme": [
+          {
+            "zeit": "00:00.00",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 0,
+            "einstellung": 0,
+            "gesprochen": "Enzo couldn't put his own name on his cars.",
+            "fest": false,
+            "text": "Das Bild zeigt einen Mann mit Aktentasche vor Fabriktoren, was wage zur Thematik von Enzo Ferrari passt, aber die spezifische Erwähnung des Verbots, seinen Namen auf Autos zu setzen, wird nicht visuell erklärt. Korrektur: Eine historische Illustration oder Szene, die zeigt, wie Namensschilder von Autos entfernt werden oder ein Dokument bezüglich des Namensverbots."
+          },
+          {
+            "zeit": "00:03.18",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 0,
+            "einstellung": 1,
+            "gesprochen": "So how did Ferrari happen?",
+            "fest": false,
+            "text": "Die historische Illustration zeigt zwar Personen und die Montage eines Autoteils oder Rahmens, aber der genaue Inhalt der Frage wie die Namensentstehung von Ferrari wird hierbei rein visuell nicht direkt erklärt. Korrektur: Eine historische Szene, in der Enzo Ferrari an einem Alfa Romeo oder dem Logo arbeitet oder Dokumente aus der Gründungszeit betrachtet."
+          },
+          {
+            "zeit": "00:08.78",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 1,
+            "einstellung": 3,
+            "gesprochen": "A noncompete blocked the name for four years.",
+            "fest": false,
+            "text": "Die Szene zeigt eine historische Büroszene und Personen an einer Tür, aber kein Verbot oder Hindernis bezüglich des Namens 'Ferrari' oder eines Wettbewerbsverbots. Korrektur: Ein historisches Dokument oder eine vertragliche Vereinbarung, die ein Wettbewerbsverbot darstellt."
+          },
+          {
+            "zeit": "00:14.04",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 3,
+            "einstellung": 5,
+            "gesprochen": "So how did it survive?",
+            "fest": false,
+            "text": "Die gesprochene Frage und die Erwähnung von Kriegsausrüstung und Flugzeugmotoren wird nicht gezeigt; stattdessen ist nur ein Werkstattbesitzer zu sehen. Korrektur: Historische Dokumente oder Fabrikfotos, die die Produktion von Flugzeugmotoren während des Krieges zeigen."
+          },
+          {
+            "zeit": "00:18.73",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 4,
+            "einstellung": 7,
+            "gesprochen": "In 1943 the factory moved to Maranello.",
+            "fest": false,
+            "text": "Die gesprochene Zeile erwähnt die Verlegung der Fabrik nach Maranello im Jahr 1943. Das Bild zeigt jedoch eine Gruppe von Geschäftsleuten bei der Kartenbesprechung und stellt keine Fabrik oder deren Standort dar. Korrektur: Ein historisches Foto oder eine Illustration des Fabrikgebäudes in Maranello aus dem Jahr 1943."
+          },
+          {
+            "zeit": "00:22.07",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 4,
+            "einstellung": 8,
+            "gesprochen": "Bombed twice, it's still Ferrari's home.",
+            "fest": false,
+            "text": "Das Bild zeigt einen Mann vor einer beschädigten Wand, aber nicht die bombardierte Fabrik in Maranello als historisches oder konkretes Gebäude. Korrektur: Eine historische oder illustrierte Ansicht des Fabrikgebäudes in Maranello nach den Bombardierungen."
+          },
+          {
+            "zeit": "00:24.11",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 5,
+            "einstellung": 9,
+            "gesprochen": "By 1945 the name was Ferrari.",
+            "fest": false,
+            "text": "Die historische Namensänderung oder das Unternehmen Ferrari im Jahr 1945 wird durch einen bloßen Handschlag zweier Geschäftsleute nicht hinreichend spezifisch erklärt. Korrektur: Ein historisches Dokument, Firmenlogo oder Werksfoto von 1945 mit dem Namen Ferrari."
+          }
+        ],
+        "sekunden": 633.2,
+        "status": "geprueft",
+        "lernergebnis": {
+          "id": "47779935165-2",
+          "datum": "2026-12-07",
+          "vorher": null,
+          "nachher": null,
+          "vorher_gesperrt": true,
+          "nachher_gesperrt": true,
+          "sekunden": 633.2,
+          "aktionen": [
+            {
+              "art": "bild",
+              "variante": "illustration",
+              "index": 0
+            },
+            {
+              "art": "bild",
+              "variante": "illustration",
+              "index": 1
+            },
+            {
+              "art": "bild",
+              "variante": "illustration",
+              "index": 3
+            },
+            {
+              "art": "bild",
+              "variante": "illustration",
+              "index": 4
+            },
+            {
+              "art": "bild",
+              "variante": "illustration",
+              "index": 5
+            }
+          ],
+          "einstellungen": {
+            "stimme": "bm_george",
+            "tempo": 1.05,
+            "untertitel_profil": "ruhig",
+            "musik_pegel": null,
+            "effekt_pegel": null
+          },
+          "schwerpunkt": "bild",
+          "kategorien_vorher": {
+            "bild_passt": 2
+          },
+          "kategorien_nachher": {
+            "bild_passt": 3
+          },
+          "auswertbar": false,
+          "prompt_version": "2026-11-26.1",
+          "verbessert": false
+        }
+      }
+    ],
+    "status": "gesendet",
+    "trendcheck": "kein Kandidat mit echtem Trendsignal - freie Trendwahl",
+    "grund": "",
+    "sekunden": 1462.3,
+    "upload_titel": "ENZO'S NAME WAS BANNED: FERRARI STARTED ANYWAY"
   }
 ]

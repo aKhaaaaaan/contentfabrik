@@ -90,6 +90,13 @@ def kandidaten(verlauf, geliefert, heute, name=NAME, reicht=None):
     # (Skriptfrist, Bauversuche) liessen den Neustart Airbnb waehlen; der fast fertige Teilbau
     # (Skript, Stimme, 53/84 Bilder) waere verloren gewesen.
     schon_lang = {_norm(e.get('thema')) for e in verlauf if ist_lang(e) and e.get('status') == 'gesendet'}
+    # 07.12.2026: Gucci scheiterte am 4. und 6.12. (Bildfilter, Zeitlimit). An ZWEI Tagen gescheitert = anderes Thema;
+    # ein einzelner Fehlschlag sperrt nicht (Teilbau fortsetzen, siehe oben).
+    fehltage = {}
+    for e in verlauf:
+        if ist_lang(e) and e.get('status') != 'gesendet':
+            fehltage.setdefault(_norm(e.get('thema')), set()).add(str(e.get('datum')))
+    schon_lang |= {t for t, tage in fehltage.items() if len(tage) >= 2}
     ab = (heute - datetime.timedelta(days=SUCHFENSTER_TAGE)).isoformat()
     kandidaten = [e for e in verlauf
                   if e.get('status') == 'gesendet' and not ist_lang(e)

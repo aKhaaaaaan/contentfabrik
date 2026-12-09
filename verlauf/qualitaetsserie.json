@@ -249602,6 +249602,710 @@
         "zweitpruefer_modell": "openai/gpt-oss-120b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "48193812429.1:ai-tools-explained",
+      "run_id": "48193812429",
+      "run_attempt": "1",
+      "kanal": "ai-tools-explained",
+      "datum_utc": "2026-12-09T00:21:53.672411+00:00",
+      "ereignis": "schedule",
+      "commit": "c4035e9e1971883e5eb970f9a82d31b405d85d19",
+      "produktionsversion": "3cab23f92e7c2041bbf9570353abc668190ac3abc626dc4dcf90e080dc5605ab",
+      "videoformat": "short",
+      "thema": "Check if an image or video is AI-generated with SynthID in the Gemini app",
+      "titel": [
+        "*GEMINI* SPOTS AI FAKES",
+        "BUT ONLY GOOGLE'S"
+      ],
+      "status": "gesendet",
+      "video_sha256": "3c0f44c9bc5b24c0f9bd1602272b2fac285f0a81ba4364beefb5958b4cde6efb",
+      "video_gebaut": true,
+      "ki_story_note": 8,
+      "ki_video_note": null,
+      "prompt_version": "2026-11-26.1",
+      "sperrgruende": [
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Bewertung hook fehlt oder ist ungueltig",
+        "Video-bild_passt 2/10 unter 7/10",
+        "Video-Bewertung dynamik fehlt oder ist ungueltig",
+        "Video-Bewertung text fehlt oder ist ungueltig",
+        "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+        "Video-Bewertung tempo fehlt oder ist ungueltig",
+        "Video-Bewertung inhalt fehlt oder ist ungueltig",
+        "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+        "Video-Bewertung regeln fehlt oder ist ungueltig",
+        "Video-Bewertung story fehlt oder ist ungueltig",
+        "Einstellung 0: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt zwar ein erschrockenes Gesicht passend zum Eröffnungshook, aber es stellt keinen unsichtbaren Wasserzeichen-Schutz oder Bildbearbeitungsvorgänge dar, wie sie im Text beschrieben werden.",
+        "Einstellung 5: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eingeblendeten Text auf einem Hintergrund, aber keine visuelle Metapher oder Erklärung für den Türsteher, der nur Googles Gäste kennt.",
+        "Einstellung 7: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen Mann mit Brille und Industriehintergrund, was nicht die Aussage 'Kein Wasserzeichen? Das perfekte Foto könnte immer noch gefälscht sein' oder das Thema Bildprüfung veranschaulicht.",
+        "Offenes Problem (schwer): Das Bild zeigt zwar ein erschrockenes Gesicht passend zum Eröffnungshook, aber es stellt keinen unsichtbaren Wasserzeichen-Schutz oder Bildbearbeitungsvorgänge dar, wie sie im Text beschrieben werden. Korrektur: Eine anschauliche Grafik oder Demonstration eines digitalen Bildes mit einem eingebetteten SynthID-Wasserzeichen, das Filter- oder Kompressionsschritte übersteht.",
+        "Offenes Problem (schwer): Das Bild zeigt lediglich eingeblendeten Text auf einem Hintergrund, aber keine visuelle Metapher oder Erklärung für den Türsteher, der nur Googles Gäste kennt. Korrektur: Eine Illustration oder Szene, die einen Türsteher darstellt, der nur eine spezifische Gästeliste prüft.",
+        "Offenes Problem (schwer): Das Bild zeigt einen Mann mit Brille und Industriehintergrund, was nicht die Aussage 'Kein Wasserzeichen? Das perfekte Foto könnte immer noch gefälscht sein' oder das Thema Bildprüfung veranschaulicht. Korrektur: Ein realistisches Foto einer wunderschönen Landschaft oder Person, das zeigt, dass auch ein perfektes Bild ohne Wasserzeichen gefälscht sein kann."
+      ],
+      "einstellungen": 8,
+      "unterschiedliche_motive": 8,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "48193812429",
+        "kanal": "ai-tools-explained",
+        "datum": "2026-12-09",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "bau_fortsetzen",
+            "skript_s": 0.0,
+            "bau_s": 414.6,
+            "pruefung_s": 21.7,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 0: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt zwar ein erschrockenes Gesicht passend zum Eröffnungshook, aber es stellt keinen unsichtbaren Wasserzeichen-Schutz oder Bildbearbeitungsvorgänge dar, wie sie im Text beschrieben werden.",
+              "Einstellung 5: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eingeblendeten Text auf einem Hintergrund, aber keine visuelle Metapher oder Erklärung für den Türsteher, der nur Googles Gäste kennt.",
+              "Einstellung 7: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen Mann mit Brille und Industriehintergrund, was nicht die Aussage 'Kein Wasserzeichen? Das perfekte Foto könnte immer noch gefälscht sein' oder das Thema Bildprüfung veranschaulicht.",
+              "Offenes Problem (schwer): Das Bild zeigt zwar ein erschrockenes Gesicht passend zum Eröffnungshook, aber es stellt keinen unsichtbaren Wasserzeichen-Schutz oder Bildbearbeitungsvorgänge dar, wie sie im Text beschrieben werden. Korrektur: Eine anschauliche Grafik oder Demonstration eines digitalen Bildes mit einem eingebetteten SynthID-Wasserzeichen, das Filter- oder Kompressionsschritte übersteht.",
+              "Offenes Problem (schwer): Das Bild zeigt lediglich eingeblendeten Text auf einem Hintergrund, aber keine visuelle Metapher oder Erklärung für den Türsteher, der nur Googles Gäste kennt. Korrektur: Eine Illustration oder Szene, die einen Türsteher darstellt, der nur eine spezifische Gästeliste prüft.",
+              "Offenes Problem (schwer): Das Bild zeigt einen Mann mit Brille und Industriehintergrund, was nicht die Aussage 'Kein Wasserzeichen? Das perfekte Foto könnte immer noch gefälscht sein' oder das Thema Bildprüfung veranschaulicht. Korrektur: Ein realistisches Foto einer wunderschönen Landschaft oder Person, das zeigt, dass auch ein perfektes Bild ohne Wasserzeichen gefälscht sein kann."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "gemini:Puck",
+              "stimme": 26.3,
+              "zeitmarken": 2.4,
+              "tempo": 1.019,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 0,
+              "stuecke_neu": 8,
+              "clips_und_stuecke": 260.2,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 8,
+                "motive": 8,
+                "motive_min": 4
+              },
+              "effekte": 11,
+              "rendern": 23.0,
+              "gesamt": 414.2,
+              "videolaenge_s": 25.0,
+              "abschnitte_s": [
+                5.14,
+                1.62,
+                2.96,
+                2.14,
+                2.82,
+                2.58,
+                3.92,
+                3.81
+              ],
+              "woerter": 58,
+              "clips": {
+                "witz": 0,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:00.00",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 0,
+                "einstellung": 0,
+                "gesprochen": "One invisible watermark can survive cropping, filters and compression.",
+                "fest": false,
+                "text": "Das Bild zeigt zwar ein erschrockenes Gesicht passend zum Eröffnungshook, aber es stellt keinen unsichtbaren Wasserzeichen-Schutz oder Bildbearbeitungsvorgänge dar, wie sie im Text beschrieben werden. Korrektur: Eine anschauliche Grafik oder Demonstration eines digitalen Bildes mit einem eingebetteten SynthID-Wasserzeichen, das Filter- oder Kompressionsschritte übersteht."
+              },
+              {
+                "zeit": "00:14.68",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 5,
+                "gesprochen": "It's a bouncer who only knows Google's guests.",
+                "fest": true,
+                "text": "Das Bild zeigt lediglich eingeblendeten Text auf einem Hintergrund, aber keine visuelle Metapher oder Erklärung für den Türsteher, der nur Googles Gäste kennt. Korrektur: Eine Illustration oder Szene, die einen Türsteher darstellt, der nur eine spezifische Gästeliste prüft."
+              },
+              {
+                "zeit": "00:21.18",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 7,
+                "einstellung": 7,
+                "gesprochen": "No watermark? The perfect photo could still be fake.",
+                "fest": false,
+                "text": "Das Bild zeigt einen Mann mit Brille und Industriehintergrund, was nicht die Aussage 'Kein Wasserzeichen? Das perfekte Foto könnte immer noch gefälscht sein' oder das Thema Bildprüfung veranschaulicht. Korrektur: Ein realistisches Foto einer wunderschönen Landschaft oder Person, das zeigt, dass auch ein perfektes Bild ohne Wasserzeichen gefälscht sein kann."
+              }
+            ],
+            "sekunden": 439.9,
+            "status": "geprueft"
+          },
+          {
+            "runde": 2,
+            "art": "korrektur",
+            "status": "keine_korrektur",
+            "sekunden": 0.1
+          }
+        ],
+        "status": "gesendet",
+        "thema_eingabe": "Gemini app: check if an image or video is AI-generated with SynthID",
+        "grund": "",
+        "sekunden": 477.0,
+        "upload_titel": "GEMINI SPOTS AI FAKES, BUT ONLY GOOGLE'S | AI Tool #60b"
+      },
+      "ki_pruefung": {
+        "note": null,
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "staerken": [],
+        "probleme": [
+          {
+            "zeit": "00:00.00",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 0,
+            "einstellung": 0,
+            "gesprochen": "One invisible watermark can survive cropping, filters and compression.",
+            "fest": false,
+            "text": "Das Bild zeigt zwar ein erschrockenes Gesicht passend zum Eröffnungshook, aber es stellt keinen unsichtbaren Wasserzeichen-Schutz oder Bildbearbeitungsvorgänge dar, wie sie im Text beschrieben werden. Korrektur: Eine anschauliche Grafik oder Demonstration eines digitalen Bildes mit einem eingebetteten SynthID-Wasserzeichen, das Filter- oder Kompressionsschritte übersteht."
+          },
+          {
+            "zeit": "00:14.68",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 5,
+            "einstellung": 5,
+            "gesprochen": "It's a bouncer who only knows Google's guests.",
+            "fest": true,
+            "text": "Das Bild zeigt lediglich eingeblendeten Text auf einem Hintergrund, aber keine visuelle Metapher oder Erklärung für den Türsteher, der nur Googles Gäste kennt. Korrektur: Eine Illustration oder Szene, die einen Türsteher darstellt, der nur eine spezifische Gästeliste prüft."
+          },
+          {
+            "zeit": "00:21.18",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 7,
+            "einstellung": 7,
+            "gesprochen": "No watermark? The perfect photo could still be fake.",
+            "fest": false,
+            "text": "Das Bild zeigt einen Mann mit Brille und Industriehintergrund, was nicht die Aussage 'Kein Wasserzeichen? Das perfekte Foto könnte immer noch gefälscht sein' oder das Thema Bildprüfung veranschaulicht. Korrektur: Ein realistisches Foto einer wunderschönen Landschaft oder Person, das zeigt, dass auch ein perfektes Bild ohne Wasserzeichen gefälscht sein kann."
+          }
+        ],
+        "fazit": "Bild-Text-Pruefung nicht bestanden",
+        "technik": {
+          "dauer_s": 25.0,
+          "fps": 29.9,
+          "lufs": -14.3,
+          "befunde": []
+        },
+        "audio_pruefung": {
+          "ok": true,
+          "befunde": [],
+          "treffer": [
+            {
+              "von_s": 9.7,
+              "bis_s": 11.34,
+              "text": "like share and save this video",
+              "mittlere_wortwahrscheinlichkeit": 0.985
+            }
+          ],
+          "fenster": [
+            {
+              "name": "schluss",
+              "von_s": 5.0,
+              "bis_s": 25.5,
+              "erkannt": true
+            }
+          ],
+          "roh": {
+            "woerter": [
+              {
+                "w": "One",
+                "s": 0.0,
+                "e": 0.28,
+                "p": 0.9489504098892212
+              },
+              {
+                "w": "invisible",
+                "s": 0.28,
+                "e": 0.98,
+                "p": 0.97865229845047
+              },
+              {
+                "w": "watermark",
+                "s": 0.98,
+                "e": 1.62,
+                "p": 0.9593901038169861
+              },
+              {
+                "w": "can",
+                "s": 1.62,
+                "e": 2.08,
+                "p": 0.9718708395957947
+              },
+              {
+                "w": "survive",
+                "s": 2.08,
+                "e": 2.3,
+                "p": 0.9978228807449341
+              },
+              {
+                "w": "cropping,",
+                "s": 2.3,
+                "e": 2.96,
+                "p": 0.9927262663841248
+              },
+              {
+                "w": "filters,",
+                "s": 3.14,
+                "e": 3.5,
+                "p": 0.9958053827285767
+              },
+              {
+                "w": "and",
+                "s": 3.9,
+                "e": 4.06,
+                "p": 0.9978986978530884
+              },
+              {
+                "w": "compression.",
+                "s": 4.06,
+                "e": 4.66,
+                "p": 0.9903184175491333
+              },
+              {
+                "w": "But",
+                "s": 5.14,
+                "e": 5.16,
+                "p": 0.9681386947631836
+              },
+              {
+                "w": "who",
+                "s": 5.16,
+                "e": 5.58,
+                "p": 0.956645131111145
+              },
+              {
+                "w": "checks",
+                "s": 5.58,
+                "e": 6.1,
+                "p": 0.9789503812789917
+              },
+              {
+                "w": "it?",
+                "s": 6.1,
+                "e": 6.48,
+                "p": 0.9992114305496216
+              },
+              {
+                "w": "Uploaded",
+                "s": 6.74,
+                "e": 7.08,
+                "p": 0.6235832870006561
+              },
+              {
+                "w": "to",
+                "s": 7.08,
+                "e": 7.18,
+                "p": 0.9928654432296753
+              },
+              {
+                "w": "Gemini?",
+                "s": 7.18,
+                "e": 7.38,
+                "p": 0.9425376653671265
+              },
+              {
+                "w": "Ask",
+                "s": 7.98,
+                "e": 8.1,
+                "p": 0.9921572208404541
+              },
+              {
+                "w": "if",
+                "s": 8.1,
+                "e": 8.26,
+                "p": 0.992216944694519
+              },
+              {
+                "w": "Google",
+                "s": 8.26,
+                "e": 8.46,
+                "p": 0.9828400015830994
+              },
+              {
+                "w": "AI",
+                "s": 8.46,
+                "e": 8.88,
+                "p": 0.9753912091255188
+              },
+              {
+                "w": "made",
+                "s": 8.88,
+                "e": 9.3,
+                "p": 0.9911878108978271
+              },
+              {
+                "w": "it.",
+                "s": 9.3,
+                "e": 9.44,
+                "p": 0.9993302822113037
+              },
+              {
+                "w": "Like,",
+                "s": 9.7,
+                "e": 9.76,
+                "p": 0.9955191612243652
+              },
+              {
+                "w": "share,",
+                "s": 10.02,
+                "e": 10.3,
+                "p": 0.9300917387008667
+              },
+              {
+                "w": "and",
+                "s": 10.52,
+                "e": 10.56,
+                "p": 0.9983636736869812
+              },
+              {
+                "w": "save",
+                "s": 10.56,
+                "e": 10.88,
+                "p": 0.993509829044342
+              },
+              {
+                "w": "this",
+                "s": 10.88,
+                "e": 11.08,
+                "p": 0.9950260519981384
+              },
+              {
+                "w": "video.",
+                "s": 11.08,
+                "e": 11.34,
+                "p": 0.9993699193000793
+              },
+              {
+                "w": "So,",
+                "s": 12.1,
+                "e": 12.54,
+                "p": 0.9619141221046448
+              },
+              {
+                "w": "what's",
+                "s": 12.96,
+                "e": 13.64,
+                "p": 0.9883422553539276
+              },
+              {
+                "w": "the",
+                "s": 13.64,
+                "e": 13.98,
+                "p": 0.9490286111831665
+              },
+              {
+                "w": "catch?",
+                "s": 13.98,
+                "e": 14.24,
+                "p": 0.9864913821220398
+              },
+              {
+                "w": "It's",
+                "s": 14.7,
+                "e": 14.76,
+                "p": 0.9958154857158661
+              },
+              {
+                "w": "a",
+                "s": 14.76,
+                "e": 14.82,
+                "p": 0.9976475834846497
+              },
+              {
+                "w": "bouncer",
+                "s": 14.82,
+                "e": 15.3,
+                "p": 0.9912075102329254
+              },
+              {
+                "w": "who",
+                "s": 15.3,
+                "e": 15.5,
+                "p": 0.9929866194725037
+              },
+              {
+                "w": "only",
+                "s": 15.5,
+                "e": 15.74,
+                "p": 0.9958635568618774
+              },
+              {
+                "w": "knows",
+                "s": 15.74,
+                "e": 16.22,
+                "p": 0.9972924590110779
+              },
+              {
+                "w": "Google's",
+                "s": 16.22,
+                "e": 16.62,
+                "p": 0.9950748085975647
+              },
+              {
+                "w": "guess.",
+                "s": 16.62,
+                "e": 16.8,
+                "p": 0.34983348846435547
+              },
+              {
+                "w": "Limit",
+                "s": 17.26,
+                "e": 17.4,
+                "p": 0.9858309626579285
+              },
+              {
+                "w": "about",
+                "s": 17.4,
+                "e": 17.74,
+                "p": 0.7174450755119324
+              },
+              {
+                "w": "10",
+                "s": 17.74,
+                "e": 18.4,
+                "p": 0.9317245483398438
+              },
+              {
+                "w": "image",
+                "s": 18.4,
+                "e": 18.78,
+                "p": 0.9695349931716919
+              },
+              {
+                "w": "checks",
+                "s": 18.78,
+                "e": 19.12,
+                "p": 0.9830885529518127
+              },
+              {
+                "w": "per",
+                "s": 19.12,
+                "e": 19.38,
+                "p": 0.9665125608444214
+              },
+              {
+                "w": "24",
+                "s": 19.38,
+                "e": 19.78,
+                "p": 0.9986774325370789
+              },
+              {
+                "w": "hours.",
+                "s": 19.78,
+                "e": 20.22,
+                "p": 0.9804392457008362
+              },
+              {
+                "w": "No",
+                "s": 21.2,
+                "e": 21.46,
+                "p": 0.8978608250617981
+              },
+              {
+                "w": "watermark?",
+                "s": 21.46,
+                "e": 22.18,
+                "p": 0.990715742111206
+              },
+              {
+                "w": "The",
+                "s": 22.6,
+                "e": 22.66,
+                "p": 0.9961650371551514
+              },
+              {
+                "w": "perfect",
+                "s": 22.66,
+                "e": 23.16,
+                "p": 0.9976868629455566
+              },
+              {
+                "w": "photo",
+                "s": 23.16,
+                "e": 23.48,
+                "p": 0.9995627999305725
+              },
+              {
+                "w": "could",
+                "s": 23.48,
+                "e": 23.76,
+                "p": 0.8200850486755371
+              },
+              {
+                "w": "still",
+                "s": 23.76,
+                "e": 24.08,
+                "p": 0.9988402724266052
+              },
+              {
+                "w": "be",
+                "s": 24.08,
+                "e": 24.38,
+                "p": 0.9989261031150818
+              },
+              {
+                "w": "fake!",
+                "s": 24.38,
+                "e": 24.64,
+                "p": 0.9985274076461792
+              }
+            ],
+            "dauer_s": 25.0026875,
+            "sprache": "en"
+          },
+          "roh_key": "5c57d83b74b787c91c0499035c2fbab9821b4a824589727abc210d77aad904c7",
+          "wiederverwendet": false,
+          "bibliothek_version": "1.2.1",
+          "erkennungsmodell": "base.en",
+          "einzelpruefungen": [
+            {
+              "modell": "base.en",
+              "ok": true,
+              "befunde": []
+            }
+          ],
+          "version": 1,
+          "video_sha256": "3c0f44c9bc5b24c0f9bd1602272b2fac285f0a81ba4364beefb5958b4cde6efb",
+          "einstellungen": {
+            "modell": "base.en",
+            "device": "cpu",
+            "compute_type": "int8",
+            "language": "en",
+            "word_timestamps": true,
+            "vad_filter": true,
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "beam_size": 5
+          },
+          "videoformat": "short",
+          "dauer_s": 25.0,
+          "methode": "Unveraendertes ASR-Rohtranskript der fertigen MP4; keine Skriptangleichung"
+        },
+        "bildpruefung": {
+          "befunde": [],
+          "einstellungen": 8,
+          "motive": 8,
+          "motive_min": 4
+        },
+        "bildbezug": {
+          "version": "2026-10-15.1",
+          "video_sha256": "3c0f44c9bc5b24c0f9bd1602272b2fac285f0a81ba4364beefb5958b4cde6efb",
+          "videoformat": "short",
+          "ok": false,
+          "pruefung": [
+            {
+              "index": 0,
+              "gesehen": "Ein gemaltes Nahaufnahmegesicht eines erschrockenen Mannes mit weit aufgerissenen Augen und offenem Mund, umrahmt von einem türkisfarbenen Raster. Am oberen Bildrand sind abgeschnittene, unleserliche Textfragmente zu sehen.",
+              "note": 2,
+              "passt": false,
+              "grund": "Das Bild zeigt zwar ein erschrockenes Gesicht passend zum Eröffnungshook, aber es stellt keinen unsichtbaren Wasserzeichen-Schutz oder Bildbearbeitungsvorgänge dar, wie sie im Text beschrieben werden.",
+              "erforderliches_bild": "Eine anschauliche Grafik oder Demonstration eines digitalen Bildes mit einem eingebetteten SynthID-Wasserzeichen, das Filter- oder Kompressionsschritte übersteht."
+            },
+            {
+              "index": 1,
+              "gesehen": "Ein Chat-Fenster mit der Aufschrift AI CHAT und der Sprechblase But who checks it? sowie drei ladenden Punkten darunter.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die rhetorische Frage aus der Narration wird direkt als Text in der Chat-Oberfläche angezeigt, was den Übergang zum Thema unterstützt.",
+              "erforderliches_bild": "Ein passender Chat-Verlauf oder eine Benutzeroberfläche zur Fragestellung."
+            },
+            {
+              "index": 2,
+              "gesehen": "Ein Screenshot zeigt Textanweisungen zur Verwendung von Google Gemini, insbesondere wie man Dateien hochlädt.",
+              "note": 8,
+              "passt": true,
+              "grund": "Der Screenshot zeigt schriftliche Anweisungen zum Hochladen von Dateien in Gemini, was zur gesprochenen Handlungsanweisung passt.",
+              "erforderliches_bild": "Kein Ersatz erforderlich, da der Screenshot inhaltlich passt."
+            },
+            {
+              "index": 4,
+              "gesehen": "Ein Chat-Fenster mit der Sprechblase 'So what's the catch?' und drei ladepunkten darunter.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die rhetorische Frage leitet den nächsten Abschnitt ein, und das Bild zeigt direkt das Chat-Interface mit diesem genauen Text.",
+              "erforderliches_bild": "Ein passendes Chat-Interface mit der entsprechenden Frage."
+            },
+            {
+              "index": 5,
+              "gesehen": "Ein dunkelblauer Hintergrund mit zwei beschrifteten Rahmen, die einen Text anzeigen.",
+              "note": 2,
+              "passt": false,
+              "grund": "Das Bild zeigt lediglich eingeblendeten Text auf einem Hintergrund, aber keine visuelle Metapher oder Erklärung für den Türsteher, der nur Googles Gäste kennt.",
+              "erforderliches_bild": "Eine Illustration oder Szene, die einen Türsteher darstellt, der nur eine spezifische Gästeliste prüft."
+            },
+            {
+              "index": 6,
+              "gesehen": "Ein Informationsbild mit zwei orangefarbenen und türkisblauen Kästen, die die Aufschriften '10 IMAGE CHECKS' und '24 HOURS' zeigen.",
+              "note": 10,
+              "passt": true,
+              "grund": "Das Bild zeigt genau das Limit von 10 Bildprüfungen in 24 Stunden, das im gesprochenen Text genannt wird.",
+              "erforderliches_bild": ""
+            },
+            {
+              "index": 7,
+              "gesehen": "Ein gemaltes Porträt eines Mannes mit futuristischer Brille, auf der Ziffern zu sehen sind, vor einer Industriekulisse.",
+              "note": 2,
+              "passt": false,
+              "grund": "Das Bild zeigt einen Mann mit Brille und Industriehintergrund, was nicht die Aussage 'Kein Wasserzeichen? Das perfekte Foto könnte immer noch gefälscht sein' oder das Thema Bildprüfung veranschaulicht.",
+              "erforderliches_bild": "Ein realistisches Foto einer wunderschönen Landschaft oder Person, das zeigt, dass auch ein perfektes Bild ohne Wasserzeichen gefälscht sein kann."
+            }
+          ],
+          "befunde": [
+            "Einstellung 0: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt zwar ein erschrockenes Gesicht passend zum Eröffnungshook, aber es stellt keinen unsichtbaren Wasserzeichen-Schutz oder Bildbearbeitungsvorgänge dar, wie sie im Text beschrieben werden.",
+            "Einstellung 5: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eingeblendeten Text auf einem Hintergrund, aber keine visuelle Metapher oder Erklärung für den Türsteher, der nur Googles Gäste kennt.",
+            "Einstellung 7: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen Mann mit Brille und Industriehintergrund, was nicht die Aussage 'Kein Wasserzeichen? Das perfekte Foto könnte immer noch gefälscht sein' oder das Thema Bildprüfung veranschaulicht."
+          ],
+          "modelle": [
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest"
+          ],
+          "einstellungen": 8,
+          "ausgenommen": [
+            3
+          ],
+          "vorgeprueft": [],
+          "zitat_belegt": []
+        },
+        "bildbezug_pflicht": true,
+        "video_sha256": "3c0f44c9bc5b24c0f9bd1602272b2fac285f0a81ba4364beefb5958b4cde6efb",
+        "prompt_version": "2026-11-26.1"
+      },
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [],
+        "modell": "gemini-flash-lite-latest",
+        "zweitpruefer_modell": "qwen/qwen3.8-27b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

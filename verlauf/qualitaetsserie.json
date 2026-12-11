@@ -254899,6 +254899,1213 @@
         "zweitpruefer_modell": "openai/gpt-oss-120b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "48791574126.1:business-origin-stories",
+      "run_id": "48791574126",
+      "run_attempt": "1",
+      "kanal": "business-origin-stories",
+      "datum_utc": "2026-12-11T13:52:44.853126+00:00",
+      "ereignis": "workflow_dispatch",
+      "commit": "5d716c6e0afd611376848d6d0ae01540201b7863",
+      "produktionsversion": "da40024a0eebcc9ab3dc7467d9431f758821236115c2b61385adb46439dbce74",
+      "videoformat": "short",
+      "thema": "Airbus",
+      "titel": [
+        "AIRBUS'S FIRST JET",
+        "SLOW SALES, CALLS TO END"
+      ],
+      "status": "gesendet",
+      "video_sha256": "919ab7ef66b879eeb7686894d5d3da34eb6471b1a9045d75a86100619c05aa98",
+      "video_gebaut": true,
+      "ki_story_note": 7,
+      "ki_video_note": null,
+      "prompt_version": "2026-11-26.1",
+      "sperrgruende": [
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Bewertung hook fehlt oder ist ungueltig",
+        "Video-bild_passt 3/10 unter 7/10",
+        "Video-Bewertung dynamik fehlt oder ist ungueltig",
+        "Video-Bewertung text fehlt oder ist ungueltig",
+        "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+        "Video-Bewertung tempo fehlt oder ist ungueltig",
+        "Video-Bewertung inhalt fehlt oder ist ungueltig",
+        "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+        "Video-Bewertung regeln fehlt oder ist ungueltig",
+        "Video-Bewertung story fehlt oder ist ungueltig",
+        "Einstellung 5: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine historische Werkstatt- oder Lagerszene mit Fahrzeugen und Personen, jedoch wird das konkrete historische Flugzeug A300 aus dem Jahr 1972 nicht gezeigt.",
+        "Einstellung 10: Bild passt nicht zum Sprechtext (3/10): Die gesprochenen Worte 'Sales rose sharply' (Verkäufe stiegen stark an) beschreiben wirtschaftliches Wachstum, was nicht direkt als steigende Verkaufszahlen in einem Regal voller Flugzeugteile visualisiert werden kann.",
+        "Offenes Problem (schwer): Das Bild zeigt eine historische Werkstatt- oder Lagerszene mit Fahrzeugen und Personen, jedoch wird das konkrete historische Flugzeug A300 aus dem Jahr 1972 nicht gezeigt. Korrektur: Eine historische Illustration oder Darstellung des Airbus A300 Flugzeugs von 1972 in der Produktion oder im Flug.",
+        "Offenes Problem (schwer): Die gesprochenen Worte 'Sales rose sharply' (Verkäufe stiegen stark an) beschreiben wirtschaftliches Wachstum, was nicht direkt als steigende Verkaufszahlen in einem Regal voller Flugzeugteile visualisiert werden kann. Korrektur: Ein passendes Bild würde ein Diagramm mit steigenden Verkaufszahlen oder eine Grafik zur Umsatzentwicklung des A300 zeigen."
+      ],
+      "einstellungen": 13,
+      "unterschiedliche_motive": 13,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "48791574126",
+        "kanal": "business-origin-stories",
+        "datum": "2026-12-11",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "bau_fortsetzen",
+            "skript_s": 0.0,
+            "bau_s": 962.1,
+            "pruefung_s": 41.5,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 4: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine allgemeine, stilisierte Person und keine Verbindung zu Airbus oder Verkehrsflugzeugen.",
+              "Einstellung 5: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt eine allgemeine, illustrierte Fabrikszene, aber weder ein Flugzeug, noch die A300 oder irgendeinen Bezug zur Luftfahrtindustrie.",
+              "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Das gezeigte Bild ist ein stilisiertes, generisches Porträt eines Mannes und zeigt in keiner Weise das Airbus A300-Flugzeug oder die wirtschaftliche Situation der damaligen Verkäufe.",
+              "Einstellung 10: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt eine generische Gruppe von Menschen bei einer Unterhaltung, aber es gibt keinen visuellen Bezug zu steigenden Verkaufszahlen oder der Luftfahrtindustrie.",
+              "Offenes Problem (schwer): Das Bild zeigt lediglich eine allgemeine, stilisierte Person und keine Verbindung zu Airbus oder Verkehrsflugzeugen. Korrektur: Ein historisches Foto oder eine Illustration des Airbus A300, der neben amerikanischen Konkurrenzmodellen wie der Douglas DC-10 oder Lockheed L-1011 zu sehen ist.",
+              "Offenes Problem (schwer): Das Bild zeigt eine allgemeine, illustrierte Fabrikszene, aber weder ein Flugzeug, noch die A300 oder irgendeinen Bezug zur Luftfahrtindustrie. Korrektur: Ein Foto oder eine historische Darstellung der Airbus A300 in einer Produktionshalle oder im Flug.",
+              "Offenes Problem (schwer): Das gezeigte Bild ist ein stilisiertes, generisches Porträt eines Mannes und zeigt in keiner Weise das Airbus A300-Flugzeug oder die wirtschaftliche Situation der damaligen Verkäufe. Korrektur: Ein Archivfoto oder eine historische Aufnahme des Airbus A300-Flugzeugs am Flughafen oder in der Produktion.",
+              "Offenes Problem (schwer): Das Bild zeigt eine generische Gruppe von Menschen bei einer Unterhaltung, aber es gibt keinen visuellen Bezug zu steigenden Verkaufszahlen oder der Luftfahrtindustrie. Korrektur: Ein Diagramm, das den Anstieg der Verkaufszahlen des A300 zeigt, oder eine visuelle Darstellung, wie das Flugzeug in einer betriebsamen Flughafen- oder Wartungsumgebung steht."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 56.6,
+              "zeitmarken": 4.4,
+              "tempo": 1.5,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 0,
+              "stuecke_neu": 13,
+              "clips_und_stuecke": 507.1,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 13,
+                "motive": 12,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 60.2,
+              "gesamt": 961.7,
+              "videolaenge_s": 45.6,
+              "abschnitte_s": [
+                6.81,
+                6.99,
+                6.45,
+                7.43,
+                4.77,
+                8.18,
+                4.96
+              ],
+              "woerter": 101,
+              "clips": {
+                "witz": 2,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:10.30",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 1,
+                "einstellung": 4,
+                "gesprochen": "built to rival American wide-body airliners.",
+                "fest": false,
+                "text": "Das Bild zeigt lediglich eine allgemeine, stilisierte Person und keine Verbindung zu Airbus oder Verkehrsflugzeugen. Korrektur: Ein historisches Foto oder eine Illustration des Airbus A300, der neben amerikanischen Konkurrenzmodellen wie der Douglas DC-10 oder Lockheed L-1011 zu sehen ist."
+              },
+              {
+                "zeit": "00:13.80",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 2,
+                "einstellung": 5,
+                "gesprochen": "The A300 launched in 1972,",
+                "fest": false,
+                "text": "Das Bild zeigt eine allgemeine, illustrierte Fabrikszene, aber weder ein Flugzeug, noch die A300 oder irgendeinen Bezug zur Luftfahrtindustrie. Korrektur: Ein Foto oder eine historische Darstellung der Airbus A300 in einer Produktionshalle oder im Flug."
+              },
+              {
+                "zeit": "00:17.02",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 2,
+                "einstellung": 6,
+                "gesprochen": "the first wide-body twinjet. Early sales stayed slow.",
+                "fest": false,
+                "text": "Das gezeigte Bild ist ein stilisiertes, generisches Porträt eines Mannes und zeigt in keiner Weise das Airbus A300-Flugzeug oder die wirtschaftliche Situation der damaligen Verkäufe. Korrektur: Ein Archivfoto oder eine historische Aufnahme des Airbus A300-Flugzeugs am Flughafen oder in der Produktion."
+              },
+              {
+                "zeit": "00:32.44",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 10,
+                "gesprochen": "Sales rose sharply.",
+                "fest": false,
+                "text": "Das Bild zeigt eine generische Gruppe von Menschen bei einer Unterhaltung, aber es gibt keinen visuellen Bezug zu steigenden Verkaufszahlen oder der Luftfahrtindustrie. Korrektur: Ein Diagramm, das den Anstieg der Verkaufszahlen des A300 zeigt, oder eine visuelle Darstellung, wie das Flugzeug in einer betriebsamen Flughafen- oder Wartungsumgebung steht."
+              }
+            ],
+            "sekunden": 1008.0,
+            "status": "geprueft"
+          },
+          {
+            "runde": 2,
+            "art": "korrektur",
+            "plan": {
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 1
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 2
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 5
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "offen": [],
+              "teile": [
+                1,
+                2,
+                5
+              ],
+              "schwerpunkt": "bild",
+              "prompt_version": "2026-11-26.1"
+            },
+            "skript_s": 1.3,
+            "bau_s": 514.1,
+            "pruefung_s": 20.0,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 3/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 5: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine historische Werkstatt- oder Lagerszene mit Fahrzeugen und Personen, jedoch wird das konkrete historische Flugzeug A300 aus dem Jahr 1972 nicht gezeigt.",
+              "Einstellung 10: Bild passt nicht zum Sprechtext (3/10): Die gesprochenen Worte 'Sales rose sharply' (Verkäufe stiegen stark an) beschreiben wirtschaftliches Wachstum, was nicht direkt als steigende Verkaufszahlen in einem Regal voller Flugzeugteile visualisiert werden kann.",
+              "Offenes Problem (schwer): Das Bild zeigt eine historische Werkstatt- oder Lagerszene mit Fahrzeugen und Personen, jedoch wird das konkrete historische Flugzeug A300 aus dem Jahr 1972 nicht gezeigt. Korrektur: Eine historische Illustration oder Darstellung des Airbus A300 Flugzeugs von 1972 in der Produktion oder im Flug.",
+              "Offenes Problem (schwer): Die gesprochenen Worte 'Sales rose sharply' (Verkäufe stiegen stark an) beschreiben wirtschaftliches Wachstum, was nicht direkt als steigende Verkaufszahlen in einem Regal voller Flugzeugteile visualisiert werden kann. Korrektur: Ein passendes Bild würde ein Diagramm mit steigenden Verkaufszahlen oder eine Grafik zur Umsatzentwicklung des A300 zeigen."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 52.8,
+              "zeitmarken": 4.0,
+              "tempo": 1.5,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 9,
+              "stuecke_neu": 4,
+              "bilder_vereinfacht": 1,
+              "clips_und_stuecke": 201.4,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 13,
+                "motive": 13,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 62.3,
+              "gesamt": 513.0,
+              "videolaenge_s": 45.6,
+              "abschnitte_s": [
+                6.81,
+                6.99,
+                6.45,
+                7.43,
+                4.77,
+                8.18,
+                4.96
+              ],
+              "woerter": 101,
+              "clips": {
+                "witz": 3,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 3
+            },
+            "probleme": [
+              {
+                "zeit": "00:13.80",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 2,
+                "einstellung": 5,
+                "gesprochen": "The A300 launched in 1972,",
+                "fest": false,
+                "text": "Das Bild zeigt eine historische Werkstatt- oder Lagerszene mit Fahrzeugen und Personen, jedoch wird das konkrete historische Flugzeug A300 aus dem Jahr 1972 nicht gezeigt. Korrektur: Eine historische Illustration oder Darstellung des Airbus A300 Flugzeugs von 1972 in der Produktion oder im Flug."
+              },
+              {
+                "zeit": "00:32.44",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 10,
+                "gesprochen": "Sales rose sharply.",
+                "fest": false,
+                "text": "Die gesprochenen Worte 'Sales rose sharply' (Verkäufe stiegen stark an) beschreiben wirtschaftliches Wachstum, was nicht direkt als steigende Verkaufszahlen in einem Regal voller Flugzeugteile visualisiert werden kann. Korrektur: Ein passendes Bild würde ein Diagramm mit steigenden Verkaufszahlen oder eine Grafik zur Umsatzentwicklung des A300 zeigen."
+              }
+            ],
+            "sekunden": 539.0,
+            "status": "geprueft",
+            "lernergebnis": {
+              "id": "48791574126-2",
+              "datum": "2026-12-11",
+              "vorher": null,
+              "nachher": null,
+              "vorher_gesperrt": true,
+              "nachher_gesperrt": true,
+              "sekunden": 539.0,
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 1
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 2
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 5
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "schwerpunkt": "bild",
+              "kategorien_vorher": {
+                "bild_passt": 2
+              },
+              "kategorien_nachher": {
+                "bild_passt": 3
+              },
+              "auswertbar": false,
+              "prompt_version": "2026-11-26.1",
+              "verbessert": false
+            }
+          },
+          {
+            "runde": 3,
+            "art": "korrektur",
+            "status": "keine_korrektur",
+            "sekunden": 0.8
+          }
+        ],
+        "status": "gesendet",
+        "thema_eingabe": "Airbus",
+        "grund": "",
+        "sekunden": 1595.9,
+        "upload_titel": "AIRBUS'S FIRST JET: SLOW SALES, CALLS TO END"
+      },
+      "ki_pruefung": {
+        "note": null,
+        "kategorien": {
+          "bild_passt": 3
+        },
+        "staerken": [],
+        "probleme": [
+          {
+            "zeit": "00:13.80",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 2,
+            "einstellung": 5,
+            "gesprochen": "The A300 launched in 1972,",
+            "fest": false,
+            "text": "Das Bild zeigt eine historische Werkstatt- oder Lagerszene mit Fahrzeugen und Personen, jedoch wird das konkrete historische Flugzeug A300 aus dem Jahr 1972 nicht gezeigt. Korrektur: Eine historische Illustration oder Darstellung des Airbus A300 Flugzeugs von 1972 in der Produktion oder im Flug."
+          },
+          {
+            "zeit": "00:32.44",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 5,
+            "einstellung": 10,
+            "gesprochen": "Sales rose sharply.",
+            "fest": false,
+            "text": "Die gesprochenen Worte 'Sales rose sharply' (Verkäufe stiegen stark an) beschreiben wirtschaftliches Wachstum, was nicht direkt als steigende Verkaufszahlen in einem Regal voller Flugzeugteile visualisiert werden kann. Korrektur: Ein passendes Bild würde ein Diagramm mit steigenden Verkaufszahlen oder eine Grafik zur Umsatzentwicklung des A300 zeigen."
+          }
+        ],
+        "fazit": "Bild-Text-Pruefung nicht bestanden",
+        "technik": {
+          "dauer_s": 45.6,
+          "fps": 30.0,
+          "lufs": -11.1,
+          "befunde": []
+        },
+        "audio_pruefung": {
+          "ok": true,
+          "befunde": [],
+          "treffer": [
+            {
+              "von_s": 40.98,
+              "bis_s": 42.48,
+              "text": "like share and save this video",
+              "mittlere_wortwahrscheinlichkeit": 0.966
+            }
+          ],
+          "fenster": [
+            {
+              "name": "schluss",
+              "von_s": 25.6,
+              "bis_s": 46.1,
+              "erkannt": true
+            }
+          ],
+          "roh": {
+            "woerter": [
+              {
+                "w": "Airbus's",
+                "s": 0.0,
+                "e": 0.4,
+                "p": 0.46360133588314056
+              },
+              {
+                "w": "first",
+                "s": 0.4,
+                "e": 0.66,
+                "p": 0.9928337335586548
+              },
+              {
+                "w": "jet",
+                "s": 0.66,
+                "e": 1.12,
+                "p": 0.5195585489273071
+              },
+              {
+                "w": "sold",
+                "s": 1.12,
+                "e": 1.4,
+                "p": 0.9649437069892883
+              },
+              {
+                "w": "slowly.",
+                "s": 1.4,
+                "e": 1.86,
+                "p": 0.9971621036529541
+              },
+              {
+                "w": "Some",
+                "s": 2.54,
+                "e": 2.72,
+                "p": 0.9936572909355164
+              },
+              {
+                "w": "wanted",
+                "s": 2.72,
+                "e": 3.1,
+                "p": 0.9910866618156433
+              },
+              {
+                "w": "the",
+                "s": 3.1,
+                "e": 3.28,
+                "p": 0.993691086769104
+              },
+              {
+                "w": "program",
+                "s": 3.28,
+                "e": 3.56,
+                "p": 0.6689063906669617
+              },
+              {
+                "w": "ended.",
+                "s": 3.56,
+                "e": 4.0,
+                "p": 0.9831106662750244
+              },
+              {
+                "w": "So",
+                "s": 5.2,
+                "e": 5.38,
+                "p": 0.9360820055007935
+              },
+              {
+                "w": "what",
+                "s": 5.38,
+                "e": 5.6,
+                "p": 0.7167114615440369
+              },
+              {
+                "w": "saved",
+                "s": 5.6,
+                "e": 5.86,
+                "p": 0.9399179816246033
+              },
+              {
+                "w": "it?",
+                "s": 5.86,
+                "e": 6.1,
+                "p": 0.9958712458610535
+              },
+              {
+                "w": "Airbus",
+                "s": 7.04,
+                "e": 7.32,
+                "p": 0.9145427942276001
+              },
+              {
+                "w": "began",
+                "s": 7.32,
+                "e": 7.68,
+                "p": 0.996174156665802
+              },
+              {
+                "w": "in",
+                "s": 7.68,
+                "e": 7.94,
+                "p": 0.9959290623664856
+              },
+              {
+                "w": "1970",
+                "s": 7.94,
+                "e": 8.62,
+                "p": 0.9952951073646545
+              },
+              {
+                "w": "as",
+                "s": 8.62,
+                "e": 9.62,
+                "p": 0.9452837705612183
+              },
+              {
+                "w": "a",
+                "s": 9.62,
+                "e": 9.7,
+                "p": 0.993949294090271
+              },
+              {
+                "w": "European",
+                "s": 9.7,
+                "e": 9.98,
+                "p": 0.997812032699585
+              },
+              {
+                "w": "consortium",
+                "s": 9.98,
+                "e": 10.6,
+                "p": 0.9368364810943604
+              },
+              {
+                "w": "built",
+                "s": 11.02,
+                "e": 11.32,
+                "p": 0.6100698709487915
+              },
+              {
+                "w": "to",
+                "s": 11.32,
+                "e": 11.5,
+                "p": 0.9973894953727722
+              },
+              {
+                "w": "rival",
+                "s": 11.5,
+                "e": 11.7,
+                "p": 0.9989780187606812
+              },
+              {
+                "w": "American",
+                "s": 11.7,
+                "e": 12.3,
+                "p": 0.9895490407943726
+              },
+              {
+                "w": "wide",
+                "s": 12.3,
+                "e": 12.6,
+                "p": 0.7659491896629333
+              },
+              {
+                "w": "-body",
+                "s": 12.6,
+                "e": 12.9,
+                "p": 0.7262439578771591
+              },
+              {
+                "w": "airliners.",
+                "s": 12.9,
+                "e": 13.3,
+                "p": 0.957061767578125
+              },
+              {
+                "w": "The",
+                "s": 14.18,
+                "e": 14.22,
+                "p": 0.9927217364311218
+              },
+              {
+                "w": "A300",
+                "s": 14.22,
+                "e": 14.62,
+                "p": 0.8532520830631256
+              },
+              {
+                "w": "launched",
+                "s": 14.62,
+                "e": 15.26,
+                "p": 0.7044315338134766
+              },
+              {
+                "w": "in",
+                "s": 15.26,
+                "e": 15.66,
+                "p": 0.9928775429725647
+              },
+              {
+                "w": "1972,",
+                "s": 15.66,
+                "e": 16.7,
+                "p": 0.9966932535171509
+              },
+              {
+                "w": "the",
+                "s": 17.3,
+                "e": 17.44,
+                "p": 0.9752717614173889
+              },
+              {
+                "w": "first",
+                "s": 17.44,
+                "e": 17.66,
+                "p": 0.996283233165741
+              },
+              {
+                "w": "wide",
+                "s": 17.66,
+                "e": 17.92,
+                "p": 0.9937484264373779
+              },
+              {
+                "w": "-body",
+                "s": 17.92,
+                "e": 18.28,
+                "p": 0.9531136453151703
+              },
+              {
+                "w": "twin",
+                "s": 18.28,
+                "e": 18.44,
+                "p": 0.7322605848312378
+              },
+              {
+                "w": "jet.",
+                "s": 18.44,
+                "e": 18.66,
+                "p": 0.4804491102695465
+              },
+              {
+                "w": "Early",
+                "s": 19.0,
+                "e": 19.12,
+                "p": 0.8410105109214783
+              },
+              {
+                "w": "sales",
+                "s": 19.12,
+                "e": 19.28,
+                "p": 0.8911294937133789
+              },
+              {
+                "w": "stayed",
+                "s": 19.28,
+                "e": 19.6,
+                "p": 0.9733574986457825
+              },
+              {
+                "w": "slow.",
+                "s": 19.6,
+                "e": 19.82,
+                "p": 0.9934777021408081
+              },
+              {
+                "w": "What",
+                "s": 20.82,
+                "e": 20.86,
+                "p": 0.9934468865394592
+              },
+              {
+                "w": "changed?",
+                "s": 20.86,
+                "e": 21.12,
+                "p": 0.9975128173828125
+              },
+              {
+                "w": "1976",
+                "s": 23.08,
+                "e": 23.08,
+                "p": 0.9271132946014404
+              },
+              {
+                "w": "is",
+                "s": 23.08,
+                "e": 23.96,
+                "p": 0.9480645656585693
+              },
+              {
+                "w": "etops",
+                "s": 23.96,
+                "e": 24.26,
+                "p": 0.30453934520483017
+              },
+              {
+                "w": "90",
+                "s": 24.26,
+                "e": 24.56,
+                "p": 0.44744372367858887
+              },
+              {
+                "w": "allowed",
+                "s": 24.56,
+                "e": 25.28,
+                "p": 0.4712148904800415
+              },
+              {
+                "w": "twin",
+                "s": 25.28,
+                "e": 25.56,
+                "p": 0.9312703609466553
+              },
+              {
+                "w": "jets",
+                "s": 25.56,
+                "e": 25.76,
+                "p": 0.9428452253341675
+              },
+              {
+                "w": "up",
+                "s": 25.76,
+                "e": 26.1,
+                "p": 0.985739529132843
+              },
+              {
+                "w": "to",
+                "s": 26.1,
+                "e": 26.24,
+                "p": 0.9963659048080444
+              },
+              {
+                "w": "90",
+                "s": 26.24,
+                "e": 26.42,
+                "p": 0.9886399507522583
+              },
+              {
+                "w": "minutes",
+                "s": 26.42,
+                "e": 26.66,
+                "p": 0.991862416267395
+              },
+              {
+                "w": "from",
+                "s": 26.66,
+                "e": 26.92,
+                "p": 0.9954328536987305
+              },
+              {
+                "w": "airports.",
+                "s": 26.92,
+                "e": 27.08,
+                "p": 0.9893278479576111
+              },
+              {
+                "w": "airports.",
+                "s": 27.08,
+                "e": 27.28,
+                "p": 0.5801073312759399
+              },
+              {
+                "w": "The",
+                "s": 28.06,
+                "e": 28.08,
+                "p": 0.9680019617080688
+              },
+              {
+                "w": "A",
+                "s": 28.08,
+                "e": 28.22,
+                "p": 0.9882927536964417
+              },
+              {
+                "w": "-300",
+                "s": 28.22,
+                "e": 28.46,
+                "p": 0.8159796595573425
+              },
+              {
+                "w": "could",
+                "s": 28.46,
+                "e": 29.08,
+                "p": 0.9741315245628357
+              },
+              {
+                "w": "cross",
+                "s": 29.08,
+                "e": 29.3,
+                "p": 0.9979578256607056
+              },
+              {
+                "w": "the",
+                "s": 29.3,
+                "e": 29.48,
+                "p": 0.9921782612800598
+              },
+              {
+                "w": "North",
+                "s": 29.48,
+                "e": 29.64,
+                "p": 0.8983163833618164
+              },
+              {
+                "w": "Atlantic,",
+                "s": 29.64,
+                "e": 29.84,
+                "p": 0.9962265491485596
+              },
+              {
+                "w": "Bay",
+                "s": 30.44,
+                "e": 30.52,
+                "p": 0.9773432016372681
+              },
+              {
+                "w": "of",
+                "s": 30.52,
+                "e": 30.7,
+                "p": 0.9948476552963257
+              },
+              {
+                "w": "Bengal",
+                "s": 30.7,
+                "e": 30.86,
+                "p": 0.990090012550354
+              },
+              {
+                "w": "and",
+                "s": 30.86,
+                "e": 31.4,
+                "p": 0.7243323922157288
+              },
+              {
+                "w": "Indian",
+                "s": 31.4,
+                "e": 31.62,
+                "p": 0.9773700833320618
+              },
+              {
+                "w": "Ocean.",
+                "s": 31.62,
+                "e": 31.96,
+                "p": 0.9849136471748352
+              },
+              {
+                "w": "Sales",
+                "s": 33.08,
+                "e": 33.08,
+                "p": 0.9263944029808044
+              },
+              {
+                "w": "rose",
+                "s": 33.08,
+                "e": 33.28,
+                "p": 0.9984020590782166
+              },
+              {
+                "w": "sharply.",
+                "s": 33.28,
+                "e": 33.7,
+                "p": 0.998907208442688
+              },
+              {
+                "w": "The",
+                "s": 34.66,
+                "e": 34.92,
+                "p": 0.9786056876182556
+              },
+              {
+                "w": "slow",
+                "s": 34.92,
+                "e": 35.12,
+                "p": 0.77590411901474
+              },
+              {
+                "w": "seller",
+                "s": 35.12,
+                "e": 35.44,
+                "p": 0.4603899121284485
+              },
+              {
+                "w": "became",
+                "s": 35.44,
+                "e": 35.98,
+                "p": 0.9792616367340088
+              },
+              {
+                "w": "a",
+                "s": 35.98,
+                "e": 36.16,
+                "p": 0.9784310460090637
+              },
+              {
+                "w": "more",
+                "s": 36.16,
+                "e": 36.3,
+                "p": 0.9979217648506165
+              },
+              {
+                "w": "efficient",
+                "s": 36.3,
+                "e": 36.64,
+                "p": 0.9957544803619385
+              },
+              {
+                "w": "alternative",
+                "s": 36.64,
+                "e": 37.08,
+                "p": 0.9976288676261902
+              },
+              {
+                "w": "to",
+                "s": 37.08,
+                "e": 37.74,
+                "p": 0.9935008883476257
+              },
+              {
+                "w": "rival",
+                "s": 37.74,
+                "e": 37.96,
+                "p": 0.9918799996376038
+              },
+              {
+                "w": "tri",
+                "s": 37.96,
+                "e": 38.22,
+                "p": 0.9018088579177856
+              },
+              {
+                "w": "-jets",
+                "s": 38.22,
+                "e": 38.52,
+                "p": 0.7534826993942261
+              },
+              {
+                "w": "and",
+                "s": 38.52,
+                "e": 38.92,
+                "p": 0.9691115021705627
+              },
+              {
+                "w": "four",
+                "s": 38.92,
+                "e": 39.12,
+                "p": 0.41383326053619385
+              },
+              {
+                "w": "-engined",
+                "s": 39.12,
+                "e": 39.5,
+                "p": 0.8274597724278768
+              },
+              {
+                "w": "aircraft.",
+                "s": 39.5,
+                "e": 39.78,
+                "p": 0.9966664910316467
+              },
+              {
+                "w": "Be",
+                "s": 40.62,
+                "e": 40.66,
+                "p": 0.9917955994606018
+              },
+              {
+                "w": "sure",
+                "s": 40.66,
+                "e": 40.84,
+                "p": 0.9993382096290588
+              },
+              {
+                "w": "to",
+                "s": 40.84,
+                "e": 40.98,
+                "p": 0.9938217401504517
+              },
+              {
+                "w": "like,",
+                "s": 40.98,
+                "e": 41.16,
+                "p": 0.9688333868980408
+              },
+              {
+                "w": "share",
+                "s": 41.32,
+                "e": 41.54,
+                "p": 0.9979946613311768
+              },
+              {
+                "w": "and",
+                "s": 41.54,
+                "e": 41.8,
+                "p": 0.8628826141357422
+              },
+              {
+                "w": "save",
+                "s": 41.8,
+                "e": 42.0,
+                "p": 0.9859142303466797
+              },
+              {
+                "w": "this",
+                "s": 42.0,
+                "e": 42.2,
+                "p": 0.98385089635849
+              },
+              {
+                "w": "video,",
+                "s": 42.2,
+                "e": 42.48,
+                "p": 0.9979019165039062
+              },
+              {
+                "w": "which",
+                "s": 42.86,
+                "e": 42.92,
+                "p": 0.9936050772666931
+              },
+              {
+                "w": "company",
+                "s": 42.92,
+                "e": 43.22,
+                "p": 0.9862441420555115
+              },
+              {
+                "w": "next?",
+                "s": 43.22,
+                "e": 43.56,
+                "p": 0.9489110708236694
+              },
+              {
+                "w": "Comment",
+                "s": 44.1,
+                "e": 44.2,
+                "p": 0.9912097454071045
+              },
+              {
+                "w": "and",
+                "s": 44.2,
+                "e": 44.5,
+                "p": 0.9920965433120728
+              },
+              {
+                "w": "follow",
+                "s": 44.5,
+                "e": 44.7,
+                "p": 0.993593156337738
+              },
+              {
+                "w": "for",
+                "s": 44.7,
+                "e": 45.02,
+                "p": 0.9900376796722412
+              },
+              {
+                "w": "more!",
+                "s": 45.02,
+                "e": 45.2,
+                "p": 0.9992165565490723
+              }
+            ],
+            "dauer_s": 45.568,
+            "sprache": "en"
+          },
+          "roh_key": "8027bff39ef0e9da9ef28597756e9f8e42c8d4c4ffca9aea82ec20c7196e305a",
+          "wiederverwendet": false,
+          "bibliothek_version": "1.2.1",
+          "erkennungsmodell": "base.en",
+          "einzelpruefungen": [
+            {
+              "modell": "base.en",
+              "ok": true,
+              "befunde": []
+            }
+          ],
+          "version": 1,
+          "video_sha256": "919ab7ef66b879eeb7686894d5d3da34eb6471b1a9045d75a86100619c05aa98",
+          "einstellungen": {
+            "modell": "base.en",
+            "device": "cpu",
+            "compute_type": "int8",
+            "language": "en",
+            "word_timestamps": true,
+            "vad_filter": true,
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "beam_size": 5
+          },
+          "videoformat": "short",
+          "dauer_s": 45.6,
+          "methode": "Unveraendertes ASR-Rohtranskript der fertigen MP4; keine Skriptangleichung"
+        },
+        "bildpruefung": {
+          "befunde": [],
+          "einstellungen": 13,
+          "motive": 13,
+          "motive_min": 8
+        },
+        "bildbezug": {
+          "version": "2026-10-15.1",
+          "video_sha256": "919ab7ef66b879eeb7686894d5d3da34eb6471b1a9045d75a86100619c05aa98",
+          "videoformat": "short",
+          "ok": false,
+          "pruefung": [
+            {
+              "index": 0,
+              "gesehen": "Ein stilisiertes Bild eines Flugzeugs steht in einem Hangar mit dem Text 'SOLD SLOWLY' im Vordergrund.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild stellt das Thema 'Airbus erstes Flugzeug' und den langsamen Absatz visuell dar, passend zum gesprochenen Satz.",
+              "erforderliches_bild": "Keines, das Bild illustriert den Inhalt angemessen."
+            },
+            {
+              "index": 1,
+              "gesehen": "Zwei Arbeiter in blauer Arbeitskleidung und Arbeitshandschuhen arbeiten in einer großen Flugzeughalle an der Montage eines Flugzeugrumpfes. Sie schieben zwei große Rumpfsegmente eines Passagierflugzeugs zusammen.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild illustriert den Bau und die Montage von Airbus-Flugzeugen in einer Fertigungshalle. Dies passt zum Thema der Entstehung und der frühen Unternehmensgeschichte von Airbus, auch wenn es keine direkte Darstellung der Debatte über das Ende des Programms ist.",
+              "erforderliches_bild": "Das Bild ist passend als atmosphärische Illustration der industriellen Produktion des Airbus-Programms."
+            },
+            {
+              "index": 2,
+              "gesehen": "Ein gemaltes Bild eines großen zweistrahligen Verkehrsflugzeugs, das in den Himmel steigt.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt eine A300 (oder ein sehr ähnliches Flugzeug), welches das Thema des Airbus-Programms und dessen erster Jets direkt visualisiert und den Übergang zur rhetorischen Frage unterstützt.",
+              "erforderliches_bild": "n/a"
+            },
+            {
+              "index": 5,
+              "gesehen": "In einer Lagerhalle stehen mehrere historische Lastwagen und Autos vor großen Fenstern, während im Vordergrund eine Gruppe von Arbeitern und Geschäftsleuten versammelt ist.",
+              "note": 3,
+              "passt": false,
+              "grund": "Das Bild zeigt eine historische Werkstatt- oder Lagerszene mit Fahrzeugen und Personen, jedoch wird das konkrete historische Flugzeug A300 aus dem Jahr 1972 nicht gezeigt.",
+              "erforderliches_bild": "Eine historische Illustration oder Darstellung des Airbus A300 Flugzeugs von 1972 in der Produktion oder im Flug."
+            },
+            {
+              "index": 6,
+              "gesehen": "In einem Hangar steht ein Flugzeug mit silbernem Rumpf, das dem Airbus A300 ähnelt, während ein Pilot aus dem Cockpitfenster schaut.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt einen silbernen Weitrumpf-Twinjet im Hangar, was gut zum historischen Flugzeugmodell Airbus A300 aus der Erzählung passt.",
+              "erforderliches_bild": "Kein Ersatz erforderlich, das Bild passt inhaltlich."
+            },
+            {
+              "index": 8,
+              "gesehen": "Das Bild zeigt zwei Textfelder mit den Inhalten '90 ALLOWED TWINJETS' und '90 MINUTES FROM'.",
+              "note": 10,
+              "passt": true,
+              "grund": "Das Bild visualisiert exakt die im Erzähltext erwähnte ETOPS-90-Regelung, die Twinjets erlaubte, bis zu 90 Minuten von Ausweichflughäfen entfernt zu operieren.",
+              "erforderliches_bild": "Nicht erforderlich."
+            },
+            {
+              "index": 9,
+              "gesehen": "Eine stilisierte, farbige Landkarte zeigt Südamerika und den westlichen Teil Afrikas sowie den dazwischenliegenden Atlantischen Ozean.",
+              "note": 10,
+              "passt": true,
+              "grund": "Das Bild zeigt den Atlantischen Ozean, welcher direkt im narrativen Kontext der Flugrouten des A300 erwähnt wird.",
+              "erforderliches_bild": "n.v."
+            },
+            {
+              "index": 10,
+              "gesehen": "Ein Arbeiter in einer Werkstatt steht vor großen Regalen mit zylindrischen Metallteilen, während im Hintergrund Regale mit Triebwerk- und Rumpfteilen zu sehen sind.",
+              "note": 3,
+              "passt": false,
+              "grund": "Die gesprochenen Worte 'Sales rose sharply' (Verkäufe stiegen stark an) beschreiben wirtschaftliches Wachstum, was nicht direkt als steigende Verkaufszahlen in einem Regal voller Flugzeugteile visualisiert werden kann.",
+              "erforderliches_bild": "Ein passendes Bild würde ein Diagramm mit steigenden Verkaufszahlen oder eine Grafik zur Umsatzentwicklung des A300 zeigen."
+            },
+            {
+              "index": 11,
+              "gesehen": "Ein gemaltes Bild eines zweistrahligen Verkehrsflugzeugs, das in der Abenddämmerung über einer Wolkendecke fliegt.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt ein zweistrahliges Verkehrsflugzeug, welches das im Text erwähnte, effizientere alternative Modell (A300) illustriert.",
+              "erforderliches_bild": "Das Bild passt bereits ausreichend zur Erläuterung des Flugzeugtyps."
+            }
+          ],
+          "befunde": [
+            "Einstellung 5: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine historische Werkstatt- oder Lagerszene mit Fahrzeugen und Personen, jedoch wird das konkrete historische Flugzeug A300 aus dem Jahr 1972 nicht gezeigt.",
+            "Einstellung 10: Bild passt nicht zum Sprechtext (3/10): Die gesprochenen Worte 'Sales rose sharply' (Verkäufe stiegen stark an) beschreiben wirtschaftliches Wachstum, was nicht direkt als steigende Verkaufszahlen in einem Regal voller Flugzeugteile visualisiert werden kann."
+          ],
+          "modelle": [
+            "gemini-3.1-flash-lite",
+            "gemini-3.1-flash-lite",
+            "gemini-3.1-flash-lite",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-3.1-flash-lite",
+            "gemini-3.1-flash-lite",
+            "gemini-3.5-flash-lite",
+            "gemini-3.1-flash-lite"
+          ],
+          "einstellungen": 13,
+          "ausgenommen": [
+            12
+          ],
+          "vorgeprueft": [
+            3,
+            4,
+            7
+          ],
+          "zitat_belegt": []
+        },
+        "bildbezug_pflicht": true,
+        "video_sha256": "919ab7ef66b879eeb7686894d5d3da34eb6471b1a9045d75a86100619c05aa98",
+        "prompt_version": "2026-11-26.1"
+      },
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [],
+        "modell": "gemini-flash-lite-latest",
+        "zweitpruefer_modell": "openai/gpt-oss-120b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

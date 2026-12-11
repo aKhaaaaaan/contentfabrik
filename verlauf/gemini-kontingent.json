@@ -1,42 +1,53 @@
 {
-  "version": 1,
-  "modelle": {
-    "18b3ef0930af7cca6de34adf:gemini-3.6-flash": {
-      "grund": "Tageskontingent erschoepft",
-      "bis": 1797062400.0
-    },
-    "18b3ef0930af7cca6de34adf:gemini-3.5-flash": {
-      "grund": "Tageskontingent erschoepft",
-      "bis": 1797062400.0
-    },
-    "18b3ef0930af7cca6de34adf:gemini-flash-latest": {
-      "grund": "Tageskontingent erschoepft",
-      "bis": 1797062400.0
-    },
-    "18b3ef0930af7cca6de34adf:gemini-3.8-flash": {
-      "grund": "Tageskontingent erschoepft",
-      "bis": 1797062400.0
-    },
-    "18b3ef0930af7cca6de34adf:gemini-3-flash-preview": {
-      "grund": "Netzwerk-Zeitlimit",
-      "bis": 1796995732.3117146
-    },
-    "18b3ef0930af7cca6de34adf:gemini-flash-lite-latest": {
-      "grund": "voruebergehend ueberlastet",
-      "bis": 1796995822.4159052
-    },
-    "18b3ef0930af7cca6de34adf:gemini-3.5-flash-lite": {
-      "grund": "voruebergehend ueberlastet",
-      "bis": 1796995825.7154512
-    }
+ "version": 1,
+ "modelle": {
+  "18b3ef0930af7cca6de34adf:gemini-3.6-flash": {
+   "grund": "Tageskontingent erschoepft",
+   "bis": 1797062400.0
   },
-  "zeitlimits": {
-    "18b3ef0930af7cca6de34adf:gemini-3-flash-preview": [
-      1796989939.0233002,
-      1796990352.0420012,
-      1796991261.2237065,
-      1796992297.995709,
-      1796995192.3117146
-    ]
+  "18b3ef0930af7cca6de34adf:gemini-3.5-flash": {
+   "grund": "Tageskontingent erschoepft",
+   "bis": 1797062400.0
+  },
+  "18b3ef0930af7cca6de34adf:gemini-flash-latest": {
+   "grund": "Tageskontingent erschoepft",
+   "bis": 1797062400.0
+  },
+  "18b3ef0930af7cca6de34adf:gemini-3.8-flash": {
+   "grund": "Tageskontingent erschoepft",
+   "bis": 1797062400.0
+  },
+  "18b3ef0930af7cca6de34adf:gemini-3-flash-preview": {
+   "grund": "Tageskontingent erschoepft",
+   "bis": 1797062400.0
+  },
+  "18b3ef0930af7cca6de34adf:gemini-flash-lite-latest": {
+   "grund": "voruebergehend ueberlastet",
+   "bis": 1796997417.0967605
+  },
+  "18b3ef0930af7cca6de34adf:gemini-3.5-flash-lite": {
+   "grund": "voruebergehend ueberlastet",
+   "bis": 1796997421.4952626
+  },
+  "18b3ef0930af7cca6de34adf:gemini-3.1-flash-lite": {
+   "grund": "Netzwerk-Zeitlimit",
+   "bis": 1796997209.5744793
+  },
+  "8c1eba443c0e93c86dc53df7:groq:openai/gpt-oss-120b": {
+   "grund": "HTTP429; Serverfrist 221s",
+   "bis": 1796997370.783779
   }
+ },
+ "zeitlimits": {
+  "18b3ef0930af7cca6de34adf:gemini-3-flash-preview": [
+   1796989939.0233002,
+   1796990352.0420012,
+   1796991261.2237065,
+   1796992297.995709,
+   1796995192.3117146
+  ],
+  "18b3ef0930af7cca6de34adf:gemini-3.1-flash-lite": [
+   1796997149.5744793
+  ]
+ }
 }

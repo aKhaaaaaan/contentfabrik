@@ -1,151 +1,5 @@
 [
   {
-    "id": "42658643882",
-    "kanal": "ai-tools-explained",
-    "datum": "2026-11-09",
-    "runden": [
-      {
-        "runde": 1,
-        "art": "produktion",
-        "status": "skriptfehler",
-        "exitcode": 3,
-        "grund": "Skriptqualitaet unter Freigabe",
-        "sperrgruende": [
-          "Skript-tempo 6/10 unter 7/10"
-        ],
-        "story_note": 7,
-        "story_schwaechen": [
-          "Sentence: It also lists GPU: at least 4GB dedicated VRAM recommended. Why: The passive delivery reads like a technical manual, stalling the narrative momentum. Fix: Add at least 4GB of dedicated VRAM to keep the processing off your main system.",
-          "Sentence: Ollama's defaults: under 24 GiB VRAM, 4k context. Why: The lack of a verb or causal connection makes this specific data point feel like a fragmented note. Fix: Ollama automatically caps you at 4k context unless you have over 24 gigs of VRAM."
-        ],
-        "skript_probleme": [],
-        "sekunden": 154.0
-      },
-      {
-        "runde": 2,
-        "art": "produktion",
-        "skript_s": 124.5,
-        "bau_s": 383.2,
-        "pruefung_s": 40.4,
-        "note": null,
-        "sperrgruende": [
-          "Video-Note fehlt oder ist ungueltig",
-          "Video-Bewertung hook fehlt oder ist ungueltig",
-          "Video-bild_passt 2/10 unter 7/10",
-          "Video-Bewertung dynamik fehlt oder ist ungueltig",
-          "Video-Bewertung text fehlt oder ist ungueltig",
-          "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
-          "Video-Bewertung tempo fehlt oder ist ungueltig",
-          "Video-Bewertung inhalt fehlt oder ist ungueltig",
-          "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
-          "Video-Bewertung regeln fehlt oder ist ungueltig",
-          "Video-Bewertung story fehlt oder ist ungueltig",
-          "Einstellung 1: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt den Text der Moderation in einem Chat-Interface, aber nicht den genannten Laptop-Lüfter oder die physische Belastung.",
-          "Einstellung 8: Bild passt nicht zum Sprechtext (2/10): Es zeigt lediglich das generische Wort 'AGENTS' in einer abstrakten UI-Grafik, aber nicht die gesprochenen Details zu Agenten, Coding-Tools oder den 64000 Token.",
-          "Einstellung 10: Bild passt nicht zum Sprechtext (2/10): Der gesprochene Befehl ollama ps und die Konsolenausgabe sind im Bild nicht sichtbar.",
-          "Einstellung 12: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt einen wütenden Mann mit hochgereckten Fäusten, aber weder den Befehl ollama ps noch eine Auslastungsanzeige der GPU.",
-          "Offenes Problem (schwer): Das Bild zeigt den Text der Moderation in einem Chat-Interface, aber nicht den genannten Laptop-Lüfter oder die physische Belastung. Korrektur: Ein Foto eines Laptops mit laut aufdrehendem Lüfter oder sichtbarer Auslastung.",
-          "Offenes Problem (schwer): Es zeigt lediglich das generische Wort 'AGENTS' in einer abstrakten UI-Grafik, aber nicht die gesprochenen Details zu Agenten, Coding-Tools oder den 64000 Token. Korrektur: Eine Darstellung oder Dokumentation, die Codierwerkzeuge oder Agenten im Zusammenhang mit den erwähnten 64000 Token zeigt.",
-          "Offenes Problem (schwer): Der gesprochene Befehl ollama ps und die Konsolenausgabe sind im Bild nicht sichtbar. Korrektur: Ein Screenshot eines Terminalfensters, das den Befehl ollama ps und dessen Ausgabe zeigt.",
-          "Offenes Problem (schwer): Das Bild zeigt einen wütenden Mann mit hochgereckten Fäusten, aber weder den Befehl ollama ps noch eine Auslastungsanzeige der GPU. Korrektur: Ein Terminalfenster, das den Befehl ollama ps und die entsprechende GPU-Auslastung zeigt."
-        ],
-        "messung": {
-          "stimme_wiederverwendet": false,
-          "erzaehlstimme": "gemini:Puck",
-          "stimme": 24.6,
-          "zeitmarken": 2.7,
-          "tempo": 1.0,
-          "stimme_ersatz": false,
-          "stuecke_wiederverwendet": 0,
-          "stuecke_neu": 14,
-          "bilder_vereinfacht": 1,
-          "clips_und_stuecke": 317.5,
-          "bildpruefung": {
-            "befunde": [],
-            "einstellungen": 14,
-            "motive": 14,
-            "motive_min": 8
-          },
-          "effekte": 10,
-          "rendern": 28.2,
-          "gesamt": 382.8,
-          "videolaenge_s": 44.7,
-          "abschnitte_s": [
-            6.92,
-            6.12,
-            4.08,
-            7.78,
-            6.06,
-            8.98,
-            4.75
-          ],
-          "woerter": 106,
-          "clips": {
-            "witz": 1,
-            "archiv": 0
-          }
-        },
-        "kategorien": {
-          "bild_passt": 2
-        },
-        "probleme": [
-          {
-            "zeit": "00:03.46",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 0,
-            "einstellung": 1,
-            "gesprochen": "Local AI is hungry.",
-            "fest": true,
-            "text": "Das Bild zeigt den Text der Moderation in einem Chat-Interface, aber nicht den genannten Laptop-Lüfter oder die physische Belastung. Korrektur: Ein Foto eines Laptops mit laut aufdrehendem Lüfter oder sichtbarer Auslastung."
-          },
-          {
-            "zeit": "00:24.90",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 4,
-            "einstellung": 8,
-            "gesprochen": "Agents and coding tools should use at least 64000",
-            "fest": true,
-            "text": "Es zeigt lediglich das generische Wort 'AGENTS' in einer abstrakten UI-Grafik, aber nicht die gesprochenen Details zu Agenten, Coding-Tools oder den 64000 Token. Korrektur: Eine Darstellung oder Dokumentation, die Codierwerkzeuge oder Agenten im Zusammenhang mit den erwähnten 64000 Token zeigt."
-          },
-          {
-            "zeit": "00:30.96",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 5,
-            "einstellung": 10,
-            "gesprochen": "Run ollama ps.",
-            "fest": true,
-            "text": "Der gesprochene Befehl ollama ps und die Konsolenausgabe sind im Bild nicht sichtbar. Korrektur: Ein Screenshot eines Terminalfensters, das den Befehl ollama ps und dessen Ausgabe zeigt."
-          },
-          {
-            "zeit": "00:36.48",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 5,
-            "einstellung": 12,
-            "gesprochen": "there. That screaming fan? Now you know what to check.",
-            "fest": true,
-            "text": "Das Bild zeigt einen wütenden Mann mit hochgereckten Fäusten, aber weder den Befehl ollama ps noch eine Auslastungsanzeige der GPU. Korrektur: Ein Terminalfenster, das den Befehl ollama ps und die entsprechende GPU-Auslastung zeigt."
-          }
-        ],
-        "sekunden": 548.1,
-        "status": "geprueft"
-      },
-      {
-        "runde": 3,
-        "art": "korrektur",
-        "status": "keine_korrektur",
-        "sekunden": 0.1
-      }
-    ],
-    "status": "gesendet",
-    "grund": "",
-    "sekunden": 721.2,
-    "upload_titel": "LOCAL AI NEEDS: HOW MUCH RAM? | AI Tool #30"
-  },
-  {
     "id": "42782285391",
     "kanal": "ai-tools-explained",
     "datum": "2026-11-10",
@@ -12248,5 +12102,223 @@
     "grund": "",
     "sekunden": 1101.1,
     "upload_titel": "BASE44 SOLD FOR $80M: SOLO? EIGHT STAFF, AND CASH | AI Tool #61b"
+  },
+  {
+    "id": "48766011121",
+    "kanal": "ai-tools-explained",
+    "datum": "2026-12-11",
+    "runden": [
+      {
+        "runde": 1,
+        "art": "produktion",
+        "status": "skriptfehler",
+        "exitcode": 3,
+        "grund": "Skriptqualitaet unter Freigabe",
+        "sperrgruende": [
+          "Skript-spannung 6/10 unter 7/10"
+        ],
+        "story_note": 7,
+        "story_schwaechen": [
+          "The sentence 'The installer shows no progress' provides background explanation immediately after the hook, which slows down curiosity. Fix: Move the specific requirement about subscription accounts immediately after the hook.",
+          "The phrase 'stays in the driveway' introduces a car metaphor in the final sentence that was never established in the text, making the loop back to 'Most Claude Code surfaces' feel incoherent. Fix: Rephrase the ending to reference 'surfaces' or 'setup' to create a logical loop.",
+          "The word 'Rude' is editorial filler that doesn't provide new information or context. Fix: Replace it with a specific observation of what the terminal looks like when stalled."
+        ],
+        "skript_probleme": [],
+        "sekunden": 486.0
+      },
+      {
+        "runde": 2,
+        "art": "produktion",
+        "status": "skriptfehler",
+        "exitcode": 3,
+        "grund": "Skriptqualitaet unter Freigabe",
+        "sperrgruende": [
+          "Skript-Note 5/10 unter 7/10",
+          "Skript-hook 5/10 unter 7/10",
+          "Skript-spannung 4/10 unter 7/10",
+          "Skript-ueberraschung 4/10 unter 7/10",
+          "Skript-tempo 5/10 unter 7/10",
+          "Skript-aufloesung 4/10 unter 7/10",
+          "Skript-teilbarkeit 4/10 unter 6/10"
+        ],
+        "story_note": 5,
+        "story_schwaechen": [
+          "Sentence 'The front door has a bouncer.' uses a vague metaphor instead of immediate clarity on the access barrier.",
+          "The call to action is placed too early, interrupting the setup before any payoff has been delivered.",
+          "The ending fails to create a strong loop back to the opening hook about the free codebase reading."
+        ],
+        "skript_probleme": [],
+        "sekunden": 436.4
+      },
+      {
+        "runde": 3,
+        "art": "produktion",
+        "status": "skriptfehler",
+        "exitcode": 3,
+        "grund": "Skriptqualitaet unter Freigabe",
+        "sperrgruende": [
+          "Skript-Note 6/10 unter 7/10",
+          "Skript-hook 4/10 unter 7/10",
+          "Skript-spannung 5/10 unter 7/10",
+          "Skript-ueberraschung 5/10 unter 7/10",
+          "Skript-aufloesung 6/10 unter 7/10",
+          "Skript-teilbarkeit 4/10 unter 6/10"
+        ],
+        "story_note": 6,
+        "story_schwaechen": [
+          "The opening sentence 'Most Claude Code surfaces need an account first.' is a dry technical requirement rather than a curiosity gap; lead with the AI's capabilities to establish a reason to watch.",
+          "The final sentence 'Login first, game second.' does not create a loop with the first sentence; end on a word that naturally leads back to the subject 'Claude Code surfaces'.",
+          "The CTA 'Be sure to like, share and save this video.' interrupts the list of supported platforms; move it after the list is completed to ensure the technical information stays clear."
+        ],
+        "skript_probleme": [],
+        "sekunden": 257.1
+      },
+      {
+        "runde": 4,
+        "art": "produktion",
+        "skript_s": 330.9,
+        "bau_s": 174.4,
+        "pruefung_s": 29.9,
+        "note": null,
+        "sperrgruende": [
+          "Video-Note fehlt oder ist ungueltig",
+          "Video-Bewertung hook fehlt oder ist ungueltig",
+          "Video-bild_passt 2/10 unter 7/10",
+          "Video-Bewertung dynamik fehlt oder ist ungueltig",
+          "Video-Bewertung text fehlt oder ist ungueltig",
+          "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+          "Video-Bewertung tempo fehlt oder ist ungueltig",
+          "Video-Bewertung inhalt fehlt oder ist ungueltig",
+          "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+          "Video-Bewertung regeln fehlt oder ist ungueltig",
+          "Video-Bewertung story fehlt oder ist ungueltig",
+          "Einstellung 0: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt zwar metaphorisch Dokumente und einen Laptop, aber keine konkrete Bearbeitung von Dateien oder den genannten Sachverhalt.",
+          "Einstellung 1: Bild passt nicht zum Sprechtext (2/10): Die gesprochene Frage bezieht sich darauf, was das Tool zuerst verlangt, aber das Bild zeigt nur metaphorische Symbole (Schloss und Schlüssel) anstelle einer konkreten Erklärung oder Benutzeroberfläche.",
+          "Einstellung 2: Bild passt nicht zum Sprechtext (2/10): Die gesprochene Information betrifft die Dokumentation zu Claude-Abonnements und Anthropic-Konten vom 18. November, während das Bild lediglich abstrakte Profile und Karten zeigt, ohne jeglichen Bezug zu Dokumenten, Konten oder Zugriffsanforderungen.",
+          "Einstellung 4: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt lediglich eine Chat-Oberfläche mit einer rhetorischen Frage. Es bietet keine technische Erläuterung oder visuelle Darstellung der Schnittstellen oder der behaupteten Funktionalitäten von Terminal, VS Code oder JetBrains.",
+          "Einstellung 5: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich abstrakte Illustrationen und keinerlei Benutzeroberflächen oder Symbole für Terminal, VS Code oder JetBrains.",
+          "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt eine stilisierte, generische Person in einer Büro- oder Wohnumgebung. Es ist keine Interaktion mit einer Codebasis oder eine Bearbeitung von Dateien zu sehen. Der gezeigte Monitor ist zu vage, um als Demonstration der genannten Softwarefunktion zu dienen.",
+          "Offenes Problem (schwer): Das Bild zeigt zwar metaphorisch Dokumente und einen Laptop, aber keine konkrete Bearbeitung von Dateien oder den genannten Sachverhalt. Korrektur: Ein Screenshot der Programmoberfläche oder des Terminals, das die Dateiänderungen von Claude Code zeigt.",
+          "Offenes Problem (schwer): Die gesprochene Frage bezieht sich darauf, was das Tool zuerst verlangt, aber das Bild zeigt nur metaphorische Symbole (Schloss und Schlüssel) anstelle einer konkreten Erklärung oder Benutzeroberfläche. Korrektur: Ein Screenshot der Dokumentation oder der Anmeldeoberfläche, die die Voraussetzungen oder das verlangte Konto zeigt.",
+          "Offenes Problem (schwer): Die gesprochene Information betrifft die Dokumentation zu Claude-Abonnements und Anthropic-Konten vom 18. November, während das Bild lediglich abstrakte Profile und Karten zeigt, ohne jeglichen Bezug zu Dokumenten, Konten oder Zugriffsanforderungen. Korrektur: Ein Screenshot der offiziellen Dokumentationsseite mit den Anforderungen für ein Claude-Abonnement oder ein Anthropic-Konsolenkonto vom 18. November.",
+          "Offenes Problem (schwer): Das Bild zeigt lediglich eine Chat-Oberfläche mit einer rhetorischen Frage. Es bietet keine technische Erläuterung oder visuelle Darstellung der Schnittstellen oder der behaupteten Funktionalitäten von Terminal, VS Code oder JetBrains. Korrektur: Ein Screenshot der Software-Schnittstelle von VS Code oder JetBrains, das die Integration von Drittanbietern oder die geforderten Berechtigungen illustriert.",
+          "Offenes Problem (schwer): Das Bild zeigt lediglich abstrakte Illustrationen und keinerlei Benutzeroberflächen oder Symbole für Terminal, VS Code oder JetBrains. Korrektur: Ein Screenshot der Benutzeroberfläche von VS Code oder JetBrains, das die Konfiguration eines Drittanbieters zeigt.",
+          "Offenes Problem (schwer): Das Bild zeigt eine stilisierte, generische Person in einer Büro- oder Wohnumgebung. Es ist keine Interaktion mit einer Codebasis oder eine Bearbeitung von Dateien zu sehen. Der gezeigte Monitor ist zu vage, um als Demonstration der genannten Softwarefunktion zu dienen. Korrektur: Ein Screenshot oder eine Aufnahme, die zeigt, wie Claude Code aktiv auf Dateien zugreift, den Code liest oder Änderungen an einer Datei im Terminal oder einem Editor vornimmt."
+        ],
+        "messung": {
+          "stimme_wiederverwendet": false,
+          "erzaehlstimme": "gemini:Puck",
+          "stimme": 16.1,
+          "zeitmarken": 3.2,
+          "tempo": 1.0,
+          "stimme_ersatz": false,
+          "stuecke_wiederverwendet": 0,
+          "stuecke_neu": 7,
+          "bilder_vereinfacht": 1,
+          "clips_und_stuecke": 120.4,
+          "bildpruefung": {
+            "befunde": [],
+            "einstellungen": 7,
+            "motive": 7,
+            "motive_min": 4
+          },
+          "effekte": 9,
+          "rendern": 28.5,
+          "gesamt": 174.0,
+          "videolaenge_s": 22.4,
+          "abschnitte_s": [
+            3.14,
+            1.82,
+            5.28,
+            3.22,
+            5.36,
+            3.56
+          ],
+          "woerter": 58,
+          "clips": {
+            "witz": 0,
+            "archiv": 0
+          }
+        },
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "probleme": [
+          {
+            "zeit": "00:00.00",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 0,
+            "einstellung": 0,
+            "gesprochen": "Claude Code edits your files, but there's a catch.",
+            "fest": false,
+            "text": "Das Bild zeigt zwar metaphorisch Dokumente und einen Laptop, aber keine konkrete Bearbeitung von Dateien oder den genannten Sachverhalt. Korrektur: Ein Screenshot der Programmoberfläche oder des Terminals, das die Dateiänderungen von Claude Code zeigt."
+          },
+          {
+            "zeit": "00:03.14",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 1,
+            "einstellung": 1,
+            "gesprochen": "So what does it want first?",
+            "fest": false,
+            "text": "Die gesprochene Frage bezieht sich darauf, was das Tool zuerst verlangt, aber das Bild zeigt nur metaphorische Symbole (Schloss und Schlüssel) anstelle einer konkreten Erklärung oder Benutzeroberfläche. Korrektur: Ein Screenshot der Dokumentation oder der Anmeldeoberfläche, die die Voraussetzungen oder das verlangte Konto zeigt."
+          },
+          {
+            "zeit": "00:04.96",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 2,
+            "einstellung": 2,
+            "gesprochen": "Docs checked November 18: most surfaces need a Claude subscription or Anthropic Console account.",
+            "fest": false,
+            "text": "Die gesprochene Information betrifft die Dokumentation zu Claude-Abonnements und Anthropic-Konten vom 18. November, während das Bild lediglich abstrakte Profile und Karten zeigt, ohne jeglichen Bezug zu Dokumenten, Konten oder Zugriffsanforderungen. Korrektur: Ein Screenshot der offiziellen Dokumentationsseite mit den Anforderungen für ein Claude-Abonnement oder ein Anthropic-Konsolenkonto vom 18. November."
+          },
+          {
+            "zeit": "00:13.46",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 4,
+            "einstellung": 4,
+            "gesprochen": "Back door?",
+            "fest": true,
+            "text": "Das Bild zeigt lediglich eine Chat-Oberfläche mit einer rhetorischen Frage. Es bietet keine technische Erläuterung oder visuelle Darstellung der Schnittstellen oder der behaupteten Funktionalitäten von Terminal, VS Code oder JetBrains. Korrektur: Ein Screenshot der Software-Schnittstelle von VS Code oder JetBrains, das die Integration von Drittanbietern oder die geforderten Berechtigungen illustriert."
+          },
+          {
+            "zeit": "00:15.32",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 4,
+            "einstellung": 5,
+            "gesprochen": "Terminal, VS Code and JetBrains accept third-party providers.",
+            "fest": false,
+            "text": "Das Bild zeigt lediglich abstrakte Illustrationen und keinerlei Benutzeroberflächen oder Symbole für Terminal, VS Code oder JetBrains. Korrektur: Ein Screenshot der Benutzeroberfläche von VS Code oder JetBrains, das die Konfiguration eines Drittanbieters zeigt."
+          },
+          {
+            "zeit": "00:18.82",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 5,
+            "einstellung": 6,
+            "gesprochen": "Either way, it reads your codebase and edits your files.",
+            "fest": false,
+            "text": "Das Bild zeigt eine stilisierte, generische Person in einer Büro- oder Wohnumgebung. Es ist keine Interaktion mit einer Codebasis oder eine Bearbeitung von Dateien zu sehen. Der gezeigte Monitor ist zu vage, um als Demonstration der genannten Softwarefunktion zu dienen. Korrektur: Ein Screenshot oder eine Aufnahme, die zeigt, wie Claude Code aktiv auf Dateien zugreift, den Code liest oder Änderungen an einer Datei im Terminal oder einem Editor vornimmt."
+          }
+        ],
+        "sekunden": 1332.0,
+        "status": "geprueft"
+      },
+      {
+        "runde": 5,
+        "art": "korrektur",
+        "status": "keine_korrektur",
+        "sekunden": 0.1
+      }
+    ],
+    "status": "gesendet",
+    "thema_eingabe": "Build a tiny GTA-style 3D driving game with Claude Code - what the AI coding agent does for you",
+    "grund": "",
+    "sekunden": 2553.1,
+    "upload_titel": "CLAUDE CODE: THE CATCH, ACCOUNT FIRST | AI Tool #62b"
   }
 ]

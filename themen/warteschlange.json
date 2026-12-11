@@ -13,24 +13,6 @@
  },
  {
   "kanal": "ai-tools-explained",
-  "thema": "Build a tiny GTA-style 3D driving game with Claude Code - what the AI coding agent does for you",
-  "eingang": "2026-11-18",
-  "id": "claude-chat-2026-11-18-k5",
-  "quellen": [
-   {
-    "quelle": "Webseite",
-    "name": "Claude Code docs: Overview",
-    "url": "https://docs.anthropic.com/en/docs/claude-code/overview.md",
-    "belegt": true,
-    "abgerufen": "2026-11-18",
-    "text": "Official documentation/help page (https://docs.anthropic.com/en/docs/claude-code/overview.md), fetched 2026-11-18.\nPAGE TEXT:\n# Overview > Claude Code is an agentic coding tool that reads your codebase, edits files, runs commands, and integrates with your development tools. Available in your terminal, IDE, desktop app, and browser. Claude Code is an AI-powered coding assistant that helps you build features, fix bugs, and automate development tasks. It understands your entire codebase and can work across multiple files and tools to get things done. ## Get started Claude Code runs on several surfaces: the terminal, IDE extensions, a desktop app, and the web. Choose one from the tabs below to get started. Most surfaces require a [Claude subscription](https://claude.com/pricing?utm_source=claude_code\\&utm_medium=docs\\&utm_content=overview_pricing) or [Anthropic Console](https://platform.claude.com/) account. The Terminal CLI, VS Code, and JetBrains also support [third-party providers](https://code.claude.com/docs/en/third-party-integrations.md). > [tab] Terminal > > The full-featured CLI for working with Claude Code directly in your terminal. Edit files, run commands, and manage your entire project from the command line. > > To install Claude Code, open a terminal and run the command for your system. If you haven't used a terminal before, the [terminal guide](https://code.claude.com/docs/en/terminal-guide) shows how to open one and paste the command. > > > [tab] Native Install (Recommended) > > > > **macOS, Linux, WSL:** > > > > ```bash theme={null} > > curl -fsSL https://claude.ai/install.sh | bash > > ``` > > > > On Windows, your prompt shows `PS C:\\` when you're in PowerShell and `C:\\` without the `PS` when you're in CMD. > > > > **Windows PowerShell:** > > > > ```powershell theme={null} > > irm https://claude.ai/install.ps1 | iex > > ``` > > > > **Windows CMD:** > > > > ```batch theme={null} > > curl -fsSL https://claude.ai/install.cmd -o install.cmd && install.cmd && del install.cmd > > ``` > > > > The install command shows no progress while it downloads Claude Code. When the installer finishes, open a new terminal window and run `claude --version`. A working installation prints a version number. If your shell says `claude` isn't found or isn't recognized, the install directory isn't on your PATH yet: see [Fix your PATH](https://code.claude.com/docs/en/troubleshoot-install.md#command-not-found-claude-after-installation). > > > > If you see `The token '&&' is not a valid statement separator`, you're in PowerShell, not CMD. If you see `'irm' is not recognized as an internal or external command`, you're in CMD, not PowerShell. > > > > If the install command fails with `syntax error near unexpected token ' > > > [Git for Windows](https://git-scm.com/downloads/win) is recommended on native Windows so Claude Code can use the Bash tool. If Git for Windows is not installed, Claude Code uses PowerShell as the shell tool instead. WSL setups do not need Git for Windows. > > > > > [!NOTE] > > > > > > Native installations automatically update in the background to keep you on the la"
-   }
-  ],
-  "idee_original": "Nutzerliste 18.11. (GTA-VI-Start 19.11.): 6. Building a Mini GTA Clone from Scratch Using AI Coding Tools",
-  "taeglich": true
- },
- {
-  "kanal": "ai-tools-explained",
   "thema": "Hunt GTA VI trailer details with the Gemini app: ask about YouTube videos or upload a clip and ask questions",
   "eingang": "2026-11-18",
   "id": "claude-chat-2026-11-18-k7",
@@ -126,41 +108,5 @@
    }
   ],
   "idee_original": "Nutzer 13.11. \"Ja mach das\" (Trend: Stressmoment im Buero -> Tool als Abkuerzung): 3 Prompts nach OpenAI-Regeln (klar und konkret, schrittweise verfeinern, Ton waehlen). Keine \"5 Stunden gespart\"-Zahl."
- },
- {
-  "kanal": "ai-tools-explained",
-  "thema": "What Google says about GEO and getting cited in AI Overviews and AI Mode",
-  "format": "lang",
-  "id": "langvideo-fest-ai-tools-explained-2026-12-12",
-  "eingang": "2026-12-10T05:05:44.145886+00:00",
-  "fuer": "2026-12-12",
-  "herkunft": "langvideo.festlegen",
-  "quellen": [
-   {
-    "quelle": "Wikipedia",
-    "name": "Google Antigravity",
-    "url": "https://en.wikipedia.org/wiki/Google_Antigravity",
-    "text": "Google Antigravity is a software development platform from Google in which artificial intelligence (AI) agents write, run and test code with varying degrees of autonomy. It was released on November 18, 2025, alongside the Gemini 3 model, as an integrated development environment (IDE) that developers found to be derived from Visual Studio Code (VS Code). In May 2026, Google added Antigravity 2.0, a standalone desktop application for managing agents, together with a command-line interface (CLI) and a software development kit (SDK). The original editor continues as a separate product, the Antigravity IDE.\nAntigravity uses Google's Gemini models and also offers models from Anthropic and OpenAI. It can be used free of charge within usage limits, which are higher for subscribers to Google's paid AI plans. Its launch prompted debate over whether it was a fork of VS Code or of Windsurf, an AI code editor whose technology Google had licensed earlier in 2025. In the months after launch, security researchers reported several vulnerabilities; Google responded with a stricter security mode, sandboxing for agent commands, and fixes for reported flaws.\n\n\nHistory: \n\nBackground: In July 2025, Google hired Varun Mohan, the chief executive of the AI coding startup Windsurf, along with co-founder Douglas Chen and several researchers, and paid $2.4 billion to license Windsurf's technology. The rest of Windsurf was acquired days later by Cognition AI. Mohan joined Google DeepMind as a director of software engineering and co-authored Google's announcement of Antigravity 2.0 in 2026.\n\n\nLaunch: Google announced Antigravity on November 18, 2025, the day it released Gemini 3, and made it available the same day as a free public preview for Windows, macOS and Linux. Google described it as an \"agent-first\" platform and offered \"generous rate limits\" on Gemini 3 Pro, which refreshed every five hours. Anthropic's Claude Sonnet 4.5 and OpenAI's open-weight GPT-OSS model were also available.\nThe announcement did not say what code Antigravity was built on. Developers who examined it concluded that it was derived from VS Code, and some found references to Cascade, Windsurf's proprietary agent system, suggesting that it might derive from Windsurf, itself a VS Code fork.\n\n\nEarly updates: In December 2025, Google raised the rate limits for Google AI Pro and Ultra subscribers and moved free users to a weekly limit. After security researchers reported flaws in the software, Google added an optional \"Secure Mode\" on December 8, 2025, in which the agent's actions require human review; it was renamed \"strict mode\" in February 2026. Between January and March 2026, Google added the option to run the agent's terminal commands in a sandbox on macOS and Linux. Gemini 3 Flash became available in Antigravity in December 2025, and Gemini 3.1 Pro in February 2026.\nIn February 2026, Google cut off users who had connected the third-party agent OpenClaw to Antigravity's backend, citing \"a massive increase in malicious usage of the Antigravity backend that has tremendously degraded the quality of service\". It later added a process for suspended accounts to request reinstatement.\n\n\nAntigravity 2.0: At Google I/O on May 19, 2026, Google released Antigravity 2.0, a standalone desktop application in which users can run several agents in parallel, define custom subagent workflows, and schedule tasks to run in the background. Google's documentation describes it as the successor to the original release's Agent Manager that, unlike the Agent Manager, \"functions independently of an IDE\". Google also released the Antigravity CLI, which replaced its earlier Gemini CLI for consumers, and the Antigravity SDK.\nThe original application, which Google now calls \"Antigravity 1.0\", was relaunched at the same time as a separate product, the Antigravity IDE, with its version numbering restarted at 2.0.1 and a tool for importing settings, extensions and keybindings from Antigravity 1.0. As of October 2026, the IDE is not supported for enterprise customers, and its most recent release was in August 2026, while the desktop application and the CLI continued to receive frequent updates.\n\n",
-    "belegt": true
-   }
-  ]
- },
- {
-  "kanal": "ai-tools-explained",
-  "thema": "What Google says about GEO and getting cited in AI Overviews and AI Mode",
-  "format": "lang",
-  "id": "langvideo-fest-ai-tools-explained-2026-12-12",
-  "eingang": "2026-12-11T05:05:46.112509+00:00",
-  "fuer": "2026-12-12",
-  "herkunft": "langvideo.festlegen",
-  "quellen": [
-   {
-    "quelle": "Wikipedia",
-    "name": "Gemini Notebook",
-    "url": "https://en.wikipedia.org/wiki/Gemini_Notebook",
-    "text": "Gemini Notebook, formerly known as NotebookLM, is an online research and note-taking tool developed by Google Labs that uses artificial intelligence (AI) to assist users in interacting with their documents.\nGoogle describes Gemini Notebook as a \"virtual research assistant\". It lets users upload documents and answers questions about the content. It also has an Audio Overviews feature, which generates podcast-like discussions about the uploaded content. and can generate Video Overviews, AI-generated video summaries with narration and visuals. \nGemini Notebook is powered by Google's latest Gemini models and uses  retrieval-augmented generation. People involved in the product's creation include popular science author Steven Johnson and product manager Raiza Martin.\n\n\n== History ==\nThe tool was introduced in 2023 with the name \"Project Tailwind\". Later that year, Google rebranded the tool as NotebookLM and released it as an experimental product.\nIn October 2024, Google removed the \"experimental\" label from NotebookLM's user interface. In December 2024, the company launched a paid tier named NotebookLM Plus for enterprise customers, available through Google's Agentspace platform, Google Workspace, and Google Cloud. In February 2025, Google released NotebookLM Plus for individual users through the Google One AI Premium subscription plan.\nOn July 16, 2026, Google rebranded NotebookLM as Gemini Notebook.\n\n\n== Features ==\nGemini Notebook can generate summaries, explanations, and answers based on content uploaded by users. In addition to plain text, the service can process websites, PDF documents, Google Docs, and Google Slides. It can also analyze YouTube videos from their transcripts.\nThe \"Audio Overviews\" feature, released in September 2024, generates conversational, podcast-like discussion between two AI hosts based on user-selected sources. The feature received attention for its ability to condense complex or lengthy documents into accessible audio summaries, although it has also been criticized for flattening content into a standardized format and generating content from an American cultural context rather than that of the uploaded documents. In December 2024, Google added a \"Join\" function to Audio Overviews, allowing users to join the AI-generated conversations and ask the hosts questions.\nIn 2025, Gemini Notebook added a new Video Overviews feature. Google expanded audio and video overviews to support more than 80 languages later that year. In November 2025, Gemini Notebook added \"Infographic\" and \"Slide Deck\" as new types of content that can be generated, with both features being powered by Google's image-generation model Nano Banana Pro. In December 2025, Google introduced a new Data Table output.\nIn March 2026, the Cinematic Video Overviews feature was released to Google AI Ultra subscribers.\n\n\n== Adoption ==\nThe 2024 Spotify Wrapped used NotebookLM to generate podcast-style overviews of individual listening habits.\n\n\n== Legal challenges ==\nIn 2026, journalist and former NPR host David Greene sued Google, alleging that NotebookLM's AI podcast-generation feature reproduced his distinctive voice without permission, a claim the company denied.\n\n",
-    "belegt": true
-   }
-  ]
  }
 ]

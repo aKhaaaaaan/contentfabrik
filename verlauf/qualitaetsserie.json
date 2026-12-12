@@ -256845,6 +256845,1311 @@
         "zweitpruefer_modell": "openai/gpt-oss-120b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "48992921083.1:business-origin-stories",
+      "run_id": "48992921083",
+      "run_attempt": "1",
+      "kanal": "business-origin-stories",
+      "datum_utc": "2026-12-12T16:33:30.099612+00:00",
+      "ereignis": "workflow_dispatch",
+      "commit": "a114dd610da3d3c8384a29c3cfe294df22f6d574",
+      "produktionsversion": "da40024a0eebcc9ab3dc7467d9431f758821236115c2b61385adb46439dbce74",
+      "videoformat": "short",
+      "thema": "Samsung",
+      "titel": [
+        "*SAMSUNG* STARTED",
+        "SELLING *DRIED* *FISH*"
+      ],
+      "status": "gesendet",
+      "video_sha256": "6c5a619882d779e2f6444c45dd82965fbfb5eb59856265fd700b55d4720599fa",
+      "video_gebaut": true,
+      "ki_story_note": 8,
+      "ki_video_note": 8,
+      "prompt_version": "2026-11-26.1",
+      "sperrgruende": [],
+      "einstellungen": 13,
+      "unterschiedliche_motive": 13,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "48992921083",
+        "kanal": "business-origin-stories",
+        "datum": "2026-12-12",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "bau_fortsetzen",
+            "skript_s": 0.0,
+            "bau_s": 1019.5,
+            "pruefung_s": 29.4,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 3: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich das Gesicht eines Mannes im Gangster- oder Detektivstil und enthält keinerlei visuellen Bezug zu einer Handelsfirma, Gründungsdaten oder Mitarbeitern.",
+              "Einstellung 6: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt zwei Arbeiter im Gespräch in einer Gasse, jedoch sind weder eine Zuckerraffinerie noch eine Wollmühle zu sehen, die im Text erwähnt werden.",
+              "Einstellung 9: Bild passt nicht zum Sprechtext (5/10): Die gesprochene Phase erwähnt das Jahr 1992 und den Fischhändler bzw. das Unternehmen, aber die Szene zeigt generelle Techniker und Werkstattarbeiter in einem Retro-Stil statt einer direkten Darstellung des Unternehmens oder der Speicherchip-Produktion.",
+              "Offenes Problem (schwer): Das Bild zeigt lediglich das Gesicht eines Mannes im Gangster- oder Detektivstil und enthält keinerlei visuellen Bezug zu einer Handelsfirma, Gründungsdaten oder Mitarbeitern. Korrektur: Eine historische Illustration oder Darstellung des Gründers Lee Byung-chul oder des kleinen Handelshauses in Taikyu im Jahr 1938 mit Angestellten.",
+              "Offenes Problem (schwer): Das Bild zeigt zwei Arbeiter im Gespräch in einer Gasse, jedoch sind weder eine Zuckerraffinerie noch eine Wollmühle zu sehen, die im Text erwähnt werden. Korrektur: Eine historische Darstellung einer Zuckerraffinerie oder einer Wollmühle.",
+              "Offenes Problem (schwer): Die gesprochene Phase erwähnt das Jahr 1992 und den Fischhändler bzw. das Unternehmen, aber die Szene zeigt generelle Techniker und Werkstattarbeiter in einem Retro-Stil statt einer direkten Darstellung des Unternehmens oder der Speicherchip-Produktion. Korrektur: Eine Darstellung einer großen modernen Fabrik oder Produktionsstätte für Speicherchips im Jahr 1992."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 19.5,
+              "zeitmarken": 2.5,
+              "tempo": 1.438,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 0,
+              "stuecke_neu": 13,
+              "bilder_vereinfacht": 3,
+              "clips_und_stuecke": 889.8,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 13,
+                "motive": 12,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 30.6,
+              "gesamt": 1019.2,
+              "videolaenge_s": 38.2,
+              "abschnitte_s": [
+                6.34,
+                6.47,
+                3.67,
+                3.89,
+                6.39,
+                6.28,
+                5.19
+              ],
+              "woerter": 99,
+              "clips": {
+                "witz": 0,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:09.58",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 1,
+                "einstellung": 3,
+                "gesprochen": "small trading company in Taikyu with forty employees.",
+                "fest": false,
+                "text": "Das Bild zeigt lediglich das Gesicht eines Mannes im Gangster- oder Detektivstil und enthält keinerlei visuellen Bezug zu einer Handelsfirma, Gründungsdaten oder Mitarbeitern. Korrektur: Eine historische Illustration oder Darstellung des Gründers Lee Byung-chul oder des kleinen Handelshauses in Taikyu im Jahr 1938 mit Angestellten."
+              },
+              {
+                "zeit": "00:18.36",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 6,
+                "gesprochen": "He started a sugar refinery, then a woollen mill.",
+                "fest": false,
+                "text": "Das Bild zeigt zwei Arbeiter im Gespräch in einer Gasse, jedoch sind weder eine Zuckerraffinerie noch eine Wollmühle zu sehen, die im Text erwähnt werden. Korrektur: Eine historische Darstellung einer Zuckerraffinerie oder einer Wollmühle."
+              },
+              {
+                "zeit": "00:26.77",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 9,
+                "gesprochen": "By 1992, that fish trader's company",
+                "fest": false,
+                "text": "Die gesprochene Phase erwähnt das Jahr 1992 und den Fischhändler bzw. das Unternehmen, aber die Szene zeigt generelle Techniker und Werkstattarbeiter in einem Retro-Stil statt einer direkten Darstellung des Unternehmens oder der Speicherchip-Produktion. Korrektur: Eine Darstellung einer großen modernen Fabrik oder Produktionsstätte für Speicherchips im Jahr 1992."
+              }
+            ],
+            "sekunden": 1052.2,
+            "status": "geprueft"
+          },
+          {
+            "runde": 2,
+            "art": "korrektur",
+            "plan": {
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 1
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 3
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 5
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "offen": [],
+              "teile": [
+                1,
+                3,
+                5
+              ],
+              "schwerpunkt": "bild",
+              "prompt_version": "2026-11-26.1"
+            },
+            "skript_s": 2.9,
+            "bau_s": 488.7,
+            "pruefung_s": 12.2,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 3/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 3: Bild passt nicht zum Sprechtext (4/10): Die Szene zeigt zwar Menschen in einer Halle, aber es sind zu viele Personen für die genannte Anzahl von vierzig Mitarbeitern und die Umgebung zeigt eine Lagerhalle statt eines typischen Handelsunternehmens.",
+              "Einstellung 9: Bild passt nicht zum Sprechtext (3/10): Die gesprochenen Wörter erwähnen den Fischhändler, aber die gezeichnete Szene zeigt zwei Personen beim Arbeiten in einem Raum, wodurch der konkrete Bezug zur Firmengeschichte nicht klar belegt ist.",
+              "Offenes Problem (schwer): Die Szene zeigt zwar Menschen in einer Halle, aber es sind zu viele Personen für die genannte Anzahl von vierzig Mitarbeitern und die Umgebung zeigt eine Lagerhalle statt eines typischen Handelsunternehmens. Korrektur: Ein historisches Bild eines kleinen Handelshauses mit einer Gruppe von rund vierzig Mitarbeitern in einem Büro oder Geschäft in Taikyu.",
+              "Offenes Problem (schwer): Die gesprochenen Wörter erwähnen den Fischhändler, aber die gezeichnete Szene zeigt zwei Personen beim Arbeiten in einem Raum, wodurch der konkrete Bezug zur Firmengeschichte nicht klar belegt ist. Korrektur: Eine historische Darstellung von Samsung-Mitarbeitern oder Fischverarbeitung aus den Anfängen des Unternehmens."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 19.6,
+              "zeitmarken": 2.4,
+              "tempo": 1.438,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 10,
+              "stuecke_neu": 3,
+              "clips_und_stuecke": 351.5,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 13,
+                "motive": 13,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 30.2,
+              "gesamt": 488.4,
+              "videolaenge_s": 38.2,
+              "abschnitte_s": [
+                6.34,
+                6.47,
+                3.67,
+                3.89,
+                6.39,
+                6.28,
+                5.19
+              ],
+              "woerter": 99,
+              "clips": {
+                "witz": 0,
+                "archiv": 1
+              }
+            },
+            "kategorien": {
+              "bild_passt": 3
+            },
+            "probleme": [
+              {
+                "zeit": "00:09.58",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 1,
+                "einstellung": 3,
+                "gesprochen": "small trading company in Taikyu with forty employees.",
+                "fest": false,
+                "text": "Die Szene zeigt zwar Menschen in einer Halle, aber es sind zu viele Personen für die genannte Anzahl von vierzig Mitarbeitern und die Umgebung zeigt eine Lagerhalle statt eines typischen Handelsunternehmens. Korrektur: Ein historisches Bild eines kleinen Handelshauses mit einer Gruppe von rund vierzig Mitarbeitern in einem Büro oder Geschäft in Taikyu."
+              },
+              {
+                "zeit": "00:26.77",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 9,
+                "gesprochen": "By 1992, that fish trader's company",
+                "fest": false,
+                "text": "Die gesprochenen Wörter erwähnen den Fischhändler, aber die gezeichnete Szene zeigt zwei Personen beim Arbeiten in einem Raum, wodurch der konkrete Bezug zur Firmengeschichte nicht klar belegt ist. Korrektur: Eine historische Darstellung von Samsung-Mitarbeitern oder Fischverarbeitung aus den Anfängen des Unternehmens."
+              }
+            ],
+            "sekunden": 506.8,
+            "status": "geprueft",
+            "lernergebnis": {
+              "id": "48992921083-2",
+              "datum": "2026-12-12",
+              "vorher": null,
+              "nachher": null,
+              "vorher_gesperrt": true,
+              "nachher_gesperrt": true,
+              "sekunden": 506.8,
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 1
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 3
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 5
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "schwerpunkt": "bild",
+              "kategorien_vorher": {
+                "bild_passt": 2
+              },
+              "kategorien_nachher": {
+                "bild_passt": 3
+              },
+              "auswertbar": false,
+              "prompt_version": "2026-11-26.1",
+              "verbessert": false
+            }
+          },
+          {
+            "runde": 3,
+            "art": "korrektur",
+            "plan": {
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 1
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 5
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "offen": [],
+              "teile": [
+                1,
+                5
+              ],
+              "schwerpunkt": "bild",
+              "prompt_version": "2026-11-26.1"
+            },
+            "skript_s": 2.3,
+            "bau_s": 244.1,
+            "pruefung_s": 25.9,
+            "note": 8,
+            "sperrgruende": [],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 30.9,
+              "zeitmarken": 2.3,
+              "tempo": 1.438,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 11,
+              "stuecke_neu": 2,
+              "bilder_vereinfacht": 1,
+              "clips_und_stuecke": 137.3,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 13,
+                "motive": 13,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 31.1,
+              "gesamt": 243.8,
+              "videolaenge_s": 38.2,
+              "abschnitte_s": [
+                6.34,
+                6.47,
+                3.67,
+                3.89,
+                6.39,
+                6.28,
+                5.19
+              ],
+              "woerter": 99,
+              "clips": {
+                "witz": 0,
+                "archiv": 1
+              }
+            },
+            "kategorien": {
+              "hook": 9,
+              "bild_passt": 9,
+              "dynamik": 9,
+              "text": 9,
+              "ton_stimme": 9,
+              "tempo": 9,
+              "inhalt": 9,
+              "schluss_loop": 10,
+              "regeln": 10,
+              "story": 9
+            },
+            "probleme": [
+              {
+                "zeit": "00:04",
+                "art": "text",
+                "schwere": "leicht",
+                "text": "Kurze Überschneidung des Untertitels 'Electronics' mit dem statischen 'SAMSUNG' Label oben."
+              },
+              {
+                "zeit": "00:13-00:15",
+                "art": "tempo",
+                "schwere": "leicht",
+                "text": "Die Kriegsszene wirkt stilistisch leicht abweichend (skizzenhafter) als die übrigen Szenen."
+              }
+            ],
+            "sekunden": 275.2,
+            "status": "geprueft",
+            "lernergebnis": {
+              "id": "48992921083-3",
+              "datum": "2026-12-12",
+              "vorher": null,
+              "nachher": 8,
+              "vorher_gesperrt": true,
+              "nachher_gesperrt": false,
+              "sekunden": 275.2,
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 1
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 5
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "schwerpunkt": "bild",
+              "kategorien_vorher": {
+                "bild_passt": 3
+              },
+              "kategorien_nachher": {
+                "hook": 9,
+                "bild_passt": 9,
+                "dynamik": 9,
+                "text": 9,
+                "ton_stimme": 9,
+                "tempo": 9,
+                "inhalt": 9,
+                "schluss_loop": 10,
+                "regeln": 10,
+                "story": 9
+              },
+              "auswertbar": true,
+              "prompt_version": "2026-11-26.1",
+              "verbessert": true
+            }
+          },
+          {
+            "runde": 4,
+            "art": "korrektur",
+            "status": "korrekturgrenze",
+            "sekunden": 0.0
+          }
+        ],
+        "status": "gesendet",
+        "thema_eingabe": "Samsung",
+        "grund": "",
+        "sekunden": 1891.4,
+        "upload_titel": "SAMSUNG STARTED: SELLING DRIED FISH"
+      },
+      "ki_pruefung": {
+        "note": 8,
+        "kategorien": {
+          "hook": 9,
+          "bild_passt": 9,
+          "dynamik": 9,
+          "text": 9,
+          "ton_stimme": 9,
+          "tempo": 9,
+          "inhalt": 9,
+          "schluss_loop": 10,
+          "regeln": 10,
+          "story": 9
+        },
+        "staerken": [
+          "Hervorragende visuelle Dynamik mit 21 unterschiedlichen Motiven bei 39 Sekunden Laufzeit.",
+          "Exzellente Umsetzung des geforderten Malstils (Open-World-Poster-Stil) passend zur Ära.",
+          "Der bekannte Kanal-Charakter (Mann mit Melone) wurde konsistent integriert.",
+          "Vollständige Umsetzung der Call-to-Action Regelung (Like, Share, Save) im gesprochenen Text.",
+          "Klarer roter Faden vom getrockneten Fisch zum Mikrochip."
+        ],
+        "probleme": [
+          {
+            "zeit": "00:04",
+            "art": "text",
+            "schwere": "leicht",
+            "text": "Kurze Überschneidung des Untertitels 'Electronics' mit dem statischen 'SAMSUNG' Label oben."
+          },
+          {
+            "zeit": "00:13-00:15",
+            "art": "tempo",
+            "schwere": "leicht",
+            "text": "Die Kriegsszene wirkt stilistisch leicht abweichend (skizzenhafter) als die übrigen Szenen."
+          }
+        ],
+        "fazit": "Ein sehr starkes Video, das die komplexen Anforderungen an die Motivdichte und die Kanalidentität (Business Origin Stories) hervorragend erfüllt. Die Geschichte ist logisch aufgebaut und visuell abwechslungsreich untermalt. Die kleinen Textüberlagerungen bei 00:04 mindern den professionellen Gesamteindruck kaum.",
+        "modell": "gemini-3-flash-preview",
+        "prompt_version": "2026-11-26.1",
+        "technik": {
+          "dauer_s": 38.2,
+          "fps": 30.0,
+          "lufs": -11.1,
+          "befunde": []
+        },
+        "bildpruefung": {
+          "befunde": [],
+          "einstellungen": 13,
+          "motive": 13,
+          "motive_min": 8
+        },
+        "bildbezug": {
+          "version": "2026-10-15.1",
+          "video_sha256": "6c5a619882d779e2f6444c45dd82965fbfb5eb59856265fd700b55d4720599fa",
+          "videoformat": "short",
+          "ok": true,
+          "pruefung": [
+            {
+              "index": 0,
+              "gesehen": "In der Bildmitte sind Bündel von getrocknetem Fisch und Nudeln in einem historischen Laden zu sehen.",
+              "note": 10,
+              "passt": true,
+              "grund": "Das Bild zeigt direkt getrockneten Fisch und Nudeln, was exakt zu den gesprochenen Worten passt.",
+              "erforderliches_bild": "nicht erforderlich"
+            },
+            {
+              "index": 1,
+              "gesehen": "Ein historisch wirkendes gemaltes Bild eines Geschäftsmanns im Anzug im Vordergrund sowie Arbeiter, die in einer Lagerhalle Säcke und Kisten befüllen oder stapeln.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die rhetorische Überleitungsfrage nach der Entwicklung passt zum historischen Szenenbild von Samsungs Anfängen mit Arbeitern in der Halle.",
+              "erforderliches_bild": ""
+            },
+            {
+              "index": 2,
+              "gesehen": "Ein gemaltes Bild zeigt einen Mann in Anzug und Mantel mit Brille im Vordergrund, während im Hintergrund zerstörte Häuser, rauchende Hügel und Menschen in Kriegszeit zu sehen sind.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt den historischen Kontext der Gründungszeit und Flucht während des Krieges, passend zur Erzählung über Lee Byung-chul.",
+              "erforderliches_bild": "Keine Änderung erforderlich."
+            },
+            {
+              "index": 3,
+              "gesehen": "In einem historischen Büro stehen zahlreiche Personen in historischen Anzügen vor Regalen und Kisten, und an der Wand im Hintergrund hängt ein Schild mit der Aufschrift TAIKU.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt eine kleine Handelsfirma mit vielen Mitarbeitern in Taikyu, was genau zu der beschriebenen Szene passt.",
+              "erforderliches_bild": "Keine Änderung erforderlich."
+            },
+            {
+              "index": 4,
+              "gesehen": "Eine stilisierte, zeichnerische Darstellung eines Panzers auf einer Straße mit Menschengruppen im Vordergrund in einem historischen Kontext.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die Darstellung passt gut zu dem historischen Ereignis des Koreakriegs, welches in der Narration als Auslöser für das Verlassen von Seoul genannt wird.",
+              "erforderliches_bild": "Historische Illustration einer Kriegsszene oder Flucht aus Seoul während des Koreakriegs."
+            },
+            {
+              "index": 5,
+              "gesehen": "In einer Werkstatt oder einem Laden übergibt ein älterer Mann im Anzug mit Hut und einer Medaille einen kleinen Gegenstand an eine Frau in traditioneller Kleidung.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die gesprochene rhetorische Frage leitet zu einer historischen Illustration über, die geschäftliche Aktivitäten des Gründers zeigt; die Szene zeigt passend eine geschäftliche Übergabe im historischen Stil.",
+              "erforderliches_bild": "Keines, das Bild passt."
+            },
+            {
+              "index": 7,
+              "gesehen": "Mehrere Personen in einer Werkstatt arbeiten an Röhrenfernsehern und halten Tastaturen.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt Arbeiter in einer Werkstatt im Stil der sechziger Jahre mit Röhrenfernsehern, was zum Einstieg von Samsung in die Elektronikbranche passt.",
+              "erforderliches_bild": ""
+            },
+            {
+              "index": 8,
+              "gesehen": "Ein Mann steht vor alten Röhrenfernsehern mit buntem Testbild auf den Bildschirmen in einer Straßenszene und macht einen Daumen-hoch-Gestus.",
+              "note": 9,
+              "passt": true,
+              "grund": "Die gesprochene Erwähnung des ersten Fernsehprodukts wird durch die sichtbaren Röhrenfernseher im Bild direkt und anschaulich illustriert.",
+              "erforderliches_bild": ""
+            },
+            {
+              "index": 9,
+              "gesehen": "Eine historische Marktszene mit Menschen und Fischständen, an denen getrockneter Fisch hängt, passend zur Erwähnung des Fischhändlers.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt einen historischen Markt mit Fischständen und passt direkt zu den Worten über den ehemaligen Fischhändler.",
+              "erforderliches_bild": "Keine Änderung erforderlich."
+            },
+            {
+              "index": 10,
+              "gesehen": "In einer Fabrik arbeiten mehrere Personen an Fließbändern mit Platinen, im Vordergrund sortiert ein Arbeiter Teile in Kisten.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die sichtbare Elektronikfertigung und Fließbandarbeit passen gut zu dem historischen Erfolg als Halbleiterproduzent.",
+              "erforderliches_bild": ""
+            }
+          ],
+          "befunde": [],
+          "modelle": [
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-3.5-flash-lite",
+            "gemini-flash-lite-latest"
+          ],
+          "einstellungen": 13,
+          "ausgenommen": [
+            11,
+            12
+          ],
+          "vorgeprueft": [
+            6
+          ],
+          "zitat_belegt": []
+        },
+        "bildbezug_pflicht": true,
+        "audio_pruefung": {
+          "ok": true,
+          "befunde": [],
+          "treffer": [
+            {
+              "von_s": 33.44,
+              "bis_s": 34.98,
+              "text": "like share and save this video",
+              "mittlere_wortwahrscheinlichkeit": 0.942
+            }
+          ],
+          "fenster": [
+            {
+              "name": "schluss",
+              "von_s": 18.200000000000003,
+              "bis_s": 38.7,
+              "erkannt": true
+            }
+          ],
+          "roh": {
+            "woerter": [
+              {
+                "w": "Samsung",
+                "s": 0.0,
+                "e": 0.2,
+                "p": 0.9628625512123108
+              },
+              {
+                "w": "started",
+                "s": 0.2,
+                "e": 0.84,
+                "p": 0.9894623160362244
+              },
+              {
+                "w": "by",
+                "s": 0.84,
+                "e": 1.08,
+                "p": 0.9901955723762512
+              },
+              {
+                "w": "selling",
+                "s": 1.08,
+                "e": 1.36,
+                "p": 0.9986100196838379
+              },
+              {
+                "w": "dried",
+                "s": 1.36,
+                "e": 1.6,
+                "p": 0.9775145053863525
+              },
+              {
+                "w": "fish",
+                "s": 1.6,
+                "e": 2.06,
+                "p": 0.9959484934806824
+              },
+              {
+                "w": "and",
+                "s": 2.06,
+                "e": 2.42,
+                "p": 0.9883869290351868
+              },
+              {
+                "w": "noodles.",
+                "s": 2.42,
+                "e": 2.62,
+                "p": 0.9923216700553894
+              },
+              {
+                "w": "So",
+                "s": 3.78,
+                "e": 4.06,
+                "p": 0.960987389087677
+              },
+              {
+                "w": "how",
+                "s": 4.06,
+                "e": 4.2,
+                "p": 0.7717545032501221
+              },
+              {
+                "w": "did",
+                "s": 4.2,
+                "e": 4.36,
+                "p": 0.998869001865387
+              },
+              {
+                "w": "that",
+                "s": 4.36,
+                "e": 4.5,
+                "p": 0.9964154958724976
+              },
+              {
+                "w": "become",
+                "s": 4.5,
+                "e": 4.86,
+                "p": 0.9946964979171753
+              },
+              {
+                "w": "electronics?",
+                "s": 4.86,
+                "e": 5.28,
+                "p": 0.8775139451026917
+              },
+              {
+                "w": "In",
+                "s": 6.72,
+                "e": 7.16,
+                "p": 0.9844834208488464
+              },
+              {
+                "w": "1938,",
+                "s": 7.16,
+                "e": 7.6,
+                "p": 0.9961967468261719
+              },
+              {
+                "w": "Lee",
+                "s": 8.2,
+                "e": 8.4,
+                "p": 0.5854315161705017
+              },
+              {
+                "w": "Bae",
+                "s": 8.4,
+                "e": 8.66,
+                "p": 0.24517301470041275
+              },
+              {
+                "w": "-unk",
+                "s": 8.66,
+                "e": 8.78,
+                "p": 0.23126819729804993
+              },
+              {
+                "w": "-Shal",
+                "s": 8.78,
+                "e": 9.0,
+                "p": 0.28079767525196075
+              },
+              {
+                "w": "founded",
+                "s": 9.0,
+                "e": 9.46,
+                "p": 0.9866306185722351
+              },
+              {
+                "w": "a",
+                "s": 9.46,
+                "e": 9.6,
+                "p": 0.9985111355781555
+              },
+              {
+                "w": "small",
+                "s": 9.6,
+                "e": 9.8,
+                "p": 0.9979339838027954
+              },
+              {
+                "w": "trading",
+                "s": 9.8,
+                "e": 10.1,
+                "p": 0.9762629866600037
+              },
+              {
+                "w": "company",
+                "s": 10.1,
+                "e": 10.5,
+                "p": 0.9993181228637695
+              },
+              {
+                "w": "in",
+                "s": 10.5,
+                "e": 10.72,
+                "p": 0.963745653629303
+              },
+              {
+                "w": "Take",
+                "s": 10.72,
+                "e": 10.9,
+                "p": 0.22116410732269287
+              },
+              {
+                "w": "You",
+                "s": 10.9,
+                "e": 11.18,
+                "p": 0.3227165639400482
+              },
+              {
+                "w": "with",
+                "s": 11.18,
+                "e": 11.58,
+                "p": 0.8159594535827637
+              },
+              {
+                "w": "40",
+                "s": 11.58,
+                "e": 11.8,
+                "p": 0.9755880832672119
+              },
+              {
+                "w": "employees.",
+                "s": 11.8,
+                "e": 12.24,
+                "p": 0.8786324262619019
+              },
+              {
+                "w": "Then",
+                "s": 13.38,
+                "e": 13.38,
+                "p": 0.9878371953964233
+              },
+              {
+                "w": "the",
+                "s": 13.38,
+                "e": 13.5,
+                "p": 0.9437485337257385
+              },
+              {
+                "w": "Korean",
+                "s": 13.5,
+                "e": 13.72,
+                "p": 0.9969735145568848
+              },
+              {
+                "w": "War",
+                "s": 13.72,
+                "e": 14.02,
+                "p": 0.747164785861969
+              },
+              {
+                "w": "broke",
+                "s": 14.02,
+                "e": 14.3,
+                "p": 0.9998824596405029
+              },
+              {
+                "w": "out",
+                "s": 14.3,
+                "e": 14.52,
+                "p": 0.9965043067932129
+              },
+              {
+                "w": "and",
+                "s": 14.52,
+                "e": 14.96,
+                "p": 0.6673691272735596
+              },
+              {
+                "w": "he",
+                "s": 14.96,
+                "e": 15.04,
+                "p": 0.9942084550857544
+              },
+              {
+                "w": "was",
+                "s": 15.04,
+                "e": 15.14,
+                "p": 0.9995023012161255
+              },
+              {
+                "w": "forced",
+                "s": 15.14,
+                "e": 15.34,
+                "p": 0.9990634322166443
+              },
+              {
+                "w": "to",
+                "s": 15.34,
+                "e": 15.62,
+                "p": 0.9989719390869141
+              },
+              {
+                "w": "leave",
+                "s": 15.62,
+                "e": 15.8,
+                "p": 0.9981042146682739
+              },
+              {
+                "w": "Seoul.",
+                "s": 15.8,
+                "e": 16.0,
+                "p": 0.9831773638725281
+              },
+              {
+                "w": "So",
+                "s": 16.88,
+                "e": 17.14,
+                "p": 0.9843108654022217
+              },
+              {
+                "w": "what",
+                "s": 17.14,
+                "e": 17.36,
+                "p": 0.9243885278701782
+              },
+              {
+                "w": "did",
+                "s": 17.36,
+                "e": 17.54,
+                "p": 0.9995192289352417
+              },
+              {
+                "w": "he",
+                "s": 17.54,
+                "e": 17.7,
+                "p": 0.9985234141349792
+              },
+              {
+                "w": "do?",
+                "s": 17.7,
+                "e": 17.92,
+                "p": 0.9995197057723999
+              },
+              {
+                "w": "He",
+                "s": 18.38,
+                "e": 18.4,
+                "p": 0.9972702860832214
+              },
+              {
+                "w": "started",
+                "s": 18.4,
+                "e": 18.56,
+                "p": 0.9988190531730652
+              },
+              {
+                "w": "a",
+                "s": 18.56,
+                "e": 18.72,
+                "p": 0.9941715598106384
+              },
+              {
+                "w": "sugar",
+                "s": 18.72,
+                "e": 18.86,
+                "p": 0.9598140716552734
+              },
+              {
+                "w": "refinery",
+                "s": 18.86,
+                "e": 19.18,
+                "p": 0.9948397278785706
+              },
+              {
+                "w": "then",
+                "s": 19.18,
+                "e": 19.6,
+                "p": 0.22695639729499817
+              },
+              {
+                "w": "a",
+                "s": 19.6,
+                "e": 19.68,
+                "p": 0.9924424886703491
+              },
+              {
+                "w": "woolen",
+                "s": 19.68,
+                "e": 19.84,
+                "p": 0.8866043388843536
+              },
+              {
+                "w": "mill.",
+                "s": 19.84,
+                "e": 19.98,
+                "p": 0.9809285998344421
+              },
+              {
+                "w": "In",
+                "s": 20.74,
+                "e": 20.78,
+                "p": 0.9972447156906128
+              },
+              {
+                "w": "the",
+                "s": 20.78,
+                "e": 20.88,
+                "p": 0.9994279742240906
+              },
+              {
+                "w": "late",
+                "s": 20.88,
+                "e": 21.06,
+                "p": 0.9971492886543274
+              },
+              {
+                "w": "1960s,",
+                "s": 21.06,
+                "e": 22.52,
+                "p": 0.9289341270923615
+              },
+              {
+                "w": "Samsung",
+                "s": 22.74,
+                "e": 23.04,
+                "p": 0.9995973706245422
+              },
+              {
+                "w": "entered",
+                "s": 23.04,
+                "e": 23.6,
+                "p": 0.9988295435905457
+              },
+              {
+                "w": "electronics.",
+                "s": 23.6,
+                "e": 23.86,
+                "p": 0.988132655620575
+              },
+              {
+                "w": "Its",
+                "s": 24.58,
+                "e": 24.64,
+                "p": 0.7919142842292786
+              },
+              {
+                "w": "first",
+                "s": 24.64,
+                "e": 24.8,
+                "p": 0.9987732768058777
+              },
+              {
+                "w": "product",
+                "s": 24.8,
+                "e": 25.1,
+                "p": 0.9993636012077332
+              },
+              {
+                "w": "was",
+                "s": 25.1,
+                "e": 25.44,
+                "p": 0.9967657327651978
+              },
+              {
+                "w": "a",
+                "s": 25.44,
+                "e": 25.52,
+                "p": 0.9923200011253357
+              },
+              {
+                "w": "black",
+                "s": 25.52,
+                "e": 25.68,
+                "p": 0.9616920351982117
+              },
+              {
+                "w": "and",
+                "s": 25.68,
+                "e": 25.82,
+                "p": 0.8080594539642334
+              },
+              {
+                "w": "white",
+                "s": 25.82,
+                "e": 26.02,
+                "p": 0.9987784028053284
+              },
+              {
+                "w": "television.",
+                "s": 26.02,
+                "e": 26.3,
+                "p": 0.9863157868385315
+              },
+              {
+                "w": "By",
+                "s": 26.3,
+                "e": 27.18,
+                "p": 0.16302156448364258
+              },
+              {
+                "w": "1992,",
+                "s": 27.18,
+                "e": 28.16,
+                "p": 0.8763367533683777
+              },
+              {
+                "w": "that",
+                "s": 28.78,
+                "e": 28.96,
+                "p": 0.9184609651565552
+              },
+              {
+                "w": "fish",
+                "s": 28.96,
+                "e": 29.12,
+                "p": 0.45329082012176514
+              },
+              {
+                "w": "traders",
+                "s": 29.12,
+                "e": 29.42,
+                "p": 0.5979341268539429
+              },
+              {
+                "w": "company",
+                "s": 29.42,
+                "e": 29.8,
+                "p": 0.5773350596427917
+              },
+              {
+                "w": "was",
+                "s": 29.8,
+                "e": 30.36,
+                "p": 0.9655165672302246
+              },
+              {
+                "w": "the",
+                "s": 30.36,
+                "e": 30.48,
+                "p": 0.9955469369888306
+              },
+              {
+                "w": "world's",
+                "s": 30.48,
+                "e": 30.88,
+                "p": 0.974784255027771
+              },
+              {
+                "w": "largest",
+                "s": 30.88,
+                "e": 31.32,
+                "p": 0.9984099864959717
+              },
+              {
+                "w": "memory",
+                "s": 31.32,
+                "e": 31.54,
+                "p": 0.9481920599937439
+              },
+              {
+                "w": "chip",
+                "s": 31.54,
+                "e": 31.96,
+                "p": 0.9917795062065125
+              },
+              {
+                "w": "producer.",
+                "s": 31.96,
+                "e": 32.32,
+                "p": 0.986862301826477
+              },
+              {
+                "w": "Be",
+                "s": 33.08,
+                "e": 33.1,
+                "p": 0.9889223575592041
+              },
+              {
+                "w": "sure",
+                "s": 33.1,
+                "e": 33.28,
+                "p": 0.9989012479782104
+              },
+              {
+                "w": "to",
+                "s": 33.28,
+                "e": 33.44,
+                "p": 0.9929406642913818
+              },
+              {
+                "w": "like,",
+                "s": 33.44,
+                "e": 33.62,
+                "p": 0.9664458632469177
+              },
+              {
+                "w": "share",
+                "s": 33.8,
+                "e": 34.02,
+                "p": 0.9981067180633545
+              },
+              {
+                "w": "and",
+                "s": 34.02,
+                "e": 34.26,
+                "p": 0.7116163969039917
+              },
+              {
+                "w": "save",
+                "s": 34.26,
+                "e": 34.48,
+                "p": 0.9878107309341431
+              },
+              {
+                "w": "this",
+                "s": 34.48,
+                "e": 34.66,
+                "p": 0.9911126494407654
+              },
+              {
+                "w": "video,",
+                "s": 34.66,
+                "e": 34.98,
+                "p": 0.9986661672592163
+              },
+              {
+                "w": "which",
+                "s": 35.38,
+                "e": 35.44,
+                "p": 0.9908506274223328
+              },
+              {
+                "w": "company",
+                "s": 35.44,
+                "e": 35.76,
+                "p": 0.9939115047454834
+              },
+              {
+                "w": "next,",
+                "s": 35.76,
+                "e": 36.08,
+                "p": 0.9499033689498901
+              },
+              {
+                "w": "comment",
+                "s": 36.6,
+                "e": 36.78,
+                "p": 0.9740617275238037
+              },
+              {
+                "w": "and",
+                "s": 36.78,
+                "e": 37.08,
+                "p": 0.9834184050559998
+              },
+              {
+                "w": "follow",
+                "s": 37.08,
+                "e": 37.32,
+                "p": 0.9980251789093018
+              },
+              {
+                "w": "for",
+                "s": 37.32,
+                "e": 37.66,
+                "p": 0.9872193336486816
+              },
+              {
+                "w": "more.",
+                "s": 37.66,
+                "e": 37.84,
+                "p": 0.9993725419044495
+              }
+            ],
+            "dauer_s": 38.1226875,
+            "sprache": "en"
+          },
+          "roh_key": "d63e6731dd2de8377c8f96296550064dc100e8e2d27b632d4a475474660e4048",
+          "wiederverwendet": false,
+          "bibliothek_version": "1.2.1",
+          "erkennungsmodell": "base.en",
+          "einzelpruefungen": [
+            {
+              "modell": "base.en",
+              "ok": true,
+              "befunde": []
+            }
+          ],
+          "version": 1,
+          "video_sha256": "6c5a619882d779e2f6444c45dd82965fbfb5eb59856265fd700b55d4720599fa",
+          "einstellungen": {
+            "modell": "base.en",
+            "device": "cpu",
+            "compute_type": "int8",
+            "language": "en",
+            "word_timestamps": true,
+            "vad_filter": true,
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "beam_size": 5
+          },
+          "videoformat": "short",
+          "dauer_s": 38.2,
+          "methode": "Unveraendertes ASR-Rohtranskript der fertigen MP4; keine Skriptangleichung"
+        },
+        "ki_cache_wiederverwendet": false,
+        "video_sha256": "6c5a619882d779e2f6444c45dd82965fbfb5eb59856265fd700b55d4720599fa"
+      },
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [],
+        "modell": "gemini-flash-lite-latest",
+        "zweitpruefer_modell": "openai/gpt-oss-120b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

@@ -256106,6 +256106,745 @@
         "zweitpruefer_modell": "openai/gpt-oss-120b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "48992921083.1:ai-tools-explained",
+      "run_id": "48992921083",
+      "run_attempt": "1",
+      "kanal": "ai-tools-explained",
+      "datum_utc": "2026-12-12T15:59:55.170286+00:00",
+      "ereignis": "workflow_dispatch",
+      "commit": "a114dd610da3d3c8384a29c3cfe294df22f6d574",
+      "produktionsversion": "3cab23f92e7c2041bbf9570353abc668190ac3abc626dc4dcf90e080dc5605ab",
+      "videoformat": "short",
+      "thema": "Asking Gemini about trailers: YouTube links versus uploaded clips, and where the limits sit",
+      "titel": [
+        "*GEMINI* VS TRAILERS",
+        "THE 5-MINUTE WALL"
+      ],
+      "status": "gesendet",
+      "video_sha256": "eb75f2ca8ddc73b56dc12b5331ea01e82dce99063f854dcc0461bd8df45c1f62",
+      "video_gebaut": true,
+      "ki_story_note": 7,
+      "ki_video_note": null,
+      "prompt_version": "2026-11-26.1",
+      "sperrgruende": [
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Bewertung hook fehlt oder ist ungueltig",
+        "Video-bild_passt 2/10 unter 7/10",
+        "Video-Bewertung dynamik fehlt oder ist ungueltig",
+        "Video-Bewertung text fehlt oder ist ungueltig",
+        "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+        "Video-Bewertung tempo fehlt oder ist ungueltig",
+        "Video-Bewertung inhalt fehlt oder ist ungueltig",
+        "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+        "Video-Bewertung regeln fehlt oder ist ungueltig",
+        "Video-Bewertung story fehlt oder ist ungueltig",
+        "Einstellung 5: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt allgemeine Hilfeartikel zu Dateianhängen, belegt aber nicht direkt das spezifische Limit von fünf Minuten für Video-Uploads.",
+        "Einstellung 8: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt eine illustrierte Figur und Architektur, aber nicht das Erreichen der Grenze oder das Überwinden einer Hürde wie gesprochen.",
+        "Offenes Problem (schwer): Das Bild zeigt allgemeine Hilfeartikel zu Dateianhängen, belegt aber nicht direkt das spezifische Limit von fünf Minuten für Video-Uploads. Korrektur: Ein Screenshot der Dokumentation oder App-Oberfläche, die explizit das 5-Minuten-Limit für Video-Uploads anzeigt.",
+        "Offenes Problem (schwer): Das Bild zeigt eine illustrierte Figur und Architektur, aber nicht das Erreichen der Grenze oder das Überwinden einer Hürde wie gesprochen. Korrektur: Ein realistisches oder programmatisches Diagramm oder Interface, das das Erreichen oder Überschreiten einer Zeithürde darstellt."
+      ],
+      "einstellungen": 9,
+      "unterschiedliche_motive": 9,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "48992921083",
+        "kanal": "ai-tools-explained",
+        "datum": "2026-12-12",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 3,
+            "grund": "Skriptqualitaet unter Freigabe",
+            "sperrgruende": [
+              "Skript-Note 5/10 unter 7/10",
+              "Skript-hook 4/10 unter 7/10",
+              "Skript-spannung 6/10 unter 7/10",
+              "Skript-ueberraschung 5/10 unter 7/10",
+              "Skript-aufloesung 5/10 unter 7/10"
+            ],
+            "story_note": 5,
+            "story_schwaechen": [
+              "The opening line \"Five minutes of video is where Gemini stops.\" does not create a clear curiosity gap or concrete promise, making the hook weak; rewrite it to a sharper hook like \"Gemini can only process five minutes of video – what happens next?\" using the same facts.",
+              "The ending does not loop back to the hook’s subject, breaking the replay-friendly loop; modify the final sentence to reference the five‑minute limit again, e.g., \"With Pro or Ultra you can push past that five‑minute wall to an hour of binge‑ready video.\""
+            ],
+            "skript_probleme": [],
+            "sekunden": 410.8
+          },
+          {
+            "runde": 2,
+            "art": "produktion",
+            "skript_s": 213.2,
+            "bau_s": 313.2,
+            "pruefung_s": 21.1,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 5: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt allgemeine Hilfeartikel zu Dateianhängen, belegt aber nicht direkt das spezifische Limit von fünf Minuten für Video-Uploads.",
+              "Einstellung 8: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt eine illustrierte Figur und Architektur, aber nicht das Erreichen der Grenze oder das Überwinden einer Hürde wie gesprochen.",
+              "Offenes Problem (schwer): Das Bild zeigt allgemeine Hilfeartikel zu Dateianhängen, belegt aber nicht direkt das spezifische Limit von fünf Minuten für Video-Uploads. Korrektur: Ein Screenshot der Dokumentation oder App-Oberfläche, die explizit das 5-Minuten-Limit für Video-Uploads anzeigt.",
+              "Offenes Problem (schwer): Das Bild zeigt eine illustrierte Figur und Architektur, aber nicht das Erreichen der Grenze oder das Überwinden einer Hürde wie gesprochen. Korrektur: Ein realistisches oder programmatisches Diagramm oder Interface, das das Erreichen oder Überschreiten einer Zeithürde darstellt."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "gemini:Puck",
+              "stimme": 21.8,
+              "zeitmarken": 2.0,
+              "tempo": 1.036,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 0,
+              "stuecke_neu": 9,
+              "bilder_vereinfacht": 1,
+              "clips_und_stuecke": 195.5,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 9,
+                "motive": 9,
+                "motive_min": 4
+              },
+              "effekte": 10,
+              "rendern": 17.4,
+              "gesamt": 312.9,
+              "videolaenge_s": 25.0,
+              "abschnitte_s": [
+                3.26,
+                1.98,
+                2.78,
+                3.6,
+                2.42,
+                6.46,
+                4.52
+              ],
+              "woerter": 60,
+              "clips": {
+                "witz": 0,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:14.04",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 5,
+                "gesprochen": "Uploads cap total video at five minutes, checked November 19, 2026.",
+                "fest": true,
+                "text": "Das Bild zeigt allgemeine Hilfeartikel zu Dateianhängen, belegt aber nicht direkt das spezifische Limit von fünf Minuten für Video-Uploads. Korrektur: Ein Screenshot der Dokumentation oder App-Oberfläche, die explizit das 5-Minuten-Limit für Video-Uploads anzeigt."
+              },
+              {
+                "zeit": "00:23.50",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 6,
+                "einstellung": 8,
+                "gesprochen": "Wall, meet doorway.",
+                "fest": false,
+                "text": "Das Bild zeigt eine illustrierte Figur und Architektur, aber nicht das Erreichen der Grenze oder das Überwinden einer Hürde wie gesprochen. Korrektur: Ein realistisches oder programmatisches Diagramm oder Interface, das das Erreichen oder Überschreiten einer Zeithürde darstellt."
+              }
+            ],
+            "sekunden": 548.9,
+            "status": "geprueft"
+          },
+          {
+            "runde": 3,
+            "art": "korrektur",
+            "status": "keine_korrektur",
+            "sekunden": 0.1
+          }
+        ],
+        "status": "gesendet",
+        "thema_eingabe": "Hunt GTA VI trailer details with the Gemini app: ask about YouTube videos or upload a clip and ask questions",
+        "grund": "",
+        "sekunden": 983.1,
+        "upload_titel": "GEMINI VS TRAILERS: THE 5-MINUTE WALL | AI Tool #63b"
+      },
+      "ki_pruefung": {
+        "note": null,
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "staerken": [],
+        "probleme": [
+          {
+            "zeit": "00:14.04",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 5,
+            "einstellung": 5,
+            "gesprochen": "Uploads cap total video at five minutes, checked November 19, 2026.",
+            "fest": true,
+            "text": "Das Bild zeigt allgemeine Hilfeartikel zu Dateianhängen, belegt aber nicht direkt das spezifische Limit von fünf Minuten für Video-Uploads. Korrektur: Ein Screenshot der Dokumentation oder App-Oberfläche, die explizit das 5-Minuten-Limit für Video-Uploads anzeigt."
+          },
+          {
+            "zeit": "00:23.50",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 6,
+            "einstellung": 8,
+            "gesprochen": "Wall, meet doorway.",
+            "fest": false,
+            "text": "Das Bild zeigt eine illustrierte Figur und Architektur, aber nicht das Erreichen der Grenze oder das Überwinden einer Hürde wie gesprochen. Korrektur: Ein realistisches oder programmatisches Diagramm oder Interface, das das Erreichen oder Überschreiten einer Zeithürde darstellt."
+          }
+        ],
+        "fazit": "Bild-Text-Pruefung nicht bestanden",
+        "technik": {
+          "dauer_s": 25.0,
+          "fps": 29.9,
+          "lufs": -14.2,
+          "befunde": []
+        },
+        "audio_pruefung": {
+          "ok": true,
+          "befunde": [],
+          "treffer": [
+            {
+              "von_s": 8.3,
+              "bis_s": 10.4,
+              "text": "like share and save this video",
+              "mittlere_wortwahrscheinlichkeit": 0.989
+            }
+          ],
+          "fenster": [
+            {
+              "name": "schluss",
+              "von_s": 5.0,
+              "bis_s": 25.5,
+              "erkannt": true
+            }
+          ],
+          "roh": {
+            "woerter": [
+              {
+                "w": "Your",
+                "s": 0.0,
+                "e": 0.22,
+                "p": 0.8213381767272949
+              },
+              {
+                "w": "trailer",
+                "s": 0.22,
+                "e": 0.5,
+                "p": 0.9847391843795776
+              },
+              {
+                "w": "clip",
+                "s": 0.5,
+                "e": 0.86,
+                "p": 0.864663302898407
+              },
+              {
+                "w": "slams",
+                "s": 0.86,
+                "e": 1.12,
+                "p": 0.9846804738044739
+              },
+              {
+                "w": "into",
+                "s": 1.12,
+                "e": 1.64,
+                "p": 0.9888285994529724
+              },
+              {
+                "w": "a",
+                "s": 1.64,
+                "e": 1.74,
+                "p": 0.9960712194442749
+              },
+              {
+                "w": "five",
+                "s": 1.74,
+                "e": 2.1,
+                "p": 0.7097210884094238
+              },
+              {
+                "w": "-minute",
+                "s": 2.1,
+                "e": 2.48,
+                "p": 0.7830001711845398
+              },
+              {
+                "w": "wall!",
+                "s": 2.48,
+                "e": 2.82,
+                "p": 0.9757936000823975
+              },
+              {
+                "w": "Must",
+                "s": 3.28,
+                "e": 3.56,
+                "p": 0.8085199594497681
+              },
+              {
+                "w": "you",
+                "s": 3.56,
+                "e": 3.9,
+                "p": 0.9858565330505371
+              },
+              {
+                "w": "upload",
+                "s": 3.9,
+                "e": 4.26,
+                "p": 0.9983487129211426
+              },
+              {
+                "w": "at",
+                "s": 4.26,
+                "e": 4.52,
+                "p": 0.8649678826332092
+              },
+              {
+                "w": "all?",
+                "s": 4.52,
+                "e": 4.82,
+                "p": 0.981012761592865
+              },
+              {
+                "w": "For",
+                "s": 5.24,
+                "e": 5.26,
+                "p": 0.9647755026817322
+              },
+              {
+                "w": "YouTube,",
+                "s": 5.26,
+                "e": 5.46,
+                "p": 0.7822883725166321
+              },
+              {
+                "w": "no.",
+                "s": 5.72,
+                "e": 5.86,
+                "p": 0.9130277037620544
+              },
+              {
+                "w": "Ask",
+                "s": 6.14,
+                "e": 6.28,
+                "p": 0.996427595615387
+              },
+              {
+                "w": "Gemini",
+                "s": 6.28,
+                "e": 6.58,
+                "p": 0.9707170724868774
+              },
+              {
+                "w": "to",
+                "s": 6.58,
+                "e": 6.82,
+                "p": 0.9958606362342834
+              },
+              {
+                "w": "find",
+                "s": 6.82,
+                "e": 7.06,
+                "p": 0.997865617275238
+              },
+              {
+                "w": "it.",
+                "s": 7.06,
+                "e": 7.22,
+                "p": 0.9945900440216064
+              },
+              {
+                "w": "Swept",
+                "s": 7.4,
+                "e": 7.64,
+                "p": 0.6061772406101227
+              },
+              {
+                "w": "free.",
+                "s": 7.64,
+                "e": 7.8,
+                "p": 0.8083452582359314
+              },
+              {
+                "w": "Be",
+                "s": 8.02,
+                "e": 8.02,
+                "p": 0.9946438074111938
+              },
+              {
+                "w": "sure",
+                "s": 8.02,
+                "e": 8.18,
+                "p": 0.9992770552635193
+              },
+              {
+                "w": "to",
+                "s": 8.18,
+                "e": 8.3,
+                "p": 0.9985679388046265
+              },
+              {
+                "w": "like,",
+                "s": 8.3,
+                "e": 8.54,
+                "p": 0.9545687437057495
+              },
+              {
+                "w": "share,",
+                "s": 8.78,
+                "e": 9.1,
+                "p": 0.9966206550598145
+              },
+              {
+                "w": "and",
+                "s": 9.44,
+                "e": 9.56,
+                "p": 0.9989903569221497
+              },
+              {
+                "w": "save",
+                "s": 9.56,
+                "e": 9.88,
+                "p": 0.985404908657074
+              },
+              {
+                "w": "this",
+                "s": 9.88,
+                "e": 10.12,
+                "p": 0.9965937733650208
+              },
+              {
+                "w": "video.",
+                "s": 10.12,
+                "e": 10.4,
+                "p": 0.9995282888412476
+              },
+              {
+                "w": "So",
+                "s": 11.64,
+                "e": 12.2,
+                "p": 0.9586983919143677
+              },
+              {
+                "w": "why",
+                "s": 12.2,
+                "e": 12.7,
+                "p": 0.7886582016944885
+              },
+              {
+                "w": "upload?",
+                "s": 12.7,
+                "e": 13.52,
+                "p": 0.9632878303527832
+              },
+              {
+                "w": "Uploads",
+                "s": 14.04,
+                "e": 14.26,
+                "p": 0.9357671439647675
+              },
+              {
+                "w": "cap",
+                "s": 14.26,
+                "e": 14.44,
+                "p": 0.8146963119506836
+              },
+              {
+                "w": "total",
+                "s": 14.44,
+                "e": 14.8,
+                "p": 0.9765596985816956
+              },
+              {
+                "w": "video",
+                "s": 14.8,
+                "e": 15.2,
+                "p": 0.9961666464805603
+              },
+              {
+                "w": "at",
+                "s": 15.2,
+                "e": 15.44,
+                "p": 0.994920551776886
+              },
+              {
+                "w": "five",
+                "s": 15.44,
+                "e": 15.86,
+                "p": 0.8964305520057678
+              },
+              {
+                "w": "minutes.",
+                "s": 15.86,
+                "e": 16.16,
+                "p": 0.9982650876045227
+              },
+              {
+                "w": "Check",
+                "s": 16.64,
+                "e": 16.64,
+                "p": 0.9970705509185791
+              },
+              {
+                "w": "November",
+                "s": 16.64,
+                "e": 16.82,
+                "p": 0.9780665636062622
+              },
+              {
+                "w": "19th,",
+                "s": 16.82,
+                "e": 17.5,
+                "p": 0.8349936008453369
+              },
+              {
+                "w": "2026.",
+                "s": 17.64,
+                "e": 18.04,
+                "p": 0.9703304767608643
+              },
+              {
+                "w": "Bouncer",
+                "s": 18.68,
+                "e": 18.98,
+                "p": 0.8982157111167908
+              },
+              {
+                "w": "with",
+                "s": 18.98,
+                "e": 19.22,
+                "p": 0.9853761792182922
+              },
+              {
+                "w": "a",
+                "s": 19.22,
+                "e": 19.36,
+                "p": 0.9931100606918335
+              },
+              {
+                "w": "stopwatch.",
+                "s": 19.36,
+                "e": 19.74,
+                "p": 0.9778937101364136
+              },
+              {
+                "w": "Pro",
+                "s": 20.5,
+                "e": 20.7,
+                "p": 0.9161104559898376
+              },
+              {
+                "w": "or",
+                "s": 20.7,
+                "e": 21.02,
+                "p": 0.9193553328514099
+              },
+              {
+                "w": "Ultra",
+                "s": 21.02,
+                "e": 21.28,
+                "p": 0.6367465257644653
+              },
+              {
+                "w": "stretches",
+                "s": 21.28,
+                "e": 21.76,
+                "p": 0.9908416271209717
+              },
+              {
+                "w": "it",
+                "s": 21.76,
+                "e": 21.98,
+                "p": 0.9934473633766174
+              },
+              {
+                "w": "to",
+                "s": 21.98,
+                "e": 22.16,
+                "p": 0.9971060156822205
+              },
+              {
+                "w": "an",
+                "s": 22.16,
+                "e": 22.28,
+                "p": 0.9980117082595825
+              },
+              {
+                "w": "hour.",
+                "s": 22.28,
+                "e": 22.82,
+                "p": 0.9884440302848816
+              },
+              {
+                "w": "Wall,",
+                "s": 23.48,
+                "e": 23.5,
+                "p": 0.9558234810829163
+              },
+              {
+                "w": "meet,",
+                "s": 24.02,
+                "e": 24.16,
+                "p": 0.8139562010765076
+              },
+              {
+                "w": "doorway.",
+                "s": 24.28,
+                "e": 24.56,
+                "p": 0.2635752856731415
+              }
+            ],
+            "dauer_s": 24.896,
+            "sprache": "en"
+          },
+          "roh_key": "cf432f8d8bda32a1aa3ae3af4cc7508162fff9cc71f68262c1324a496236f797",
+          "wiederverwendet": false,
+          "bibliothek_version": "1.2.1",
+          "erkennungsmodell": "base.en",
+          "einzelpruefungen": [
+            {
+              "modell": "base.en",
+              "ok": true,
+              "befunde": []
+            }
+          ],
+          "version": 1,
+          "video_sha256": "eb75f2ca8ddc73b56dc12b5331ea01e82dce99063f854dcc0461bd8df45c1f62",
+          "einstellungen": {
+            "modell": "base.en",
+            "device": "cpu",
+            "compute_type": "int8",
+            "language": "en",
+            "word_timestamps": true,
+            "vad_filter": true,
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "beam_size": 5
+          },
+          "videoformat": "short",
+          "dauer_s": 25.0,
+          "methode": "Unveraendertes ASR-Rohtranskript der fertigen MP4; keine Skriptangleichung"
+        },
+        "bildpruefung": {
+          "befunde": [],
+          "einstellungen": 9,
+          "motive": 9,
+          "motive_min": 4
+        },
+        "bildbezug": {
+          "version": "2026-10-15.1",
+          "video_sha256": "eb75f2ca8ddc73b56dc12b5331ea01e82dce99063f854dcc0461bd8df45c1f62",
+          "videoformat": "short",
+          "ok": false,
+          "pruefung": [
+            {
+              "index": 0,
+              "gesehen": "Eine bemalte Nahaufnahme eines besorgten Mannes mit Brille, der eine große Filmrolle hält. Im Hintergrund sind neblige Stadtstraßen und Leuchtreklamen zu sehen, mit dem aufgedruckten Text 'THE 5-MINUTE WALL' oben und 'SLAMS INTO A' in der Mitte.",
+              "note": 9,
+              "passt": true,
+              "grund": "Dies ist eine opening_reaction_shot-Szene, in der ein Mann schockiert und besorgt in die Kamera blickt, passend zur dramatischen Eröffnung über die 'Fünf-Minuten-Wand'.",
+              "erforderliches_bild": "Kein Ersatz erforderlich."
+            },
+            {
+              "index": 1,
+              "gesehen": "Ein AI-Chat-Fenster mit der Sprechblase 'Must you upload at all?' und drei Ladepunkten darunter.",
+              "note": 9,
+              "passt": true,
+              "grund": "Das Bild zeigt den AI-Chat mit genau der gestellten Frage, welche der gesprochenen Zeile 'Must you upload at all?' entspricht.",
+              "erforderliches_bild": "Keines, das Bild passt perfekt."
+            },
+            {
+              "index": 2,
+              "gesehen": "Der Ausschnitt zeigt einen Bildschirm mit einer Benutzeroberfläche und einem gelb markierten Textkasten mit der Aufschrift Find and ask about content on YouTube.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die sichtbare UI und der hervorgehobene Text zur YouTube-Inhaltssuche mit Gemini entsprechen direkt der gesprochenen Aufforderung, Gemini für YouTube zu nutzen.",
+              "erforderliches_bild": "Ein Screenshot der YouTube-Suchfunktion in Gemini."
+            },
+            {
+              "index": 4,
+              "gesehen": "In einem dunklen KI-Chat-Fenster steht die Frage 'So why upload?' in einer türkisen Sprechblase, darunter drei blaue Lade-Punkte.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die gezeigte Chat-Oberfläche greift die im Sprechtext gestellte Frage 'So why upload?' direkt visuell als Textnachricht auf.",
+              "erforderliches_bild": ""
+            },
+            {
+              "index": 5,
+              "gesehen": "Ein Screenshot eines Hilfecenters, das Artikel zum Thema 'Attach & analyze files in Gemini Apps' zeigt, mit einem hervorgehobenen gelben Kasten.",
+              "note": 3,
+              "passt": false,
+              "grund": "Das Bild zeigt allgemeine Hilfeartikel zu Dateianhängen, belegt aber nicht direkt das spezifische Limit von fünf Minuten für Video-Uploads.",
+              "erforderliches_bild": "Ein Screenshot der Dokumentation oder App-Oberfläche, die explizit das 5-Minuten-Limit für Video-Uploads anzeigt."
+            },
+            {
+              "index": 6,
+              "gesehen": "Ein Mann im schwarzen Hemd hält eine Stoppuhr in den Händen und blickt ernst in die Kamera.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die gesprochene Metapher 'Bouncer with a stopwatch' wird durch das Bild eines Mannes mit einer Stoppuhr direkt und treffend visualisiert.",
+              "erforderliches_bild": ""
+            },
+            {
+              "index": 7,
+              "gesehen": "In der Bildeinstellung ist ein Interface-Textausschnitt zu sehen, der besagt, dass die Videolänge bis zu 5 Minuten betragen kann und ein Upgrade auf Google AI Pro oder Google AI Ultra die Anhanganlänge auf 1 Stunde erweitert.",
+              "note": 10,
+              "passt": true,
+              "grund": "Der Text im gelben Kasten belegt exakt die gesprochene Erwähnung des Upgrades auf Pro oder Ultra für die Erhöhung auf eine Stunde.",
+              "erforderliches_bild": ""
+            },
+            {
+              "index": 8,
+              "gesehen": "Gezeichnetes Bild eines Mannes mit Sonnenbrille und Ziffern im Glaseffekt vor einer Skyline mit Kränen.",
+              "note": 2,
+              "passt": false,
+              "grund": "Das Bild zeigt eine illustrierte Figur und Architektur, aber nicht das Erreichen der Grenze oder das Überwinden einer Hürde wie gesprochen.",
+              "erforderliches_bild": "Ein realistisches oder programmatisches Diagramm oder Interface, das das Erreichen oder Überschreiten einer Zeithürde darstellt."
+            }
+          ],
+          "befunde": [
+            "Einstellung 5: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt allgemeine Hilfeartikel zu Dateianhängen, belegt aber nicht direkt das spezifische Limit von fünf Minuten für Video-Uploads.",
+            "Einstellung 8: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt eine illustrierte Figur und Architektur, aber nicht das Erreichen der Grenze oder das Überwinden einer Hürde wie gesprochen."
+          ],
+          "modelle": [
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest"
+          ],
+          "einstellungen": 9,
+          "ausgenommen": [
+            3
+          ],
+          "vorgeprueft": [],
+          "zitat_belegt": []
+        },
+        "bildbezug_pflicht": true,
+        "video_sha256": "eb75f2ca8ddc73b56dc12b5331ea01e82dce99063f854dcc0461bd8df45c1f62",
+        "prompt_version": "2026-11-26.1"
+      },
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [],
+        "modell": "gemini-flash-lite-latest",
+        "zweitpruefer_modell": "openai/gpt-oss-120b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

@@ -259060,6 +259060,93 @@
         "zweitpruefer_modell": "openai/gpt-oss-120b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "49044745923.1:business-origin-stories",
+      "run_id": "49044745923",
+      "run_attempt": "1",
+      "kanal": "business-origin-stories",
+      "datum_utc": "2026-12-13T01:38:23.882176+00:00",
+      "ereignis": "schedule",
+      "commit": "1377f428c5c1fd99630be80411228ed4b8619ad4",
+      "produktionsversion": "da40024a0eebcc9ab3dc7467d9431f758821236115c2b61385adb46439dbce74",
+      "videoformat": "short",
+      "thema": null,
+      "titel": null,
+      "status": "gesperrt",
+      "video_sha256": null,
+      "video_gebaut": false,
+      "ki_story_note": null,
+      "ki_video_note": null,
+      "prompt_version": null,
+      "sperrgruende": [
+        "Faktenpruefung fehlt oder ist nicht bestanden",
+        "Skript-Note fehlt oder ist ungueltig",
+        "Skript-Einzelbewertungen fehlen",
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Einzelbewertungen fehlen",
+        "Technik-Pruefung fehlt oder ist ungueltig",
+        "Unabhaengige Endton-/CTA-Pruefung fehlt oder ist nicht bestanden",
+        "Video-Problemliste fehlt oder ist ungueltig",
+        "Kein fertiges Video vorhanden"
+      ],
+      "einstellungen": 0,
+      "unterschiedliche_motive": 0,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "49044745923",
+        "kanal": "business-origin-stories",
+        "datum": "2026-12-13",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 1,
+            "grund": "TypeError: '<=' not supported between instances of 'int' and 'NoneType' (zahlen.py:60)",
+            "sekunden": 64.3
+          },
+          {
+            "runde": 2,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 1,
+            "grund": "TypeError: '<=' not supported between instances of 'int' and 'NoneType' (zahlen.py:60)",
+            "sekunden": 0.2
+          },
+          {
+            "runde": 3,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 1,
+            "grund": "TypeError: '<=' not supported between instances of 'int' and 'NoneType' (zahlen.py:60)",
+            "sekunden": 0.2
+          },
+          {
+            "runde": 4,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 1,
+            "grund": "TypeError: '<=' not supported between instances of 'int' and 'NoneType' (zahlen.py:60)",
+            "sekunden": 0.2
+          },
+          {
+            "runde": 5,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 1,
+            "grund": "TypeError: '<=' not supported between instances of 'int' and 'NoneType' (zahlen.py:60)",
+            "sekunden": 0.2
+          }
+        ],
+        "status": "gesperrt",
+        "trendcheck": "Claude-Redaktion (Plan vom 2026-12-13): Nissan: 8.45 Punkte - YouTube-Ausreisser 21.8x Kanalschnitt, Wikipedia -3 % gegenueber Vormonat, heute in Google News (Japan's Nissan to invest $1.4 billion in three US auto plants)",
+        "thema_eingabe": "James Bond",
+        "grund": "TypeError: '<=' not supported between instances of 'int' and 'NoneType' (zahlen.py:60)",
+        "sekunden": 99.3
+      },
+      "ki_pruefung": {},
+      "faktenpruefung": null
     }
   ]
 }

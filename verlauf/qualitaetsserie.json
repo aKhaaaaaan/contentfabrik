@@ -260358,6 +260358,796 @@
         "zweitpruefer_modell": "qwen/qwen3.8-27b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "49196371997.1:ai-tools-explained",
+      "run_id": "49196371997",
+      "run_attempt": "1",
+      "kanal": "ai-tools-explained",
+      "datum_utc": "2026-12-14T02:23:11.833128+00:00",
+      "ereignis": "schedule",
+      "commit": "9327347f1e0b2e5438c9b3b19fcae4784eb06a50",
+      "produktionsversion": "3cab23f92e7c2041bbf9570353abc668190ac3abc626dc4dcf90e080dc5605ab",
+      "videoformat": "short",
+      "thema": "ChatGPT code can look right and still be wrong",
+      "titel": [
+        "CONFIDENT CODE?",
+        "TEST IT FIRST"
+      ],
+      "status": "gesendet",
+      "video_sha256": "fee83e53c4312bc6cbe9278acc98cfca6131292ece84d9abe520cbb2550a6f6a",
+      "video_gebaut": true,
+      "ki_story_note": 7,
+      "ki_video_note": null,
+      "prompt_version": "2026-11-26.1",
+      "sperrgruende": [
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Bewertung hook fehlt oder ist ungueltig",
+        "Video-bild_passt 2/10 unter 7/10",
+        "Video-Bewertung dynamik fehlt oder ist ungueltig",
+        "Video-Bewertung text fehlt oder ist ungueltig",
+        "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+        "Video-Bewertung tempo fehlt oder ist ungueltig",
+        "Video-Bewertung inhalt fehlt oder ist ungueltig",
+        "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+        "Video-Bewertung regeln fehlt oder ist ungueltig",
+        "Video-Bewertung story fehlt oder ist ungueltig",
+        "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen animierten Charakter und Text zur Interaktion, aber keinen Test oder Code wie im Text gefordert.",
+        "Offenes Problem (schwer): Das Bild zeigt einen animierten Charakter und Text zur Interaktion, aber keinen Test oder Code wie im Text gefordert. Korrektur: Ein Screenshot von einem Programmier-Editor oder einer Testumgebung, in der Code ausgeführt und getestet wird."
+      ],
+      "einstellungen": 7,
+      "unterschiedliche_motive": 7,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "49196371997",
+        "kanal": "ai-tools-explained",
+        "datum": "2026-12-14",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "produktion",
+            "skript_s": 307.6,
+            "bau_s": 277.6,
+            "pruefung_s": 16.1,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen animierten Charakter und Text zur Interaktion, aber keinen Test oder Code wie im Text gefordert.",
+              "Offenes Problem (schwer): Das Bild zeigt einen animierten Charakter und Text zur Interaktion, aber keinen Test oder Code wie im Text gefordert. Korrektur: Ein Screenshot von einem Programmier-Editor oder einer Testumgebung, in der Code ausgeführt und getestet wird."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "gemini:Puck",
+              "stimme": 21.7,
+              "zeitmarken": 2.0,
+              "tempo": 1.021,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 0,
+              "stuecke_neu": 7,
+              "clips_und_stuecke": 172.3,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 7,
+                "motive": 7,
+                "motive_min": 4
+              },
+              "effekte": 10,
+              "rendern": 22.5,
+              "gesamt": 277.2,
+              "videolaenge_s": 25.0,
+              "abschnitte_s": [
+                4.46,
+                3.02,
+                5.46,
+                2.08,
+                2.82,
+                4.62,
+                2.54
+              ],
+              "woerter": 60,
+              "clips": {
+                "witz": 0,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:22.46",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 6,
+                "einstellung": 6,
+                "gesprochen": "So test that confident code before trusting it.",
+                "fest": false,
+                "text": "Das Bild zeigt einen animierten Charakter und Text zur Interaktion, aber keinen Test oder Code wie im Text gefordert. Korrektur: Ein Screenshot von einem Programmier-Editor oder einer Testumgebung, in der Code ausgeführt und getestet wird."
+              }
+            ],
+            "sekunden": 602.0,
+            "status": "geprueft"
+          },
+          {
+            "runde": 2,
+            "art": "korrektur",
+            "plan": {
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 6
+                }
+              ],
+              "einstellungen": {
+                "stimme": "am_michael",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "offen": [],
+              "teile": [
+                6
+              ],
+              "schwerpunkt": "bild",
+              "prompt_version": "2026-11-26.1"
+            },
+            "skript_s": 2.2,
+            "bau_s": 123.8,
+            "pruefung_s": 6.5,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen stilisierten Mann mit Sonnenbrille und eine Sprechblase, aber keinerlei Testen von Code, Programmieren oder Software-Verifikation.",
+              "Offenes Problem (schwer): Das Bild zeigt einen stilisierten Mann mit Sonnenbrille und eine Sprechblase, aber keinerlei Testen von Code, Programmieren oder Software-Verifikation. Korrektur: Ein Bildschirmfoto oder eine Animation, die das tatsächliche Testen oder Ausführen von Code in einer Entwicklungsumgebung zeigt."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": true,
+              "erzaehlstimme": "gemini:Puck",
+              "tempo": 1.021,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 6,
+              "stuecke_neu": 1,
+              "clips_und_stuecke": 36.5,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 7,
+                "motive": 7,
+                "motive_min": 4
+              },
+              "effekte": 10,
+              "rendern": 22.3,
+              "gesamt": 123.7,
+              "videolaenge_s": 25.0,
+              "abschnitte_s": [
+                4.46,
+                3.02,
+                5.46,
+                2.08,
+                2.82,
+                4.62,
+                2.54
+              ],
+              "woerter": 60,
+              "clips": {
+                "witz": 0,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:22.46",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 6,
+                "einstellung": 6,
+                "gesprochen": "So test that confident code before trusting it.",
+                "fest": false,
+                "text": "Das Bild zeigt einen stilisierten Mann mit Sonnenbrille und eine Sprechblase, aber keinerlei Testen von Code, Programmieren oder Software-Verifikation. Korrektur: Ein Bildschirmfoto oder eine Animation, die das tatsächliche Testen oder Ausführen von Code in einer Entwicklungsumgebung zeigt."
+              }
+            ],
+            "sekunden": 133.1,
+            "status": "geprueft",
+            "lernergebnis": {
+              "id": "49196371997-2",
+              "datum": "2026-12-14",
+              "vorher": null,
+              "nachher": null,
+              "vorher_gesperrt": true,
+              "nachher_gesperrt": true,
+              "sekunden": 133.1,
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 6
+                }
+              ],
+              "einstellungen": {
+                "stimme": "am_michael",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "schwerpunkt": "bild",
+              "kategorien_vorher": {
+                "bild_passt": 2
+              },
+              "kategorien_nachher": {
+                "bild_passt": 2
+              },
+              "auswertbar": false,
+              "prompt_version": "2026-11-26.1",
+              "verbessert": false
+            }
+          }
+        ],
+        "status": "gesendet",
+        "thema_eingabe": "ChatGPT writes code, but wrong answers can sound plausible (remake)",
+        "grund": "",
+        "sekunden": 760.7,
+        "upload_titel": "CONFIDENT CODE? TEST IT FIRST | AI Tool #65b"
+      },
+      "ki_pruefung": {
+        "note": null,
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "staerken": [],
+        "probleme": [
+          {
+            "zeit": "00:22.46",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 6,
+            "einstellung": 6,
+            "gesprochen": "So test that confident code before trusting it.",
+            "fest": false,
+            "text": "Das Bild zeigt einen animierten Charakter und Text zur Interaktion, aber keinen Test oder Code wie im Text gefordert. Korrektur: Ein Screenshot von einem Programmier-Editor oder einer Testumgebung, in der Code ausgeführt und getestet wird."
+          }
+        ],
+        "fazit": "Bild-Text-Pruefung nicht bestanden",
+        "technik": {
+          "dauer_s": 25.0,
+          "fps": 29.9,
+          "lufs": -13.9,
+          "befunde": []
+        },
+        "audio_pruefung": {
+          "ok": true,
+          "befunde": [],
+          "treffer": [
+            {
+              "von_s": 13.25,
+              "bis_s": 14.73,
+              "text": "like share and save this video",
+              "mittlere_wortwahrscheinlichkeit": 0.992
+            }
+          ],
+          "fenster": [
+            {
+              "name": "schluss",
+              "von_s": 5.0,
+              "bis_s": 25.5,
+              "erkannt": true
+            }
+          ],
+          "roh": {
+            "woerter": [
+              {
+                "w": "Confident",
+                "s": 0.21,
+                "e": 0.91,
+                "p": 0.982807457447052
+              },
+              {
+                "w": "chat",
+                "s": 0.91,
+                "e": 1.19,
+                "p": 0.4065261483192444
+              },
+              {
+                "w": "GPT",
+                "s": 1.19,
+                "e": 1.55,
+                "p": 0.6581186652183533
+              },
+              {
+                "w": "code",
+                "s": 1.55,
+                "e": 1.91,
+                "p": 0.9633442163467407
+              },
+              {
+                "w": "might",
+                "s": 1.91,
+                "e": 2.15,
+                "p": 0.9925662279129028
+              },
+              {
+                "w": "be",
+                "s": 2.15,
+                "e": 2.33,
+                "p": 0.9971445202827454
+              },
+              {
+                "w": "quietly",
+                "s": 2.33,
+                "e": 2.91,
+                "p": 0.9480750560760498
+              },
+              {
+                "w": "wrong.",
+                "s": 2.91,
+                "e": 3.91,
+                "p": 0.9670003056526184
+              },
+              {
+                "w": "So",
+                "s": 4.43,
+                "e": 4.49,
+                "p": 0.937035322189331
+              },
+              {
+                "w": "why",
+                "s": 4.49,
+                "e": 4.85,
+                "p": 0.8621490597724915
+              },
+              {
+                "w": "does",
+                "s": 4.85,
+                "e": 5.03,
+                "p": 0.9861613512039185
+              },
+              {
+                "w": "broken",
+                "s": 5.03,
+                "e": 5.35,
+                "p": 0.9514147043228149
+              },
+              {
+                "w": "code",
+                "s": 5.35,
+                "e": 6.01,
+                "p": 0.9845396876335144
+              },
+              {
+                "w": "sound",
+                "s": 6.01,
+                "e": 6.51,
+                "p": 0.943239688873291
+              },
+              {
+                "w": "so",
+                "s": 6.51,
+                "e": 6.73,
+                "p": 0.9936071634292603
+              },
+              {
+                "w": "sure?",
+                "s": 6.73,
+                "e": 7.23,
+                "p": 0.9628807306289673
+              },
+              {
+                "w": "The",
+                "s": 7.49,
+                "e": 7.51,
+                "p": 0.9857178926467896
+              },
+              {
+                "w": "intro",
+                "s": 7.51,
+                "e": 7.79,
+                "p": 0.9841126799583435
+              },
+              {
+                "w": "calls",
+                "s": 7.79,
+                "e": 8.13,
+                "p": 0.9924408197402954
+              },
+              {
+                "w": "it",
+                "s": 8.13,
+                "e": 8.25,
+                "p": 0.9948666095733643
+              },
+              {
+                "w": "hallucinations,",
+                "s": 8.25,
+                "e": 8.55,
+                "p": 0.7056679129600525
+              },
+              {
+                "w": "plausible",
+                "s": 9.59,
+                "e": 9.81,
+                "p": 0.9964131712913513
+              },
+              {
+                "w": "sounding",
+                "s": 9.81,
+                "e": 10.35,
+                "p": 0.8707435727119446
+              },
+              {
+                "w": "answers",
+                "s": 10.35,
+                "e": 10.77,
+                "p": 0.9942402839660645
+              },
+              {
+                "w": "that",
+                "s": 10.77,
+                "e": 11.07,
+                "p": 0.9879181981086731
+              },
+              {
+                "w": "are",
+                "s": 11.07,
+                "e": 11.23,
+                "p": 0.9969351291656494
+              },
+              {
+                "w": "incorrect.",
+                "s": 11.23,
+                "e": 11.95,
+                "p": 0.8857051134109497
+              },
+              {
+                "w": "Be",
+                "s": 12.97,
+                "e": 13.01,
+                "p": 0.9911823272705078
+              },
+              {
+                "w": "sure",
+                "s": 13.01,
+                "e": 13.15,
+                "p": 0.9996237754821777
+              },
+              {
+                "w": "to",
+                "s": 13.15,
+                "e": 13.25,
+                "p": 0.9962724447250366
+              },
+              {
+                "w": "like,",
+                "s": 13.25,
+                "e": 13.45,
+                "p": 0.9707028269767761
+              },
+              {
+                "w": "share,",
+                "s": 13.53,
+                "e": 13.79,
+                "p": 0.9965261816978455
+              },
+              {
+                "w": "and",
+                "s": 13.93,
+                "e": 13.99,
+                "p": 0.9974775910377502
+              },
+              {
+                "w": "save",
+                "s": 13.99,
+                "e": 14.25,
+                "p": 0.9937633872032166
+              },
+              {
+                "w": "this",
+                "s": 14.25,
+                "e": 14.47,
+                "p": 0.9948694705963135
+              },
+              {
+                "w": "video.",
+                "s": 14.47,
+                "e": 14.73,
+                "p": 0.9990746974945068
+              },
+              {
+                "w": "So",
+                "s": 15.13,
+                "e": 15.19,
+                "p": 0.9658434391021729
+              },
+              {
+                "w": "can",
+                "s": 15.19,
+                "e": 15.59,
+                "p": 0.9361855983734131
+              },
+              {
+                "w": "it",
+                "s": 15.59,
+                "e": 15.73,
+                "p": 0.9927924871444702
+              },
+              {
+                "w": "check",
+                "s": 15.73,
+                "e": 16.05,
+                "p": 0.9961780309677124
+              },
+              {
+                "w": "its",
+                "s": 16.05,
+                "e": 16.31,
+                "p": 0.9318710565567017
+              },
+              {
+                "w": "own",
+                "s": 16.31,
+                "e": 16.59,
+                "p": 0.9976869821548462
+              },
+              {
+                "w": "work?",
+                "s": 16.59,
+                "e": 17.03,
+                "p": 0.9952406883239746
+              },
+              {
+                "w": "The",
+                "s": 17.85,
+                "e": 17.91,
+                "p": 0.9489442110061646
+              },
+              {
+                "w": "agent",
+                "s": 17.91,
+                "e": 18.23,
+                "p": 0.7980828881263733
+              },
+              {
+                "w": "section",
+                "s": 18.23,
+                "e": 18.51,
+                "p": 0.7592066526412964
+              },
+              {
+                "w": "says",
+                "s": 18.51,
+                "e": 18.89,
+                "p": 0.9955512285232544
+              },
+              {
+                "w": "codecs",
+                "s": 18.89,
+                "e": 19.53,
+                "p": 0.4392945170402527
+              },
+              {
+                "w": "write",
+                "s": 19.53,
+                "e": 19.75,
+                "p": 0.2654481828212738
+              },
+              {
+                "w": "software",
+                "s": 19.75,
+                "e": 20.35,
+                "p": 0.996498703956604
+              },
+              {
+                "w": "and",
+                "s": 20.35,
+                "e": 20.85,
+                "p": 0.8398865461349487
+              },
+              {
+                "w": "runs",
+                "s": 20.85,
+                "e": 21.19,
+                "p": 0.9818211197853088
+              },
+              {
+                "w": "tests.",
+                "s": 21.19,
+                "e": 21.51,
+                "p": 0.9856348633766174
+              },
+              {
+                "w": "So",
+                "s": 22.47,
+                "e": 22.47,
+                "p": 0.9949874877929688
+              },
+              {
+                "w": "test",
+                "s": 22.47,
+                "e": 22.75,
+                "p": 0.9850991368293762
+              },
+              {
+                "w": "that",
+                "s": 22.75,
+                "e": 23.03,
+                "p": 0.9960804581642151
+              },
+              {
+                "w": "confident",
+                "s": 23.03,
+                "e": 23.35,
+                "p": 0.9615269303321838
+              },
+              {
+                "w": "code",
+                "s": 23.35,
+                "e": 23.83,
+                "p": 0.9984923601150513
+              },
+              {
+                "w": "before",
+                "s": 23.83,
+                "e": 24.13,
+                "p": 0.9959501028060913
+              },
+              {
+                "w": "trusting",
+                "s": 24.13,
+                "e": 24.77,
+                "p": 0.9904593229293823
+              },
+              {
+                "w": "it.",
+                "s": 24.77,
+                "e": 24.89,
+                "p": 0.9877332448959351
+              }
+            ],
+            "dauer_s": 24.9173125,
+            "sprache": "en"
+          },
+          "roh_key": "395a0e2d13a3e00b69975156f87a9eff2014df530f518742e201299fe42d18a9",
+          "wiederverwendet": false,
+          "bibliothek_version": "1.2.1",
+          "erkennungsmodell": "base.en",
+          "einzelpruefungen": [
+            {
+              "modell": "base.en",
+              "ok": true,
+              "befunde": []
+            }
+          ],
+          "version": 1,
+          "video_sha256": "fee83e53c4312bc6cbe9278acc98cfca6131292ece84d9abe520cbb2550a6f6a",
+          "einstellungen": {
+            "modell": "base.en",
+            "device": "cpu",
+            "compute_type": "int8",
+            "language": "en",
+            "word_timestamps": true,
+            "vad_filter": true,
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "beam_size": 5
+          },
+          "videoformat": "short",
+          "dauer_s": 25.0,
+          "methode": "Unveraendertes ASR-Rohtranskript der fertigen MP4; keine Skriptangleichung"
+        },
+        "bildpruefung": {
+          "befunde": [],
+          "einstellungen": 7,
+          "motive": 7,
+          "motive_min": 4
+        },
+        "bildbezug": {
+          "version": "2026-10-15.1",
+          "video_sha256": "fee83e53c4312bc6cbe9278acc98cfca6131292ece84d9abe520cbb2550a6f6a",
+          "videoformat": "short",
+          "ok": false,
+          "pruefung": [
+            {
+              "index": 0,
+              "gesehen": "Ein gezeichnetes Porträt eines Mannes, der sich gestresst mit beiden Händen an den Kopf fasst und schockiert schaut.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild ist als opening_reaction_shot markiert und zeigt eine passende schockierte und frustrierte Reaktion auf die Eröffnungsaussage über fehlerhaften Code.",
+              "erforderliches_bild": "Kein Ersatz erforderlich, da der emotionale Einstieg als Reaktion gültig ist."
+            },
+            {
+              "index": 1,
+              "gesehen": "Ein AI-Chat-Fenster mit der Nachricht 'So why does broken code sound so sure?' und drei animierten Punkten darunter.",
+              "note": 10,
+              "passt": true,
+              "grund": "Die sichtbare Frage im Chatfenster entspricht exakt den gesprochenen Worten des Sprechers.",
+              "erforderliches_bild": "Keines, da das Bild perfekt passt."
+            },
+            {
+              "index": 2,
+              "gesehen": "Ein Ausschnitt aus einem Textdokument oder einer Webseite, bei dem Textabschnitte gelb hervorgehoben sind und Begriffe wie hallucinations enthalten.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt visuell den Text, der den Begriff 'hallucinations' und plausible Antworten erklärt, was genau zum gesprochenen Satz passt.",
+              "erforderliches_bild": ""
+            },
+            {
+              "index": 4,
+              "gesehen": "Ein AI-Chat-Fenster mit einer Sprachblase, in der die Frage 'So can it check its own work?' steht, und drei Punkten darunter.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die gezeigte Frage im AI-Chat-Fenster stimmt genau mit den gesprochenen Worten 'So can it check its own work?' überein.",
+              "erforderliches_bild": ""
+            },
+            {
+              "index": 5,
+              "gesehen": "Ein schematisches Diagramm mit drei farbigen Rechtecken (türkis, lila, orange) und dazwischenliegenden Texten wie 'SAYS CODEX WRITES SOFTWARE' und 'RUNS TESTS'.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Diagramm zeigt visuell genau die im Text erwähnten Elemente 'Codex writes software' und 'runs tests' der Agents-Sektion.",
+              "erforderliches_bild": ""
+            },
+            {
+              "index": 6,
+              "gesehen": "Ein grafisch dargestellter Mann mit einer Sonnenbrille vor einer Skyline mit Kränen, darüber Text über ChatGPT und einen Aufruf zur Interaktion.",
+              "note": 2,
+              "passt": false,
+              "grund": "Das Bild zeigt einen animierten Charakter und Text zur Interaktion, aber keinen Test oder Code wie im Text gefordert.",
+              "erforderliches_bild": "Ein Screenshot von einem Programmier-Editor oder einer Testumgebung, in der Code ausgeführt und getestet wird."
+            }
+          ],
+          "befunde": [
+            "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen animierten Charakter und Text zur Interaktion, aber keinen Test oder Code wie im Text gefordert."
+          ],
+          "modelle": [
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest"
+          ],
+          "einstellungen": 7,
+          "ausgenommen": [
+            3
+          ],
+          "vorgeprueft": [],
+          "zitat_belegt": []
+        },
+        "bildbezug_pflicht": true,
+        "video_sha256": "fee83e53c4312bc6cbe9278acc98cfca6131292ece84d9abe520cbb2550a6f6a",
+        "prompt_version": "2026-11-26.1"
+      },
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [],
+        "modell": "gemini-flash-lite-latest",
+        "zweitpruefer_modell": "openai/gpt-oss-120b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

@@ -262623,6 +262623,727 @@
         "zweitpruefer_modell": "openai/gpt-oss-120b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "49470346423.1:ai-tools-explained",
+      "run_id": "49470346423",
+      "run_attempt": "1",
+      "kanal": "ai-tools-explained",
+      "datum_utc": "2026-12-15T05:29:14.650807+00:00",
+      "ereignis": "schedule",
+      "commit": "930170f4a6d1ed7ac027d809d2804fc2ffc42f7a",
+      "produktionsversion": "3cab23f92e7c2041bbf9570353abc668190ac3abc626dc4dcf90e080dc5605ab",
+      "videoformat": "short",
+      "thema": "Claude Code: when extra setup is worth it",
+      "titel": [
+        "*CLAUDE* *CODE* *SETUP*",
+        "WORTH YOUR WEEKEND?"
+      ],
+      "status": "gesendet",
+      "video_sha256": "bc949dbee35d3736b2b90a77c95d8ac0281e984d58f710a377d1a85e08eb769a",
+      "video_gebaut": true,
+      "ki_story_note": 7,
+      "ki_video_note": null,
+      "prompt_version": "2026-11-26.1",
+      "sperrgruende": [
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Bewertung hook fehlt oder ist ungueltig",
+        "Video-bild_passt 2/10 unter 7/10",
+        "Video-Bewertung dynamik fehlt oder ist ungueltig",
+        "Video-Bewertung text fehlt oder ist ungueltig",
+        "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+        "Video-Bewertung tempo fehlt oder ist ungueltig",
+        "Video-Bewertung inhalt fehlt oder ist ungueltig",
+        "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+        "Video-Bewertung regeln fehlt oder ist ungueltig",
+        "Video-Bewertung story fehlt oder ist ungueltig",
+        "Einstellung 2: Bild passt nicht zum Sprechtext (2/10): Die gezeigten Textzeilen beziehen sich auf den Befehl '/clear' und Checkpoints, während die gesprochenen Worte ('Your first plain prompt already does the right thing') von einer einfachen Eingabeaufforderung handeln.",
+        "Einstellung 4: Bild passt nicht zum Sprechtext (4/10): Das Bild zeigt lediglich ein generisches Setup-Symbol mit einem Pfeil, aber keine konkrete Erklärung oder Beantwortung der Frage, wann Setup sich lohnt.",
+        "Einstellung 7: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine stilisierte Illustration und Textoverlays mit Branding und Engagement-Aufforderungen, aber keinen Bezug zu dem gesprochenen Satz 'Otherwise, no config files eat your weekend.'.",
+        "Offenes Problem (schwer): Die gezeigten Textzeilen beziehen sich auf den Befehl '/clear' und Checkpoints, während die gesprochenen Worte ('Your first plain prompt already does the right thing') von einer einfachen Eingabeaufforderung handeln. Korrektur: Ein Screenshot oder eine Animation einer einfachen, erfolgreichen Texteingabe in Claude Code.",
+        "Offenes Problem (schwer): Das Bild zeigt lediglich ein generisches Setup-Symbol mit einem Pfeil, aber keine konkrete Erklärung oder Beantwortung der Frage, wann Setup sich lohnt. Korrektur: Eine anschauliche Illustration oder ein Diagramm, das einen komplexen Deployment-Prozess oder eine geschützte Datei zeigt.",
+        "Offenes Problem (schwer): Das Bild zeigt lediglich eine stilisierte Illustration und Textoverlays mit Branding und Engagement-Aufforderungen, aber keinen Bezug zu dem gesprochenen Satz 'Otherwise, no config files eat your weekend.'. Korrektur: Ein passendes Bild wäre eine Szene, die das Fehlen von Konfigurationsdateien oder ein einfaches Setup ohne Aufwand veranschaulicht."
+      ],
+      "einstellungen": 8,
+      "unterschiedliche_motive": 8,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "49470346423",
+        "kanal": "ai-tools-explained",
+        "datum": "2026-12-15",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "bau_fortsetzen",
+            "skript_s": 0.0,
+            "bau_s": 297.2,
+            "pruefung_s": 19.5,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 2: Bild passt nicht zum Sprechtext (2/10): Die gezeigten Textzeilen beziehen sich auf den Befehl '/clear' und Checkpoints, während die gesprochenen Worte ('Your first plain prompt already does the right thing') von einer einfachen Eingabeaufforderung handeln.",
+              "Einstellung 4: Bild passt nicht zum Sprechtext (4/10): Das Bild zeigt lediglich ein generisches Setup-Symbol mit einem Pfeil, aber keine konkrete Erklärung oder Beantwortung der Frage, wann Setup sich lohnt.",
+              "Einstellung 7: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine stilisierte Illustration und Textoverlays mit Branding und Engagement-Aufforderungen, aber keinen Bezug zu dem gesprochenen Satz 'Otherwise, no config files eat your weekend.'.",
+              "Offenes Problem (schwer): Die gezeigten Textzeilen beziehen sich auf den Befehl '/clear' und Checkpoints, während die gesprochenen Worte ('Your first plain prompt already does the right thing') von einer einfachen Eingabeaufforderung handeln. Korrektur: Ein Screenshot oder eine Animation einer einfachen, erfolgreichen Texteingabe in Claude Code.",
+              "Offenes Problem (schwer): Das Bild zeigt lediglich ein generisches Setup-Symbol mit einem Pfeil, aber keine konkrete Erklärung oder Beantwortung der Frage, wann Setup sich lohnt. Korrektur: Eine anschauliche Illustration oder ein Diagramm, das einen komplexen Deployment-Prozess oder eine geschützte Datei zeigt.",
+              "Offenes Problem (schwer): Das Bild zeigt lediglich eine stilisierte Illustration und Textoverlays mit Branding und Engagement-Aufforderungen, aber keinen Bezug zu dem gesprochenen Satz 'Otherwise, no config files eat your weekend.'. Korrektur: Ein passendes Bild wäre eine Szene, die das Fehlen von Konfigurationsdateien oder ein einfaches Setup ohne Aufwand veranschaulicht."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "gemini:Puck",
+              "stimme": 20.7,
+              "zeitmarken": 1.7,
+              "tempo": 1.0,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 0,
+              "stuecke_neu": 8,
+              "clips_und_stuecke": 159.8,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 8,
+                "motive": 8,
+                "motive_min": 4
+              },
+              "effekte": 10,
+              "rendern": 15.2,
+              "gesamt": 296.8,
+              "videolaenge_s": 21.1,
+              "abschnitte_s": [
+                2.64,
+                2.18,
+                5.36,
+                2.24,
+                2.74,
+                3.04,
+                2.91
+              ],
+              "woerter": 59,
+              "clips": {
+                "witz": 0,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:04.82",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 2,
+                "einstellung": 2,
+                "gesprochen": "Your first plain prompt already does the right thing.",
+                "fest": true,
+                "text": "Die gezeigten Textzeilen beziehen sich auf den Befehl '/clear' und Checkpoints, während die gesprochenen Worte ('Your first plain prompt already does the right thing') von einer einfachen Eingabeaufforderung handeln. Korrektur: Ein Screenshot oder eine Animation einer einfachen, erfolgreichen Texteingabe in Claude Code."
+              },
+              {
+                "zeit": "00:10.18",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 4,
+                "gesprochen": "So when does setup pay?",
+                "fest": true,
+                "text": "Das Bild zeigt lediglich ein generisches Setup-Symbol mit einem Pfeil, aber keine konkrete Erklärung oder Beantwortung der Frage, wann Setup sich lohnt. Korrektur: Eine anschauliche Illustration oder ein Diagramm, das einen komplexen Deployment-Prozess oder eine geschützte Datei zeigt."
+              },
+              {
+                "zeit": "00:18.20",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 6,
+                "einstellung": 7,
+                "gesprochen": "Otherwise, no config files eat your weekend.",
+                "fest": false,
+                "text": "Das Bild zeigt lediglich eine stilisierte Illustration und Textoverlays mit Branding und Engagement-Aufforderungen, aber keinen Bezug zu dem gesprochenen Satz 'Otherwise, no config files eat your weekend.'. Korrektur: Ein passendes Bild wäre eine Szene, die das Fehlen von Konfigurationsdateien oder ein einfaches Setup ohne Aufwand veranschaulicht."
+              }
+            ],
+            "sekunden": 317.7,
+            "status": "geprueft"
+          },
+          {
+            "runde": 2,
+            "art": "korrektur",
+            "status": "keine_korrektur",
+            "sekunden": 0.1
+          }
+        ],
+        "status": "gesendet",
+        "thema_eingabe": "Claude Code: An Anthropic hackathon winner just gave away his Claude Code setup.",
+        "grund": "",
+        "sekunden": 354.2,
+        "upload_titel": "CLAUDE CODE SETUP: WORTH YOUR WEEKEND? | AI Tool #66b"
+      },
+      "ki_pruefung": {
+        "note": null,
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "staerken": [],
+        "probleme": [
+          {
+            "zeit": "00:04.82",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 2,
+            "einstellung": 2,
+            "gesprochen": "Your first plain prompt already does the right thing.",
+            "fest": true,
+            "text": "Die gezeigten Textzeilen beziehen sich auf den Befehl '/clear' und Checkpoints, während die gesprochenen Worte ('Your first plain prompt already does the right thing') von einer einfachen Eingabeaufforderung handeln. Korrektur: Ein Screenshot oder eine Animation einer einfachen, erfolgreichen Texteingabe in Claude Code."
+          },
+          {
+            "zeit": "00:10.18",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 3,
+            "einstellung": 4,
+            "gesprochen": "So when does setup pay?",
+            "fest": true,
+            "text": "Das Bild zeigt lediglich ein generisches Setup-Symbol mit einem Pfeil, aber keine konkrete Erklärung oder Beantwortung der Frage, wann Setup sich lohnt. Korrektur: Eine anschauliche Illustration oder ein Diagramm, das einen komplexen Deployment-Prozess oder eine geschützte Datei zeigt."
+          },
+          {
+            "zeit": "00:18.20",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 6,
+            "einstellung": 7,
+            "gesprochen": "Otherwise, no config files eat your weekend.",
+            "fest": false,
+            "text": "Das Bild zeigt lediglich eine stilisierte Illustration und Textoverlays mit Branding und Engagement-Aufforderungen, aber keinen Bezug zu dem gesprochenen Satz 'Otherwise, no config files eat your weekend.'. Korrektur: Ein passendes Bild wäre eine Szene, die das Fehlen von Konfigurationsdateien oder ein einfaches Setup ohne Aufwand veranschaulicht."
+          }
+        ],
+        "fazit": "Bild-Text-Pruefung nicht bestanden",
+        "technik": {
+          "dauer_s": 21.1,
+          "fps": 29.9,
+          "lufs": -14.2,
+          "befunde": []
+        },
+        "audio_pruefung": {
+          "ok": true,
+          "befunde": [],
+          "treffer": [
+            {
+              "von_s": 8.16,
+              "bis_s": 9.76,
+              "text": "like share and save this video",
+              "mittlere_wortwahrscheinlichkeit": 0.991
+            }
+          ],
+          "fenster": [
+            {
+              "name": "schluss",
+              "von_s": 1.1000000000000014,
+              "bis_s": 21.6,
+              "erkannt": true
+            }
+          ],
+          "roh": {
+            "woerter": [
+              {
+                "w": "Config",
+                "s": 0.0,
+                "e": 0.14,
+                "p": 0.5595915913581848
+              },
+              {
+                "w": "files",
+                "s": 0.14,
+                "e": 0.64,
+                "p": 0.6247531771659851
+              },
+              {
+                "w": "just",
+                "s": 0.64,
+                "e": 0.94,
+                "p": 0.9669978618621826
+              },
+              {
+                "w": "ate",
+                "s": 0.94,
+                "e": 1.28,
+                "p": 0.6288330554962158
+              },
+              {
+                "w": "your",
+                "s": 1.28,
+                "e": 1.54,
+                "p": 0.9924949407577515
+              },
+              {
+                "w": "whole",
+                "s": 1.54,
+                "e": 1.88,
+                "p": 0.9942355751991272
+              },
+              {
+                "w": "weekend?",
+                "s": 1.88,
+                "e": 2.34,
+                "p": 0.9984744191169739
+              },
+              {
+                "w": "Declawed",
+                "s": 2.66,
+                "e": 3.1,
+                "p": 0.7148601412773132
+              },
+              {
+                "w": "code",
+                "s": 3.1,
+                "e": 3.32,
+                "p": 0.9859330058097839
+              },
+              {
+                "w": "even",
+                "s": 3.32,
+                "e": 3.7,
+                "p": 0.9208416938781738
+              },
+              {
+                "w": "need",
+                "s": 3.7,
+                "e": 4.24,
+                "p": 0.8195289373397827
+              },
+              {
+                "w": "them?",
+                "s": 4.24,
+                "e": 4.56,
+                "p": 0.9942269325256348
+              },
+              {
+                "w": "Your",
+                "s": 4.82,
+                "e": 4.86,
+                "p": 0.9752807021141052
+              },
+              {
+                "w": "first",
+                "s": 4.86,
+                "e": 5.08,
+                "p": 0.9982555508613586
+              },
+              {
+                "w": "plane",
+                "s": 5.08,
+                "e": 5.44,
+                "p": 0.5548387169837952
+              },
+              {
+                "w": "prompt",
+                "s": 5.44,
+                "e": 5.82,
+                "p": 0.9863321781158447
+              },
+              {
+                "w": "already",
+                "s": 5.82,
+                "e": 6.2,
+                "p": 0.9950218200683594
+              },
+              {
+                "w": "does",
+                "s": 6.2,
+                "e": 6.56,
+                "p": 0.9986134767532349
+              },
+              {
+                "w": "the",
+                "s": 6.56,
+                "e": 6.8,
+                "p": 0.9982098340988159
+              },
+              {
+                "w": "right",
+                "s": 6.8,
+                "e": 6.98,
+                "p": 0.9985509514808655
+              },
+              {
+                "w": "thing.",
+                "s": 6.98,
+                "e": 7.32,
+                "p": 0.9991401433944702
+              },
+              {
+                "w": "Be",
+                "s": 7.76,
+                "e": 7.8,
+                "p": 0.9947946667671204
+              },
+              {
+                "w": "sure",
+                "s": 7.8,
+                "e": 8.0,
+                "p": 0.9992792010307312
+              },
+              {
+                "w": "to",
+                "s": 8.0,
+                "e": 8.16,
+                "p": 0.9964834451675415
+              },
+              {
+                "w": "like,",
+                "s": 8.16,
+                "e": 8.38,
+                "p": 0.9594287872314453
+              },
+              {
+                "w": "share,",
+                "s": 8.4,
+                "e": 8.76,
+                "p": 0.9978547692298889
+              },
+              {
+                "w": "and",
+                "s": 8.9,
+                "e": 8.98,
+                "p": 0.9987500905990601
+              },
+              {
+                "w": "save",
+                "s": 8.98,
+                "e": 9.28,
+                "p": 0.9961020946502686
+              },
+              {
+                "w": "this",
+                "s": 9.28,
+                "e": 9.48,
+                "p": 0.9962054491043091
+              },
+              {
+                "w": "video.",
+                "s": 9.48,
+                "e": 9.76,
+                "p": 0.9995903372764587
+              },
+              {
+                "w": "So",
+                "s": 10.14,
+                "e": 10.22,
+                "p": 0.9634777903556824
+              },
+              {
+                "w": "when",
+                "s": 10.22,
+                "e": 10.42,
+                "p": 0.9158527851104736
+              },
+              {
+                "w": "does",
+                "s": 10.42,
+                "e": 10.56,
+                "p": 0.9933525323867798
+              },
+              {
+                "w": "the",
+                "s": 10.56,
+                "e": 10.7,
+                "p": 0.971296489238739
+              },
+              {
+                "w": "setup",
+                "s": 10.7,
+                "e": 11.02,
+                "p": 0.7477318644523621
+              },
+              {
+                "w": "pay",
+                "s": 11.02,
+                "e": 11.5,
+                "p": 0.8351605534553528
+              },
+              {
+                "w": "off?",
+                "s": 11.5,
+                "e": 11.72,
+                "p": 0.9934773445129395
+              },
+              {
+                "w": "When",
+                "s": 12.52,
+                "e": 12.52,
+                "p": 0.7712347507476807
+              },
+              {
+                "w": "a",
+                "s": 12.52,
+                "e": 12.64,
+                "p": 0.9685036540031433
+              },
+              {
+                "w": "deploy",
+                "s": 12.64,
+                "e": 12.96,
+                "p": 0.6327430009841919
+              },
+              {
+                "w": "process",
+                "s": 12.96,
+                "e": 13.5,
+                "p": 0.9976372718811035
+              },
+              {
+                "w": "lives",
+                "s": 13.5,
+                "e": 13.82,
+                "p": 0.9924740195274353
+              },
+              {
+                "w": "in",
+                "s": 13.82,
+                "e": 14.12,
+                "p": 0.9977015852928162
+              },
+              {
+                "w": "someone's",
+                "s": 14.12,
+                "e": 14.66,
+                "p": 0.9935794472694397
+              },
+              {
+                "w": "head",
+                "s": 14.66,
+                "e": 15.16,
+                "p": 0.9936675429344177
+              },
+              {
+                "w": "or",
+                "s": 15.16,
+                "e": 15.66,
+                "p": 0.21063512563705444
+              },
+              {
+                "w": "a",
+                "s": 15.66,
+                "e": 15.86,
+                "p": 0.9920932650566101
+              },
+              {
+                "w": "file",
+                "s": 15.86,
+                "e": 16.14,
+                "p": 0.9982786178588867
+              },
+              {
+                "w": "that",
+                "s": 16.14,
+                "e": 16.36,
+                "p": 0.9980339407920837
+              },
+              {
+                "w": "must",
+                "s": 16.36,
+                "e": 16.52,
+                "p": 0.9982056617736816
+              },
+              {
+                "w": "never",
+                "s": 16.52,
+                "e": 16.98,
+                "p": 0.9892891645431519
+              },
+              {
+                "w": "be",
+                "s": 16.98,
+                "e": 17.56,
+                "p": 0.999004065990448
+              },
+              {
+                "w": "read?",
+                "s": 17.56,
+                "e": 17.74,
+                "p": 0.9993116855621338
+              },
+              {
+                "w": "Otherwise,",
+                "s": 18.42,
+                "e": 18.42,
+                "p": 0.9865776300430298
+              },
+              {
+                "w": "no",
+                "s": 18.84,
+                "e": 19.14,
+                "p": 0.9923906922340393
+              },
+              {
+                "w": "config",
+                "s": 19.14,
+                "e": 19.5,
+                "p": 0.9646875262260437
+              },
+              {
+                "w": "files",
+                "s": 19.5,
+                "e": 19.98,
+                "p": 0.9973905682563782
+              },
+              {
+                "w": "eat",
+                "s": 19.98,
+                "e": 20.24,
+                "p": 0.9415645003318787
+              },
+              {
+                "w": "your",
+                "s": 20.24,
+                "e": 20.46,
+                "p": 0.9979427456855774
+              },
+              {
+                "w": "weekend.",
+                "s": 20.46,
+                "e": 20.66,
+                "p": 0.993813157081604
+              }
+            ],
+            "dauer_s": 20.9706875,
+            "sprache": "en"
+          },
+          "roh_key": "32b1a19c7315f9a5a65c773213a0a1118857dde97aa540490e1fe59fa09655d0",
+          "wiederverwendet": false,
+          "bibliothek_version": "1.2.1",
+          "erkennungsmodell": "base.en",
+          "einzelpruefungen": [
+            {
+              "modell": "base.en",
+              "ok": true,
+              "befunde": []
+            }
+          ],
+          "version": 1,
+          "video_sha256": "bc949dbee35d3736b2b90a77c95d8ac0281e984d58f710a377d1a85e08eb769a",
+          "einstellungen": {
+            "modell": "base.en",
+            "device": "cpu",
+            "compute_type": "int8",
+            "language": "en",
+            "word_timestamps": true,
+            "vad_filter": true,
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "beam_size": 5
+          },
+          "videoformat": "short",
+          "dauer_s": 21.1,
+          "methode": "Unveraendertes ASR-Rohtranskript der fertigen MP4; keine Skriptangleichung"
+        },
+        "bildpruefung": {
+          "befunde": [],
+          "einstellungen": 8,
+          "motive": 8,
+          "motive_min": 4
+        },
+        "bildbezug": {
+          "version": "2026-10-15.1",
+          "video_sha256": "bc949dbee35d3736b2b90a77c95d8ac0281e984d58f710a377d1a85e08eb769a",
+          "videoformat": "short",
+          "ok": false,
+          "pruefung": [
+            {
+              "index": 0,
+              "gesehen": "Ein Mann sitzt frustriert an einem Computer und greift sich mit den Händen an den Kopf, im Hintergrund hängen Zettel an der Wand und ein rotes Overlay-Textfeld verdeckt Wörter.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt einen frustrierten Menschen, der sich an den Kopf fasst, was perfekt zu dem Gefühl passt, wenn Config-Dateien das ganze Wochenende verschlingen.",
+              "erforderliches_bild": "Kein Ersatz erforderlich, da der Gesichtsausdruck und die Frustration des Eröffnungsschusses zur Aussage passen."
+            },
+            {
+              "index": 1,
+              "gesehen": "Ein AI-Chat-Fenster mit der Nachricht 'Did Claude Code even need them?' und drei Punkten als Ladeindikator.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt den im Satz erwähnten Chat und greift die Frage 'Did Claude Code even need them?' direkt in der UI auf, was zur rhetorischen Frage passt.",
+              "erforderliches_bild": "Ein passendes Chat-Interface mit der Fragestellung"
+            },
+            {
+              "index": 2,
+              "gesehen": "Ein Dokumenten- oder E-Book-Ausschnitt, der Text zum Thema /clear-Befehl und Checkpoints zeigt.",
+              "note": 2,
+              "passt": false,
+              "grund": "Die gezeigten Textzeilen beziehen sich auf den Befehl '/clear' und Checkpoints, während die gesprochenen Worte ('Your first plain prompt already does the right thing') von einer einfachen Eingabeaufforderung handeln.",
+              "erforderliches_bild": "Ein Screenshot oder eine Animation einer einfachen, erfolgreichen Texteingabe in Claude Code."
+            },
+            {
+              "index": 4,
+              "gesehen": "Ein gelber Pfeil zeigt nach unten auf einen weissen Balken vor einem dunklen Hintergrund, darüber der Text CLAUDE CODE: WHEN EXTRA SETUP IS WORTH IT und SETUP.",
+              "note": 4,
+              "passt": false,
+              "grund": "Das Bild zeigt lediglich ein generisches Setup-Symbol mit einem Pfeil, aber keine konkrete Erklärung oder Beantwortung der Frage, wann Setup sich lohnt.",
+              "erforderliches_bild": "Eine anschauliche Illustration oder ein Diagramm, das einen komplexen Deployment-Prozess oder eine geschützte Datei zeigt."
+            },
+            {
+              "index": 5,
+              "gesehen": "Ein Screenshot eines Textes auf einem Bildschirm mit einem gelb umrandeten Satz: 'A deploy process lives in someone's head'.",
+              "note": 8,
+              "passt": true,
+              "grund": "Der Text zeigt exakt den gesprochenen Satz über den im Kopf lebenden Deploy-Prozess.",
+              "erforderliches_bild": "Ein passender Textbeleg oder eine visuelle Darstellung des erwähnten Prozesses."
+            },
+            {
+              "index": 6,
+              "gesehen": "Ein hervorgehobener Textabschnitt mit der Aufschrift 'A file that must never be read'.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das sichtbare Zitat zeigt direkt den gesprochenen Punkt über eine Datei, die niemals gelesen werden darf.",
+              "erforderliches_bild": "Ein Dokument oder Text, der diese Regel explizit darstellt."
+            },
+            {
+              "index": 7,
+              "gesehen": "Ein illustriertes Bild eines Mannes mit Sonnenbrille vor einer Skyline und Baustelle bei Sonnenuntergang, dazu Textoverlays wie 'SCREENSHOT THIS' und 'CLAUDE CODE'.",
+              "note": 2,
+              "passt": false,
+              "grund": "Das Bild zeigt lediglich eine stilisierte Illustration und Textoverlays mit Branding und Engagement-Aufforderungen, aber keinen Bezug zu dem gesprochenen Satz 'Otherwise, no config files eat your weekend.'.",
+              "erforderliches_bild": "Ein passendes Bild wäre eine Szene, die das Fehlen von Konfigurationsdateien oder ein einfaches Setup ohne Aufwand veranschaulicht."
+            }
+          ],
+          "befunde": [
+            "Einstellung 2: Bild passt nicht zum Sprechtext (2/10): Die gezeigten Textzeilen beziehen sich auf den Befehl '/clear' und Checkpoints, während die gesprochenen Worte ('Your first plain prompt already does the right thing') von einer einfachen Eingabeaufforderung handeln.",
+            "Einstellung 4: Bild passt nicht zum Sprechtext (4/10): Das Bild zeigt lediglich ein generisches Setup-Symbol mit einem Pfeil, aber keine konkrete Erklärung oder Beantwortung der Frage, wann Setup sich lohnt.",
+            "Einstellung 7: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine stilisierte Illustration und Textoverlays mit Branding und Engagement-Aufforderungen, aber keinen Bezug zu dem gesprochenen Satz 'Otherwise, no config files eat your weekend.'."
+          ],
+          "modelle": [
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-3.5-flash-lite",
+            "gemini-3.5-flash-lite",
+            "gemini-3.5-flash-lite",
+            "gemini-3.5-flash-lite"
+          ],
+          "einstellungen": 8,
+          "ausgenommen": [
+            3
+          ],
+          "vorgeprueft": [],
+          "zitat_belegt": []
+        },
+        "bildbezug_pflicht": true,
+        "video_sha256": "bc949dbee35d3736b2b90a77c95d8ac0281e984d58f710a377d1a85e08eb769a",
+        "prompt_version": "2026-11-26.1"
+      },
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [],
+        "modell": "gemini-flash-lite-latest",
+        "zweitpruefer_modell": "openai/gpt-oss-120b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

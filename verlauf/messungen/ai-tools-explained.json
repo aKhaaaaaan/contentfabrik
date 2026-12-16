@@ -1,134 +1,5 @@
 [
   {
-    "id": "43392866274",
-    "kanal": "ai-tools-explained",
-    "datum": "2026-11-13",
-    "runden": [
-      {
-        "runde": 1,
-        "art": "bau_fortsetzen",
-        "skript_s": 0.0,
-        "bau_s": 526.7,
-        "pruefung_s": 25.6,
-        "note": null,
-        "sperrgruende": [
-          "Video-Note fehlt oder ist ungueltig",
-          "Video-Bewertung hook fehlt oder ist ungueltig",
-          "Video-bild_passt 2/10 unter 7/10",
-          "Video-Bewertung dynamik fehlt oder ist ungueltig",
-          "Video-Bewertung text fehlt oder ist ungueltig",
-          "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
-          "Video-Bewertung tempo fehlt oder ist ungueltig",
-          "Video-Bewertung inhalt fehlt oder ist ungueltig",
-          "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
-          "Video-Bewertung regeln fehlt oder ist ungueltig",
-          "Video-Bewertung story fehlt oder ist ungueltig",
-          "Einstellung 1: Bild passt nicht zum Sprechtext (2/10): Die Abbildung zeigt lediglich einen Mann in einem Büro. Der Inhalt des Ordners oder der Prozess des Entpackens von 1,7 GB an Daten werden nicht dargestellt.",
-          "Einstellung 2: Bild passt nicht zum Sprechtext (4/10): Das Bild zeigt zwar den Text, der besagt, dass der Ordnername 'strange' ist, aber es zeigt nicht den tatsächlich genannten Ordnernamen oder die Dateistruktur, die in der Narration als Beweis für die Behauptung angeführt wird.",
-          "Einstellung 4: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine grafische Darstellung einer Code-Umgebung mit abstrakten Balken, die keinen echten Python- oder Node.js-Installationscode oder Dateiinhalte des besprochenen Ordners darstellen.",
-          "Einstellung 8: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine grafische Illustration eines Mannes und fordert zum Kommentieren auf. Es liefert keinerlei visuelle Darstellung des erwähnten 'Hard Drive' oder der im Sprechertext beschriebenen 'Office'-Struktur auf der Festplatte.",
-          "Offenes Problem (schwer): Die Abbildung zeigt lediglich einen Mann in einem Büro. Der Inhalt des Ordners oder der Prozess des Entpackens von 1,7 GB an Daten werden nicht dargestellt. Korrektur: Ein Screenshot eines Dateimanagers, der den Ordner 'codex-primary-runtime' und dessen aufgelisteten Inhalt wie Python, Node.js und LibreOffice zeigt.",
-          "Offenes Problem (schwer): Das Bild zeigt zwar den Text, der besagt, dass der Ordnername 'strange' ist, aber es zeigt nicht den tatsächlich genannten Ordnernamen oder die Dateistruktur, die in der Narration als Beweis für die Behauptung angeführt wird. Korrektur: Ein Screenshot eines Dateimanagers oder Explorers, der den Ordner mit dem Namen 'codex-primary-runtime' auf dem Laufwerk anzeigt.",
-          "Offenes Problem (schwer): Das Bild zeigt lediglich eine grafische Darstellung einer Code-Umgebung mit abstrakten Balken, die keinen echten Python- oder Node.js-Installationscode oder Dateiinhalte des besprochenen Ordners darstellen. Korrektur: Ein Screenshot eines Dateimanagers, der den Ordner 'codex-primary-runtime' mit den darin enthaltenen Unterordnern für Python, Node.js und LibreOffice zeigt.",
-          "Offenes Problem (schwer): Das Bild zeigt lediglich eine grafische Illustration eines Mannes und fordert zum Kommentieren auf. Es liefert keinerlei visuelle Darstellung des erwähnten 'Hard Drive' oder der im Sprechertext beschriebenen 'Office'-Struktur auf der Festplatte. Korrektur: Ein Screenshot der Verzeichnisstruktur auf der Festplatte, die den Ordner 'codex-primary-runtime' oder die darin enthaltenen Komponenten wie Python, Node.js und LibreOffice zeigt."
-        ],
-        "messung": {
-          "stimme_wiederverwendet": false,
-          "erzaehlstimme": "gemini:Puck",
-          "stimme": 27.4,
-          "zeitmarken": 3.9,
-          "tempo": 1.25,
-          "stimme_ersatz": false,
-          "stuecke_wiederverwendet": 0,
-          "stuecke_neu": 9,
-          "bilder_vereinfacht": 2,
-          "clips_und_stuecke": 336.6,
-          "bildpruefung": {
-            "befunde": [],
-            "einstellungen": 9,
-            "motive": 9,
-            "motive_min": 4
-          },
-          "effekte": 10,
-          "rendern": 31.0,
-          "gesamt": 526.2,
-          "videolaenge_s": 27.9,
-          "abschnitte_s": [
-            2.96,
-            5.6,
-            4.46,
-            5.34,
-            4.26,
-            3.5,
-            1.73
-          ],
-          "woerter": 59,
-          "clips": {
-            "witz": 0,
-            "archiv": 0
-          }
-        },
-        "kategorien": {
-          "bild_passt": 2
-        },
-        "probleme": [
-          {
-            "zeit": "00:02.96",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 1,
-            "einstellung": 1,
-            "gesprochen": "It quietly unpacked 1.7GB of office supplies.",
-            "fest": true,
-            "text": "Die Abbildung zeigt lediglich einen Mann in einem Büro. Der Inhalt des Ordners oder der Prozess des Entpackens von 1,7 GB an Daten werden nicht dargestellt. Korrektur: Ein Screenshot eines Dateimanagers, der den Ordner 'codex-primary-runtime' und dessen aufgelisteten Inhalt wie Python, Node.js und LibreOffice zeigt."
-          },
-          {
-            "zeit": "00:06.44",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 1,
-            "einstellung": 2,
-            "gesprochen": "But the folder name is stranger.",
-            "fest": true,
-            "text": "Das Bild zeigt zwar den Text, der besagt, dass der Ordnername 'strange' ist, aber es zeigt nicht den tatsächlich genannten Ordnernamen oder die Dateistruktur, die in der Narration als Beweis für die Behauptung angeführt wird. Korrektur: Ein Screenshot eines Dateimanagers oder Explorers, der den Ordner mit dem Namen 'codex-primary-runtime' auf dem Laufwerk anzeigt."
-          },
-          {
-            "zeit": "00:13.02",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 3,
-            "einstellung": 4,
-            "gesprochen": "Full Python installation, full Node.js installation, LibreOffice.",
-            "fest": true,
-            "text": "Das Bild zeigt lediglich eine grafische Darstellung einer Code-Umgebung mit abstrakten Balken, die keinen echten Python- oder Node.js-Installationscode oder Dateiinhalte des besprochenen Ordners darstellen. Korrektur: Ein Screenshot eines Dateimanagers, der den Ordner 'codex-primary-runtime' mit den darin enthaltenen Unterordnern für Python, Node.js und LibreOffice zeigt."
-          },
-          {
-            "zeit": "00:26.12",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 6,
-            "einstellung": 8,
-            "gesprochen": "The office is your hard drive.",
-            "fest": false,
-            "text": "Das Bild zeigt lediglich eine grafische Illustration eines Mannes und fordert zum Kommentieren auf. Es liefert keinerlei visuelle Darstellung des erwähnten 'Hard Drive' oder der im Sprechertext beschriebenen 'Office'-Struktur auf der Festplatte. Korrektur: Ein Screenshot der Verzeichnisstruktur auf der Festplatte, die den Ordner 'codex-primary-runtime' oder die darin enthaltenen Komponenten wie Python, Node.js und LibreOffice zeigt."
-          }
-        ],
-        "sekunden": 552.2,
-        "status": "geprueft"
-      },
-      {
-        "runde": 2,
-        "art": "korrektur",
-        "status": "keine_korrektur",
-        "sekunden": 0.1
-      }
-    ],
-    "status": "gesendet",
-    "grund": "",
-    "sekunden": 584.2,
-    "upload_titel": "YOUR CHATGPT INTERN: MOVED IN WITH 1.7GB | AI Tool #34"
-  },
-  {
     "id": "43401065863",
     "kanal": "ai-tools-explained",
     "datum": "2026-11-13",
@@ -12826,5 +12697,72 @@
     "grund": "Faktenpruefung nicht bestanden",
     "sekunden": 1681.8,
     "upload_titel": "AUDIO OVERVIEW COST: FREE OR PAID? | AI Tool #67"
+  },
+  {
+    "id": "49721463874",
+    "kanal": "ai-tools-explained",
+    "datum": "2026-12-16",
+    "runden": [
+      {
+        "runde": 1,
+        "art": "produktion",
+        "status": "skriptfehler",
+        "exitcode": 3,
+        "grund": "Skriptqualitaet unter Freigabe",
+        "sperrgruende": [
+          "Skript-Note 6/10 unter 7/10",
+          "Skript-tempo 6/10 unter 7/10",
+          "Skript-aufloesung 4/10 unter 7/10"
+        ],
+        "story_note": 6,
+        "story_schwaechen": [
+          "Be sure to like, share and save this video. - The call to action appears before the first concrete payoff, violating the rule that it must be placed in the middle right after the first useful reveal. - Move the CTA to follow the sentence that explains the free plan’s $0 cost, so it comes right after",
+          "Until then, your PDF hosts alone. - The ending does not answer the earlier question of when paying for the service makes sense, leaving the hook unresolved. - Add a concluding line that clearly states the condition for upgrading, e.g., \"If you need more than five times the Pro limits, upgrade to Ult"
+        ],
+        "skript_probleme": [],
+        "sekunden": 736.5
+      },
+      {
+        "runde": 2,
+        "art": "produktion",
+        "status": "skriptfehler",
+        "exitcode": 3,
+        "grund": "Skriptqualitaet unter Freigabe",
+        "sperrgruende": [
+          "Skript-ueberraschung 6/10 unter 7/10"
+        ],
+        "story_note": 7,
+        "story_schwaechen": [
+          "The sentence 'So what's the catch?' creates a false expectation of a downside that the script resolves with a filler joke ('No snacks') rather than a factual consequence.",
+          "The phrase 'paid plans list more' is too vague to satisfy the 'Free or Paid' promise in the title; it fails to provide a concrete example of the difference."
+        ],
+        "skript_probleme": [],
+        "sekunden": 723.5
+      },
+      {
+        "runde": 3,
+        "art": "produktion",
+        "status": "skriptfehler",
+        "exitcode": 3,
+        "grund": "Skriptqualitaet unter Freigabe",
+        "sperrgruende": [
+          "Skript-Note 6/10 unter 7/10",
+          "Skript-ueberraschung 5/10 unter 7/10",
+          "Skript-aufloesung 5/10 unter 7/10"
+        ],
+        "story_note": 6,
+        "story_schwaechen": [
+          "The script never tells the viewer the actual cost, so the promised answer to “what’s the bill?” is missing, breaking the payoff.",
+          "There is no genuine \"I did not know that\" moment; all statements are expected and the video lacks a surprising fact."
+        ],
+        "skript_probleme": [],
+        "sekunden": 616.6
+      }
+    ],
+    "status": "gesperrt",
+    "thema_eingabe": "Gemini Notebook: turn your notes and PDFs into a podcast with Audio Overview",
+    "grund": "Skriptqualitaet unter Freigabe",
+    "sekunden": 2095.3,
+    "upload_titel": "GEMINI NOTEBOOK: PDFS TO PODCAST: COST? | AI Tool #67"
   }
 ]

@@ -266250,6 +266250,118 @@
         "zweitpruefer_modell": "openai/gpt-oss-120b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "49721463874.1:ai-tools-explained",
+      "run_id": "49721463874",
+      "run_attempt": "1",
+      "kanal": "ai-tools-explained",
+      "datum_utc": "2026-12-16T05:27:18.690593+00:00",
+      "ereignis": "schedule",
+      "commit": "5bb76b6aece4f512c064e166a7cd8d38f1a46690",
+      "produktionsversion": "3cab23f92e7c2041bbf9570353abc668190ac3abc626dc4dcf90e080dc5605ab",
+      "videoformat": "short",
+      "thema": "Gemini Notebook Audio Overview: what it costs and when paying makes sense",
+      "titel": [
+        "*GEMINI* *NOTEBOOK*",
+        "PDFS TO PODCAST: COST?"
+      ],
+      "status": "gesperrt",
+      "video_sha256": null,
+      "video_gebaut": false,
+      "ki_story_note": 6,
+      "ki_video_note": null,
+      "prompt_version": null,
+      "sperrgruende": [
+        "Skript-Note 6/10 unter 7/10",
+        "Skript-ueberraschung 5/10 unter 7/10",
+        "Skript-aufloesung 5/10 unter 7/10",
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Einzelbewertungen fehlen",
+        "Technik-Pruefung fehlt oder ist ungueltig",
+        "Unabhaengige Endton-/CTA-Pruefung fehlt oder ist nicht bestanden",
+        "Video-Problemliste fehlt oder ist ungueltig",
+        "Kein fertiges Video vorhanden"
+      ],
+      "einstellungen": 0,
+      "unterschiedliche_motive": 0,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "49721463874",
+        "kanal": "ai-tools-explained",
+        "datum": "2026-12-16",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 3,
+            "grund": "Skriptqualitaet unter Freigabe",
+            "sperrgruende": [
+              "Skript-Note 6/10 unter 7/10",
+              "Skript-tempo 6/10 unter 7/10",
+              "Skript-aufloesung 4/10 unter 7/10"
+            ],
+            "story_note": 6,
+            "story_schwaechen": [
+              "Be sure to like, share and save this video. - The call to action appears before the first concrete payoff, violating the rule that it must be placed in the middle right after the first useful reveal. - Move the CTA to follow the sentence that explains the free plan’s $0 cost, so it comes right after",
+              "Until then, your PDF hosts alone. - The ending does not answer the earlier question of when paying for the service makes sense, leaving the hook unresolved. - Add a concluding line that clearly states the condition for upgrading, e.g., \"If you need more than five times the Pro limits, upgrade to Ult"
+            ],
+            "skript_probleme": [],
+            "sekunden": 736.5
+          },
+          {
+            "runde": 2,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 3,
+            "grund": "Skriptqualitaet unter Freigabe",
+            "sperrgruende": [
+              "Skript-ueberraschung 6/10 unter 7/10"
+            ],
+            "story_note": 7,
+            "story_schwaechen": [
+              "The sentence 'So what's the catch?' creates a false expectation of a downside that the script resolves with a filler joke ('No snacks') rather than a factual consequence.",
+              "The phrase 'paid plans list more' is too vague to satisfy the 'Free or Paid' promise in the title; it fails to provide a concrete example of the difference."
+            ],
+            "skript_probleme": [],
+            "sekunden": 723.5
+          },
+          {
+            "runde": 3,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 3,
+            "grund": "Skriptqualitaet unter Freigabe",
+            "sperrgruende": [
+              "Skript-Note 6/10 unter 7/10",
+              "Skript-ueberraschung 5/10 unter 7/10",
+              "Skript-aufloesung 5/10 unter 7/10"
+            ],
+            "story_note": 6,
+            "story_schwaechen": [
+              "The script never tells the viewer the actual cost, so the promised answer to “what’s the bill?” is missing, breaking the payoff.",
+              "There is no genuine \"I did not know that\" moment; all statements are expected and the video lacks a surprising fact."
+            ],
+            "skript_probleme": [],
+            "sekunden": 616.6
+          }
+        ],
+        "status": "gesperrt",
+        "thema_eingabe": "Gemini Notebook: turn your notes and PDFs into a podcast with Audio Overview",
+        "grund": "Skriptqualitaet unter Freigabe",
+        "sekunden": 2095.3,
+        "upload_titel": "GEMINI NOTEBOOK: PDFS TO PODCAST: COST? | AI Tool #67"
+      },
+      "ki_pruefung": {},
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [],
+        "modell": "gemini-flash-lite-latest",
+        "zweitpruefer_modell": "openai/gpt-oss-120b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

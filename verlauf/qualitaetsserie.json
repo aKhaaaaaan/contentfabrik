@@ -264948,6 +264948,161 @@
         "zweitpruefer_modell": "openai/gpt-oss-120b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "49712964196.1:ai-tools-explained",
+      "run_id": "49712964196",
+      "run_attempt": "1",
+      "kanal": "ai-tools-explained",
+      "datum_utc": "2026-12-16T04:17:31.690014+00:00",
+      "ereignis": "schedule",
+      "commit": "1d5a1fac128f37e5aea53efeb874a98d466c71f4",
+      "produktionsversion": "3cab23f92e7c2041bbf9570353abc668190ac3abc626dc4dcf90e080dc5605ab",
+      "videoformat": "short",
+      "thema": "Gemini Notebook Audio Overview: what it costs and when paying makes sense",
+      "titel": [
+        "*AUDIO* *OVERVIEW* COST",
+        "FREE OR PAID?"
+      ],
+      "status": "gesperrt",
+      "video_sha256": null,
+      "video_gebaut": false,
+      "ki_story_note": null,
+      "ki_video_note": null,
+      "prompt_version": null,
+      "sperrgruende": [
+        "Faktenpruefung fehlt oder ist nicht bestanden",
+        "Skript-Note fehlt oder ist ungueltig",
+        "Skript-Einzelbewertungen fehlen",
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Einzelbewertungen fehlen",
+        "Technik-Pruefung fehlt oder ist ungueltig",
+        "Unabhaengige Endton-/CTA-Pruefung fehlt oder ist nicht bestanden",
+        "Video-Problemliste fehlt oder ist ungueltig",
+        "Kein fertiges Video vorhanden"
+      ],
+      "einstellungen": 0,
+      "unterschiedliche_motive": 0,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "49712964196",
+        "kanal": "ai-tools-explained",
+        "datum": "2026-12-16",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 3,
+            "grund": "Skriptqualitaet unter Freigabe",
+            "sperrgruende": [
+              "Skript-Note 6/10 unter 7/10",
+              "Skript-hook 5/10 unter 7/10",
+              "Skript-spannung 6/10 unter 7/10",
+              "Skript-aufloesung 6/10 unter 7/10",
+              "Skript-teilbarkeit 5/10 unter 6/10"
+            ],
+            "story_note": 6,
+            "story_schwaechen": [
+              "Die Eröffnungssatz \"Two AI hosts will debate your documents.\" erzeugt keinen klaren Wissenslücken- oder Widerspruchseffekt – er sagt nur, was passieren wird, ohne Neugier zu wecken. Stattdessen könnte ein direkter, kontrastreicher Satz wie \"What happens when two AI hosts argue over your documents?\" ",
+              "Der Call‑to‑Action steht unmittelbar nach der ersten Information, bevor ein echter Nutzen oder eine überraschende Enthüllung präsentiert wird. Platzieren Sie ihn erst nach der ersten nützlichen Antwort (z. B. nach der Erklärung zu \"Google lists Pro with more Audio Overviews...\"), um die Zuschauer na"
+            ],
+            "skript_probleme": [],
+            "sekunden": 752.0
+          },
+          {
+            "runde": 2,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 3,
+            "grund": "Skriptqualitaet unter Freigabe",
+            "sperrgruende": [
+              "Skript-Note 6/10 unter 7/10",
+              "Skript-spannung 6/10 unter 7/10",
+              "Skript-ueberraschung 6/10 unter 7/10"
+            ],
+            "story_note": 6,
+            "story_schwaechen": [
+              "In 'What does Audio Overview cost?', the narration names a specific feature without identifying the actual tool, leaving general viewers confused about what service is being discussed; fix by clarifying NotebookLM's Audio Overview.",
+              "In 'Upload sources, pick Audio Overview, then Deep Dive or Debate.', the narration jumps into UI navigation steps instead of resolving the promised pricing question, causing the call to action to appear before the core cost question is paid off; fix by stating the free tier details first as the init"
+            ],
+            "skript_probleme": [],
+            "sekunden": 371.5
+          },
+          {
+            "runde": 3,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 2,
+            "grund": "Faktenpruefung nicht bestanden",
+            "sperrgruende": [
+              "Faktenpruefung fehlt oder ist nicht bestanden",
+              "Skript-Note fehlt oder ist ungueltig",
+              "Skript-Einzelbewertungen fehlen"
+            ],
+            "story_note": null,
+            "story_schwaechen": [],
+            "skript_probleme": [
+              "[second checker] AI Pro lists 5x more Audio Overviews. - The source indicates that the 5x increase in Audio Overviews applies to the Ultra plan, not AI Pro; AI Pro’s description mentions higher usage limits but does not claim 5x more Audio Overviews."
+            ],
+            "sekunden": 139.2
+          },
+          {
+            "runde": 4,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 2,
+            "grund": "Faktenpruefung nicht bestanden",
+            "sperrgruende": [
+              "Faktenpruefung fehlt oder ist nicht bestanden",
+              "Skript-Note fehlt oder ist ungueltig",
+              "Skript-Einzelbewertungen fehlen"
+            ],
+            "story_note": null,
+            "story_schwaechen": [],
+            "skript_probleme": [
+              "[second checker] AI Pro lists 5x more Audio Overviews. - The source does not state that AI Pro provides 5 × more Audio Overviews; it only mentions 2× higher usage access than Free and does not give a numeric multiplier for Audio Overviews."
+            ],
+            "sekunden": 183.2
+          },
+          {
+            "runde": 5,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 2,
+            "grund": "Faktenpruefung nicht bestanden",
+            "sperrgruende": [
+              "Faktenpruefung fehlt oder ist nicht bestanden",
+              "Skript-Note fehlt oder ist ungueltig",
+              "Skript-Einzelbewertungen fehlen"
+            ],
+            "story_note": null,
+            "story_schwaechen": [],
+            "skript_probleme": [
+              "[unsupported tool claim] Those voices unpacking your sources? Try them at $0. - The sources state the free plan costs $0 and that paid plans include more Audio Overviews, but they do not confirm that Audio Overviews (AI voices) are available on the free plan; the claim of trying them at $0 is unsupported."
+            ],
+            "sekunden": 204.4
+          }
+        ],
+        "status": "gesperrt",
+        "thema_eingabe": "Gemini Notebook: turn your notes and PDFs into a podcast with Audio Overview",
+        "grund": "Faktenpruefung nicht bestanden",
+        "sekunden": 1681.8,
+        "upload_titel": "AUDIO OVERVIEW COST: FREE OR PAID? | AI Tool #67"
+      },
+      "ki_pruefung": {},
+      "faktenpruefung": {
+        "ok": false,
+        "probleme": [
+          "[unsupported tool claim] Those voices unpacking your sources? Try them at $0. - The sources state the free plan costs $0 and that paid plans include more Audio Overviews, but they do not confirm that Audio Overviews (AI voices) are available on the free plan; the claim of trying them at $0 is unsupported."
+        ],
+        "leicht": [
+          "Those voices unpacking your sources? Try them at $0. - The sources state the free plan costs $0 and that paid plans include more Audio Overviews, but they do not confirm that Audio Overviews (AI voices) are available on the free plan; the claim of trying them at $0 is unsupported."
+        ],
+        "modell": "gemini-flash-lite-latest",
+        "zweitpruefer_modell": "openai/gpt-oss-120b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

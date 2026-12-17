@@ -1,154 +1,5 @@
 [
   {
-    "id": "43575618752",
-    "kanal": "ai-tools-explained",
-    "datum": "2026-11-14",
-    "runden": [
-      {
-        "runde": 1,
-        "art": "produktion",
-        "status": "anbieterpause",
-        "exitcode": 4,
-        "grund": "Kostenloses KI-Kontingent aufgebraucht (Anbieter gesperrt): Textanbieter lieferte keine nutzbare Antwort: Groq-Antwort verletzt das JSON-Schema",
-        "sekunden": 172.3
-      },
-      {
-        "runde": 2,
-        "art": "produktion",
-        "skript_s": 264.0,
-        "bau_s": 315.6,
-        "pruefung_s": 22.6,
-        "note": null,
-        "sperrgruende": [
-          "Video-Note fehlt oder ist ungueltig",
-          "Video-Bewertung hook fehlt oder ist ungueltig",
-          "Video-bild_passt 2/10 unter 7/10",
-          "Video-Bewertung dynamik fehlt oder ist ungueltig",
-          "Video-Bewertung text fehlt oder ist ungueltig",
-          "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
-          "Video-Bewertung tempo fehlt oder ist ungueltig",
-          "Video-Bewertung inhalt fehlt oder ist ungueltig",
-          "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
-          "Video-Bewertung regeln fehlt oder ist ungueltig",
-          "Video-Bewertung story fehlt oder ist ungueltig",
-          "Einstellung 0: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt zwar stilistisch ein Neons-80er-Motiv, aber keinen direkten Bezug zur Preisangabe von null Dollar, sondern ist nur ein allgemeines Werbe- oder Plakatmotiv.",
-          "Einstellung 1: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt lediglich Textgrafiken zu Preisen und Machern, aber nicht die im Text erwähnte App oder den Erstellungsprozess.",
-          "Einstellung 2: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine Hilfeseite zur Bildgenerierung mit Gemini Apps, aber nicht die konkrete Bedienoberfläche oder das Anklicken von 'Images' und das Beschreiben von Motiv, Aktion, Ort und Stil wie gesprochen.",
-          "Einstellung 4: Bild passt nicht zum Sprechtext (2/10): Die gezeigte Chat-Oberfläche ist nur ein grafisches Element ohne technische Erklärung oder direktem Bezug zu den Bildgenerierungs- oder Download-Details der Audiospur.",
-          "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich ein gemaltes Porträt und Social-Media-Texthinweise, aber keinen Bezug zum finalen Satz über das Portemonnaie oder das neonfarbene 80er-Jahre-Poster im Kontext des Schlusssatzes.",
-          "Offenes Problem (schwer): Das Bild zeigt zwar stilistisch ein Neons-80er-Motiv, aber keinen direkten Bezug zur Preisangabe von null Dollar, sondern ist nur ein allgemeines Werbe- oder Plakatmotiv. Korrektur: Eine Preistabelle oder eine Benutzeroberfläche, die den Preis von null Dollar für das Neon-80er-Poster anzeigt.",
-          "Offenes Problem (schwer): Das Bild zeigt lediglich Textgrafiken zu Preisen und Machern, aber nicht die im Text erwähnte App oder den Erstellungsprozess. Korrektur: Screenshot der Gemini-App Oberflaeche bei der Erstellung des Neon-Posters",
-          "Offenes Problem (schwer): Das Bild zeigt eine Hilfeseite zur Bildgenerierung mit Gemini Apps, aber nicht die konkrete Bedienoberfläche oder das Anklicken von 'Images' und das Beschreiben von Motiv, Aktion, Ort und Stil wie gesprochen. Korrektur: Ein Screenshot oder eine Aufnahme der Gemini-Benutzeroberfläche, in der man auf 'Images' klickt und eine Beschreibung für das Motiv eingibt.",
-          "Offenes Problem (schwer): Die gezeigte Chat-Oberfläche ist nur ein grafisches Element ohne technische Erklärung oder direktem Bezug zu den Bildgenerierungs- oder Download-Details der Audiospur. Korrektur: Ein Screenshot oder eine Grafik, die den Unterschied zwischen der hochauflösenden Vorschau und dem 1K-Download der App zeigt.",
-          "Offenes Problem (schwer): Das Bild zeigt lediglich ein gemaltes Porträt und Social-Media-Texthinweise, aber keinen Bezug zum finalen Satz über das Portemonnaie oder das neonfarbene 80er-Jahre-Poster im Kontext des Schlusssatzes. Korrektur: Eine Darstellung, die ein fertiges neonfarbenes 80er-Jahre-Poster oder eine visuelle Anspielung auf finanzielle Ersparnis im Zusammenhang mit dem Plakat zeigt."
-        ],
-        "messung": {
-          "stimme_wiederverwendet": false,
-          "erzaehlstimme": "gemini:Puck",
-          "stimme": 23.7,
-          "zeitmarken": 2.8,
-          "tempo": 1.08,
-          "stimme_ersatz": false,
-          "stuecke_wiederverwendet": 0,
-          "stuecke_neu": 7,
-          "bilder_vereinfacht": 1,
-          "clips_und_stuecke": 215.1,
-          "bildpruefung": {
-            "befunde": [],
-            "einstellungen": 7,
-            "motive": 7,
-            "motive_min": 4
-          },
-          "effekte": 10,
-          "rendern": 29.7,
-          "gesamt": 315.2,
-          "videolaenge_s": 25.0,
-          "abschnitte_s": [
-            3.58,
-            3.5,
-            3.14,
-            2.96,
-            3.04,
-            5.74,
-            3.05
-          ],
-          "woerter": 57,
-          "clips": {
-            "witz": 0,
-            "archiv": 0
-          }
-        },
-        "kategorien": {
-          "bild_passt": 2
-        },
-        "probleme": [
-          {
-            "zeit": "00:00.00",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 0,
-            "einstellung": 0,
-            "gesprochen": "Your neon 80s poster costs zero dollars.",
-            "fest": false,
-            "text": "Das Bild zeigt zwar stilistisch ein Neons-80er-Motiv, aber keinen direkten Bezug zur Preisangabe von null Dollar, sondern ist nur ein allgemeines Werbe- oder Plakatmotiv. Korrektur: Eine Preistabelle oder eine Benutzeroberfläche, die den Preis von null Dollar für das Neon-80er-Poster anzeigt."
-          },
-          {
-            "zeit": "00:03.58",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 1,
-            "einstellung": 1,
-            "gesprochen": "Gemini's Nano Banana 2 makes it on a $0 plan.",
-            "fest": true,
-            "text": "Das Bild zeigt lediglich Textgrafiken zu Preisen und Machern, aber nicht die im Text erwähnte App oder den Erstellungsprozess. Korrektur: Screenshot der Gemini-App Oberflaeche bei der Erstellung des Neon-Posters"
-          },
-          {
-            "zeit": "00:07.08",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 2,
-            "einstellung": 2,
-            "gesprochen": "Click Images, then describe subject, action, location, style.",
-            "fest": true,
-            "text": "Das Bild zeigt eine Hilfeseite zur Bildgenerierung mit Gemini Apps, aber nicht die konkrete Bedienoberfläche oder das Anklicken von 'Images' und das Beschreiben von Motiv, Aktion, Ort und Stil wie gesprochen. Korrektur: Ein Screenshot oder eine Aufnahme der Gemini-Benutzeroberfläche, in der man auf 'Images' klickt und eine Beschreibung für das Motiv eingibt."
-          },
-          {
-            "zeit": "00:13.18",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 4,
-            "einstellung": 4,
-            "gesprochen": "So what's the catch?",
-            "fest": true,
-            "text": "Die gezeigte Chat-Oberfläche ist nur ein grafisches Element ohne technische Erklärung oder direktem Bezug zu den Bildgenerierungs- oder Download-Details der Audiospur. Korrektur: Ein Screenshot oder eine Grafik, die den Unterschied zwischen der hochauflösenden Vorschau und dem 1K-Download der App zeigt."
-          },
-          {
-            "zeit": "00:21.96",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 6,
-            "einstellung": 6,
-            "gesprochen": "Your wallet approves of that neon 80s poster.",
-            "fest": false,
-            "text": "Das Bild zeigt lediglich ein gemaltes Porträt und Social-Media-Texthinweise, aber keinen Bezug zum finalen Satz über das Portemonnaie oder das neonfarbene 80er-Jahre-Poster im Kontext des Schlusssatzes. Korrektur: Eine Darstellung, die ein fertiges neonfarbenes 80er-Jahre-Poster oder eine visuelle Anspielung auf finanzielle Ersparnis im Zusammenhang mit dem Plakat zeigt."
-          }
-        ],
-        "sekunden": 602.5,
-        "status": "geprueft"
-      },
-      {
-        "runde": 3,
-        "art": "korrektur",
-        "status": "keine_korrektur",
-        "sekunden": 0.1
-      }
-    ],
-    "status": "gesendet",
-    "grund": "",
-    "sekunden": 788.2,
-    "upload_titel": "Gemini app – FREE NEON 80s POSTER: THE 1K DOWNLOAD CATCH | AI Tool #35"
-  },
-  {
     "id": "43595939054",
     "kanal": "ai-tools-explained",
     "datum": "2026-11-14",
@@ -12986,5 +12837,109 @@
     "grund": "",
     "sekunden": 457.8,
     "upload_titel": "COPILOT MISSING? CHECK THIS FIRST | AI Tool #67b"
+  },
+  {
+    "id": "50009597655",
+    "kanal": "ai-tools-explained",
+    "datum": "2026-12-17",
+    "runden": [
+      {
+        "runde": 1,
+        "art": "bau_fortsetzen",
+        "skript_s": 0.0,
+        "bau_s": 254.2,
+        "pruefung_s": 43.3,
+        "note": null,
+        "sperrgruende": [
+          "Video-Note fehlt oder ist ungueltig",
+          "Video-Bewertung hook fehlt oder ist ungueltig",
+          "Video-bild_passt 3/10 unter 7/10",
+          "Video-Bewertung dynamik fehlt oder ist ungueltig",
+          "Video-Bewertung text fehlt oder ist ungueltig",
+          "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+          "Video-Bewertung tempo fehlt oder ist ungueltig",
+          "Video-Bewertung inhalt fehlt oder ist ungueltig",
+          "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+          "Video-Bewertung regeln fehlt oder ist ungueltig",
+          "Video-Bewertung story fehlt oder ist ungueltig",
+          "Einstellung 2: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt einen Mann und einen Roboter, der hohe Gewinne oder Verlockungen symbolisieren könnte, aber das Versprechen garantierter Renditen von Betrügern wird nicht direkt visualisiert.",
+          "Einstellung 3: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt einen Text über einen realen Krypto-Betrugsfall, aber nicht visuell, dass KI die Zukunft nicht vorhersagen kann.",
+          "Offenes Problem (schwer): Das Bild zeigt einen Mann und einen Roboter, der hohe Gewinne oder Verlockungen symbolisieren könnte, aber das Versprechen garantierter Renditen von Betrügern wird nicht direkt visualisiert. Korrektur: Eine realistische Szene, in der eine Person oder ein Dokument betrügerische Versprechungen von garantierten Renditen zeigt.",
+          "Offenes Problem (schwer): Das Bild zeigt einen Text über einen realen Krypto-Betrugsfall, aber nicht visuell, dass KI die Zukunft nicht vorhersagen kann. Korrektur: Eine anschauliche Grafik oder ein Diagramm, das verdeutlicht, dass künstliche Intelligenz keine Kurse oder zukünftigen Marktverläufe vorhersagen kann."
+        ],
+        "messung": {
+          "stimme_wiederverwendet": false,
+          "erzaehlstimme": "gemini:Puck",
+          "stimme": 22.0,
+          "zeitmarken": 2.3,
+          "tempo": 1.032,
+          "stimme_ersatz": false,
+          "stuecke_wiederverwendet": 0,
+          "stuecke_neu": 8,
+          "clips_und_stuecke": 49.1,
+          "bildpruefung": {
+            "befunde": [],
+            "einstellungen": 8,
+            "motive": 8,
+            "motive_min": 4
+          },
+          "effekte": 9,
+          "rendern": 22.3,
+          "gesamt": 253.8,
+          "videolaenge_s": 25.0,
+          "abschnitte_s": [
+            3.4,
+            2.14,
+            4.22,
+            3.98,
+            7.96,
+            3.3
+          ],
+          "woerter": 56,
+          "clips": {
+            "witz": 0,
+            "archiv": 0
+          }
+        },
+        "kategorien": {
+          "bild_passt": 3
+        },
+        "probleme": [
+          {
+            "zeit": "00:05.54",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 2,
+            "einstellung": 2,
+            "gesprochen": "Scammers promise guaranteed returns.",
+            "fest": false,
+            "text": "Das Bild zeigt einen Mann und einen Roboter, der hohe Gewinne oder Verlockungen symbolisieren könnte, aber das Versprechen garantierter Renditen von Betrügern wird nicht direkt visualisiert. Korrektur: Eine realistische Szene, in der eine Person oder ein Dokument betrügerische Versprechungen von garantierten Renditen zeigt."
+          },
+          {
+            "zeit": "00:07.68",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 2,
+            "einstellung": 3,
+            "gesprochen": "But AI can't predict the future.",
+            "fest": true,
+            "text": "Das Bild zeigt einen Text über einen realen Krypto-Betrugsfall, aber nicht visuell, dass KI die Zukunft nicht vorhersagen kann. Korrektur: Eine anschauliche Grafik oder ein Diagramm, das verdeutlicht, dass künstliche Intelligenz keine Kurse oder zukünftigen Marktverläufe vorhersagen kann."
+          }
+        ],
+        "sekunden": 303.1,
+        "status": "geprueft"
+      },
+      {
+        "runde": 2,
+        "art": "korrektur",
+        "status": "keine_korrektur",
+        "sekunden": 0.1
+      }
+    ],
+    "status": "gesendet",
+    "thema_eingabe": "AI trading bots: what they really do - and why the US regulator CFTC warns \"AI won't turn trading bots into money machines\"",
+    "grund": "",
+    "sekunden": 342.8,
+    "upload_titel": "AI BOT PROFITS? THE CFTC WARNING | AI Tool #68b"
   }
 ]

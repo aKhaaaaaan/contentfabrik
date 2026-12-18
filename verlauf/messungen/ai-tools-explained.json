@@ -1,130 +1,5 @@
 [
   {
-    "id": "43595939054",
-    "kanal": "ai-tools-explained",
-    "datum": "2026-11-14",
-    "runden": [
-      {
-        "runde": 1,
-        "art": "produktion",
-        "status": "skriptfehler",
-        "exitcode": 2,
-        "grund": "Faktenpruefung nicht bestanden",
-        "sperrgruende": [
-          "Faktenpruefung fehlt oder ist nicht bestanden",
-          "Skript-Note fehlt oder ist ungueltig",
-          "Skript-Einzelbewertungen fehlen"
-        ],
-        "story_note": null,
-        "story_schwaechen": [],
-        "skript_probleme": [
-          "[second checker] A JSON entry with a url but no type is a configuration error. Claude Code reads it as stdio, skips that server, and reports: add type http to this entry. - The source text does not contain this specific error scenario, the behavior of reading it as stdio, or the specific error message 'add type http to this entry'. This appears to be an invented technical detail or quote not supported by the provided excerpts.",
-          "[unsupported tool claim] The page calls HTTP servers the recommended option for remote MCP servers, and the most widely supported transport for cloud-based services. - The source states that Option 1 (remote HTTP server) is 'the most widely supported transport for cloud-based services', but it does not explicitly label it as the 'recommended option'. The term 'recommended' is an unsupported addition/exaggeration of the source's phrasing.",
-          "[unsupported tool claim] Claude Code also sets CLAUDE_PROJECT_DIR to the project root for the server. - The provided source text does not mention the environment variable 'CLAUDE_PROJECT_DIR' or that it is set to the project root. This is an unsupported detail not found in the supplied evidence.",
-          "[unsupported tool claim] Verify you trust each server before connecting it. - The source text states 'Servers that fetch external content can expose you to prompt injection risk' but does not explicitly instruct the user to 'Verify you trust each server before connecting it'. This is an unsupported imperative instruction derived from the risk warning, not a direct quote or explicit step in the source."
-        ],
-        "sekunden": 502.9
-      },
-      {
-        "runde": 2,
-        "art": "produktion",
-        "status": "skriptfehler",
-        "exitcode": 2,
-        "grund": "Faktenpruefung nicht bestanden",
-        "sperrgruende": [
-          "Faktenpruefung fehlt oder ist nicht bestanden",
-          "Skript-Note fehlt oder ist ungueltig",
-          "Skript-Einzelbewertungen fehlen"
-        ],
-        "story_note": null,
-        "story_schwaechen": [],
-        "skript_probleme": [
-          "[second checker] Pro shows $20 if billed monthly, or $200 billed up front with the annual subscription discount. - The source text lists '$200 billed up front' and '$20 if billed monthly' in the context of the Max plan (indicated by the subsequent mention of '5x Pro usage' and '$100 a month in API credits' which are Max features). The Pro plan price is not explicitly stated as $20/month in the provided snippet; the snippet structure suggests the $200/$20 figures belong to the Max tier or a higher tier, while Pro is typically lower. However, looking closely at the source: 'Per month with annual subscription discount ( $200 billed up front). $20 if billed monthly.' is followed by 'More usage than Free...'. Then '5x Pro usage... $100 a month in API credits'. This structure is ambiguous in the snippet, but standard Claude pricing has Pro at $20 and Max at $100. The text attributes the $200/$20 figures to Pro. If the source snippet is from the Max section, this is a misattribution. Let's look at the source again: 'Per month with annual subscription discount ( $200 billed up front). $20 if billed monthly.' This line appears before 'More usage than Free'. Then '5x Pro usage... $100 a month in API credits'. This looks like the Max plan description. The text claims this is Pro. The source does not explicitly label this block as 'Pro'. It labels the next block with '5x Pro usage', implying the previous block is Pro? No, usually '5x Pro' implies the current plan is Max. If the $200 block is Max, then saying Pro is $200 is wrong. If the $200 block is Pro, then Max is 5x that? The source is fragmented. However, the text says 'Pro shows $20... or $200...'. The source snippet starts with 'Per month... $200... $20...'. It does not explicitly say 'Pro'. It is highly likely this is the Max plan (which is $100/mo or $1000/yr, wait, $200 billed up front? No, Max is $100/mo. $200 might be a different tier or the snippet is cut off). Actually, looking at the source: 'Per month with annual subscription discount ( $200 billed up front). $20 if billed monthly.' This is likely the **Max** plan if the monthly is $100? No, $20 monthly is Pro. $200 up front is likely for a different plan or the snippet is misleading. Let's look at the 'Teams' section: '$25 if billed monthly'. 'Enterprise': '$20/seat'. The $200/$20 block is isolated. Given the ambiguity and the fact that the text assigns it to Pro, and the source doesn't explicitly label it 'Pro', this is an unsupported attribution. More critically, standard Pro is $20/mo. The $200 up front might be for a different plan. The text claims Pro is $200 up front. The source does not confirm this is Pro.",
-          "[unsupported tool claim] The web version runs in your browser with no local setup. - The source states that Claude Code runs on the web and that most surfaces require a subscription or account, but it does not explicitly state that the web version requires 'no local setup'. While implied by the nature of a web app, the specific claim about the absence of local setup is not supported by the provided text.",
-          "[unsupported tool claim] Sign in, then click the Code tab. - The source documentation provided does not mention a 'Code tab' in the desktop app interface. It mentions that the app includes Claude Code and how to manage extensions, but does not describe the UI navigation step of clicking a 'Code tab'.",
-          "[unsupported tool claim] If an extension appears installed but its tools aren't available, restart Claude Desktop to refresh the extension registry. - The source text provided does not contain any instruction to 'restart Claude Desktop' or mention an 'extension registry'. It only lists checking configuration settings and verifying API keys.",
-          "[unsupported tool claim] Max is the next column. It says 5x Pro usage every 5 hours and every week. It also lists $100 a month in API credits to build on the Claude Platform. - The source text lists '5x Pro usage' and '$100 a month in API credits' in a block that follows the '$200 billed up front' block. The text identifies this as Max. However, the source snippet does not explicitly label this block as 'Max'. It just lists features. The text assumes the order. While likely correct, the source provided does not contain the word 'Max' next to these features. It contains '5x Pro usage', which implies the plan is not Pro. It is a reasonable inference, but strictly speaking, the label 'Max' is not in the source text provided for that specific block. However, the previous error about Pro pricing is more significant. Let's re-evaluate the Pro/Max pricing. The source has: 'Per month... $200... $20...'. Then '5x Pro usage... $100 API credits'. If the first block is Pro, it costs $200/yr ($20/mo). If the second block is Max, it has 5x Pro usage. This aligns with the text. The text says Pro is $200 up front. The source says '$200 billed up front'. It does not say 'Pro'. But it is the only consumer plan listed before the '5x Pro' comparison. It is a supported inference. I will retract the 'schwer' on the Pro price if the inference is strong. But wait, the source says 'Per month with annual subscription discount ( $200 billed up front). $20 if billed monthly.' This is standard Pro pricing ($20/mo, $200/yr). The text says 'Pro shows...'. This is supported by inference. The 'Max' label is not in the source, but '5x Pro usage' defines it relative to Pro. The text calls it Max. This is a minor unsupported label, but the facts (5x usage, $100 credits) are in the source. I will mark the 'Max' label as unsupported detail (schwer: false) or ignore if it's a common name. The prompt says 'names... differ'. 'Max' is the name. The source doesn't say 'Max'. It says '5x Pro usage'. The text names it Max. This is an unsupported name. However, the bigger issue is the 'Code tab' and 'Restart' instructions which are completely invented. Let's stick to the clear errors.",
-          "Skript ausserhalb der Laenge oder Rangfolge falsch (1462 Woerter, 0 Plaetze)"
-        ],
-        "sekunden": 779.2
-      },
-      {
-        "runde": 3,
-        "art": "produktion",
-        "status": "skriptfehler",
-        "exitcode": 2,
-        "grund": "Faktenpruefung nicht bestanden",
-        "sperrgruende": [
-          "Faktenpruefung fehlt oder ist nicht bestanden",
-          "Skript-Note fehlt oder ist ungueltig",
-          "Skript-Einzelbewertungen fehlen"
-        ],
-        "story_note": null,
-        "story_schwaechen": [],
-        "skript_probleme": [
-          "[unsupported tool claim] The page adds that a JSON entry can use streamable-http as an alias for http. - The source states: 'The MCP specification uses the name streamable-http for this transport, so configurations copied from server documentation work without modification.' It does not describe 'streamable-http' as an 'alias for http' in the context of the JSON entry configuration; rather, it explains that the spec name matches the transport, allowing direct copying. The text implies a configuration alias relationship not explicitly stated as such in the source snippet provided.",
-          "[unsupported tool claim] The page says the SSE transport is deprecated, and to use HTTP servers instead, where available. - The source text provided does not state that the SSE transport is 'deprecated'. It only states: 'Some services still expose only an SSE endpoint. Claude Code tries the HTTP transport first and switches to SSE when the server doesn’t accept it.' The claim of deprecation is unsupported by the provided source.",
-          "[unsupported tool claim] Claude Code skips that server and reports the problem. - The source states: 'A JSON entry that has a url but no type is a configuration error, because Claude Code reads an entry with no type as a stdio server.' It does not explicitly state that Claude Code 'skips that server and reports the problem'. While it is a configuration error, the specific behavior of skipping and reporting is an inference not found in the text.",
-          "[unsupported tool claim] Prompts, CLAUDE.md and skills are non-deterministic: Claude decides. Hooks and deny rules are deterministic: Claude Code applies them every time. - The source lists 'Your prompt, CLAUDE.md, skills' under 'What to do' and 'Hooks, and which skills only you can start' under 'What it can touch' (implied control). It does not explicitly use the terms 'non-deterministic' or 'deterministic' to classify these categories, nor does it explicitly state that hooks/deny rules are applied 'every time' in a deterministic sense versus Claude's decision-making. This is an interpretation of the table structure rather than a direct factual claim from the text.",
-          "[unsupported tool claim] The page says a prompt alone can't guarantee something must never happen. - The source states: 'A prompt alone can’t guarantee either of those.' referring to 'Claude built something different from what you had in mind, or it has to rediscover the same fact at the start of every session.' It does not explicitly say a prompt can't guarantee 'something must never happen'. The text generalizes the specific examples into a broader security/reliability claim not explicitly phrased in the source."
-        ],
-        "sekunden": 686.0
-      },
-      {
-        "runde": 4,
-        "art": "produktion",
-        "status": "skriptfehler",
-        "exitcode": 2,
-        "grund": "Faktenpruefung nicht bestanden",
-        "sperrgruende": [
-          "Faktenpruefung fehlt oder ist nicht bestanden",
-          "Skript-Note fehlt oder ist ungueltig",
-          "Skript-Einzelbewertungen fehlen"
-        ],
-        "story_note": null,
-        "story_schwaechen": [],
-        "skript_probleme": [
-          "[unsupported tool claim] The desktop entry says you can run multiple sessions side by side. - The provided source text for the Claude Code overview page lists the desktop app as a surface and mentions it includes Claude Code, but it does not state that you can run multiple sessions side by side. This detail is not supported by the supplied sources.",
-          "[unsupported tool claim] The web tab says no local setup. - The provided source text for the Claude Code overview page lists 'the web' as a surface but does not explicitly state that it requires 'no local setup'. While implied by the nature of web apps, the specific claim is not found in the text.",
-          "[unsupported tool claim] The page flags it: the SSE transport is deprecated. - The source text states 'Use HTTP servers instead, where available' and describes an automatic switch to SSE, but it does not explicitly use the word 'deprecated' for the SSE transport. It suggests HTTP is preferred, but 'deprecated' is a specific technical status not explicitly confirmed in the provided excerpt.",
-          "[unsupported tool claim] One trap sits in the JSON settings. An entry with a url but no type is a configuration error. The fix on the page: add type http. The page also says the type fi - The provided source text for the MCP connection page lists 'Option 1: Add a remote HTTP server', 'Option 2: Add a remote SSE server', and 'Option 3: Add a local stdio server', and mentions the automatic switch logic. However, it does not contain any text about JSON configuration errors, missing 'type' fields, or 'streamable-http' aliases. These specific troubleshooting details are not present in the supplied source.",
-          "[unsupported tool claim] If tools aren't available, the help page says restart Claude Desktop. - The provided source text for the Claude Desktop MCP help page explains how to check connections via the '+' button and 'Connectors', but it does not contain the instruction to 'restart Claude Desktop' if tools are unavailable.",
-          "[unsupported tool claim] The best practices table has a row called How much it spends. It lists Effort level, then --max-turns or --max-budget-usd with -p, and a spend limit you've set. - The source text lists 'Effort level, Claude’s own pace --max-turns or --max-budget-usd with -p , a spend limit you’ve set' under the header 'How much it spends'. The text omits 'Claude's own pace' which is part of the list in the source, but more importantly, the source presents this as a list of factors, not necessarily a 'table row' in the strict sense, though the content is largely supported. However, the previous sentence in the text 'Its test before writing anything down: could Claude find this by reading the code?' is not supported by the source text provided for the best practices page, which discusses 'What to do' and 'How much it spends' but does not contain that specific 'test' question.",
-          "[unsupported tool claim] Its test before writing anything down: could Claude find this by reading the code? - The provided source text for the Best Practices page does not contain the sentence 'could Claude find this by reading the code?'. It discusses 'What to do' and 'How much it spends' but does not include this specific heuristic or question."
-        ],
-        "sekunden": 563.0
-      },
-      {
-        "runde": 5,
-        "art": "produktion",
-        "status": "skriptfehler",
-        "exitcode": 2,
-        "grund": "Faktenpruefung nicht bestanden",
-        "sperrgruende": [
-          "Faktenpruefung fehlt oder ist nicht bestanden",
-          "Skript-Note fehlt oder ist ungueltig",
-          "Skript-Einzelbewertungen fehlen"
-        ],
-        "story_note": null,
-        "story_schwaechen": [],
-        "skript_probleme": [
-          "[unsupported tool claim] Homebrew and WinGet installations don't: run brew upgrade claude-code, or winget upgrade Anthropic.ClaudeCode. - The source states that 'Native installations automatically update in the background' and mentions 'Homebrew offers two casks' and 'Run winget upgrade... periodically', but it does not explicitly state that Homebrew and WinGet installations do *not* update automatically. It implies manual updates for Winget ('periodically') but does not explicitly negate auto-updates for Homebrew in the provided text, nor does it provide the specific command 'brew upgrade claude-code' (it only mentions the cask names). More critically, the claim that they 'don't' (update automatically) is an inference not explicitly supported by the text which only says native ones do.",
-          "[unsupported tool claim] HTTP servers are the recommended option for remote MCP servers. The SSE transport is deprecated, so the page says to use HTTP servers where available. - The source text provided does not contain any mention of 'SSE transport', 'deprecated', or 'recommended option'. It only mentions that the 'type field accepts streamable-http as an alias for http' and that 'MCP specification uses the name streamable-http'. The claim about SSE deprecation and recommendation is not supported by the provided source excerpt.",
-          "[unsupported tool claim] If you're connecting your first server, the page points to an MCP quickstart for a step-by-step walkthrough. - The source text does not mention an 'MCP quickstart' or a 'step-by-step walkthrough' for first-time connections. It lists commands like 'claude mcp add' and browsing the directory, but does not reference a specific quickstart guide.",
-          "[unsupported tool claim] Install failing? Make sure you're running the latest version of Claude Desktop, and check you have enough disk space. - The source text for Claude Desktop troubleshooting mentions checking configuration settings, API keys, and macOS security preferences, but it does not mention checking for the 'latest version' or 'disk space' as troubleshooting steps for installation failures.",
-          "[unsupported tool claim] Developers can mark configuration fields as sensitive in the manifest, and Claude Desktop encrypts those values using the operating system's secure storage. - The source text states: 'Claude Desktop will automatically encrypt these values using the operating system's secure storage'. It does not explicitly state that 'Developers can mark configuration fields as sensitive in the manifest'. It implies encryption happens for values (likely API keys mentioned earlier), but the specific mechanism of 'marking as sensitive in the manifest' is not in the text.",
-          "[unsupported tool claim] The comparison table's weekly row reads Limited, 1x, 5x, then 10x. - The source text lists the weekly limits as 'Limited 1x 5x 10x'. However, the text also lists the 5-hour limits as 'Limited 1x 5x No 5-hour limit ‡'. The script claims the weekly row ends with 10x, which is correct based on the text 'Limit every week Limited 1x 5x 10x'. Wait, looking closely at the source: 'Limit every 5 hours Limited 1x 5x No 5-hour limit ‡' and 'Limit every week Limited 1x 5x 10x'. The script says 'The comparison table's weekly row reads Limited, 1x, 5x, then 10x.' This is supported. Let's re-read the 5-hour row in the script: 'The five-hour row ends with No 5-hour limit for verified accounts.' This is supported. Is there an error? The source says 'Per month with annual subscription discount ( $200 billed up front). $20 if billed monthly.' The script says 'Pro costs $20 per month if billed monthly, or $200 billed up front with the annual subscription discount.' This is supported. Let's look at the Team plan. Source: 'For teams of 2 to 150... $25 if billed monthly.' Script: 'Team lists $25 per seat per month if billed monthly.' Supported. Let's look at the '10x' claim again. Source: 'Limit every week Limited 1x 5x 10x'. Script: 'The comparison table's weekly row reads Limited, 1x, 5x, then 10x.' This seems correct. Let's look for other errors. 'Claude Code runs on several surfaces: the terminal, IDE extensions, a desktop app and the web.' Source: 'Claude Code runs on several surfaces: the terminal, IDE extensions, a desktop app, and the web.' Supported. 'VS Code gets inline diffs, @-mentions, plan review and conversation history.' Source: 'The VS Code extension provides inline diffs, @-mentions, plan review, and conversation history directly in your editor.' Supported. 'The JetBrains plugin requires the Claude Code CLI, installed separately.' Source: 'The plugin requires the Claude Code CLI, installed separately'. Supported. 'Pro costs $20 per month if billed monthly, or $200 billed up front with the annual subscription discount.' Source: 'Per month with annual subscription discount ( $200 billed up front). $20 if billed monthly.' Supported. 'Max lists 5x Pro usage every 5 hours and every week'. Source: '5x Pro usage every 5 hours and every week*'. Supported. 'plus priority access at high traffic times'. Source: 'Priority access at high traffic times'. Supported. 'The five-hour row ends with No 5-hour limit for verified accounts.' Source: 'No 5-hour limit for verified accounts ‡'. Supported. 'Usage limits apply, and how fast you reach one depends on the model you use, how long your chats are, and how large your files are.' Source: 'How fast you reach a limit depends on the model you use, how long your chats are, and how large your files are.' Supported. 'Price and plans are subject to change at Anthropic's discretion.' Source: 'Price and plans are subject to change at Anthropic's discretion.' Supported. 'Set the ANTHROPIC_API_KEY environment variable, approve the key when Claude Code asks, and it skips the login prompt.' Source: 'If you’ve set the ANTHROPIC_API_KEY environment variable and you approve the key when Claude Code asks whether to use it, Claude Code skips the login prompt.' Supported. 'Its table lists max-turns or max-budget-usd with the dash p flag, and a spend limit you've set.' Source: '--max-turns or --max-budget-usd with -p , a spend limit you’ve set'. Supported. 'That column of the table is headed Deterministic, meaning Claude Code enforces it.' Source: 'Deterministic (Claude Code enforces)'. Supported. 'Servers that fetch external content can expose you to prompt injection risk.' Source: 'Servers that fetch external content can expose you to prompt injection risk'. Supported. 'Verify you trust each server before connecting it.' Source: 'Verify you trust each server before connecting it.' Supported. 'By default, new terminal and VS Code sessions start in auto mode, where a classifier reviews anything risky before it runs.' Source: 'new terminal and VS Code sessions start in auto mode , where a classifier reviews anything risky before it runs.' Supported. 'Auto mode already blocks dramatic things, like a production deploy or a force push over someone's work.' Source: 'Auto mode already blocks the dramatic things , like a production deploy or a force push over someone’s work.' Supported. 'A line in CLAUDE.md is still Claude's call, but a hook, a deny rule or a managed setting is applied every time.' Source: 'You could’ve written either of these as a line in CLAUDE.md or in your prompt, and Claude would follow it nearly every time. The reverse holds too: if you have hooks for things that are only preferences, delete them and let Claude decide.' The source does not explicitly mention 'deny rule' or 'managed setting' in the context of being applied every time vs CLAUDE.md. It contrasts 'Non-deterministic (Claude decides)' with 'Deterministic (Claude Code enforces)'. It lists 'hooks' as deterministic. It does not list 'deny rule' or 'managed setting'. This is an unsupported detail.",
-          "[unsupported tool claim] A line in CLAUDE.md is still Claude's call, but a hook, a deny rule or a managed setting is applied every time. - The source text mentions 'hooks' as deterministic/enforced, but does not mention 'deny rule' or 'managed setting' in the provided excerpt. It contrasts 'Non-deterministic (Claude decides)' with 'Deterministic (Claude Code enforces)' and gives 'hooks' as an example of deterministic enforcement (implied by 'if you have hooks... delete them and let Claude decide' implying hooks are the alternative to letting Claude decide). However, 'deny rule' and 'managed setting' are not in the source text."
-        ],
-        "sekunden": 568.1
-      }
-    ],
-    "status": "gesperrt",
-    "grund": "Faktenpruefung nicht bestanden",
-    "sekunden": 3113.3,
-    "upload_titel": "CLAUDE CODE + MCP: SETUP AND WHAT IT COSTS"
-  },
-  {
     "id": "43601445516",
     "kanal": "ai-tools-explained",
     "datum": "2026-11-14",
@@ -12941,5 +12816,123 @@
     "grund": "",
     "sekunden": 342.8,
     "upload_titel": "AI BOT PROFITS? THE CFTC WARNING | AI Tool #68b"
+  },
+  {
+    "id": "50322887558",
+    "kanal": "ai-tools-explained",
+    "datum": "2026-12-18",
+    "runden": [
+      {
+        "runde": 1,
+        "art": "produktion",
+        "skript_s": 704.7,
+        "bau_s": 375.3,
+        "pruefung_s": 115.4,
+        "note": null,
+        "sperrgruende": [
+          "Video-Note fehlt oder ist ungueltig",
+          "Video-Bewertung hook fehlt oder ist ungueltig",
+          "Video-bild_passt 2/10 unter 7/10",
+          "Video-Bewertung dynamik fehlt oder ist ungueltig",
+          "Video-Bewertung text fehlt oder ist ungueltig",
+          "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+          "Video-Bewertung tempo fehlt oder ist ungueltig",
+          "Video-Bewertung inhalt fehlt oder ist ungueltig",
+          "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+          "Video-Bewertung regeln fehlt oder ist ungueltig",
+          "Video-Bewertung story fehlt oder ist ungueltig",
+          "Einstellung 0: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine generische und unzusammenhängende Illustration eines Mannes und enthält fremden Text, der nicht den gesprochenen Inhalt über 'messy notes' oder KI-Hosts darstellt.",
+          "Einstellung 2: Bild passt nicht zum Sprechtext (3/10): The image shows a generic 'Choose a plan' interface for Gemini, but does not display any information about pricing or the specific 'Free is $0' claim mentioned in the narration.",
+          "Einstellung 8: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen generischen, fiktiven Charakter und eine städtische Kulisse, die keinen Bezug zur beschriebenen Software-Funktion 'Notes argue' (Notizen streiten) haben. Es fehlt jede Darstellung der Software-Oberfläche, der Notizen oder der KI-Interaktion. Der Text im Overlay ist nur eine Wied",
+          "Offenes Problem (schwer): Das Bild zeigt lediglich eine generische und unzusammenhängende Illustration eines Mannes und enthält fremden Text, der nicht den gesprochenen Inhalt über 'messy notes' oder KI-Hosts darstellt. Korrektur: Ein Screenshot oder eine Illustration, die unordentliche Notizen oder zwei KI-Hosts in einer Diskussion zeigt.",
+          "Offenes Problem (schwer): The image shows a generic 'Choose a plan' interface for Gemini, but does not display any information about pricing or the specific 'Free is $0' claim mentioned in the narration. Korrektur: A screenshot of a pricing page or interface clearly displaying a free tier with a zero-dollar price point or a subscription overview menu.",
+          "Offenes Problem (schwer): Das Bild zeigt einen generischen, fiktiven Charakter und eine städtische Kulisse, die keinen Bezug zur beschriebenen Software-Funktion 'Notes argue' (Notizen streiten) haben. Es fehlt jede Darstellung der Software-Oberfläche, der Notizen oder der KI-Interaktion. Der Text im Overlay ist nur eine Wiederholung des Sprechertextes und kein visueller Beweis für die Funktion. Korrektur: Ein Screenshot der Gemini Notebook-Oberfläche, der den Startbildschirm oder die Auswahl der kostenlosen Funktionen zeigt, idealerweise mit einer visuellen Darstellung von zwei KI-Chatfenstern, die miteinander interagieren."
+        ],
+        "messung": {
+          "stimme_wiederverwendet": false,
+          "erzaehlstimme": "gemini:Puck",
+          "stimme": 21.0,
+          "zeitmarken": 2.5,
+          "tempo": 1.052,
+          "stimme_ersatz": false,
+          "stuecke_wiederverwendet": 0,
+          "stuecke_neu": 9,
+          "bilder_vereinfacht": 1,
+          "clips_und_stuecke": 243.8,
+          "bildpruefung": {
+            "befunde": [],
+            "einstellungen": 9,
+            "motive": 9,
+            "motive_min": 4
+          },
+          "effekte": 10,
+          "rendern": 25.0,
+          "gesamt": 374.9,
+          "videolaenge_s": 25.0,
+          "abschnitte_s": [
+            3.46,
+            1.04,
+            2.86,
+            4.28,
+            3.46,
+            4.6,
+            5.31
+          ],
+          "woerter": 59,
+          "clips": {
+            "witz": 1,
+            "archiv": 0
+          }
+        },
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "probleme": [
+          {
+            "zeit": "00:00.00",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 0,
+            "einstellung": 0,
+            "gesprochen": "Your messy notes, argued over by two AI hosts.",
+            "fest": false,
+            "text": "Das Bild zeigt lediglich eine generische und unzusammenhängende Illustration eines Mannes und enthält fremden Text, der nicht den gesprochenen Inhalt über 'messy notes' oder KI-Hosts darstellt. Korrektur: Ein Screenshot oder eine Illustration, die unordentliche Notizen oder zwei KI-Hosts in einer Diskussion zeigt."
+          },
+          {
+            "zeit": "00:04.50",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 2,
+            "einstellung": 2,
+            "gesprochen": "Checked December 18: Free is $0.",
+            "fest": true,
+            "text": "The image shows a generic 'Choose a plan' interface for Gemini, but does not display any information about pricing or the specific 'Free is $0' claim mentioned in the narration. Korrektur: A screenshot of a pricing page or interface clearly displaying a free tier with a zero-dollar price point or a subscription overview menu."
+          },
+          {
+            "zeit": "00:23.46",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 6,
+            "einstellung": 8,
+            "gesprochen": "Start free, let your notes argue.",
+            "fest": false,
+            "text": "Das Bild zeigt einen generischen, fiktiven Charakter und eine städtische Kulisse, die keinen Bezug zur beschriebenen Software-Funktion 'Notes argue' (Notizen streiten) haben. Es fehlt jede Darstellung der Software-Oberfläche, der Notizen oder der KI-Interaktion. Der Text im Overlay ist nur eine Wiederholung des Sprechertextes und kein visueller Beweis für die Funktion. Korrektur: Ein Screenshot der Gemini Notebook-Oberfläche, der den Startbildschirm oder die Auswahl der kostenlosen Funktionen zeigt, idealerweise mit einer visuellen Darstellung von zwei KI-Chatfenstern, die miteinander interagieren."
+          }
+        ],
+        "sekunden": 1199.3,
+        "status": "geprueft"
+      },
+      {
+        "runde": 2,
+        "art": "korrektur",
+        "status": "keine_korrektur",
+        "sekunden": 0.1
+      }
+    ],
+    "status": "gesendet",
+    "thema_eingabe": "Gemini Notebook: turn your notes and PDFs into a podcast with Audio Overview",
+    "grund": "",
+    "sekunden": 1214.5,
+    "upload_titel": "NOTES TO PODCAST? WHAT GEMINI CHARGES | AI Tool #69b"
   }
 ]

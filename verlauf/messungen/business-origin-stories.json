@@ -1,52 +1,5 @@
 [
   {
-    "id": "43656348373",
-    "kanal": "business-origin-stories",
-    "datum": "2026-11-15",
-    "runden": [
-      {
-        "runde": 1,
-        "art": "bau_fortsetzen",
-        "skript_s": 0.0,
-        "bau_s": 4702.3,
-        "baufehler": "ValueError: Phase 19, Einstellung 38: kein passendes Hauptbild; kein Hintergrundersatz",
-        "status": "baufehler",
-        "sekunden": 4704.9
-      },
-      {
-        "runde": 2,
-        "art": "bau_fortsetzen",
-        "skript_s": 0.0,
-        "bau_s": 1658.2,
-        "baufehler": "ValueError: Phase 23, Einstellung 45: kein passendes Hauptbild; kein Hintergrundersatz",
-        "status": "baufehler",
-        "sekunden": 1660.3
-      },
-      {
-        "runde": 3,
-        "art": "bau_fortsetzen",
-        "skript_s": 0.0,
-        "bau_s": 1834.9,
-        "baufehler": "AnbieterNichtVerfuegbar: Einstellung 46: Bildpruefung nicht verfuegbar (Gemini-Kontingent und Groq-Vision) - kein Video aus Ersatzbildern",
-        "status": "anbieterpause",
-        "sekunden": 1980.9
-      },
-      {
-        "runde": 4,
-        "art": "bau_fortsetzen",
-        "skript_s": 0.0,
-        "bau_s": 2391.6,
-        "baufehler": "AnbieterNichtVerfuegbar: Einstellung 50: Bildpruefung nicht verfuegbar (Gemini-Kontingent und Groq-Vision) - kein Video aus Ersatzbildern",
-        "status": "anbieterpause",
-        "sekunden": 2393.7
-      }
-    ],
-    "status": "gesperrt",
-    "grund": "Videobau fehlgeschlagen (AnbieterNichtVerfuegbar: Einstellung 50: Bildpruefung nicht verfuegbar (Gemini-Kontingent und Groq-Vision) - kein Video aus Ersatzbildern)",
-    "sekunden": 10747.4,
-    "upload_titel": "Rockstar North – CHIP SHOP TO GTA: DMA DESIGN'S WILD RIDE"
-  },
-  {
     "id": "43694291510",
     "kanal": "business-origin-stories",
     "datum": "2026-11-15",
@@ -21151,5 +21104,34 @@
     "grund": "Skriptqualitaet unter Freigabe",
     "sekunden": 4381.5,
     "upload_titel": "INTEL SAID NO. TSMC BUILT IT ANYWAY"
+  },
+  {
+    "id": "50320059752",
+    "kanal": "business-origin-stories",
+    "datum": "2026-12-18",
+    "runden": [
+      {
+        "runde": 1,
+        "art": "bau_fortsetzen",
+        "skript_s": 0.0,
+        "bau_s": 1588.5,
+        "baufehler": "AnbieterNichtVerfuegbar: Textanbieter lieferte keine nutzbare Antwort: Groq-Kontingent nicht verfuegbar: HTTP429; Serverfrist 583s",
+        "status": "anbieterpause",
+        "sekunden": 1660.4
+      },
+      {
+        "runde": 2,
+        "art": "bau_fortsetzen",
+        "skript_s": 0.0,
+        "status": "zeitbudget",
+        "phase": "Videobau",
+        "sekunden": 4291.4
+      }
+    ],
+    "status": "gesperrt",
+    "thema_eingabe": "TSMC",
+    "grund": "Videobau-Zeitlimit erreicht (Arbeiter beendet)",
+    "sekunden": 5952.5,
+    "upload_titel": "INTEL SAID NO: WHO BACKED TSMC?"
   }
 ]

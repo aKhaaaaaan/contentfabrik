@@ -270194,6 +270194,1415 @@
         "zweitpruefer_modell": "qwen/qwen3.8-27b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "50322887558.1:business-origin-stories",
+      "run_id": "50322887558",
+      "run_attempt": "1",
+      "kanal": "business-origin-stories",
+      "datum_utc": "2026-12-18T17:44:39.586120+00:00",
+      "ereignis": "schedule",
+      "commit": "eabd9d18e029725500cf9a5f87affdd82db4c16d",
+      "produktionsversion": "da40024a0eebcc9ab3dc7467d9431f758821236115c2b61385adb46439dbce74",
+      "videoformat": "short",
+      "thema": "How Ford's Model T price fell from $780 to $290",
+      "titel": [
+        "$780 TO $290",
+        "FORD DIDN'T INVENT IT"
+      ],
+      "status": "gesendet",
+      "video_sha256": "cef9855f6721a155a8b0fad24629a2772705fe7472c42672f0d39fcdc7f8b941",
+      "video_gebaut": true,
+      "ki_story_note": 9,
+      "ki_video_note": null,
+      "prompt_version": "2026-11-26.1",
+      "sperrgruende": [
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Bewertung hook fehlt oder ist ungueltig",
+        "Video-bild_passt 4/10 unter 7/10",
+        "Video-Bewertung dynamik fehlt oder ist ungueltig",
+        "Video-Bewertung text fehlt oder ist ungueltig",
+        "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+        "Video-Bewertung tempo fehlt oder ist ungueltig",
+        "Video-Bewertung inhalt fehlt oder ist ungueltig",
+        "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+        "Video-Bewertung regeln fehlt oder ist ungueltig",
+        "Video-Bewertung story fehlt oder ist ungueltig",
+        "Einstellung 10: Bild passt nicht zum Sprechtext (4/10): Das Bild zeigt eine generische Szene des Händeschüttelns, die zwar den Text '15 million' aufgreift, aber weder ein Ford Model T noch eine Verkaufsstatistik oder den Produktionsprozess darstellt.",
+        "Offenes Problem (schwer): Das Bild zeigt eine generische Szene des Händeschüttelns, die zwar den Text '15 million' aufgreift, aber weder ein Ford Model T noch eine Verkaufsstatistik oder den Produktionsprozess darstellt. Korrektur: Ein historisches Foto oder eine Darstellung einer Ford-Fabrik mit vielen Model T Fahrzeugen oder eine Grafik, die den Verkaufserfolg von 15 Millionen Einheiten visualisiert."
+      ],
+      "einstellungen": 13,
+      "unterschiedliche_motive": 12,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "50322887558",
+        "kanal": "business-origin-stories",
+        "datum": "2026-12-18",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 2,
+            "grund": "Faktenpruefung nicht bestanden",
+            "sperrgruende": [
+              "Faktenpruefung fehlt oder ist nicht bestanden",
+              "Skript-Note fehlt oder ist ungueltig",
+              "Skript-Einzelbewertungen fehlen"
+            ],
+            "story_note": null,
+            "story_schwaechen": [],
+            "skript_probleme": [
+              "The claim 'NextStar was dissolved in February 2026' is found in the source text, but the source text itself describes events in 2026 as if they have already occurred, which is impossible given current real-world time. This draft contains anachronistic information based on the provided source content."
+            ],
+            "sekunden": 75.7
+          },
+          {
+            "runde": 2,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 3,
+            "grund": "Skriptqualitaet unter Freigabe",
+            "sperrgruende": [
+              "Skript-hook 6/10 unter 7/10",
+              "Skript-ueberraschung 4/10 unter 7/10",
+              "Skript-tempo 6/10 unter 7/10"
+            ],
+            "story_note": 7,
+            "story_schwaechen": [
+              "Hook lacks a strong curiosity gap; opening sentence could be more engaging.\nUeberraschung is weak; there is no clear ‘I did not know that’ moment."
+            ],
+            "skript_probleme": [],
+            "sekunden": 192.6
+          },
+          {
+            "runde": 3,
+            "art": "produktion",
+            "skript_s": 324.1,
+            "bau_s": 852.2,
+            "pruefung_s": 32.4,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 0: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine generische, stilisierte Illustration von Männern in historischer Kleidung, jedoch keinen Bezug zum Ford Model T oder dem Preisfall-Prozess. Die im Text erwähnten Zahlen stehen nur als Untertitel da und zeigen nicht die Entwicklung oder das Fahrzeug.",
+              "Einstellung 1: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen Mann vor einem Tresor, was in keinem Bezug zu den historischen Fakten über die Preisentwicklung des Ford Model T oder dessen Produktionsgeschichte steht.",
+              "Einstellung 3: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt einen generischen Handwerker in einer Werkstatt, stellt aber nicht den historischen Bezug zu Ransom Olds oder die Entwicklung des Fließbands im Jahr 1901 dar.",
+              "Einstellung 5: Bild passt nicht zum Sprechtext (3/10): Die Erzählung spricht über die Einführung des Fließbandes und austauschbarer Teile bei Ford, aber das Bild zeigt nur eine generische Werkstatt ohne die erwähnte Montagelinie oder spezifische Ford-Komponenten.",
+              "Einstellung 7: Bild passt nicht zum Sprechtext (6/10): Das Bild zeigt einen Arbeiter in einer Werkstatt, was zwar den Kontext von Produktion andeutet, aber die spezifische Aussage zur Preissenkung durch Massenproduktion wird nicht visualisiert.",
+              "Einstellung 10: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt zwar ein Fahrzeug, das wie ein historisches Automobil aussieht, ist jedoch so stark unterbelichtet, unscharf und verrauscht, dass das spezifische Modell (Model T) oder die Menge von 15 Millionen Exemplaren nicht illustriert werden kann.",
+              "Offenes Problem (schwer): Das Bild zeigt eine generische, stilisierte Illustration von Männern in historischer Kleidung, jedoch keinen Bezug zum Ford Model T oder dem Preisfall-Prozess. Die im Text erwähnten Zahlen stehen nur als Untertitel da und zeigen nicht die Entwicklung oder das Fahrzeug. Korrektur: Ein historisches Foto oder eine detaillierte Illustration des Ford Model T am Fließband oder in einer Produktionsumgebung, die die Massenproduktion veranschaulicht.",
+              "Offenes Problem (schwer): Das Bild zeigt einen Mann vor einem Tresor, was in keinem Bezug zu den historischen Fakten über die Preisentwicklung des Ford Model T oder dessen Produktionsgeschichte steht. Korrektur: Historische Aufnahmen oder Illustrationen der Ford-Fabriken, des Model T am Fließband oder Diagramme, die die Preissenkung von 780 $ auf 290 $ veranschaulichen.",
+              "Offenes Problem (schwer): Das Bild zeigt einen generischen Handwerker in einer Werkstatt, stellt aber nicht den historischen Bezug zu Ransom Olds oder die Entwicklung des Fließbands im Jahr 1901 dar. Korrektur: Ein historisches Foto oder eine Darstellung von Ransom Olds oder seiner frühen Montagewerkstatt aus dem Jahr 1901.",
+              "Offenes Problem (schwer): Die Erzählung spricht über die Einführung des Fließbandes und austauschbarer Teile bei Ford, aber das Bild zeigt nur eine generische Werkstatt ohne die erwähnte Montagelinie oder spezifische Ford-Komponenten. Korrektur: Ein historisches Foto oder eine Illustration, die das Fließband von Ford oder die Produktion der Modell-T-Teile zeigt.",
+              "Offenes Problem (schwer): Das Bild zeigt einen Arbeiter in einer Werkstatt, was zwar den Kontext von Produktion andeutet, aber die spezifische Aussage zur Preissenkung durch Massenproduktion wird nicht visualisiert. Korrektur: Ein Diagramm oder eine Grafik, die den Preisverfall des Model T im Vergleich zur steigenden Produktionsmenge oder eine historische Aufnahme einer Montageband-Linie darstellt.",
+              "Offenes Problem (schwer): Das Bild zeigt zwar ein Fahrzeug, das wie ein historisches Automobil aussieht, ist jedoch so stark unterbelichtet, unscharf und verrauscht, dass das spezifische Modell (Model T) oder die Menge von 15 Millionen Exemplaren nicht illustriert werden kann. Korrektur: Ein klares, gut beleuchtetes Bild einer Produktionslinie mit vielen Ford Model T Fahrzeugen oder eine Archivaufnahme, die die Masse der produzierten Fahrzeuge verdeutlicht."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 48.7,
+              "zeitmarken": 4.1,
+              "tempo": 1.5,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 0,
+              "stuecke_neu": 13,
+              "bilder_vereinfacht": 2,
+              "clips_und_stuecke": 480.3,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 13,
+                "motive": 12,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 53.2,
+              "gesamt": 851.0,
+              "videolaenge_s": 39.5,
+              "abschnitte_s": [
+                8.1,
+                5.93,
+                3.08,
+                4.43,
+                3.57,
+                9.44,
+                4.96
+              ],
+              "woerter": 97,
+              "clips": {
+                "witz": 2,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:00.00",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 0,
+                "einstellung": 0,
+                "gesprochen": "Ford's Model T price fell from $780 to $290.",
+                "fest": false,
+                "text": "Das Bild zeigt eine generische, stilisierte Illustration von Männern in historischer Kleidung, jedoch keinen Bezug zum Ford Model T oder dem Preisfall-Prozess. Die im Text erwähnten Zahlen stehen nur als Untertitel da und zeigen nicht die Entwicklung oder das Fahrzeug. Korrektur: Ein historisches Foto oder eine detaillierte Illustration des Ford Model T am Fließband oder in einer Produktionsumgebung, die die Massenproduktion veranschaulicht."
+              },
+              {
+                "zeit": "00:05.84",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 0,
+                "einstellung": 1,
+                "gesprochen": "So how did that happen?",
+                "fest": false,
+                "text": "Das Bild zeigt einen Mann vor einem Tresor, was in keinem Bezug zu den historischen Fakten über die Preisentwicklung des Ford Model T oder dessen Produktionsgeschichte steht. Korrektur: Historische Aufnahmen oder Illustrationen der Ford-Fabriken, des Model T am Fließband oder Diagramme, die die Preissenkung von 780 $ auf 290 $ veranschaulichen."
+              },
+              {
+                "zeit": "00:10.16",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 1,
+                "einstellung": 3,
+                "gesprochen": "Ransom Olds began developing one in 1901.",
+                "fest": false,
+                "text": "Das Bild zeigt einen generischen Handwerker in einer Werkstatt, stellt aber nicht den historischen Bezug zu Ransom Olds oder die Entwicklung des Fließbands im Jahr 1901 dar. Korrektur: Ein historisches Foto oder eine Darstellung von Ransom Olds oder seiner frühen Montagewerkstatt aus dem Jahr 1901."
+              },
+              {
+                "zeit": "00:17.11",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 5,
+                "gesprochen": "So what changed? The Model T used moving assembly lines and interchangeable parts.",
+                "fest": false,
+                "text": "Die Erzählung spricht über die Einführung des Fließbandes und austauschbarer Teile bei Ford, aber das Bild zeigt nur eine generische Werkstatt ohne die erwähnte Montagelinie oder spezifische Ford-Komponenten. Korrektur: Ein historisches Foto oder eine Illustration, die das Fließband von Ford oder die Produktion der Modell-T-Teile zeigt."
+              },
+              {
+                "zeit": "00:23.30",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 7,
+                "gesprochen": "Savings from mass production let the price decline.",
+                "fest": false,
+                "text": "Das Bild zeigt einen Arbeiter in einer Werkstatt, was zwar den Kontext von Produktion andeutet, aber die spezifische Aussage zur Preissenkung durch Massenproduktion wird nicht visualisiert. Korrektur: Ein Diagramm oder eine Grafik, die den Preisverfall des Model T im Vergleich zur steigenden Produktionsmenge oder eine historische Aufnahme einer Montageband-Linie darstellt."
+              },
+              {
+                "zeit": "00:31.66",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 10,
+                "gesprochen": "Over 15 million Model Ts sold.",
+                "fest": false,
+                "text": "Das Bild zeigt zwar ein Fahrzeug, das wie ein historisches Automobil aussieht, ist jedoch so stark unterbelichtet, unscharf und verrauscht, dass das spezifische Modell (Model T) oder die Menge von 15 Millionen Exemplaren nicht illustriert werden kann. Korrektur: Ein klares, gut beleuchtetes Bild einer Produktionslinie mit vielen Ford Model T Fahrzeugen oder eine Archivaufnahme, die die Masse der produzierten Fahrzeuge verdeutlicht."
+              }
+            ],
+            "sekunden": 1209.6,
+            "status": "geprueft"
+          },
+          {
+            "runde": 4,
+            "art": "korrektur",
+            "plan": {
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 0
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 1
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 3
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 4
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 5
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "offen": [],
+              "teile": [
+                0,
+                1,
+                3,
+                4,
+                5
+              ],
+              "schwerpunkt": "bild",
+              "prompt_version": "2026-11-26.1"
+            },
+            "skript_s": 2.4,
+            "bau_s": 714.7,
+            "pruefung_s": 31.8,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 3/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 0: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt lediglich eine grafische Darstellung von Preisen ($780 bis $290) auf einer modernen UI, aber keine historische Illustration des Model T oder des genannten Autos.",
+              "Einstellung 5: Bild passt nicht zum Sprechtext (6/10): Die gesprochenen Wörter erwähnen das Ändern des Model T durch bewegliche Fließbänder und austauschbare Teile, aber das Bild zeigt lediglich einen Arbeiter in einer Werkstatt ohne sichtbares Fließband oder die spezifisch genannten mechanischen Innovationen.",
+              "Einstellung 7: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine moderne, automatisierte Fabrikumgebung, die nicht die historische Massenproduktion des Ford Model T widerspiegelt. Die gezeigten Industrieroboter existierten zur Zeit von Henry Fords frühen Produktionslinien noch nicht.",
+              "Einstellung 10: Bild passt nicht zum Sprechtext (3/10): Die Abbildung zeigt lediglich eine abstrakte oder symbolische Szene von zwei Männern, die sich die Hände schütteln; es gibt keinen visuellen Bezug zu den 15 Millionen verkauften Ford Model Ts.",
+              "Offenes Problem (schwer): Das Bild zeigt lediglich eine grafische Darstellung von Preisen ($780 bis $290) auf einer modernen UI, aber keine historische Illustration des Model T oder des genannten Autos. Korrektur: Eine historische Fotografie oder Illustration des Ford Model T zur Veranschaulichung des Autos und Preises.",
+              "Offenes Problem (schwer): Die gesprochenen Wörter erwähnen das Ändern des Model T durch bewegliche Fließbänder und austauschbare Teile, aber das Bild zeigt lediglich einen Arbeiter in einer Werkstatt ohne sichtbares Fließband oder die spezifisch genannten mechanischen Innovationen. Korrektur: Ein historisches Bild oder eine historische Illustration, die ein bewegliches Fließband oder die Produktion von Automobilteilen in einer Fabrik zeigt.",
+              "Offenes Problem (schwer): Das Bild zeigt eine moderne, automatisierte Fabrikumgebung, die nicht die historische Massenproduktion des Ford Model T widerspiegelt. Die gezeigten Industrieroboter existierten zur Zeit von Henry Fords frühen Produktionslinien noch nicht. Korrektur: Ein historisches Foto oder eine Illustration, die die frühe Montagelinie von Ford zeigt, auf der Arbeiter das Model T montieren.",
+              "Offenes Problem (schwer): Die Abbildung zeigt lediglich eine abstrakte oder symbolische Szene von zwei Männern, die sich die Hände schütteln; es gibt keinen visuellen Bezug zu den 15 Millionen verkauften Ford Model Ts. Korrektur: Ein Bild, das eine große Menge an produzierten Model T Fahrzeugen in einer Fabrik oder auf einem Verkaufsplatz zeigt."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 48.5,
+              "zeitmarken": 4.1,
+              "tempo": 1.5,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 7,
+              "stuecke_neu": 6,
+              "bilder_vereinfacht": 3,
+              "clips_und_stuecke": 451.3,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 13,
+                "motive": 12,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 52.2,
+              "gesamt": 713.6,
+              "videolaenge_s": 39.5,
+              "abschnitte_s": [
+                8.1,
+                5.93,
+                3.08,
+                4.43,
+                3.57,
+                9.44,
+                4.96
+              ],
+              "woerter": 97,
+              "clips": {
+                "witz": 3,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 3
+            },
+            "probleme": [
+              {
+                "zeit": "00:00.00",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 0,
+                "einstellung": 0,
+                "gesprochen": "Ford's Model T price fell from $780 to $290.",
+                "fest": false,
+                "text": "Das Bild zeigt lediglich eine grafische Darstellung von Preisen ($780 bis $290) auf einer modernen UI, aber keine historische Illustration des Model T oder des genannten Autos. Korrektur: Eine historische Fotografie oder Illustration des Ford Model T zur Veranschaulichung des Autos und Preises."
+              },
+              {
+                "zeit": "00:17.11",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 5,
+                "gesprochen": "So what changed? The Model T used moving assembly lines and interchangeable parts.",
+                "fest": false,
+                "text": "Die gesprochenen Wörter erwähnen das Ändern des Model T durch bewegliche Fließbänder und austauschbare Teile, aber das Bild zeigt lediglich einen Arbeiter in einer Werkstatt ohne sichtbares Fließband oder die spezifisch genannten mechanischen Innovationen. Korrektur: Ein historisches Bild oder eine historische Illustration, die ein bewegliches Fließband oder die Produktion von Automobilteilen in einer Fabrik zeigt."
+              },
+              {
+                "zeit": "00:23.30",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 7,
+                "gesprochen": "Savings from mass production let the price decline.",
+                "fest": false,
+                "text": "Das Bild zeigt eine moderne, automatisierte Fabrikumgebung, die nicht die historische Massenproduktion des Ford Model T widerspiegelt. Die gezeigten Industrieroboter existierten zur Zeit von Henry Fords frühen Produktionslinien noch nicht. Korrektur: Ein historisches Foto oder eine Illustration, die die frühe Montagelinie von Ford zeigt, auf der Arbeiter das Model T montieren."
+              },
+              {
+                "zeit": "00:31.66",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 10,
+                "gesprochen": "Over 15 million Model Ts sold.",
+                "fest": false,
+                "text": "Die Abbildung zeigt lediglich eine abstrakte oder symbolische Szene von zwei Männern, die sich die Hände schütteln; es gibt keinen visuellen Bezug zu den 15 Millionen verkauften Ford Model Ts. Korrektur: Ein Bild, das eine große Menge an produzierten Model T Fahrzeugen in einer Fabrik oder auf einem Verkaufsplatz zeigt."
+              }
+            ],
+            "sekunden": 749.4,
+            "status": "geprueft",
+            "lernergebnis": {
+              "id": "50322887558-4",
+              "datum": "2026-12-18",
+              "vorher": null,
+              "nachher": null,
+              "vorher_gesperrt": true,
+              "nachher_gesperrt": true,
+              "sekunden": 749.4,
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 0
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 1
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 3
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 4
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 5
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "schwerpunkt": "bild",
+              "kategorien_vorher": {
+                "bild_passt": 2
+              },
+              "kategorien_nachher": {
+                "bild_passt": 3
+              },
+              "auswertbar": false,
+              "prompt_version": "2026-11-26.1",
+              "verbessert": false
+            }
+          },
+          {
+            "runde": 5,
+            "art": "korrektur",
+            "plan": {
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 0
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 3
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 4
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 5
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "offen": [],
+              "teile": [
+                0,
+                3,
+                4,
+                5
+              ],
+              "schwerpunkt": "bild",
+              "prompt_version": "2026-11-26.1"
+            },
+            "skript_s": 3.5,
+            "bau_s": 416.8,
+            "pruefung_s": 30.2,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 4/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 10: Bild passt nicht zum Sprechtext (4/10): Das Bild zeigt eine generische Szene des Händeschüttelns, die zwar den Text '15 million' aufgreift, aber weder ein Ford Model T noch eine Verkaufsstatistik oder den Produktionsprozess darstellt.",
+              "Offenes Problem (schwer): Das Bild zeigt eine generische Szene des Händeschüttelns, die zwar den Text '15 million' aufgreift, aber weder ein Ford Model T noch eine Verkaufsstatistik oder den Produktionsprozess darstellt. Korrektur: Ein historisches Foto oder eine Darstellung einer Ford-Fabrik mit vielen Model T Fahrzeugen oder eine Grafik, die den Verkaufserfolg von 15 Millionen Einheiten visualisiert."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 48.7,
+              "zeitmarken": 4.1,
+              "tempo": 1.5,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 9,
+              "stuecke_neu": 4,
+              "bilder_vereinfacht": 1,
+              "clips_und_stuecke": 120.7,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 13,
+                "motive": 12,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 54.4,
+              "gesamt": 416.4,
+              "videolaenge_s": 39.5,
+              "abschnitte_s": [
+                8.1,
+                5.93,
+                3.08,
+                4.43,
+                3.57,
+                9.44,
+                4.96
+              ],
+              "woerter": 97,
+              "clips": {
+                "witz": 3,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 4
+            },
+            "probleme": [
+              {
+                "zeit": "00:31.66",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 10,
+                "gesprochen": "Over 15 million Model Ts sold.",
+                "fest": false,
+                "text": "Das Bild zeigt eine generische Szene des Händeschüttelns, die zwar den Text '15 million' aufgreift, aber weder ein Ford Model T noch eine Verkaufsstatistik oder den Produktionsprozess darstellt. Korrektur: Ein historisches Foto oder eine Darstellung einer Ford-Fabrik mit vielen Model T Fahrzeugen oder eine Grafik, die den Verkaufserfolg von 15 Millionen Einheiten visualisiert."
+              }
+            ],
+            "sekunden": 451.0,
+            "status": "geprueft",
+            "lernergebnis": {
+              "id": "50322887558-5",
+              "datum": "2026-12-18",
+              "vorher": null,
+              "nachher": null,
+              "vorher_gesperrt": true,
+              "nachher_gesperrt": true,
+              "sekunden": 451.0,
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 0
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 3
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 4
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 5
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "schwerpunkt": "bild",
+              "kategorien_vorher": {
+                "bild_passt": 3
+              },
+              "kategorien_nachher": {
+                "bild_passt": 4
+              },
+              "auswertbar": false,
+              "prompt_version": "2026-11-26.1",
+              "verbessert": false
+            }
+          }
+        ],
+        "status": "gesendet",
+        "trendcheck": "Stellantis: 7.3 Punkte - YouTube-Ausreisser 0.4x Kanalschnitt, Wikipedia +132 % gegenueber Vormonat, heute in Google News (Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise)",
+        "grund": "",
+        "sekunden": 2743.8,
+        "upload_titel": "$780 TO $290: FORD DIDN'T INVENT IT"
+      },
+      "ki_pruefung": {
+        "note": null,
+        "kategorien": {
+          "bild_passt": 4
+        },
+        "staerken": [],
+        "probleme": [
+          {
+            "zeit": "00:31.66",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 5,
+            "einstellung": 10,
+            "gesprochen": "Over 15 million Model Ts sold.",
+            "fest": false,
+            "text": "Das Bild zeigt eine generische Szene des Händeschüttelns, die zwar den Text '15 million' aufgreift, aber weder ein Ford Model T noch eine Verkaufsstatistik oder den Produktionsprozess darstellt. Korrektur: Ein historisches Foto oder eine Darstellung einer Ford-Fabrik mit vielen Model T Fahrzeugen oder eine Grafik, die den Verkaufserfolg von 15 Millionen Einheiten visualisiert."
+          }
+        ],
+        "fazit": "Bild-Text-Pruefung nicht bestanden",
+        "technik": {
+          "dauer_s": 39.5,
+          "fps": 30.0,
+          "lufs": -11.1,
+          "befunde": []
+        },
+        "audio_pruefung": {
+          "ok": true,
+          "befunde": [],
+          "treffer": [
+            {
+              "von_s": 34.9,
+              "bis_s": 36.4,
+              "text": "like share and save this video",
+              "mittlere_wortwahrscheinlichkeit": 0.953
+            }
+          ],
+          "fenster": [
+            {
+              "name": "schluss",
+              "von_s": 19.5,
+              "bis_s": 40.0,
+              "erkannt": true
+            }
+          ],
+          "roh": {
+            "woerter": [
+              {
+                "w": "Ford's",
+                "s": 0.02,
+                "e": 0.68,
+                "p": 0.7107507586479187
+              },
+              {
+                "w": "Model",
+                "s": 0.68,
+                "e": 0.82,
+                "p": 0.8442315459251404
+              },
+              {
+                "w": "T",
+                "s": 0.82,
+                "e": 1.12,
+                "p": 0.9447571039199829
+              },
+              {
+                "w": "price",
+                "s": 1.12,
+                "e": 1.42,
+                "p": 0.7814281582832336
+              },
+              {
+                "w": "fell",
+                "s": 1.42,
+                "e": 1.92,
+                "p": 0.9954389929771423
+              },
+              {
+                "w": "from",
+                "s": 1.92,
+                "e": 2.14,
+                "p": 0.9963504076004028
+              },
+              {
+                "w": "$1",
+                "s": 2.14,
+                "e": 2.32,
+                "p": 0.444982148706913
+              },
+              {
+                "w": ",780",
+                "s": 2.32,
+                "e": 3.02,
+                "p": 0.7943317592144012
+              },
+              {
+                "w": "to",
+                "s": 3.02,
+                "e": 3.88,
+                "p": 0.9241698980331421
+              },
+              {
+                "w": "$2",
+                "s": 3.88,
+                "e": 4.3,
+                "p": 0.9270904362201691
+              },
+              {
+                "w": ",290.",
+                "s": 4.3,
+                "e": 4.94,
+                "p": 0.9457765519618988
+              },
+              {
+                "w": "So",
+                "s": 5.88,
+                "e": 6.36,
+                "p": 0.9587488770484924
+              },
+              {
+                "w": "how",
+                "s": 6.36,
+                "e": 6.52,
+                "p": 0.8237179517745972
+              },
+              {
+                "w": "did",
+                "s": 6.52,
+                "e": 6.7,
+                "p": 0.999184787273407
+              },
+              {
+                "w": "that",
+                "s": 6.7,
+                "e": 6.9,
+                "p": 0.9981334805488586
+              },
+              {
+                "w": "happen?",
+                "s": 6.9,
+                "e": 7.36,
+                "p": 0.9960833787918091
+              },
+              {
+                "w": "Henry",
+                "s": 8.12,
+                "e": 8.22,
+                "p": 0.9790159463882446
+              },
+              {
+                "w": "Ford",
+                "s": 8.22,
+                "e": 8.46,
+                "p": 0.9935992956161499
+              },
+              {
+                "w": "didn't",
+                "s": 8.46,
+                "e": 8.86,
+                "p": 0.7906977236270905
+              },
+              {
+                "w": "invent",
+                "s": 8.86,
+                "e": 9.06,
+                "p": 0.9992368221282959
+              },
+              {
+                "w": "the",
+                "s": 9.06,
+                "e": 9.24,
+                "p": 0.9963954091072083
+              },
+              {
+                "w": "assembly",
+                "s": 9.24,
+                "e": 9.38,
+                "p": 0.7219213843345642
+              },
+              {
+                "w": "line.",
+                "s": 9.38,
+                "e": 9.72,
+                "p": 0.9879539012908936
+              },
+              {
+                "w": "Ransom",
+                "s": 10.18,
+                "e": 10.52,
+                "p": 0.8203395009040833
+              },
+              {
+                "w": "Olds",
+                "s": 10.52,
+                "e": 11.1,
+                "p": 0.5880249738693237
+              },
+              {
+                "w": "began",
+                "s": 11.1,
+                "e": 11.36,
+                "p": 0.9925537705421448
+              },
+              {
+                "w": "developing",
+                "s": 11.36,
+                "e": 11.86,
+                "p": 0.9967828989028931
+              },
+              {
+                "w": "one",
+                "s": 11.86,
+                "e": 12.2,
+                "p": 0.8688105940818787
+              },
+              {
+                "w": "in",
+                "s": 12.2,
+                "e": 12.54,
+                "p": 0.9914913773536682
+              },
+              {
+                "w": "1901.",
+                "s": 12.54,
+                "e": 13.28,
+                "p": 0.9620925188064575
+              },
+              {
+                "w": "For",
+                "s": 14.08,
+                "e": 14.16,
+                "p": 0.9301431179046631
+              },
+              {
+                "w": "the",
+                "s": 14.16,
+                "e": 14.24,
+                "p": 0.9915436506271362
+              },
+              {
+                "w": "T,",
+                "s": 14.24,
+                "e": 14.34,
+                "p": 0.7042323350906372
+              },
+              {
+                "w": "Ford",
+                "s": 14.54,
+                "e": 14.72,
+                "p": 0.9983378648757935
+              },
+              {
+                "w": "ran",
+                "s": 14.72,
+                "e": 14.92,
+                "p": 0.9992846846580505
+              },
+              {
+                "w": "through",
+                "s": 14.92,
+                "e": 15.1,
+                "p": 0.9949070811271667
+              },
+              {
+                "w": "the",
+                "s": 15.1,
+                "e": 15.2,
+                "p": 0.9971367120742798
+              },
+              {
+                "w": "alphabet,",
+                "s": 15.2,
+                "e": 15.4,
+                "p": 0.9676382541656494
+              },
+              {
+                "w": "20",
+                "s": 15.76,
+                "e": 15.86,
+                "p": 0.890421450138092
+              },
+              {
+                "w": "models",
+                "s": 15.86,
+                "e": 16.02,
+                "p": 0.9533913135528564
+              },
+              {
+                "w": "not",
+                "s": 16.02,
+                "e": 16.4,
+                "p": 0.7013906836509705
+              },
+              {
+                "w": "all",
+                "s": 16.4,
+                "e": 16.5,
+                "p": 0.9966081380844116
+              },
+              {
+                "w": "produced.",
+                "s": 16.5,
+                "e": 16.66,
+                "p": 0.9939775466918945
+              },
+              {
+                "w": "So",
+                "s": 17.66,
+                "e": 17.74,
+                "p": 0.9700589179992676
+              },
+              {
+                "w": "what",
+                "s": 17.74,
+                "e": 17.94,
+                "p": 0.8899843692779541
+              },
+              {
+                "w": "changed?",
+                "s": 17.94,
+                "e": 18.26,
+                "p": 0.9981411695480347
+              },
+              {
+                "w": "The",
+                "s": 18.84,
+                "e": 18.86,
+                "p": 0.7123625874519348
+              },
+              {
+                "w": "Model",
+                "s": 18.86,
+                "e": 18.94,
+                "p": 0.99626225233078
+              },
+              {
+                "w": "T",
+                "s": 18.94,
+                "e": 19.16,
+                "p": 0.9964209794998169
+              },
+              {
+                "w": "used",
+                "s": 19.16,
+                "e": 19.4,
+                "p": 0.993943989276886
+              },
+              {
+                "w": "moving",
+                "s": 19.4,
+                "e": 19.64,
+                "p": 0.9468470215797424
+              },
+              {
+                "w": "assembly",
+                "s": 19.64,
+                "e": 19.76,
+                "p": 0.9223440885543823
+              },
+              {
+                "w": "lines",
+                "s": 19.76,
+                "e": 20.14,
+                "p": 0.9873128533363342
+              },
+              {
+                "w": "and",
+                "s": 20.14,
+                "e": 20.46,
+                "p": 0.9371193647384644
+              },
+              {
+                "w": "interchangeable",
+                "s": 20.46,
+                "e": 20.74,
+                "p": 0.9680714011192322
+              },
+              {
+                "w": "parts.",
+                "s": 20.74,
+                "e": 21.14,
+                "p": 0.9989197254180908
+              },
+              {
+                "w": "Ford's",
+                "s": 21.68,
+                "e": 21.78,
+                "p": 0.9895715415477753
+              },
+              {
+                "w": "engineers",
+                "s": 21.78,
+                "e": 21.96,
+                "p": 0.9886066317558289
+              },
+              {
+                "w": "kept",
+                "s": 21.96,
+                "e": 22.38,
+                "p": 0.9988952279090881
+              },
+              {
+                "w": "improving",
+                "s": 22.38,
+                "e": 22.68,
+                "p": 0.999235987663269
+              },
+              {
+                "w": "it,",
+                "s": 22.68,
+                "e": 22.86,
+                "p": 0.9971029162406921
+              },
+              {
+                "w": "savings",
+                "s": 23.3,
+                "e": 23.3,
+                "p": 0.8159879446029663
+              },
+              {
+                "w": "from",
+                "s": 23.3,
+                "e": 23.5,
+                "p": 0.9217127561569214
+              },
+              {
+                "w": "mass",
+                "s": 23.5,
+                "e": 23.62,
+                "p": 0.9975674152374268
+              },
+              {
+                "w": "production",
+                "s": 23.62,
+                "e": 23.78,
+                "p": 0.9903640151023865
+              },
+              {
+                "w": "let",
+                "s": 23.78,
+                "e": 24.24,
+                "p": 0.23271939158439636
+              },
+              {
+                "w": "the",
+                "s": 24.24,
+                "e": 24.32,
+                "p": 0.9973558187484741
+              },
+              {
+                "w": "price",
+                "s": 24.32,
+                "e": 24.46,
+                "p": 0.9852663278579712
+              },
+              {
+                "w": "decline.",
+                "s": 24.46,
+                "e": 24.68,
+                "p": 0.998877227306366
+              },
+              {
+                "w": "line.",
+                "s": 24.68,
+                "e": 24.84,
+                "p": 0.6956091523170471
+              },
+              {
+                "w": "The",
+                "s": 25.5,
+                "e": 25.68,
+                "p": 0.6847783923149109
+              },
+              {
+                "w": "$1",
+                "s": 25.68,
+                "e": 25.9,
+                "p": 0.5541503876447678
+              },
+              {
+                "w": ",780",
+                "s": 25.9,
+                "e": 26.6,
+                "p": 0.8193931877613068
+              },
+              {
+                "w": "price",
+                "s": 26.6,
+                "e": 27.42,
+                "p": 0.9862494468688965
+              },
+              {
+                "w": "became",
+                "s": 27.42,
+                "e": 27.86,
+                "p": 0.9527955055236816
+              },
+              {
+                "w": "$2",
+                "s": 27.86,
+                "e": 28.3,
+                "p": 0.9153715968132019
+              },
+              {
+                "w": ",290",
+                "s": 28.3,
+                "e": 29.08,
+                "p": 0.9633686542510986
+              },
+              {
+                "w": "by",
+                "s": 29.08,
+                "e": 29.68,
+                "p": 0.8347952365875244
+              },
+              {
+                "w": "1",
+                "s": 29.68,
+                "e": 29.9,
+                "p": 0.1560879945755005
+              },
+              {
+                "w": ",924.",
+                "s": 29.9,
+                "e": 30.4,
+                "p": 0.9493717352549235
+              },
+              {
+                "w": "Over",
+                "s": 31.56,
+                "e": 32.04,
+                "p": 0.9330052137374878
+              },
+              {
+                "w": "15",
+                "s": 32.04,
+                "e": 32.44,
+                "p": 0.8722707033157349
+              },
+              {
+                "w": "million",
+                "s": 32.44,
+                "e": 32.74,
+                "p": 0.9411244988441467
+              },
+              {
+                "w": "model",
+                "s": 32.74,
+                "e": 33.1,
+                "p": 0.8569179177284241
+              },
+              {
+                "w": "TS",
+                "s": 33.1,
+                "e": 33.5,
+                "p": 0.6790232062339783
+              },
+              {
+                "w": "sold.",
+                "s": 33.5,
+                "e": 33.9,
+                "p": 0.9686121344566345
+              },
+              {
+                "w": "Be",
+                "s": 34.56,
+                "e": 34.6,
+                "p": 0.9911072850227356
+              },
+              {
+                "w": "sure",
+                "s": 34.6,
+                "e": 34.76,
+                "p": 0.9982436895370483
+              },
+              {
+                "w": "to",
+                "s": 34.76,
+                "e": 34.9,
+                "p": 0.9900047183036804
+              },
+              {
+                "w": "like,",
+                "s": 34.9,
+                "e": 35.1,
+                "p": 0.9650346636772156
+              },
+              {
+                "w": "share",
+                "s": 35.26,
+                "e": 35.48,
+                "p": 0.995859682559967
+              },
+              {
+                "w": "and",
+                "s": 35.48,
+                "e": 35.72,
+                "p": 0.8048598766326904
+              },
+              {
+                "w": "save",
+                "s": 35.72,
+                "e": 35.94,
+                "p": 0.9774816632270813
+              },
+              {
+                "w": "this",
+                "s": 35.94,
+                "e": 36.12,
+                "p": 0.9790247082710266
+              },
+              {
+                "w": "video.",
+                "s": 36.12,
+                "e": 36.4,
+                "p": 0.996471643447876
+              },
+              {
+                "w": "Which",
+                "s": 36.8,
+                "e": 36.84,
+                "p": 0.9783929586410522
+              },
+              {
+                "w": "company",
+                "s": 36.84,
+                "e": 37.14,
+                "p": 0.9841578006744385
+              },
+              {
+                "w": "next?",
+                "s": 37.14,
+                "e": 37.52,
+                "p": 0.9536432027816772
+              },
+              {
+                "w": "Comment",
+                "s": 38.04,
+                "e": 38.12,
+                "p": 0.988505482673645
+              },
+              {
+                "w": "and",
+                "s": 38.12,
+                "e": 38.42,
+                "p": 0.9847313165664673
+              },
+              {
+                "w": "follow",
+                "s": 38.42,
+                "e": 38.62,
+                "p": 0.9926397800445557
+              },
+              {
+                "w": "for",
+                "s": 38.62,
+                "e": 38.94,
+                "p": 0.9631835222244263
+              },
+              {
+                "w": "more.",
+                "s": 38.94,
+                "e": 39.14,
+                "p": 0.9987862706184387
+              }
+            ],
+            "dauer_s": 39.4453125,
+            "sprache": "en"
+          },
+          "roh_key": "b38763971084cbe87350e742a0ad0b115d696f849cac2ecbcd56e4b5cb927180",
+          "wiederverwendet": false,
+          "bibliothek_version": "1.2.1",
+          "erkennungsmodell": "base.en",
+          "einzelpruefungen": [
+            {
+              "modell": "base.en",
+              "ok": true,
+              "befunde": []
+            }
+          ],
+          "version": 1,
+          "video_sha256": "cef9855f6721a155a8b0fad24629a2772705fe7472c42672f0d39fcdc7f8b941",
+          "einstellungen": {
+            "modell": "base.en",
+            "device": "cpu",
+            "compute_type": "int8",
+            "language": "en",
+            "word_timestamps": true,
+            "vad_filter": true,
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "beam_size": 5
+          },
+          "videoformat": "short",
+          "dauer_s": 39.5,
+          "methode": "Unveraendertes ASR-Rohtranskript der fertigen MP4; keine Skriptangleichung"
+        },
+        "bildpruefung": {
+          "befunde": [],
+          "einstellungen": 13,
+          "motive": 12,
+          "motive_min": 8
+        },
+        "bildbezug": {
+          "version": "2026-10-15.1",
+          "video_sha256": "cef9855f6721a155a8b0fad24629a2772705fe7472c42672f0d39fcdc7f8b941",
+          "videoformat": "short",
+          "ok": false,
+          "pruefung": [
+            {
+              "index": 0,
+              "gesehen": "Ein gemaltes Nahbild eines schockierten Mannes mit weitem Mund und großen Augen in einer Werkstatt mit einer Oldtimer-Miniatur im Hintergrund.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt einen klassischen Eröffnungsausdruck des Schocks und der Überraschung passend zur Hook über den dramatischen Preisverfall des Model T, wie es für opening_reaction_shot gefordert ist.",
+              "erforderliches_bild": "Kein Ersatz erforderlich, da passender Relevanzgrad."
+            },
+            {
+              "index": 3,
+              "gesehen": "Ein Arbeiter in einer historischen Werkstatt steht vor hölzernen Rahmenkonstruktionen.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die historische Werkstattszene passt als Illustration zum Thema Fahrzeug- bzw. Bandfertigung in der Ära von Ransom Olds.",
+              "erforderliches_bild": "Historische Werkstatt mit Holzteilen und Arbeitern."
+            },
+            {
+              "index": 5,
+              "gesehen": "Mehrere Arbeiter in historischer Kleidung und Schürzen in einer Werkstatt arbeiten an Teilen und einem frühen Auto.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die historische Illustration zeigt Arbeiter in einer Werkstatt und passt zum rhetorischen Übergang sowie zu der Erwähnung des Model T und der Teilefertigung.",
+              "erforderliches_bild": "Keines, Bild passt."
+            },
+            {
+              "index": 6,
+              "gesehen": "Eine Frau in Arbeitskleidung und mit Handschuhen verwendet einen Schraubenschlüssel an einem Metallgehäuse.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die Darstellung einer Person, die an einem mechanischen Bauteil arbeitet, illustriert passend die kontinuierlichen Verbesserungen der Ingenieure am Model T.",
+              "erforderliches_bild": "Das Bild ist passend."
+            },
+            {
+              "index": 7,
+              "gesehen": "Eine Gruppe von Männern in Arbeitskleidung und Schiebermützen arbeitet in einer Werkstatt an einer Werkbank an verschiedenen Bauteilen.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die Darstellung von Arbeitern an einer Werkbank in einer historischen Produktionsumgebung veranschaulicht den Kontext der Massenproduktion und die Arbeit an Bauteilen, die zur Preissenkung beitrugen.",
+              "erforderliches_bild": "Kein Ersatz erforderlich."
+            },
+            {
+              "index": 8,
+              "gesehen": "Ein grafischer Text auf dunklem Hintergrund zeigt die Zahl 780 mit einem Dollarzeichen in Gelb sowie den Text PRICE BECAME in Weiß.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt die Zahl 780 in direktem Zusammenhang mit dem erwähnten Preisrückgang, was dem narrativen Segment entspricht.",
+              "erforderliches_bild": "Kein Ersatz erforderlich, da der Textinhalt exakt mit der Narration übereinstimmt."
+            },
+            {
+              "index": 9,
+              "gesehen": "Ein Ausschnitt eines klassischen, grün lackierten Ford Model T Automobils von der Seite, das Rad und die Kotflügel sind erkennbar.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das gezeigte Fahrzeug ist ein Ford Model T, welches direkt das Thema der historischen Preisentwicklung und Produktion des Modells illustriert.",
+              "erforderliches_bild": "Ein Foto eines Ford Model T."
+            },
+            {
+              "index": 10,
+              "gesehen": "Zwei Männer in Anzügen und Hüten schütteln sich in einem Büro oder Laden die Hände, vor ihnen steht ein Schild mit der Aufschrift 15 MILLION MODEL.",
+              "note": 4,
+              "passt": false,
+              "grund": "Das Bild zeigt eine generische Szene des Händeschüttelns, die zwar den Text '15 million' aufgreift, aber weder ein Ford Model T noch eine Verkaufsstatistik oder den Produktionsprozess darstellt.",
+              "erforderliches_bild": "Ein historisches Foto oder eine Darstellung einer Ford-Fabrik mit vielen Model T Fahrzeugen oder eine Grafik, die den Verkaufserfolg von 15 Millionen Einheiten visualisiert."
+            }
+          ],
+          "befunde": [
+            "Einstellung 10: Bild passt nicht zum Sprechtext (4/10): Das Bild zeigt eine generische Szene des Händeschüttelns, die zwar den Text '15 million' aufgreift, aber weder ein Ford Model T noch eine Verkaufsstatistik oder den Produktionsprozess darstellt."
+          ],
+          "modelle": [
+            "gemini-flash-lite-latest",
+            "gemini-3.5-flash-lite",
+            "gemini-flash-lite-latest",
+            "gemini-3.1-flash-lite",
+            "gemini-3.1-flash-lite",
+            "gemini-3.1-flash-lite",
+            "gemini-3.1-flash-lite",
+            "gemini-3.1-flash-lite"
+          ],
+          "einstellungen": 13,
+          "ausgenommen": [
+            11,
+            12
+          ],
+          "vorgeprueft": [
+            1,
+            2,
+            4
+          ],
+          "zitat_belegt": []
+        },
+        "bildbezug_pflicht": true,
+        "video_sha256": "cef9855f6721a155a8b0fad24629a2772705fe7472c42672f0d39fcdc7f8b941",
+        "prompt_version": "2026-11-26.1"
+      },
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [],
+        "modell": "gemini-3.1-flash-lite",
+        "zweitpruefer_modell": "qwen/qwen3.8-27b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

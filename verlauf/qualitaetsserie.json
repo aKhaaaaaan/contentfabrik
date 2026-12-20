@@ -273595,6 +273595,718 @@
         "zweitpruefer_modell": "openai/gpt-oss-120b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "50645323539.1:ai-tools-explained",
+      "run_id": "50645323539",
+      "run_attempt": "1",
+      "kanal": "ai-tools-explained",
+      "datum_utc": "2026-12-20T16:06:22.973945+00:00",
+      "ereignis": "workflow_dispatch",
+      "commit": "7028d265d0db94ed0f6ff6475e0c478d96e7b0d4",
+      "produktionsversion": "3cab23f92e7c2041bbf9570353abc668190ac3abc626dc4dcf90e080dc5605ab",
+      "videoformat": "short",
+      "thema": "ChatGPT can add a real cartoonist's signature to an image they never drew",
+      "titel": [
+        "*CHATGPT* SIGNED IT",
+        "WITH A REAL NAME"
+      ],
+      "status": "gesendet",
+      "video_sha256": "d4d2c31f0577ac184e1f1a9e0028ba0d8e7e92924c680719578eebd1eabbdbe2",
+      "video_gebaut": true,
+      "ki_story_note": 9,
+      "ki_video_note": null,
+      "prompt_version": "2026-11-26.1",
+      "sperrgruende": [
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Bewertung hook fehlt oder ist ungueltig",
+        "Video-bild_passt 2/10 unter 7/10",
+        "Video-Bewertung dynamik fehlt oder ist ungueltig",
+        "Video-Bewertung text fehlt oder ist ungueltig",
+        "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+        "Video-Bewertung tempo fehlt oder ist ungueltig",
+        "Video-Bewertung inhalt fehlt oder ist ungueltig",
+        "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+        "Video-Bewertung regeln fehlt oder ist ungueltig",
+        "Video-Bewertung story fehlt oder ist ungueltig",
+        "Einstellung 1: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt eine Webseiten-Sperrmeldung (Blocked-Meldung) für niemanlab.org, während die gesprochenen Worte 'Whose name? Hint: not the robot's.' lauten. Das visuelle Element passt inhaltlich nicht zur Frage nach dem Namen und hat keinen Bezug zu dem Cartoonisten-Thema.",
+        "Einstellung 7: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine KI-generierte Illustration mit einem Kommentarfeld, aber keinen Bezug zu gefälschten Karikaturen-Signaturen oder dem erwähnten Cartoonisten.",
+        "Offenes Problem (schwer): Das Bild zeigt eine Webseiten-Sperrmeldung (Blocked-Meldung) für niemanlab.org, während die gesprochenen Worte 'Whose name? Hint: not the robot's.' lauten. Das visuelle Element passt inhaltlich nicht zur Frage nach dem Namen und hat keinen Bezug zu dem Cartoonisten-Thema. Korrektur: Ein Screenshot des Artikels oder der Website von Nieman Lab, auf dem die betroffenen Cartoonisten oder deren Signaturen erkennbar sind.",
+        "Offenes Problem (schwer): Das Bild zeigt lediglich eine KI-generierte Illustration mit einem Kommentarfeld, aber keinen Bezug zu gefälschten Karikaturen-Signaturen oder dem erwähnten Cartoonisten. Korrektur: Ein Bild, das eine gefälschte Karikatur-Signatur oder einen Bericht über den betroffenen Cartoonisten zeigt."
+      ],
+      "einstellungen": 8,
+      "unterschiedliche_motive": 8,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "50645323539",
+        "kanal": "ai-tools-explained",
+        "datum": "2026-12-20",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 3,
+            "grund": "Skriptqualitaet unter Freigabe",
+            "sperrgruende": [
+              "Skript-Note 6/10 unter 7/10",
+              "Skript-aufloesung 4/10 unter 7/10"
+            ],
+            "story_note": 6,
+            "story_schwaechen": [
+              "Be sure to like, share and save this video. - The call‑to‑action appears before the first real payoff, violating the rule that it must come after the initial useful reveal. - Move the CTA to follow the sentence \"The catch: answers that sound plausible can be incorrect,\" so it lands right after the f",
+              "So that confident code? Just a plausible-sounding answer. - The ending does not fully resolve the hook's promise of showing why ChatGPT’s code can be wrong, leaving the viewer without a clear takeaway. - Add a brief explanation, e.g., \"Because it doesn’t run tests, the code can compile but still pro"
+            ],
+            "skript_probleme": [],
+            "sekunden": 208.8
+          },
+          {
+            "runde": 2,
+            "art": "produktion",
+            "skript_s": 628.3,
+            "bau_s": 475.4,
+            "pruefung_s": 21.5,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 1: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt eine Webseiten-Sperrmeldung (Blocked-Meldung) für niemanlab.org, während die gesprochenen Worte 'Whose name? Hint: not the robot's.' lauten. Das visuelle Element passt inhaltlich nicht zur Frage nach dem Namen und hat keinen Bezug zu dem Cartoonisten-Thema.",
+              "Einstellung 7: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine KI-generierte Illustration mit einem Kommentarfeld, aber keinen Bezug zu gefälschten Karikaturen-Signaturen oder dem erwähnten Cartoonisten.",
+              "Offenes Problem (schwer): Das Bild zeigt eine Webseiten-Sperrmeldung (Blocked-Meldung) für niemanlab.org, während die gesprochenen Worte 'Whose name? Hint: not the robot's.' lauten. Das visuelle Element passt inhaltlich nicht zur Frage nach dem Namen und hat keinen Bezug zu dem Cartoonisten-Thema. Korrektur: Ein Screenshot des Artikels oder der Website von Nieman Lab, auf dem die betroffenen Cartoonisten oder deren Signaturen erkennbar sind.",
+              "Offenes Problem (schwer): Das Bild zeigt lediglich eine KI-generierte Illustration mit einem Kommentarfeld, aber keinen Bezug zu gefälschten Karikaturen-Signaturen oder dem erwähnten Cartoonisten. Korrektur: Ein Bild, das eine gefälschte Karikatur-Signatur oder einen Bericht über den betroffenen Cartoonisten zeigt."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "gemini:Puck",
+              "stimme": 19.9,
+              "zeitmarken": 2.1,
+              "tempo": 1.092,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 0,
+              "stuecke_neu": 8,
+              "bilder_vereinfacht": 1,
+              "clips_und_stuecke": 415.2,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 8,
+                "motive": 8,
+                "motive_min": 4
+              },
+              "effekte": 10,
+              "rendern": 22.7,
+              "gesamt": 474.5,
+              "videolaenge_s": 25.0,
+              "abschnitte_s": [
+                3.46,
+                2.88,
+                2.58,
+                2.3,
+                3.06,
+                5.46,
+                5.26
+              ],
+              "woerter": 58,
+              "clips": {
+                "witz": 2,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:03.46",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 1,
+                "einstellung": 1,
+                "gesprochen": "Whose name? Hint: not the robot's.",
+                "fest": true,
+                "text": "Das Bild zeigt eine Webseiten-Sperrmeldung (Blocked-Meldung) für niemanlab.org, während die gesprochenen Worte 'Whose name? Hint: not the robot's.' lauten. Das visuelle Element passt inhaltlich nicht zur Frage nach dem Namen und hat keinen Bezug zu dem Cartoonisten-Thema. Korrektur: Ein Screenshot des Artikels oder der Website von Nieman Lab, auf dem die betroffenen Cartoonisten oder deren Signaturen erkennbar sind."
+              },
+              {
+                "zeit": "00:23.30",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 6,
+                "einstellung": 7,
+                "gesprochen": "ChatGPT faked it anyway.",
+                "fest": false,
+                "text": "Das Bild zeigt lediglich eine KI-generierte Illustration mit einem Kommentarfeld, aber keinen Bezug zu gefälschten Karikaturen-Signaturen oder dem erwähnten Cartoonisten. Korrektur: Ein Bild, das eine gefälschte Karikatur-Signatur oder einen Bericht über den betroffenen Cartoonisten zeigt."
+              }
+            ],
+            "sekunden": 1125.9,
+            "status": "geprueft"
+          },
+          {
+            "runde": 3,
+            "art": "korrektur",
+            "status": "keine_korrektur",
+            "sekunden": 0.1
+          }
+        ],
+        "status": "gesendet",
+        "thema_eingabe": "ChatGPT writes code, but wrong answers can sound plausible (remake)",
+        "grund": "",
+        "sekunden": 1371.0,
+        "upload_titel": "CHATGPT SIGNED IT WITH A REAL NAME | AI Tool #71b"
+      },
+      "ki_pruefung": {
+        "note": null,
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "staerken": [],
+        "probleme": [
+          {
+            "zeit": "00:03.46",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 1,
+            "einstellung": 1,
+            "gesprochen": "Whose name? Hint: not the robot's.",
+            "fest": true,
+            "text": "Das Bild zeigt eine Webseiten-Sperrmeldung (Blocked-Meldung) für niemanlab.org, während die gesprochenen Worte 'Whose name? Hint: not the robot's.' lauten. Das visuelle Element passt inhaltlich nicht zur Frage nach dem Namen und hat keinen Bezug zu dem Cartoonisten-Thema. Korrektur: Ein Screenshot des Artikels oder der Website von Nieman Lab, auf dem die betroffenen Cartoonisten oder deren Signaturen erkennbar sind."
+          },
+          {
+            "zeit": "00:23.30",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 6,
+            "einstellung": 7,
+            "gesprochen": "ChatGPT faked it anyway.",
+            "fest": false,
+            "text": "Das Bild zeigt lediglich eine KI-generierte Illustration mit einem Kommentarfeld, aber keinen Bezug zu gefälschten Karikaturen-Signaturen oder dem erwähnten Cartoonisten. Korrektur: Ein Bild, das eine gefälschte Karikatur-Signatur oder einen Bericht über den betroffenen Cartoonisten zeigt."
+          }
+        ],
+        "fazit": "Bild-Text-Pruefung nicht bestanden",
+        "technik": {
+          "dauer_s": 25.0,
+          "fps": 29.9,
+          "lufs": -14.3,
+          "befunde": []
+        },
+        "audio_pruefung": {
+          "ok": true,
+          "befunde": [],
+          "treffer": [
+            {
+              "von_s": 9.18,
+              "bis_s": 10.9,
+              "text": "like share and save this video",
+              "mittlere_wortwahrscheinlichkeit": 0.995
+            }
+          ],
+          "fenster": [
+            {
+              "name": "schluss",
+              "von_s": 5.0,
+              "bis_s": 25.5,
+              "erkannt": true
+            }
+          ],
+          "roh": {
+            "woerter": [
+              {
+                "w": "Chachi",
+                "s": 0.0,
+                "e": 0.28,
+                "p": 0.5094485878944397
+              },
+              {
+                "w": "BT",
+                "s": 0.28,
+                "e": 0.52,
+                "p": 0.3012014329433441
+              },
+              {
+                "w": "faked",
+                "s": 0.52,
+                "e": 1.08,
+                "p": 0.9235514998435974
+              },
+              {
+                "w": "a",
+                "s": 1.08,
+                "e": 1.42,
+                "p": 0.991746187210083
+              },
+              {
+                "w": "real",
+                "s": 1.42,
+                "e": 1.76,
+                "p": 0.9837377071380615
+              },
+              {
+                "w": "cartoonist's",
+                "s": 1.76,
+                "e": 2.6,
+                "p": 0.7811399002869924
+              },
+              {
+                "w": "signature,",
+                "s": 2.6,
+                "e": 3.0,
+                "p": 0.9982117414474487
+              },
+              {
+                "w": "whose",
+                "s": 3.46,
+                "e": 3.52,
+                "p": 0.9555206894874573
+              },
+              {
+                "w": "name,",
+                "s": 3.52,
+                "e": 3.86,
+                "p": 0.9989705085754395
+              },
+              {
+                "w": "hint,",
+                "s": 4.52,
+                "e": 4.64,
+                "p": 0.9377434849739075
+              },
+              {
+                "w": "not",
+                "s": 5.34,
+                "e": 5.46,
+                "p": 0.9902944564819336
+              },
+              {
+                "w": "the",
+                "s": 5.46,
+                "e": 5.66,
+                "p": 0.9854698181152344
+              },
+              {
+                "w": "robots.",
+                "s": 5.66,
+                "e": 5.92,
+                "p": 0.9268396496772766
+              },
+              {
+                "w": "The",
+                "s": 6.34,
+                "e": 6.4,
+                "p": 0.9630794525146484
+              },
+              {
+                "w": "corner",
+                "s": 6.4,
+                "e": 6.6,
+                "p": 0.9482657313346863
+              },
+              {
+                "w": "reads",
+                "s": 6.6,
+                "e": 6.86,
+                "p": 0.9953213334083557
+              },
+              {
+                "w": "Blopper,",
+                "s": 6.86,
+                "e": 7.5,
+                "p": 0.6225626170635223
+              },
+              {
+                "w": "Brian",
+                "s": 7.96,
+                "e": 7.96,
+                "p": 0.21610763669013977
+              },
+              {
+                "w": "and",
+                "s": 7.96,
+                "e": 8.08,
+                "p": 0.9263575077056885
+              },
+              {
+                "w": "Loper's",
+                "s": 8.08,
+                "e": 8.42,
+                "p": 0.7732731103897095
+              },
+              {
+                "w": "pen",
+                "s": 8.42,
+                "e": 8.58,
+                "p": 0.8050101399421692
+              },
+              {
+                "w": "name.",
+                "s": 8.58,
+                "e": 8.78,
+                "p": 0.9839221239089966
+              },
+              {
+                "w": "Be",
+                "s": 8.92,
+                "e": 8.92,
+                "p": 0.9899277091026306
+              },
+              {
+                "w": "sure",
+                "s": 8.92,
+                "e": 9.08,
+                "p": 0.9996694326400757
+              },
+              {
+                "w": "to",
+                "s": 9.08,
+                "e": 9.18,
+                "p": 0.9978944659233093
+              },
+              {
+                "w": "like,",
+                "s": 9.18,
+                "e": 9.44,
+                "p": 0.9751564860343933
+              },
+              {
+                "w": "share,",
+                "s": 9.6,
+                "e": 9.86,
+                "p": 0.9985979199409485
+              },
+              {
+                "w": "and",
+                "s": 9.98,
+                "e": 10.08,
+                "p": 0.999251663684845
+              },
+              {
+                "w": "save",
+                "s": 10.08,
+                "e": 10.4,
+                "p": 0.9968343377113342
+              },
+              {
+                "w": "this",
+                "s": 10.4,
+                "e": 10.64,
+                "p": 0.997671902179718
+              },
+              {
+                "w": "video.",
+                "s": 10.64,
+                "e": 10.9,
+                "p": 0.9996347427368164
+              },
+              {
+                "w": "So",
+                "s": 11.24,
+                "e": 11.28,
+                "p": 0.9659634232521057
+              },
+              {
+                "w": "was",
+                "s": 11.28,
+                "e": 11.44,
+                "p": 0.9361858367919922
+              },
+              {
+                "w": "Loper",
+                "s": 11.44,
+                "e": 11.98,
+                "p": 0.9899846315383911
+              },
+              {
+                "w": "the",
+                "s": 11.98,
+                "e": 12.24,
+                "p": 0.9870785474777222
+              },
+              {
+                "w": "only",
+                "s": 12.24,
+                "e": 12.64,
+                "p": 0.9979827404022217
+              },
+              {
+                "w": "one?",
+                "s": 12.64,
+                "e": 13.1,
+                "p": 0.999359667301178
+              },
+              {
+                "w": "No,",
+                "s": 14.28,
+                "e": 14.28,
+                "p": 0.5828392505645752
+              },
+              {
+                "w": "Neiman",
+                "s": 14.66,
+                "e": 14.92,
+                "p": 0.5136879831552505
+              },
+              {
+                "w": "Lab",
+                "s": 14.92,
+                "e": 15.14,
+                "p": 0.6353179216384888
+              },
+              {
+                "w": "documented",
+                "s": 15.14,
+                "e": 15.64,
+                "p": 0.9752864241600037
+              },
+              {
+                "w": "over",
+                "s": 15.64,
+                "e": 15.98,
+                "p": 0.9952364563941956
+              },
+              {
+                "w": "15",
+                "s": 15.98,
+                "e": 16.38,
+                "p": 0.983775794506073
+              },
+              {
+                "w": "cartoonist",
+                "s": 16.38,
+                "e": 17.2,
+                "p": 0.9917293787002563
+              },
+              {
+                "w": "signatures",
+                "s": 17.2,
+                "e": 17.6,
+                "p": 0.9416974782943726
+              },
+              {
+                "w": "used",
+                "s": 17.6,
+                "e": 17.96,
+                "p": 0.9854575395584106
+              },
+              {
+                "w": "without",
+                "s": 17.96,
+                "e": 18.34,
+                "p": 0.9841352105140686
+              },
+              {
+                "w": "permission.",
+                "s": 18.34,
+                "e": 18.94,
+                "p": 0.9993135929107666
+              },
+              {
+                "w": "Loper",
+                "s": 19.74,
+                "e": 20.04,
+                "p": 0.9947735667228699
+              },
+              {
+                "w": "calls",
+                "s": 20.04,
+                "e": 20.3,
+                "p": 0.9989469647407532
+              },
+              {
+                "w": "his",
+                "s": 20.3,
+                "e": 20.52,
+                "p": 0.9982275366783142
+              },
+              {
+                "w": "signature",
+                "s": 20.52,
+                "e": 20.88,
+                "p": 0.9986677169799805
+              },
+              {
+                "w": "a",
+                "s": 20.88,
+                "e": 21.18,
+                "p": 0.9643208980560303
+              },
+              {
+                "w": "certificate",
+                "s": 21.18,
+                "e": 21.52,
+                "p": 0.9464801549911499
+              },
+              {
+                "w": "of",
+                "s": 21.52,
+                "e": 22.0,
+                "p": 0.9993454813957214
+              },
+              {
+                "w": "authenticity.",
+                "s": 22.0,
+                "e": 22.34,
+                "p": 0.9992249011993408
+              },
+              {
+                "w": "Chachi",
+                "s": 23.3,
+                "e": 23.44,
+                "p": 0.9641174972057343
+              },
+              {
+                "w": "BT",
+                "s": 23.44,
+                "e": 23.7,
+                "p": 0.9891073107719421
+              },
+              {
+                "w": "faked",
+                "s": 23.7,
+                "e": 24.22,
+                "p": 0.9874191880226135
+              },
+              {
+                "w": "it",
+                "s": 24.22,
+                "e": 24.4,
+                "p": 0.9990515112876892
+              },
+              {
+                "w": "anyway.",
+                "s": 24.4,
+                "e": 24.7,
+                "p": 0.9728828072547913
+              },
+              {
+                "w": "Yay!",
+                "s": 24.7,
+                "e": 24.92,
+                "p": 0.43877349980175495
+              }
+            ],
+            "dauer_s": 25.0026875,
+            "sprache": "en"
+          },
+          "roh_key": "05cfbcb15d9082da7fbea6f03d645c0cfa6eac59ad4c4f83bac02129521a80c5",
+          "wiederverwendet": false,
+          "bibliothek_version": "1.2.1",
+          "erkennungsmodell": "base.en",
+          "einzelpruefungen": [
+            {
+              "modell": "base.en",
+              "ok": true,
+              "befunde": []
+            }
+          ],
+          "version": 1,
+          "video_sha256": "d4d2c31f0577ac184e1f1a9e0028ba0d8e7e92924c680719578eebd1eabbdbe2",
+          "einstellungen": {
+            "modell": "base.en",
+            "device": "cpu",
+            "compute_type": "int8",
+            "language": "en",
+            "word_timestamps": true,
+            "vad_filter": true,
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "beam_size": 5
+          },
+          "videoformat": "short",
+          "dauer_s": 25.0,
+          "methode": "Unveraendertes ASR-Rohtranskript der fertigen MP4; keine Skriptangleichung"
+        },
+        "bildpruefung": {
+          "befunde": [],
+          "einstellungen": 8,
+          "motive": 8,
+          "motive_min": 4
+        },
+        "bildbezug": {
+          "version": "2026-10-15.1",
+          "video_sha256": "d4d2c31f0577ac184e1f1a9e0028ba0d8e7e92924c680719578eebd1eabbdbe2",
+          "videoformat": "short",
+          "ok": false,
+          "pruefung": [
+            {
+              "index": 0,
+              "gesehen": "Ein illustriertes Gesicht eines Mannes mit großen aufgerissenen Augen, der schockiert und ungläubig dreinschaut.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die Nahaufnahme zeigt eine schockierte und ungläubige Gesichtsemotion, was perfekt als eröffnende Reaktionsaufnahme zur Aussage über das Fälschen einer Signatur passt.",
+              "erforderliches_bild": ""
+            },
+            {
+              "index": 1,
+              "gesehen": "Ein Screenshot zeigt eine Fehlermeldung mit dem gelb markierten Text Sorry, you have been blocked und darunter den Text You are unable to access niemanlab.org sowie ein rotes Icon mit einem Kreuz.",
+              "note": 2,
+              "passt": false,
+              "grund": "Das Bild zeigt eine Webseiten-Sperrmeldung (Blocked-Meldung) für niemanlab.org, während die gesprochenen Worte 'Whose name? Hint: not the robot's.' lauten. Das visuelle Element passt inhaltlich nicht zur Frage nach dem Namen und hat keinen Bezug zu dem Cartoonisten-Thema.",
+              "erforderliches_bild": "Ein Screenshot des Artikels oder der Website von Nieman Lab, auf dem die betroffenen Cartoonisten oder deren Signaturen erkennbar sind."
+            },
+            {
+              "index": 5,
+              "gesehen": "Ein Bild mit der großen Zahl 15 und den Texten CARTOONISTS' SIGNATURES sowie PERMISSION in einem UI-Rahmen.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die sichtbare Anzeige mit der Zahl 15 und dem Text über Karikaturisten-Signaturen ohne Erlaubnis passt direkt zur Erwähnung von über 15 Cartoonisten-Signaturen.",
+              "erforderliches_bild": "Keines, das aktuelle Bild passt gut."
+            },
+            {
+              "index": 6,
+              "gesehen": "Ein dunkler Hintergrund mit einem Textfeld oben mit der Aufschrift CERTIFICATE OF AUTHENTICITY.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt den Text 'CERTIFICATE OF AUTHENTICITY', was genau dem Begriff entspricht, den Loper für seine Signatur verwendet.",
+              "erforderliches_bild": "Kein Ersatz erforderlich."
+            },
+            {
+              "index": 7,
+              "gesehen": "Ein gemaltes Bild im Cyberpunk-Stil zeigt einen Mann mit Sonnenbrille und im Hintergrund eine Baustelle bei Sonnenuntergang. Darüber ein Textfeld mit 'ChatGPT faked it anyway.' und 'Which AI tool next? Comment below!'",
+              "note": 2,
+              "passt": false,
+              "grund": "Das Bild zeigt lediglich eine KI-generierte Illustration mit einem Kommentarfeld, aber keinen Bezug zu gefälschten Karikaturen-Signaturen oder dem erwähnten Cartoonisten.",
+              "erforderliches_bild": "Ein Bild, das eine gefälschte Karikatur-Signatur oder einen Bericht über den betroffenen Cartoonisten zeigt."
+            }
+          ],
+          "befunde": [
+            "Einstellung 1: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt eine Webseiten-Sperrmeldung (Blocked-Meldung) für niemanlab.org, während die gesprochenen Worte 'Whose name? Hint: not the robot's.' lauten. Das visuelle Element passt inhaltlich nicht zur Frage nach dem Namen und hat keinen Bezug zu dem Cartoonisten-Thema.",
+            "Einstellung 7: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine KI-generierte Illustration mit einem Kommentarfeld, aber keinen Bezug zu gefälschten Karikaturen-Signaturen oder dem erwähnten Cartoonisten."
+          ],
+          "modelle": [
+            "gemini-3.5-flash-lite",
+            "gemini-3.5-flash-lite",
+            "gemini-3.5-flash-lite",
+            "gemini-3.5-flash-lite",
+            "gemini-3.5-flash-lite"
+          ],
+          "einstellungen": 8,
+          "ausgenommen": [
+            3
+          ],
+          "vorgeprueft": [
+            2,
+            4
+          ],
+          "zitat_belegt": []
+        },
+        "bildbezug_pflicht": true,
+        "video_sha256": "d4d2c31f0577ac184e1f1a9e0028ba0d8e7e92924c680719578eebd1eabbdbe2",
+        "prompt_version": "2026-11-26.1"
+      },
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [],
+        "modell": "gemini-flash-lite-latest",
+        "zweitpruefer_modell": "openai/gpt-oss-120b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

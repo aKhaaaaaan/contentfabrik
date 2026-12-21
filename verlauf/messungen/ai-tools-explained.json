@@ -1,277 +1,5 @@
 [
   {
-    "id": "43721887244",
-    "kanal": "ai-tools-explained",
-    "datum": "2026-11-15",
-    "runden": [
-      {
-        "runde": 1,
-        "art": "produktion",
-        "skript_s": 244.4,
-        "bau_s": 170.2,
-        "pruefung_s": 49.8,
-        "note": null,
-        "sperrgruende": [
-          "Video-Note fehlt oder ist ungueltig",
-          "Video-Bewertung hook fehlt oder ist ungueltig",
-          "Video-bild_passt 2/10 unter 7/10",
-          "Video-Bewertung dynamik fehlt oder ist ungueltig",
-          "Video-Bewertung text fehlt oder ist ungueltig",
-          "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
-          "Video-Bewertung tempo fehlt oder ist ungueltig",
-          "Video-Bewertung inhalt fehlt oder ist ungueltig",
-          "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
-          "Video-Bewertung regeln fehlt oder ist ungueltig",
-          "Video-Bewertung story fehlt oder ist ungueltig",
-          "Einstellung 5: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt lediglich eine allgemeine Systemeinstellung für den Terminal-Zugriff und stellt keinen inhaltlichen Bezug zur Frage nach der KI ('So where's the AI?') her.",
-          "Einstellung 7: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt den Pfeil, der bereits als visuelles Metapher eingeführt wurde, aber die gesprochenen Worte 'Your agent brings the brain' werden in keiner Weise illustriert, da keine Gehirn- oder KI-Metapher oder ein technischer Kontext sichtbar ist.",
-          "Einstellung 8: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine künstlerische Darstellung eines Mannes, aber weder das erwähnte Werkzeug 'Bigarrow' noch einen Zeigefinger oder Pfeil, der die beschriebene Funktion veranschaulicht.",
-          "Offenes Problem (schwer): Das Bild zeigt lediglich eine allgemeine Systemeinstellung für den Terminal-Zugriff und stellt keinen inhaltlichen Bezug zur Frage nach der KI ('So where's the AI?') her. Korrektur: Ein Bild, das den Quellcode oder die README-Datei zeigt, in der explizit erwähnt wird, dass keine KI integriert ist.",
-          "Offenes Problem (schwer): Das Bild zeigt den Pfeil, der bereits als visuelles Metapher eingeführt wurde, aber die gesprochenen Worte 'Your agent brings the brain' werden in keiner Weise illustriert, da keine Gehirn- oder KI-Metapher oder ein technischer Kontext sichtbar ist. Korrektur: Ein Diagramm oder eine grafische Darstellung, die die Beziehung zwischen einer externen KI-Steuerung (dem 'Gehirn') und der Eingabeebene des Betriebssystems verdeutlicht.",
-          "Offenes Problem (schwer): Das Bild zeigt lediglich eine künstlerische Darstellung eines Mannes, aber weder das erwähnte Werkzeug 'Bigarrow' noch einen Zeigefinger oder Pfeil, der die beschriebene Funktion veranschaulicht. Korrektur: Ein Screenshot vom macOS-Desktop, der den 'Bigarrow' als overlay-Pfeil über einem Programmfenster zeigt, um die beschriebene Funktion als 'Finger' des Agenten visuell zu belegen."
-        ],
-        "messung": {
-          "stimme_wiederverwendet": false,
-          "erzaehlstimme": "gemini:Puck",
-          "stimme": 19.1,
-          "zeitmarken": 2.7,
-          "tempo": 1.0,
-          "stimme_ersatz": false,
-          "stuecke_wiederverwendet": 0,
-          "stuecke_neu": 9,
-          "clips_und_stuecke": 116.3,
-          "bildpruefung": {
-            "befunde": [],
-            "einstellungen": 9,
-            "motive": 9,
-            "motive_min": 4
-          },
-          "effekte": 13,
-          "rendern": 21.5,
-          "gesamt": 169.9,
-          "videolaenge_s": 24.9,
-          "abschnitte_s": [
-            3.38,
-            6.02,
-            3.32,
-            3.4,
-            4.74,
-            4.04
-          ],
-          "woerter": 60,
-          "clips": {
-            "witz": 0,
-            "archiv": 0
-          }
-        },
-        "kategorien": {
-          "bild_passt": 2
-        },
-        "probleme": [
-          {
-            "zeit": "00:16.12",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 4,
-            "einstellung": 5,
-            "gesprochen": "So where's the AI?",
-            "fest": false,
-            "text": "Das Bild zeigt lediglich eine allgemeine Systemeinstellung für den Terminal-Zugriff und stellt keinen inhaltlichen Bezug zur Frage nach der KI ('So where's the AI?') her. Korrektur: Ein Bild, das den Quellcode oder die README-Datei zeigt, in der explizit erwähnt wird, dass keine KI integriert ist."
-          },
-          {
-            "zeit": "00:20.86",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 5,
-            "einstellung": 7,
-            "gesprochen": "Your agent brings the brain.",
-            "fest": false,
-            "text": "Das Bild zeigt den Pfeil, der bereits als visuelles Metapher eingeführt wurde, aber die gesprochenen Worte 'Your agent brings the brain' werden in keiner Weise illustriert, da keine Gehirn- oder KI-Metapher oder ein technischer Kontext sichtbar ist. Korrektur: Ein Diagramm oder eine grafische Darstellung, die die Beziehung zwischen einer externen KI-Steuerung (dem 'Gehirn') und der Eingabeebene des Betriebssystems verdeutlicht."
-          },
-          {
-            "zeit": "00:22.36",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 5,
-            "einstellung": 8,
-            "gesprochen": "That giant arrow is just the finger.",
-            "fest": false,
-            "text": "Das Bild zeigt lediglich eine künstlerische Darstellung eines Mannes, aber weder das erwähnte Werkzeug 'Bigarrow' noch einen Zeigefinger oder Pfeil, der die beschriebene Funktion veranschaulicht. Korrektur: Ein Screenshot vom macOS-Desktop, der den 'Bigarrow' als overlay-Pfeil über einem Programmfenster zeigt, um die beschriebene Funktion als 'Finger' des Agenten visuell zu belegen."
-          }
-        ],
-        "sekunden": 466.8,
-        "status": "geprueft"
-      },
-      {
-        "runde": 2,
-        "art": "korrektur",
-        "plan": {
-          "aktionen": [
-            {
-              "art": "bild",
-              "variante": "foto",
-              "index": 4
-            },
-            {
-              "art": "bild",
-              "variante": "foto",
-              "index": 5
-            }
-          ],
-          "einstellungen": {
-            "stimme": "am_michael",
-            "tempo": 1.05,
-            "untertitel_profil": "ruhig",
-            "musik_pegel": null,
-            "effekt_pegel": null
-          },
-          "offen": [],
-          "teile": [
-            4,
-            5
-          ],
-          "schwerpunkt": "bild",
-          "prompt_version": "2026-11-11.2"
-        },
-        "skript_s": 1.3,
-        "bau_s": 166.2,
-        "pruefung_s": 30.1,
-        "note": null,
-        "sperrgruende": [
-          "Video-Note fehlt oder ist ungueltig",
-          "Video-Bewertung hook fehlt oder ist ungueltig",
-          "Video-bild_passt 2/10 unter 7/10",
-          "Video-Bewertung dynamik fehlt oder ist ungueltig",
-          "Video-Bewertung text fehlt oder ist ungueltig",
-          "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
-          "Video-Bewertung tempo fehlt oder ist ungueltig",
-          "Video-Bewertung inhalt fehlt oder ist ungueltig",
-          "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
-          "Video-Bewertung regeln fehlt oder ist ungueltig",
-          "Video-Bewertung story fehlt oder ist ungueltig",
-          "Einstellung 5: Bild passt nicht zum Sprechtext (3/10): Die gesprochene Frage thematisiert das Fehlen von KI, während das Bild lediglich einen stilisierten Mann vor einem Computer zeigt, was keinen Bezug zur Frage herstellt.",
-          "Einstellung 7: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt den Pfeil, der bereits als visuelles Metapher eingeführt wurde, aber die gesprochenen Worte 'Your agent brings the brain' werden in keiner Weise illustriert, da keine Gehirn- oder KI-Metapher oder ein technischer Kontext sichtbar ist.",
-          "Einstellung 8: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine illustrierte Person und Textoverlays mit Aufrufen zum Liken, aber keinen visuellen Bezug zur Aussage 'That giant arrow is just the finger'.",
-          "Offenes Problem (schwer): Die gesprochene Frage thematisiert das Fehlen von KI, während das Bild lediglich einen stilisierten Mann vor einem Computer zeigt, was keinen Bezug zur Frage herstellt. Korrektur: Ein Screenshot einer README-Datei oder des Quellcodes, in dem explizit steht, dass keine KI enthalten ist.",
-          "Offenes Problem (schwer): Das Bild zeigt den Pfeil, der bereits als visuelles Metapher eingeführt wurde, aber die gesprochenen Worte 'Your agent brings the brain' werden in keiner Weise illustriert, da keine Gehirn- oder KI-Metapher oder ein technischer Kontext sichtbar ist. Korrektur: Ein Diagramm oder eine grafische Darstellung, die die Beziehung zwischen einer externen KI-Steuerung (dem 'Gehirn') und der Eingabeebene des Betriebssystems verdeutlicht.",
-          "Offenes Problem (schwer): Das Bild zeigt lediglich eine illustrierte Person und Textoverlays mit Aufrufen zum Liken, aber keinen visuellen Bezug zur Aussage 'That giant arrow is just the finger'. Korrektur: Eine Nahaufnahme oder Grafik, die den grossen Pfeil auf dem Bildschirm und dessen Metapher als zeigenden Finger visuell verdeutlicht."
-        ],
-        "messung": {
-          "stimme_wiederverwendet": true,
-          "erzaehlstimme": "gemini:Puck",
-          "tempo": 1.0,
-          "stimme_ersatz": false,
-          "stuecke_wiederverwendet": 6,
-          "stuecke_neu": 3,
-          "clips_und_stuecke": 15.1,
-          "bildpruefung": {
-            "befunde": [],
-            "einstellungen": 9,
-            "motive": 9,
-            "motive_min": 4
-          },
-          "effekte": 12,
-          "rendern": 21.5,
-          "gesamt": 166.0,
-          "videolaenge_s": 24.9,
-          "abschnitte_s": [
-            3.38,
-            6.02,
-            3.32,
-            3.4,
-            4.74,
-            4.04
-          ],
-          "woerter": 60,
-          "clips": {
-            "witz": 0,
-            "archiv": 0
-          }
-        },
-        "kategorien": {
-          "bild_passt": 2
-        },
-        "probleme": [
-          {
-            "zeit": "00:16.12",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 4,
-            "einstellung": 5,
-            "gesprochen": "So where's the AI?",
-            "fest": false,
-            "text": "Die gesprochene Frage thematisiert das Fehlen von KI, während das Bild lediglich einen stilisierten Mann vor einem Computer zeigt, was keinen Bezug zur Frage herstellt. Korrektur: Ein Screenshot einer README-Datei oder des Quellcodes, in dem explizit steht, dass keine KI enthalten ist."
-          },
-          {
-            "zeit": "00:20.86",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 5,
-            "einstellung": 7,
-            "gesprochen": "Your agent brings the brain.",
-            "fest": false,
-            "text": "Das Bild zeigt den Pfeil, der bereits als visuelles Metapher eingeführt wurde, aber die gesprochenen Worte 'Your agent brings the brain' werden in keiner Weise illustriert, da keine Gehirn- oder KI-Metapher oder ein technischer Kontext sichtbar ist. Korrektur: Ein Diagramm oder eine grafische Darstellung, die die Beziehung zwischen einer externen KI-Steuerung (dem 'Gehirn') und der Eingabeebene des Betriebssystems verdeutlicht."
-          },
-          {
-            "zeit": "00:22.36",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 5,
-            "einstellung": 8,
-            "gesprochen": "That giant arrow is just the finger.",
-            "fest": false,
-            "text": "Das Bild zeigt lediglich eine illustrierte Person und Textoverlays mit Aufrufen zum Liken, aber keinen visuellen Bezug zur Aussage 'That giant arrow is just the finger'. Korrektur: Eine Nahaufnahme oder Grafik, die den grossen Pfeil auf dem Bildschirm und dessen Metapher als zeigenden Finger visuell verdeutlicht."
-          }
-        ],
-        "sekunden": 199.3,
-        "status": "geprueft",
-        "lernergebnis": {
-          "id": "43721887244-2",
-          "datum": "2026-11-15",
-          "vorher": null,
-          "nachher": null,
-          "vorher_gesperrt": true,
-          "nachher_gesperrt": true,
-          "sekunden": 199.3,
-          "aktionen": [
-            {
-              "art": "bild",
-              "variante": "foto",
-              "index": 4
-            },
-            {
-              "art": "bild",
-              "variante": "foto",
-              "index": 5
-            }
-          ],
-          "einstellungen": {
-            "stimme": "am_michael",
-            "tempo": 1.05,
-            "untertitel_profil": "ruhig",
-            "musik_pegel": null,
-            "effekt_pegel": null
-          },
-          "schwerpunkt": "bild",
-          "kategorien_vorher": {
-            "bild_passt": 2
-          },
-          "kategorien_nachher": {
-            "bild_passt": 2
-          },
-          "auswertbar": false,
-          "prompt_version": "2026-11-11.2",
-          "verbessert": false
-        }
-      }
-    ],
-    "status": "gesendet",
-    "trendcheck": "Bigarrow: Human Handoffs for AI Agents (remake): 1.0 Punkte - ohne Signal",
-    "grund": "",
-    "sekunden": 1065.7,
-    "upload_titel": "A GIANT ARROW, NO AI: BIGARROW ON YOUR MAC | AI Tool #36"
-  },
-  {
     "id": "43830839811",
     "kanal": "ai-tools-explained",
     "datum": "2026-11-16",
@@ -13100,5 +12828,508 @@
     "grund": "",
     "sekunden": 1371.0,
     "upload_titel": "CHATGPT SIGNED IT WITH A REAL NAME | AI Tool #71b"
+  },
+  {
+    "id": "50759594047",
+    "kanal": "ai-tools-explained",
+    "datum": "2026-12-21",
+    "runden": [
+      {
+        "runde": 1,
+        "art": "produktion",
+        "status": "skriptfehler",
+        "exitcode": 3,
+        "grund": "Skriptqualitaet unter Freigabe",
+        "sperrgruende": [
+          "Skript-Note 6/10 unter 7/10",
+          "Skript-hook 6/10 unter 7/10",
+          "Skript-spannung 6/10 unter 7/10",
+          "Skript-ueberraschung 5/10 unter 7/10",
+          "Skript-tempo 6/10 unter 7/10",
+          "Skript-aufloesung 6/10 unter 7/10"
+        ],
+        "story_note": 6,
+        "story_schwaechen": [
+          "\"Otter's pricing page lists summaries with action items.\" — Citing a pricing page in the third sentence weakens momentum with source documentation rather than focusing directly on concrete product capabilities. Fix: Change to \"Otter automatically generates call summaries with action items.\""
+        ],
+        "skript_probleme": [],
+        "sekunden": 326.1
+      },
+      {
+        "runde": 2,
+        "art": "produktion",
+        "skript_s": 393.9,
+        "bau_s": 158.1,
+        "pruefung_s": 22.9,
+        "note": null,
+        "sperrgruende": [
+          "Video-Note fehlt oder ist ungueltig",
+          "Video-Bewertung hook fehlt oder ist ungueltig",
+          "Video-bild_passt 2/10 unter 7/10",
+          "Video-Bewertung dynamik fehlt oder ist ungueltig",
+          "Video-Bewertung text fehlt oder ist ungueltig",
+          "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+          "Video-Bewertung tempo fehlt oder ist ungueltig",
+          "Video-Bewertung inhalt fehlt oder ist ungueltig",
+          "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+          "Video-Bewertung regeln fehlt oder ist ungueltig",
+          "Video-Bewertung story fehlt oder ist ungueltig",
+          "Einstellung 1: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine allgemeine Unterhaltungsszene. Die spezifische Frage zum Vergleich der 'Free Plans' von Otter und Read AI wird visuell nicht durch eine Vergleichstabelle oder eine Darstellung der Software-Funktionen beantwortet.",
+          "Einstellung 2: Bild passt nicht zum Sprechtext (3/10): Die Darstellung zeigt zwar allgemein den Aufbau einer Benutzeroberfläche auf Tablets, jedoch sind die Platzhalter komplett leer. Es werden keine Texte, Tabellenreihen oder Hinweise zu automatisierten Zusammenfassungen, Aktionspunkten oder Gliederungen angezeigt, wie im Text beschrieben.",
+          "Einstellung 5: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt den Mann in einer Podcast- oder Aufnahmeumgebung, aber keinerlei Hinweise auf Notion, Jira oder deren Integrationen. Der Inhalt des Laptops ist rein abstrakt und zeigt keine Software-Oberflächen.",
+          "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine allgemeine Geste eines stilisierten Charakters. Es findet keine Handlung statt, die das 'Aufschreiben' von Notizen in einem Meeting-Kontext oder die Nutzung einer KI-Software demonstriert.",
+          "Offenes Problem (schwer): Das Bild zeigt eine allgemeine Unterhaltungsszene. Die spezifische Frage zum Vergleich der 'Free Plans' von Otter und Read AI wird visuell nicht durch eine Vergleichstabelle oder eine Darstellung der Software-Funktionen beantwortet. Korrektur: Ein Vergleichs-Dashboard oder eine Tabelle, welche die kostenlosen Funktionen von Otter.ai und Read AI gegenüberstellt.",
+          "Offenes Problem (schwer): Die Darstellung zeigt zwar allgemein den Aufbau einer Benutzeroberfläche auf Tablets, jedoch sind die Platzhalter komplett leer. Es werden keine Texte, Tabellenreihen oder Hinweise zu automatisierten Zusammenfassungen, Aktionspunkten oder Gliederungen angezeigt, wie im Text beschrieben. Korrektur: Ein Screenshot oder eine Grafik der tatsächlichen Otter.ai-Preistabelle, in der die Zeile mit der Funktion für automatisierte Zusammenfassungen und Aktionspunkte deutlich markiert oder lesbar ist.",
+          "Offenes Problem (schwer): Das Bild zeigt den Mann in einer Podcast- oder Aufnahmeumgebung, aber keinerlei Hinweise auf Notion, Jira oder deren Integrationen. Der Inhalt des Laptops ist rein abstrakt und zeigt keine Software-Oberflächen. Korrektur: Ein Screenshot der Preis- oder Integrationsseite von Read AI, auf dem die Optionen für Notion- und Jira-Verbindungen konkret benannt sind.",
+          "Offenes Problem (schwer): Das Bild zeigt lediglich eine allgemeine Geste eines stilisierten Charakters. Es findet keine Handlung statt, die das 'Aufschreiben' von Notizen in einem Meeting-Kontext oder die Nutzung einer KI-Software demonstriert. Korrektur: Ein Bild, das eine Person zeigt, die tatsächlich Notizen macht oder eine KI-Meeting-Notiz-Software bedient."
+        ],
+        "messung": {
+          "stimme_wiederverwendet": false,
+          "erzaehlstimme": "gemini:Puck",
+          "stimme": 21.0,
+          "zeitmarken": 2.9,
+          "tempo": 1.0,
+          "stimme_ersatz": false,
+          "stuecke_wiederverwendet": 0,
+          "stuecke_neu": 7,
+          "clips_und_stuecke": 90.9,
+          "bildpruefung": {
+            "befunde": [],
+            "einstellungen": 7,
+            "motive": 7,
+            "motive_min": 4
+          },
+          "effekte": 10,
+          "rendern": 30.3,
+          "gesamt": 157.8,
+          "videolaenge_s": 22.8,
+          "abschnitte_s": [
+            3.06,
+            2.78,
+            4.8,
+            3.3,
+            2.8,
+            3.64,
+            2.44
+          ],
+          "woerter": 57,
+          "clips": {
+            "witz": 1,
+            "archiv": 0
+          }
+        },
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "probleme": [
+          {
+            "zeit": "00:03.06",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 1,
+            "einstellung": 1,
+            "gesprochen": "Otter or Read AI: whose free plan helps?",
+            "fest": false,
+            "text": "Das Bild zeigt eine allgemeine Unterhaltungsszene. Die spezifische Frage zum Vergleich der 'Free Plans' von Otter und Read AI wird visuell nicht durch eine Vergleichstabelle oder eine Darstellung der Software-Funktionen beantwortet. Korrektur: Ein Vergleichs-Dashboard oder eine Tabelle, welche die kostenlosen Funktionen von Otter.ai und Read AI gegenüberstellt."
+          },
+          {
+            "zeit": "00:05.84",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 2,
+            "einstellung": 2,
+            "gesprochen": "Otter's plan table has a row: automated summaries with action items and outlines.",
+            "fest": false,
+            "text": "Die Darstellung zeigt zwar allgemein den Aufbau einer Benutzeroberfläche auf Tablets, jedoch sind die Platzhalter komplett leer. Es werden keine Texte, Tabellenreihen oder Hinweise zu automatisierten Zusammenfassungen, Aktionspunkten oder Gliederungen angezeigt, wie im Text beschrieben. Korrektur: Ein Screenshot oder eine Grafik der tatsächlichen Otter.ai-Preistabelle, in der die Zeile mit der Funktion für automatisierte Zusammenfassungen und Aktionspunkte deutlich markiert oder lesbar ist."
+          },
+          {
+            "zeit": "00:16.74",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 5,
+            "einstellung": 5,
+            "gesprochen": "Its next plan adds Notion and Jira integrations.",
+            "fest": false,
+            "text": "Das Bild zeigt den Mann in einer Podcast- oder Aufnahmeumgebung, aber keinerlei Hinweise auf Notion, Jira oder deren Integrationen. Der Inhalt des Laptops ist rein abstrakt und zeigt keine Software-Oberflächen. Korrektur: Ein Screenshot der Preis- oder Integrationsseite von Read AI, auf dem die Optionen für Notion- und Jira-Verbindungen konkret benannt sind."
+          },
+          {
+            "zeit": "00:20.38",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 6,
+            "einstellung": 6,
+            "gesprochen": "Start free, and somebody writes it down.",
+            "fest": false,
+            "text": "Das Bild zeigt lediglich eine allgemeine Geste eines stilisierten Charakters. Es findet keine Handlung statt, die das 'Aufschreiben' von Notizen in einem Meeting-Kontext oder die Nutzung einer KI-Software demonstriert. Korrektur: Ein Bild, das eine Person zeigt, die tatsächlich Notizen macht oder eine KI-Meeting-Notiz-Software bedient."
+          }
+        ],
+        "sekunden": 578.3,
+        "status": "geprueft"
+      },
+      {
+        "runde": 3,
+        "art": "korrektur",
+        "plan": {
+          "aktionen": [
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 1
+            },
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 2
+            },
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 5
+            },
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 6
+            }
+          ],
+          "einstellungen": {
+            "stimme": "am_michael",
+            "tempo": 1.05,
+            "untertitel_profil": "ruhig",
+            "musik_pegel": null,
+            "effekt_pegel": null
+          },
+          "offen": [],
+          "teile": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "schwerpunkt": "bild",
+          "prompt_version": "2026-11-26.1"
+        },
+        "skript_s": 1.9,
+        "bau_s": 74.1,
+        "pruefung_s": 77.4,
+        "note": null,
+        "sperrgruende": [
+          "Video-Note fehlt oder ist ungueltig",
+          "Video-Bewertung hook fehlt oder ist ungueltig",
+          "Video-bild_passt 2/10 unter 7/10",
+          "Video-Bewertung dynamik fehlt oder ist ungueltig",
+          "Video-Bewertung text fehlt oder ist ungueltig",
+          "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+          "Video-Bewertung tempo fehlt oder ist ungueltig",
+          "Video-Bewertung inhalt fehlt oder ist ungueltig",
+          "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+          "Video-Bewertung regeln fehlt oder ist ungueltig",
+          "Video-Bewertung story fehlt oder ist ungueltig",
+          "Einstellung 1: Bild passt nicht zum Sprechtext (5/10): Die Sprechzeile stellt eine direkte Vergleichsfrage zwischen den kostenlosen Plänen von Otter und Read AI. Das Bild zeigt zwar generische Audio-Wellenformen und Textfelder, die das Thema 'Meeting-Notizen' thematisch aufgreifen, es fehlen jedoch jegliche spezifischen visuellen Hinweise (wie Logos ode",
+          "Einstellung 5: Bild passt nicht zum Sprechtext (2/10): Es zeigt einen Mann am Laptop, aber keinerlei Integrationen von Notion oder Jira werden auf dem Bildschirm dargestellt.",
+          "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine allgemeine Geste eines stilisierten Charakters. Es findet keine Handlung statt, die das 'Aufschreiben' von Notizen in einem Meeting-Kontext oder die Nutzung einer KI-Software demonstriert.",
+          "Offenes Problem (schwer): Die Sprechzeile stellt eine direkte Vergleichsfrage zwischen den kostenlosen Plänen von Otter und Read AI. Das Bild zeigt zwar generische Audio-Wellenformen und Textfelder, die das Thema 'Meeting-Notizen' thematisch aufgreifen, es fehlen jedoch jegliche spezifischen visuellen Hinweise (wie Logos oder UI-Elemente), die die beiden genannten Produkte identifizieren oder vergleichen würden. Es ist eine thematisch passende, aber inhaltlich zu vage Illustration. Korrektur: Ein Screenshot der Preistabelle von Otter.ai oder Read AI, der die Spalten 'Free' und 'Pro' sowie die Zeilen mit den jeweiligen Funktionen (z. B. 'Automated summaries') zeigt.",
+          "Offenes Problem (schwer): Es zeigt einen Mann am Laptop, aber keinerlei Integrationen von Notion oder Jira werden auf dem Bildschirm dargestellt. Korrektur: Ein Screenshot oder eine Grafik, die die Notion- und Jira-Integrationen in Read AI zeigt.",
+          "Offenes Problem (schwer): Das Bild zeigt lediglich eine allgemeine Geste eines stilisierten Charakters. Es findet keine Handlung statt, die das 'Aufschreiben' von Notizen in einem Meeting-Kontext oder die Nutzung einer KI-Software demonstriert. Korrektur: Ein Bild, das eine Person zeigt, die tatsächlich Notizen macht oder eine KI-Meeting-Notiz-Software bedient."
+        ],
+        "messung": {
+          "stimme_wiederverwendet": true,
+          "erzaehlstimme": "gemini:Puck",
+          "tempo": 1.0,
+          "stimme_ersatz": false,
+          "stuecke_wiederverwendet": 2,
+          "stuecke_neu": 5,
+          "clips_und_stuecke": 40.4,
+          "bildpruefung": {
+            "befunde": [],
+            "einstellungen": 7,
+            "motive": 7,
+            "motive_min": 4
+          },
+          "effekte": 10,
+          "rendern": 30.2,
+          "gesamt": 73.8,
+          "videolaenge_s": 22.8,
+          "abschnitte_s": [
+            3.06,
+            2.78,
+            4.8,
+            3.3,
+            2.8,
+            3.64,
+            2.44
+          ],
+          "woerter": 57,
+          "clips": {
+            "witz": 1,
+            "archiv": 0
+          }
+        },
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "probleme": [
+          {
+            "zeit": "00:03.06",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 1,
+            "einstellung": 1,
+            "gesprochen": "Otter or Read AI: whose free plan helps?",
+            "fest": false,
+            "text": "Die Sprechzeile stellt eine direkte Vergleichsfrage zwischen den kostenlosen Plänen von Otter und Read AI. Das Bild zeigt zwar generische Audio-Wellenformen und Textfelder, die das Thema 'Meeting-Notizen' thematisch aufgreifen, es fehlen jedoch jegliche spezifischen visuellen Hinweise (wie Logos oder UI-Elemente), die die beiden genannten Produkte identifizieren oder vergleichen würden. Es ist eine thematisch passende, aber inhaltlich zu vage Illustration. Korrektur: Ein Screenshot der Preistabelle von Otter.ai oder Read AI, der die Spalten 'Free' und 'Pro' sowie die Zeilen mit den jeweiligen Funktionen (z. B. 'Automated summaries') zeigt."
+          },
+          {
+            "zeit": "00:16.74",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 5,
+            "einstellung": 5,
+            "gesprochen": "Its next plan adds Notion and Jira integrations.",
+            "fest": false,
+            "text": "Es zeigt einen Mann am Laptop, aber keinerlei Integrationen von Notion oder Jira werden auf dem Bildschirm dargestellt. Korrektur: Ein Screenshot oder eine Grafik, die die Notion- und Jira-Integrationen in Read AI zeigt."
+          },
+          {
+            "zeit": "00:20.38",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 6,
+            "einstellung": 6,
+            "gesprochen": "Start free, and somebody writes it down.",
+            "fest": false,
+            "text": "Das Bild zeigt lediglich eine allgemeine Geste eines stilisierten Charakters. Es findet keine Handlung statt, die das 'Aufschreiben' von Notizen in einem Meeting-Kontext oder die Nutzung einer KI-Software demonstriert. Korrektur: Ein Bild, das eine Person zeigt, die tatsächlich Notizen macht oder eine KI-Meeting-Notiz-Software bedient."
+          }
+        ],
+        "sekunden": 155.3,
+        "status": "geprueft",
+        "lernergebnis": {
+          "id": "50759594047-3",
+          "datum": "2026-12-21",
+          "vorher": null,
+          "nachher": null,
+          "vorher_gesperrt": true,
+          "nachher_gesperrt": true,
+          "sekunden": 155.3,
+          "aktionen": [
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 1
+            },
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 2
+            },
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 5
+            },
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 6
+            }
+          ],
+          "einstellungen": {
+            "stimme": "am_michael",
+            "tempo": 1.05,
+            "untertitel_profil": "ruhig",
+            "musik_pegel": null,
+            "effekt_pegel": null
+          },
+          "schwerpunkt": "bild",
+          "kategorien_vorher": {
+            "bild_passt": 2
+          },
+          "kategorien_nachher": {
+            "bild_passt": 2
+          },
+          "auswertbar": false,
+          "prompt_version": "2026-11-26.1",
+          "verbessert": false
+        }
+      },
+      {
+        "runde": 4,
+        "art": "korrektur",
+        "plan": {
+          "aktionen": [
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 1
+            },
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 5
+            },
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 6
+            }
+          ],
+          "einstellungen": {
+            "stimme": "am_michael",
+            "tempo": 1.05,
+            "untertitel_profil": "ruhig",
+            "musik_pegel": null,
+            "effekt_pegel": null
+          },
+          "offen": [],
+          "teile": [
+            1,
+            5,
+            6
+          ],
+          "schwerpunkt": "bild",
+          "prompt_version": "2026-11-26.1"
+        },
+        "skript_s": 10.4,
+        "bau_s": 99.4,
+        "pruefung_s": 10.2,
+        "note": null,
+        "sperrgruende": [
+          "Video-Note fehlt oder ist ungueltig",
+          "Video-Bewertung hook fehlt oder ist ungueltig",
+          "Video-bild_passt 2/10 unter 7/10",
+          "Video-Bewertung dynamik fehlt oder ist ungueltig",
+          "Video-Bewertung text fehlt oder ist ungueltig",
+          "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+          "Video-Bewertung tempo fehlt oder ist ungueltig",
+          "Video-Bewertung inhalt fehlt oder ist ungueltig",
+          "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+          "Video-Bewertung regeln fehlt oder ist ungueltig",
+          "Video-Bewertung story fehlt oder ist ungueltig",
+          "Einstellung 1: Bild passt nicht zum Sprechtext (2/10): Die gesprochene Frage vergleicht die Free-Pläne von Otter und Read AI, zeigt aber lediglich abstrakte Tablets ohne Bezug zur Softwarefunktion.",
+          "Einstellung 5: Bild passt nicht zum Sprechtext (2/10): Es zeigt einen Mann am Laptop, aber keinerlei Integrationen von Notion oder Jira werden auf dem Bildschirm dargestellt.",
+          "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine allgemeine Geste eines stilisierten Charakters. Es findet keine Handlung statt, die das 'Aufschreiben' von Notizen in einem Meeting-Kontext oder die Nutzung einer KI-Software demonstriert.",
+          "Offenes Problem (schwer): Die gesprochene Frage vergleicht die Free-Pläne von Otter und Read AI, zeigt aber lediglich abstrakte Tablets ohne Bezug zur Softwarefunktion. Korrektur: Ein direkter Vergleich der Oberfläche beider Software-Pläne oderlogos.",
+          "Offenes Problem (schwer): Es zeigt einen Mann am Laptop, aber keinerlei Integrationen von Notion oder Jira werden auf dem Bildschirm dargestellt. Korrektur: Ein Screenshot oder eine Grafik, die die Notion- und Jira-Integrationen in Read AI zeigt.",
+          "Offenes Problem (schwer): Das Bild zeigt lediglich eine allgemeine Geste eines stilisierten Charakters. Es findet keine Handlung statt, die das 'Aufschreiben' von Notizen in einem Meeting-Kontext oder die Nutzung einer KI-Software demonstriert. Korrektur: Ein Bild, das eine Person zeigt, die tatsächlich Notizen macht oder eine KI-Meeting-Notiz-Software bedient."
+        ],
+        "messung": {
+          "stimme_wiederverwendet": true,
+          "erzaehlstimme": "gemini:Puck",
+          "tempo": 1.0,
+          "stimme_ersatz": false,
+          "stuecke_wiederverwendet": 3,
+          "stuecke_neu": 4,
+          "clips_und_stuecke": 28.2,
+          "bildpruefung": {
+            "befunde": [],
+            "einstellungen": 7,
+            "motive": 7,
+            "motive_min": 4
+          },
+          "effekte": 10,
+          "rendern": 29.7,
+          "gesamt": 99.1,
+          "videolaenge_s": 22.8,
+          "abschnitte_s": [
+            3.06,
+            2.78,
+            4.8,
+            3.3,
+            2.8,
+            3.64,
+            2.44
+          ],
+          "woerter": 57,
+          "clips": {
+            "witz": 1,
+            "archiv": 0
+          }
+        },
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "probleme": [
+          {
+            "zeit": "00:03.06",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 1,
+            "einstellung": 1,
+            "gesprochen": "Otter or Read AI: whose free plan helps?",
+            "fest": false,
+            "text": "Die gesprochene Frage vergleicht die Free-Pläne von Otter und Read AI, zeigt aber lediglich abstrakte Tablets ohne Bezug zur Softwarefunktion. Korrektur: Ein direkter Vergleich der Oberfläche beider Software-Pläne oderlogos."
+          },
+          {
+            "zeit": "00:16.74",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 5,
+            "einstellung": 5,
+            "gesprochen": "Its next plan adds Notion and Jira integrations.",
+            "fest": false,
+            "text": "Es zeigt einen Mann am Laptop, aber keinerlei Integrationen von Notion oder Jira werden auf dem Bildschirm dargestellt. Korrektur: Ein Screenshot oder eine Grafik, die die Notion- und Jira-Integrationen in Read AI zeigt."
+          },
+          {
+            "zeit": "00:20.38",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 6,
+            "einstellung": 6,
+            "gesprochen": "Start free, and somebody writes it down.",
+            "fest": false,
+            "text": "Das Bild zeigt lediglich eine allgemeine Geste eines stilisierten Charakters. Es findet keine Handlung statt, die das 'Aufschreiben' von Notizen in einem Meeting-Kontext oder die Nutzung einer KI-Software demonstriert. Korrektur: Ein Bild, das eine Person zeigt, die tatsächlich Notizen macht oder eine KI-Meeting-Notiz-Software bedient."
+          }
+        ],
+        "sekunden": 123.1,
+        "status": "geprueft",
+        "lernergebnis": {
+          "id": "50759594047-4",
+          "datum": "2026-12-21",
+          "vorher": null,
+          "nachher": null,
+          "vorher_gesperrt": true,
+          "nachher_gesperrt": true,
+          "sekunden": 123.1,
+          "aktionen": [
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 1
+            },
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 5
+            },
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 6
+            }
+          ],
+          "einstellungen": {
+            "stimme": "am_michael",
+            "tempo": 1.05,
+            "untertitel_profil": "ruhig",
+            "musik_pegel": null,
+            "effekt_pegel": null
+          },
+          "schwerpunkt": "bild",
+          "kategorien_vorher": {
+            "bild_passt": 2
+          },
+          "kategorien_nachher": {
+            "bild_passt": 2
+          },
+          "auswertbar": false,
+          "prompt_version": "2026-11-26.1",
+          "verbessert": false
+        }
+      }
+    ],
+    "status": "gesendet",
+    "thema_eingabe": "AI meeting note takers with free plans: Otter.ai vs Read AI (notes and follow-up tasks)",
+    "grund": "",
+    "sekunden": 1281.9,
+    "upload_titel": "FREE MEETING NOTES: OTTER VS READ AI | AI Tool #72b"
   }
 ]

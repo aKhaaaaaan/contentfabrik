@@ -276894,6 +276894,1469 @@
         "zweitpruefer_modell": "openai/gpt-oss-120b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "50759594047.1:business-origin-stories",
+      "run_id": "50759594047",
+      "run_attempt": "1",
+      "kanal": "business-origin-stories",
+      "datum_utc": "2026-12-21T09:15:30.508115+00:00",
+      "ereignis": "workflow_dispatch",
+      "commit": "a6520a841d81d2e199357e8c7552737c0a846ea2",
+      "produktionsversion": "da40024a0eebcc9ab3dc7467d9431f758821236115c2b61385adb46439dbce74",
+      "videoformat": "short",
+      "thema": "Nvidia",
+      "titel": [
+        "WHO *QUIT* *FIRST?*",
+        "NVIDIA'S ODD START"
+      ],
+      "status": "gesendet",
+      "video_sha256": "d69560011d362ac4788bad8471f556bb98217a54bfcbe7aff7698861a20a8e40",
+      "video_gebaut": true,
+      "ki_story_note": 8,
+      "ki_video_note": null,
+      "prompt_version": "2026-11-26.1",
+      "sperrgruende": [
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Bewertung hook fehlt oder ist ungueltig",
+        "Video-bild_passt 2/10 unter 7/10",
+        "Video-Bewertung dynamik fehlt oder ist ungueltig",
+        "Video-Bewertung text fehlt oder ist ungueltig",
+        "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+        "Video-Bewertung tempo fehlt oder ist ungueltig",
+        "Video-Bewertung inhalt fehlt oder ist ungueltig",
+        "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+        "Video-Bewertung regeln fehlt oder ist ungueltig",
+        "Video-Bewertung story fehlt oder ist ungueltig",
+        "Einstellung 3: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt drei Männer in einem Büro, was zwar zum Thema Gründer passen könnte, aber die genannte Szene der Namensfindung oder den Bezug zu 'NVision' und Toilettenpapier visualisiert es nicht.",
+        "Einstellung 4: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt eine weinende Frau, aber die Textstelle erklaert die Herkunft des Namens Nvidia von 'invidia' (lateinisch fuer Neid). Eine traurige Frau illustriert diesen Begriff nicht.",
+        "Einstellung 6: Bild passt nicht zum Sprechtext (3/10): Die rhetorische Frage 'So what came next?' dient als Übergang, aber die Person im Büro zeigt keinen direkten Bezug zur Investition in CUDA-Software.",
+        "Einstellung 7: Bild passt nicht zum Sprechtext (3/10): Die gesprochene Zeile erwähnt die Investition von über einer Milliarde Dollar in CUDA-Software. Zu sehen ist ein Mann, der am Computer arbeitet und zeichnet, was die spezifische Software-Investition oder das CUDA-Ökosystem nicht darstellt.",
+        "Offenes Problem (schwer): Das Bild zeigt drei Männer in einem Büro, was zwar zum Thema Gründer passen könnte, aber die genannte Szene der Namensfindung oder den Bezug zu 'NVision' und Toilettenpapier visualisiert es nicht. Korrektur: Eine historische Illustration oder Darstellung, die die Namensfindung für Nvidia oder den Konflict um den Namen NVision veranschaulicht.",
+        "Offenes Problem (schwer): Das Bild zeigt eine weinende Frau, aber die Textstelle erklaert die Herkunft des Namens Nvidia von 'invidia' (lateinisch fuer Neid). Eine traurige Frau illustriert diesen Begriff nicht. Korrektur: Eine historische Darstellung der Gruender im Restaurant oder eine Grafik, die den Namen Nvidia und dessen lateinischen Ursprung erklaert.",
+        "Offenes Problem (schwer): Die rhetorische Frage 'So what came next?' dient als Übergang, aber die Person im Büro zeigt keinen direkten Bezug zur Investition in CUDA-Software. Korrektur: Eine Darstellung von Entwicklern an Computern, die an CUDA-Software arbeiten oder Diagramme zu Investitionen zeigen.",
+        "Offenes Problem (schwer): Die gesprochene Zeile erwähnt die Investition von über einer Milliarde Dollar in CUDA-Software. Zu sehen ist ein Mann, der am Computer arbeitet und zeichnet, was die spezifische Software-Investition oder das CUDA-Ökosystem nicht darstellt. Korrektur: Ein passendes Bild würde Grafiken, Diagramme oder Software-Architekturen zur CUDA-Entwicklung oder Finanzierungsdaten zeigen."
+      ],
+      "einstellungen": 12,
+      "unterschiedliche_motive": 12,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "50759594047",
+        "kanal": "business-origin-stories",
+        "datum": "2026-12-21",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "bau_fortsetzen",
+            "skript_s": 0.0,
+            "bau_s": 472.2,
+            "pruefung_s": 42.0,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 2: Bild passt nicht zum Sprechtext (2/10): Die gesprochene Textpassage handelt von den Ehefrauen der Gründer, die Bedingungen für das Kündigen von Jobs stellen, während das Bild lediglich eine weinende Frau in einer Küche zeigt, was keinen konkreten Bezug zum Inhalt darstellt.",
+              "Einstellung 3: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine Geschäftssitzung mit drei Personen, aber weder die Namensfindung für Nvidia noch Klopapier von Envision sind sichtbar.",
+              "Einstellung 4: Bild passt nicht zum Sprechtext (3/10): Die Erwaehnung des lateinischen Wortes fuer Neid (invidia) zur Namensherkunft von Nvidia wird durch eine inszenierte Mafiaszene mit Taschenuhr in einer Gasse nicht dargestellt.",
+              "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Die gesprochene Frage 'So what came next?' ist ein rhetorischer Übergang, aber das Bild zeigt lediglich eine allgemeine Geschäftsszene und erklärt weder die darauffolgenden Investitionen in CUDA noch die GPU-Marktführerschaft.",
+              "Einstellung 7: Bild passt nicht zum Sprechtext (2/10): Die gesprochenen Wörter erwähnen Investitionen in CUDA-Software, aber zu sehen ist lediglich ein Paar in einer Werkstatt oder einem Kellerraum ohne jeden Bezug zu Software oder CUDA.",
+              "Einstellung 8: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt einen Techniker in einem Serverraum, was thematisch entfernt zu GPUs und Rechenzentren passt, aber die konkrete Marktbeherrschung von über 80% der AI-Model-GPUs wird nicht visualisiert.",
+              "Offenes Problem (schwer): Die gesprochene Textpassage handelt von den Ehefrauen der Gründer, die Bedingungen für das Kündigen von Jobs stellen, während das Bild lediglich eine weinende Frau in einer Küche zeigt, was keinen konkreten Bezug zum Inhalt darstellt. Korrektur: Eine historische oder illustrierte Darstellung zweier Frauen, die in einem Gespräch Bedingungen für die Kündigung ihrer Ehemänner verhandeln.",
+              "Offenes Problem (schwer): Das Bild zeigt eine Geschäftssitzung mit drei Personen, aber weder die Namensfindung für Nvidia noch Klopapier von Envision sind sichtbar. Korrektur: Eine Darstellung oder Illustration, die die Namensfindung oder die Marke Envision Toilet Paper thematisiert.",
+              "Offenes Problem (schwer): Die Erwaehnung des lateinischen Wortes fuer Neid (invidia) zur Namensherkunft von Nvidia wird durch eine inszenierte Mafiaszene mit Taschenuhr in einer Gasse nicht dargestellt. Korrektur: Eine historische Darstellung oder Textgrafik, die den Ursprung des Namens Nvidia und dessen Herleitung vom lateinischen Begriff invidia veranschaulicht.",
+              "Offenes Problem (schwer): Die gesprochene Frage 'So what came next?' ist ein rhetorischer Übergang, aber das Bild zeigt lediglich eine allgemeine Geschäftsszene und erklärt weder die darauffolgenden Investitionen in CUDA noch die GPU-Marktführerschaft. Korrektur: Eine Darstellung von Software-Code, einer CUDA-Architektur oder Diagrammen zu Investitionen und Grafikkarten.",
+              "Offenes Problem (schwer): Die gesprochenen Wörter erwähnen Investitionen in CUDA-Software, aber zu sehen ist lediglich ein Paar in einer Werkstatt oder einem Kellerraum ohne jeden Bezug zu Software oder CUDA. Korrektur: Ein passendes Bild würde Grafiken, Code oder Logos zur CUDA-Software oder finanzielle Investitionen in der Tech-Branche zeigen.",
+              "Offenes Problem (schwer): Das Bild zeigt einen Techniker in einem Serverraum, was thematisch entfernt zu GPUs und Rechenzentren passt, aber die konkrete Marktbeherrschung von über 80% der AI-Model-GPUs wird nicht visualisiert. Korrektur: Ein Diagramm oder eine Grafik, die den Marktanteil von über 80% bei AI-GPUs für das Jahr 2025 veranschaulicht."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 29.1,
+              "zeitmarken": 3.5,
+              "tempo": 1.471,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 0,
+              "stuecke_neu": 12,
+              "bilder_vereinfacht": 1,
+              "clips_und_stuecke": 378.2,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 12,
+                "motive": 12,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 43.8,
+              "gesamt": 471.7,
+              "videolaenge_s": 37.7,
+              "abschnitte_s": [
+                5.92,
+                4.51,
+                3.46,
+                4.83,
+                4.71,
+                9.29,
+                5.03
+              ],
+              "woerter": 101,
+              "clips": {
+                "witz": 0,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:05.92",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 1,
+                "einstellung": 2,
+                "gesprochen": "Huang's wife didn't want him quitting LSI unless Malachowsky quit Sun. Malachowsky's wife agreed.",
+                "fest": false,
+                "text": "Die gesprochene Textpassage handelt von den Ehefrauen der Gründer, die Bedingungen für das Kündigen von Jobs stellen, während das Bild lediglich eine weinende Frau in einer Küche zeigt, was keinen konkreten Bezug zum Inhalt darstellt. Korrektur: Eine historische oder illustrierte Darstellung zweier Frauen, die in einem Gespräch Bedingungen für die Kündigung ihrer Ehemänner verhandeln."
+              },
+              {
+                "zeit": "00:10.43",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 2,
+                "einstellung": 3,
+                "gesprochen": "Naming it was the next fight. NVision was taken by Envision toilet paper.",
+                "fest": false,
+                "text": "Das Bild zeigt eine Geschäftssitzung mit drei Personen, aber weder die Namensfindung für Nvidia noch Klopapier von Envision sind sichtbar. Korrektur: Eine Darstellung oder Illustration, die die Namensfindung oder die Marke Envision Toilet Paper thematisiert."
+              },
+              {
+                "zeit": "00:13.89",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 4,
+                "gesprochen": "Its name comes from invidia, Latin for envy.",
+                "fest": false,
+                "text": "Die Erwaehnung des lateinischen Wortes fuer Neid (invidia) zur Namensherkunft von Nvidia wird durch eine inszenierte Mafiaszene mit Taschenuhr in einer Gasse nicht dargestellt. Korrektur: Eine historische Darstellung oder Textgrafik, die den Ursprung des Namens Nvidia und dessen Herleitung vom lateinischen Begriff invidia veranschaulicht."
+              },
+              {
+                "zeit": "00:18.72",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 6,
+                "gesprochen": "So what came next?",
+                "fest": false,
+                "text": "Die gesprochene Frage 'So what came next?' ist ein rhetorischer Übergang, aber das Bild zeigt lediglich eine allgemeine Geschäftsszene und erklärt weder die darauffolgenden Investitionen in CUDA noch die GPU-Marktführerschaft. Korrektur: Eine Darstellung von Software-Code, einer CUDA-Architektur oder Diagrammen zu Investitionen und Grafikkarten."
+              },
+              {
+                "zeit": "00:20.92",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 7,
+                "gesprochen": "Over a billion dollars went into CUDA software.",
+                "fest": false,
+                "text": "Die gesprochenen Wörter erwähnen Investitionen in CUDA-Software, aber zu sehen ist lediglich ein Paar in einer Werkstatt oder einem Kellerraum ohne jeden Bezug zu Software oder CUDA. Korrektur: Ein passendes Bild würde Grafiken, Code oder Logos zur CUDA-Software oder finanzielle Investitionen in der Tech-Branche zeigen."
+              },
+              {
+                "zeit": "00:23.43",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 8,
+                "gesprochen": "By 2025, it controlled over 80% of AI-model GPUs.",
+                "fest": false,
+                "text": "Das Bild zeigt einen Techniker in einem Serverraum, was thematisch entfernt zu GPUs und Rechenzentren passt, aber die konkrete Marktbeherrschung von über 80% der AI-Model-GPUs wird nicht visualisiert. Korrektur: Ein Diagramm oder eine Grafik, die den Marktanteil von über 80% bei AI-GPUs für das Jahr 2025 veranschaulicht."
+              }
+            ],
+            "sekunden": 515.1,
+            "status": "geprueft"
+          },
+          {
+            "runde": 2,
+            "art": "korrektur",
+            "plan": {
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 1
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 2
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 3
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 4
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 5
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "offen": [],
+              "teile": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "schwerpunkt": "bild",
+              "prompt_version": "2026-11-26.1"
+            },
+            "skript_s": 2.0,
+            "bau_s": 467.6,
+            "pruefung_s": 20.2,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 3: Bild passt nicht zum Sprechtext (2/10): Die gezeigte weinende Frau passt in keiner Weise zu der Geschichte über die Namensfindung von Nvidia und die Toilettenpapierfirma NVision.",
+              "Einstellung 4: Bild passt nicht zum Sprechtext (2/10): Die gesprochenen Wörter erklären den Ursprung des Namens von Nvidia aus dem Lateinischen (invidia), während das Bild eine unzusammenhängende Büroszene oder Besprechung zeigt.",
+              "Einstellung 6: Bild passt nicht zum Sprechtext (5/10): Die rhetorische Frage bildet einen Übergang, aber die Personen stellen eine allgemeine Besprechung dar und nicht die spezifische Weiterentwicklung oder Investition in CUDA-Software.",
+              "Einstellung 7: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt freuende Menschen vor einem Banktresor, was in keinem Bezug zu den Investitionen in CUDA-Software steht.",
+              "Einstellung 8: Bild passt nicht zum Sprechtext (3/10): Die Personen zeigen zwar eine ernste Besprechungsszene, aber der Marktanteil von über 80% an AI-model GPUs wird visuell nicht gezeigt.",
+              "Offenes Problem (schwer): Die gezeigte weinende Frau passt in keiner Weise zu der Geschichte über die Namensfindung von Nvidia und die Toilettenpapierfirma NVision. Korrektur: Eine historische Illustration oder Darstellung des Büros bzw. der Gründer, die über den Namen für das Unternehmen diskutieren.",
+              "Offenes Problem (schwer): Die gesprochenen Wörter erklären den Ursprung des Namens von Nvidia aus dem Lateinischen (invidia), während das Bild eine unzusammenhängende Büroszene oder Besprechung zeigt. Korrektur: Eine Darstellung, die sich auf den Namen Nvidia oder den lateinischen Begriff invidia bezieht.",
+              "Offenes Problem (schwer): Die rhetorische Frage bildet einen Übergang, aber die Personen stellen eine allgemeine Besprechung dar und nicht die spezifische Weiterentwicklung oder Investition in CUDA-Software. Korrektur: Ein Bild von Software-Code, einer Architekturübersicht von CUDA oder Finanzierungsdiagrammen, die den Übergang zur Investition in CUDA zeigen.",
+              "Offenes Problem (schwer): Das Bild zeigt freuende Menschen vor einem Banktresor, was in keinem Bezug zu den Investitionen in CUDA-Software steht. Korrektur: Ein Bild, das die Entwicklung oder Finanzierung von CUDA-Software oder Diagramme zu Software-Investitionen darstellt.",
+              "Offenes Problem (schwer): Die Personen zeigen zwar eine ernste Besprechungsszene, aber der Marktanteil von über 80% an AI-model GPUs wird visuell nicht gezeigt. Korrektur: Ein Diagramm oder eine Grafik, die den Marktanteil von über 80% bei AI-GPUs darstellt."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 29.1,
+              "zeitmarken": 3.5,
+              "tempo": 1.471,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 6,
+              "stuecke_neu": 6,
+              "clips_und_stuecke": 368.7,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 12,
+                "motive": 12,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 46.5,
+              "gesamt": 466.0,
+              "videolaenge_s": 37.7,
+              "abschnitte_s": [
+                5.92,
+                4.51,
+                3.46,
+                4.83,
+                4.71,
+                9.29,
+                5.03
+              ],
+              "woerter": 101,
+              "clips": {
+                "witz": 1,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:10.43",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 2,
+                "einstellung": 3,
+                "gesprochen": "Naming it was the next fight. NVision was taken by Envision toilet paper.",
+                "fest": false,
+                "text": "Die gezeigte weinende Frau passt in keiner Weise zu der Geschichte über die Namensfindung von Nvidia und die Toilettenpapierfirma NVision. Korrektur: Eine historische Illustration oder Darstellung des Büros bzw. der Gründer, die über den Namen für das Unternehmen diskutieren."
+              },
+              {
+                "zeit": "00:13.89",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 4,
+                "gesprochen": "Its name comes from invidia, Latin for envy.",
+                "fest": false,
+                "text": "Die gesprochenen Wörter erklären den Ursprung des Namens von Nvidia aus dem Lateinischen (invidia), während das Bild eine unzusammenhängende Büroszene oder Besprechung zeigt. Korrektur: Eine Darstellung, die sich auf den Namen Nvidia oder den lateinischen Begriff invidia bezieht."
+              },
+              {
+                "zeit": "00:18.72",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 6,
+                "gesprochen": "So what came next?",
+                "fest": false,
+                "text": "Die rhetorische Frage bildet einen Übergang, aber die Personen stellen eine allgemeine Besprechung dar und nicht die spezifische Weiterentwicklung oder Investition in CUDA-Software. Korrektur: Ein Bild von Software-Code, einer Architekturübersicht von CUDA oder Finanzierungsdiagrammen, die den Übergang zur Investition in CUDA zeigen."
+              },
+              {
+                "zeit": "00:20.92",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 7,
+                "gesprochen": "Over a billion dollars went into CUDA software.",
+                "fest": false,
+                "text": "Das Bild zeigt freuende Menschen vor einem Banktresor, was in keinem Bezug zu den Investitionen in CUDA-Software steht. Korrektur: Ein Bild, das die Entwicklung oder Finanzierung von CUDA-Software oder Diagramme zu Software-Investitionen darstellt."
+              },
+              {
+                "zeit": "00:23.43",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 8,
+                "gesprochen": "By 2025, it controlled over 80% of AI-model GPUs.",
+                "fest": false,
+                "text": "Die Personen zeigen zwar eine ernste Besprechungsszene, aber der Marktanteil von über 80% an AI-model GPUs wird visuell nicht gezeigt. Korrektur: Ein Diagramm oder eine Grafik, die den Marktanteil von über 80% bei AI-GPUs darstellt."
+              }
+            ],
+            "sekunden": 490.3,
+            "status": "geprueft",
+            "lernergebnis": {
+              "id": "50759594047-2",
+              "datum": "2026-12-21",
+              "vorher": null,
+              "nachher": null,
+              "vorher_gesperrt": true,
+              "nachher_gesperrt": true,
+              "sekunden": 490.3,
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 1
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 2
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 3
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 4
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 5
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "schwerpunkt": "bild",
+              "kategorien_vorher": {
+                "bild_passt": 2
+              },
+              "kategorien_nachher": {
+                "bild_passt": 2
+              },
+              "auswertbar": false,
+              "prompt_version": "2026-11-26.1",
+              "verbessert": false
+            }
+          },
+          {
+            "runde": 3,
+            "art": "korrektur",
+            "plan": {
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 2
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 3
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 4
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 5
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "offen": [],
+              "teile": [
+                2,
+                4,
+                5
+              ],
+              "schwerpunkt": "bild",
+              "prompt_version": "2026-11-26.1"
+            },
+            "skript_s": 2.5,
+            "bau_s": 400.6,
+            "pruefung_s": 18.6,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 3: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt drei Männer in einem Büro, was zwar zum Thema Gründer passen könnte, aber die genannte Szene der Namensfindung oder den Bezug zu 'NVision' und Toilettenpapier visualisiert es nicht.",
+              "Einstellung 4: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt eine weinende Frau, aber die Textstelle erklaert die Herkunft des Namens Nvidia von 'invidia' (lateinisch fuer Neid). Eine traurige Frau illustriert diesen Begriff nicht.",
+              "Einstellung 6: Bild passt nicht zum Sprechtext (3/10): Die rhetorische Frage 'So what came next?' dient als Übergang, aber die Person im Büro zeigt keinen direkten Bezug zur Investition in CUDA-Software.",
+              "Einstellung 7: Bild passt nicht zum Sprechtext (3/10): Die gesprochene Zeile erwähnt die Investition von über einer Milliarde Dollar in CUDA-Software. Zu sehen ist ein Mann, der am Computer arbeitet und zeichnet, was die spezifische Software-Investition oder das CUDA-Ökosystem nicht darstellt.",
+              "Offenes Problem (schwer): Das Bild zeigt drei Männer in einem Büro, was zwar zum Thema Gründer passen könnte, aber die genannte Szene der Namensfindung oder den Bezug zu 'NVision' und Toilettenpapier visualisiert es nicht. Korrektur: Eine historische Illustration oder Darstellung, die die Namensfindung für Nvidia oder den Konflict um den Namen NVision veranschaulicht.",
+              "Offenes Problem (schwer): Das Bild zeigt eine weinende Frau, aber die Textstelle erklaert die Herkunft des Namens Nvidia von 'invidia' (lateinisch fuer Neid). Eine traurige Frau illustriert diesen Begriff nicht. Korrektur: Eine historische Darstellung der Gruender im Restaurant oder eine Grafik, die den Namen Nvidia und dessen lateinischen Ursprung erklaert.",
+              "Offenes Problem (schwer): Die rhetorische Frage 'So what came next?' dient als Übergang, aber die Person im Büro zeigt keinen direkten Bezug zur Investition in CUDA-Software. Korrektur: Eine Darstellung von Entwicklern an Computern, die an CUDA-Software arbeiten oder Diagramme zu Investitionen zeigen.",
+              "Offenes Problem (schwer): Die gesprochene Zeile erwähnt die Investition von über einer Milliarde Dollar in CUDA-Software. Zu sehen ist ein Mann, der am Computer arbeitet und zeichnet, was die spezifische Software-Investition oder das CUDA-Ökosystem nicht darstellt. Korrektur: Ein passendes Bild würde Grafiken, Diagramme oder Software-Architekturen zur CUDA-Entwicklung oder Finanzierungsdaten zeigen."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 29.3,
+              "zeitmarken": 3.5,
+              "tempo": 1.471,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 7,
+              "stuecke_neu": 5,
+              "bilder_vereinfacht": 2,
+              "clips_und_stuecke": 302.3,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 12,
+                "motive": 12,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 48.8,
+              "gesamt": 398.9,
+              "videolaenge_s": 37.7,
+              "abschnitte_s": [
+                5.92,
+                4.51,
+                3.46,
+                4.83,
+                4.71,
+                9.29,
+                5.03
+              ],
+              "woerter": 101,
+              "clips": {
+                "witz": 2,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:10.43",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 2,
+                "einstellung": 3,
+                "gesprochen": "Naming it was the next fight. NVision was taken by Envision toilet paper.",
+                "fest": false,
+                "text": "Das Bild zeigt drei Männer in einem Büro, was zwar zum Thema Gründer passen könnte, aber die genannte Szene der Namensfindung oder den Bezug zu 'NVision' und Toilettenpapier visualisiert es nicht. Korrektur: Eine historische Illustration oder Darstellung, die die Namensfindung für Nvidia oder den Konflict um den Namen NVision veranschaulicht."
+              },
+              {
+                "zeit": "00:13.89",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 4,
+                "gesprochen": "Its name comes from invidia, Latin for envy.",
+                "fest": false,
+                "text": "Das Bild zeigt eine weinende Frau, aber die Textstelle erklaert die Herkunft des Namens Nvidia von 'invidia' (lateinisch fuer Neid). Eine traurige Frau illustriert diesen Begriff nicht. Korrektur: Eine historische Darstellung der Gruender im Restaurant oder eine Grafik, die den Namen Nvidia und dessen lateinischen Ursprung erklaert."
+              },
+              {
+                "zeit": "00:18.72",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 6,
+                "gesprochen": "So what came next?",
+                "fest": false,
+                "text": "Die rhetorische Frage 'So what came next?' dient als Übergang, aber die Person im Büro zeigt keinen direkten Bezug zur Investition in CUDA-Software. Korrektur: Eine Darstellung von Entwicklern an Computern, die an CUDA-Software arbeiten oder Diagramme zu Investitionen zeigen."
+              },
+              {
+                "zeit": "00:20.92",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 7,
+                "gesprochen": "Over a billion dollars went into CUDA software.",
+                "fest": false,
+                "text": "Die gesprochene Zeile erwähnt die Investition von über einer Milliarde Dollar in CUDA-Software. Zu sehen ist ein Mann, der am Computer arbeitet und zeichnet, was die spezifische Software-Investition oder das CUDA-Ökosystem nicht darstellt. Korrektur: Ein passendes Bild würde Grafiken, Diagramme oder Software-Architekturen zur CUDA-Entwicklung oder Finanzierungsdaten zeigen."
+              }
+            ],
+            "sekunden": 422.3,
+            "status": "geprueft",
+            "lernergebnis": {
+              "id": "50759594047-3",
+              "datum": "2026-12-21",
+              "vorher": null,
+              "nachher": null,
+              "vorher_gesperrt": true,
+              "nachher_gesperrt": true,
+              "sekunden": 422.3,
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 2
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 3
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 4
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 5
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "schwerpunkt": "bild",
+              "kategorien_vorher": {
+                "bild_passt": 2
+              },
+              "kategorien_nachher": {
+                "bild_passt": 2
+              },
+              "auswertbar": false,
+              "prompt_version": "2026-11-26.1",
+              "verbessert": false
+            }
+          },
+          {
+            "runde": 4,
+            "art": "korrektur",
+            "status": "korrekturgrenze",
+            "sekunden": 0.0
+          }
+        ],
+        "status": "gesendet",
+        "thema_eingabe": "Nvidia",
+        "grund": "",
+        "sekunden": 1513.2,
+        "upload_titel": "WHO QUIT FIRST? NVIDIA'S ODD START"
+      },
+      "ki_pruefung": {
+        "note": null,
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "staerken": [],
+        "probleme": [
+          {
+            "zeit": "00:10.43",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 2,
+            "einstellung": 3,
+            "gesprochen": "Naming it was the next fight. NVision was taken by Envision toilet paper.",
+            "fest": false,
+            "text": "Das Bild zeigt drei Männer in einem Büro, was zwar zum Thema Gründer passen könnte, aber die genannte Szene der Namensfindung oder den Bezug zu 'NVision' und Toilettenpapier visualisiert es nicht. Korrektur: Eine historische Illustration oder Darstellung, die die Namensfindung für Nvidia oder den Konflict um den Namen NVision veranschaulicht."
+          },
+          {
+            "zeit": "00:13.89",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 3,
+            "einstellung": 4,
+            "gesprochen": "Its name comes from invidia, Latin for envy.",
+            "fest": false,
+            "text": "Das Bild zeigt eine weinende Frau, aber die Textstelle erklaert die Herkunft des Namens Nvidia von 'invidia' (lateinisch fuer Neid). Eine traurige Frau illustriert diesen Begriff nicht. Korrektur: Eine historische Darstellung der Gruender im Restaurant oder eine Grafik, die den Namen Nvidia und dessen lateinischen Ursprung erklaert."
+          },
+          {
+            "zeit": "00:18.72",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 4,
+            "einstellung": 6,
+            "gesprochen": "So what came next?",
+            "fest": false,
+            "text": "Die rhetorische Frage 'So what came next?' dient als Übergang, aber die Person im Büro zeigt keinen direkten Bezug zur Investition in CUDA-Software. Korrektur: Eine Darstellung von Entwicklern an Computern, die an CUDA-Software arbeiten oder Diagramme zu Investitionen zeigen."
+          },
+          {
+            "zeit": "00:20.92",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 4,
+            "einstellung": 7,
+            "gesprochen": "Over a billion dollars went into CUDA software.",
+            "fest": false,
+            "text": "Die gesprochene Zeile erwähnt die Investition von über einer Milliarde Dollar in CUDA-Software. Zu sehen ist ein Mann, der am Computer arbeitet und zeichnet, was die spezifische Software-Investition oder das CUDA-Ökosystem nicht darstellt. Korrektur: Ein passendes Bild würde Grafiken, Diagramme oder Software-Architekturen zur CUDA-Entwicklung oder Finanzierungsdaten zeigen."
+          }
+        ],
+        "fazit": "Bild-Text-Pruefung nicht bestanden",
+        "technik": {
+          "dauer_s": 37.7,
+          "fps": 29.9,
+          "lufs": -11.1,
+          "befunde": []
+        },
+        "audio_pruefung": {
+          "ok": true,
+          "befunde": [],
+          "treffer": [
+            {
+              "von_s": 33.1,
+              "bis_s": 34.58,
+              "text": "like share and save this video",
+              "mittlere_wortwahrscheinlichkeit": 0.959
+            }
+          ],
+          "fenster": [
+            {
+              "name": "schluss",
+              "von_s": 17.700000000000003,
+              "bis_s": 38.2,
+              "erkannt": true
+            }
+          ],
+          "roh": {
+            "woerter": [
+              {
+                "w": "Three",
+                "s": 0.0,
+                "e": 0.16,
+                "p": 0.5878236293792725
+              },
+              {
+                "w": "founders,",
+                "s": 0.16,
+                "e": 0.54,
+                "p": 0.8963999152183533
+              },
+              {
+                "w": "one",
+                "s": 0.86,
+                "e": 1.08,
+                "p": 0.9691556096076965
+              },
+              {
+                "w": "diner",
+                "s": 1.08,
+                "e": 1.3,
+                "p": 0.5125265121459961
+              },
+              {
+                "w": "table,",
+                "s": 1.3,
+                "e": 1.66,
+                "p": 0.990406334400177
+              },
+              {
+                "w": "and",
+                "s": 1.88,
+                "e": 1.98,
+                "p": 0.9975402355194092
+              },
+              {
+                "w": "nobody",
+                "s": 1.98,
+                "e": 2.22,
+                "p": 0.9966198205947876
+              },
+              {
+                "w": "would",
+                "s": 2.22,
+                "e": 2.52,
+                "p": 0.993775486946106
+              },
+              {
+                "w": "quit.",
+                "s": 2.52,
+                "e": 2.72,
+                "p": 0.9962193369865417
+              },
+              {
+                "w": "So",
+                "s": 3.72,
+                "e": 4.08,
+                "p": 0.9521319270133972
+              },
+              {
+                "w": "who",
+                "s": 4.08,
+                "e": 4.22,
+                "p": 0.7302220463752747
+              },
+              {
+                "w": "finally",
+                "s": 4.22,
+                "e": 4.58,
+                "p": 0.9921655654907227
+              },
+              {
+                "w": "gave",
+                "s": 4.58,
+                "e": 4.94,
+                "p": 0.9920446872711182
+              },
+              {
+                "w": "in?",
+                "s": 4.94,
+                "e": 5.24,
+                "p": 0.9938866496086121
+              },
+              {
+                "w": "Wong's",
+                "s": 5.82,
+                "e": 6.12,
+                "p": 0.5753329023718834
+              },
+              {
+                "w": "wife",
+                "s": 6.12,
+                "e": 6.26,
+                "p": 0.998302698135376
+              },
+              {
+                "w": "didn't",
+                "s": 6.26,
+                "e": 6.54,
+                "p": 0.9929986000061035
+              },
+              {
+                "w": "want",
+                "s": 6.54,
+                "e": 6.64,
+                "p": 0.9944296479225159
+              },
+              {
+                "w": "him",
+                "s": 6.64,
+                "e": 6.74,
+                "p": 0.9991493225097656
+              },
+              {
+                "w": "quitting",
+                "s": 6.74,
+                "e": 6.92,
+                "p": 0.9977261424064636
+              },
+              {
+                "w": "LSI",
+                "s": 6.92,
+                "e": 7.42,
+                "p": 0.8993087708950043
+              },
+              {
+                "w": "unless",
+                "s": 7.42,
+                "e": 7.84,
+                "p": 0.6107268333435059
+              },
+              {
+                "w": "Malachowski",
+                "s": 7.84,
+                "e": 8.24,
+                "p": 0.843248705069224
+              },
+              {
+                "w": "quit",
+                "s": 8.24,
+                "e": 8.48,
+                "p": 0.46270716190338135
+              },
+              {
+                "w": "son.",
+                "s": 8.48,
+                "e": 8.64,
+                "p": 0.686376690864563
+              },
+              {
+                "w": "Malachowski's",
+                "s": 9.04,
+                "e": 9.52,
+                "p": 0.9894573986530304
+              },
+              {
+                "w": "wife",
+                "s": 9.52,
+                "e": 9.7,
+                "p": 0.9991010427474976
+              },
+              {
+                "w": "agreed,",
+                "s": 9.7,
+                "e": 9.96,
+                "p": 0.9979680180549622
+              },
+              {
+                "w": "naming",
+                "s": 10.44,
+                "e": 10.56,
+                "p": 0.9864957928657532
+              },
+              {
+                "w": "it",
+                "s": 10.56,
+                "e": 10.7,
+                "p": 0.9969005584716797
+              },
+              {
+                "w": "was",
+                "s": 10.7,
+                "e": 10.86,
+                "p": 0.9414594769477844
+              },
+              {
+                "w": "the",
+                "s": 10.86,
+                "e": 10.98,
+                "p": 0.9455210566520691
+              },
+              {
+                "w": "next",
+                "s": 10.98,
+                "e": 11.1,
+                "p": 0.9637302756309509
+              },
+              {
+                "w": "fight.",
+                "s": 11.1,
+                "e": 11.32,
+                "p": 0.9882152080535889
+              },
+              {
+                "w": "Envision",
+                "s": 11.76,
+                "e": 11.94,
+                "p": 0.8681495189666748
+              },
+              {
+                "w": "was",
+                "s": 11.94,
+                "e": 12.3,
+                "p": 0.9900159239768982
+              },
+              {
+                "w": "taken",
+                "s": 12.3,
+                "e": 12.46,
+                "p": 0.9977078437805176
+              },
+              {
+                "w": "by",
+                "s": 12.46,
+                "e": 12.8,
+                "p": 0.9979789853096008
+              },
+              {
+                "w": "Envision",
+                "s": 12.8,
+                "e": 13.06,
+                "p": 0.9929253160953522
+              },
+              {
+                "w": "Toilet",
+                "s": 13.06,
+                "e": 13.36,
+                "p": 0.405542328953743
+              },
+              {
+                "w": "Paper.",
+                "s": 13.36,
+                "e": 13.48,
+                "p": 0.4368847906589508
+              },
+              {
+                "w": "His",
+                "s": 13.92,
+                "e": 13.96,
+                "p": 0.6826496720314026
+              },
+              {
+                "w": "name",
+                "s": 13.96,
+                "e": 14.08,
+                "p": 0.9989650249481201
+              },
+              {
+                "w": "comes",
+                "s": 14.08,
+                "e": 14.32,
+                "p": 0.9936655163764954
+              },
+              {
+                "w": "from",
+                "s": 14.32,
+                "e": 14.48,
+                "p": 0.9988899827003479
+              },
+              {
+                "w": "Nvidia,",
+                "s": 14.48,
+                "e": 14.74,
+                "p": 0.4679100215435028
+              },
+              {
+                "w": "Latin",
+                "s": 14.96,
+                "e": 15.12,
+                "p": 0.9307908415794373
+              },
+              {
+                "w": "for",
+                "s": 15.12,
+                "e": 15.36,
+                "p": 0.4731186330318451
+              },
+              {
+                "w": "Envy.",
+                "s": 15.36,
+                "e": 15.6,
+                "p": 0.7089496552944183
+              },
+              {
+                "w": "Of",
+                "s": 16.3,
+                "e": 16.32,
+                "p": 0.9771658182144165
+              },
+              {
+                "w": "70",
+                "s": 16.32,
+                "e": 16.56,
+                "p": 0.949544370174408
+              },
+              {
+                "w": "startups,",
+                "s": 16.56,
+                "e": 16.98,
+                "p": 0.7852027416229248
+              },
+              {
+                "w": "only",
+                "s": 17.44,
+                "e": 17.68,
+                "p": 0.9944604635238647
+              },
+              {
+                "w": "two",
+                "s": 17.68,
+                "e": 17.86,
+                "p": 0.9479515552520752
+              },
+              {
+                "w": "survived.",
+                "s": 17.86,
+                "e": 18.2,
+                "p": 0.9928200840950012
+              },
+              {
+                "w": "So",
+                "s": 19.26,
+                "e": 19.36,
+                "p": 0.9854047894477844
+              },
+              {
+                "w": "what",
+                "s": 19.36,
+                "e": 19.56,
+                "p": 0.9454749226570129
+              },
+              {
+                "w": "came",
+                "s": 19.56,
+                "e": 19.72,
+                "p": 0.9987823367118835
+              },
+              {
+                "w": "next?",
+                "s": 19.72,
+                "e": 20.02,
+                "p": 0.9987039566040039
+              },
+              {
+                "w": "Over",
+                "s": 20.92,
+                "e": 20.96,
+                "p": 0.9866450428962708
+              },
+              {
+                "w": "a",
+                "s": 20.96,
+                "e": 21.1,
+                "p": 0.9124947190284729
+              },
+              {
+                "w": "billion",
+                "s": 21.1,
+                "e": 21.34,
+                "p": 0.9980286955833435
+              },
+              {
+                "w": "dollars",
+                "s": 21.34,
+                "e": 21.78,
+                "p": 0.9896990656852722
+              },
+              {
+                "w": "went",
+                "s": 21.78,
+                "e": 22.16,
+                "p": 0.9729291796684265
+              },
+              {
+                "w": "into",
+                "s": 22.16,
+                "e": 22.36,
+                "p": 0.9961230158805847
+              },
+              {
+                "w": "cuter",
+                "s": 22.36,
+                "e": 22.68,
+                "p": 0.49021030962467194
+              },
+              {
+                "w": "software.",
+                "s": 22.68,
+                "e": 22.84,
+                "p": 0.9978158473968506
+              },
+              {
+                "w": "By",
+                "s": 23.78,
+                "e": 23.86,
+                "p": 0.9971352815628052
+              },
+              {
+                "w": "2025,",
+                "s": 23.86,
+                "e": 24.14,
+                "p": 0.9964209794998169
+              },
+              {
+                "w": "it",
+                "s": 25.42,
+                "e": 25.58,
+                "p": 0.9977669715881348
+              },
+              {
+                "w": "controlled",
+                "s": 25.58,
+                "e": 25.82,
+                "p": 0.9949358701705933
+              },
+              {
+                "w": "over",
+                "s": 25.82,
+                "e": 26.18,
+                "p": 0.9990699887275696
+              },
+              {
+                "w": "80",
+                "s": 26.18,
+                "e": 26.42,
+                "p": 0.9844357967376709
+              },
+              {
+                "w": "%",
+                "s": 26.42,
+                "e": 26.84,
+                "p": 0.8454640507698059
+              },
+              {
+                "w": "of",
+                "s": 26.84,
+                "e": 27.22,
+                "p": 0.9982007741928101
+              },
+              {
+                "w": "AI",
+                "s": 27.22,
+                "e": 27.42,
+                "p": 0.9621050953865051
+              },
+              {
+                "w": "model",
+                "s": 27.42,
+                "e": 27.78,
+                "p": 0.7117152810096741
+              },
+              {
+                "w": "GPUs.",
+                "s": 27.78,
+                "e": 28.06,
+                "p": 0.9540192484855652
+              },
+              {
+                "w": "The",
+                "s": 28.7,
+                "e": 29.26,
+                "p": 0.6498678922653198
+              },
+              {
+                "w": "Dyna",
+                "s": 29.26,
+                "e": 29.82,
+                "p": 0.6393513083457947
+              },
+              {
+                "w": "deadlock",
+                "s": 29.82,
+                "e": 30.16,
+                "p": 0.7110482603311539
+              },
+              {
+                "w": "ended",
+                "s": 30.16,
+                "e": 30.54,
+                "p": 0.9752145409584045
+              },
+              {
+                "w": "when",
+                "s": 30.54,
+                "e": 30.94,
+                "p": 0.9975641965866089
+              },
+              {
+                "w": "preem",
+                "s": 30.94,
+                "e": 31.24,
+                "p": 0.4588979557156563
+              },
+              {
+                "w": "resigned",
+                "s": 31.24,
+                "e": 31.62,
+                "p": 0.9875285625457764
+              },
+              {
+                "w": "first.",
+                "s": 31.62,
+                "e": 32.02,
+                "p": 0.9917768239974976
+              },
+              {
+                "w": "Be",
+                "s": 32.7,
+                "e": 32.76,
+                "p": 0.9921179413795471
+              },
+              {
+                "w": "sure",
+                "s": 32.76,
+                "e": 32.96,
+                "p": 0.999015212059021
+              },
+              {
+                "w": "to",
+                "s": 32.96,
+                "e": 33.1,
+                "p": 0.9931348562240601
+              },
+              {
+                "w": "like,",
+                "s": 33.1,
+                "e": 33.28,
+                "p": 0.9587327837944031
+              },
+              {
+                "w": "share",
+                "s": 33.46,
+                "e": 33.66,
+                "p": 0.9965357780456543
+              },
+              {
+                "w": "and",
+                "s": 33.66,
+                "e": 33.9,
+                "p": 0.8265698552131653
+              },
+              {
+                "w": "save",
+                "s": 33.9,
+                "e": 34.12,
+                "p": 0.9905880689620972
+              },
+              {
+                "w": "this",
+                "s": 34.12,
+                "e": 34.32,
+                "p": 0.9831772446632385
+              },
+              {
+                "w": "video,",
+                "s": 34.32,
+                "e": 34.58,
+                "p": 0.9982185959815979
+              },
+              {
+                "w": "which",
+                "s": 34.98,
+                "e": 35.04,
+                "p": 0.9897691011428833
+              },
+              {
+                "w": "company",
+                "s": 35.04,
+                "e": 35.38,
+                "p": 0.9947943091392517
+              },
+              {
+                "w": "next,",
+                "s": 35.38,
+                "e": 35.68,
+                "p": 0.912075936794281
+              },
+              {
+                "w": "comment",
+                "s": 36.18,
+                "e": 36.34,
+                "p": 0.9783635139465332
+              },
+              {
+                "w": "and",
+                "s": 36.34,
+                "e": 36.66,
+                "p": 0.99017733335495
+              },
+              {
+                "w": "follow",
+                "s": 36.66,
+                "e": 36.86,
+                "p": 0.9977431297302246
+              },
+              {
+                "w": "for",
+                "s": 36.86,
+                "e": 37.18,
+                "p": 0.9896934628486633
+              },
+              {
+                "w": "more.",
+                "s": 37.18,
+                "e": 37.38,
+                "p": 0.9992651343345642
+              }
+            ],
+            "dauer_s": 37.6533125,
+            "sprache": "en"
+          },
+          "roh_key": "f066632aefbf277c039fd583d7e02bc5304be17e09fa0f35af325b5f1aaf2194",
+          "wiederverwendet": false,
+          "bibliothek_version": "1.2.1",
+          "erkennungsmodell": "base.en",
+          "einzelpruefungen": [
+            {
+              "modell": "base.en",
+              "ok": true,
+              "befunde": []
+            }
+          ],
+          "version": 1,
+          "video_sha256": "d69560011d362ac4788bad8471f556bb98217a54bfcbe7aff7698861a20a8e40",
+          "einstellungen": {
+            "modell": "base.en",
+            "device": "cpu",
+            "compute_type": "int8",
+            "language": "en",
+            "word_timestamps": true,
+            "vad_filter": true,
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "beam_size": 5
+          },
+          "videoformat": "short",
+          "dauer_s": 37.7,
+          "methode": "Unveraendertes ASR-Rohtranskript der fertigen MP4; keine Skriptangleichung"
+        },
+        "bildpruefung": {
+          "befunde": [],
+          "einstellungen": 12,
+          "motive": 12,
+          "motive_min": 8
+        },
+        "bildbezug": {
+          "version": "2026-10-15.1",
+          "video_sha256": "d69560011d362ac4788bad8471f556bb98217a54bfcbe7aff7698861a20a8e40",
+          "videoformat": "short",
+          "ok": false,
+          "pruefung": [
+            {
+              "index": 0,
+              "gesehen": "Vier Personen (drei Männer, eine Frau) sitzen in einem Diner an einem Tisch und trinken Kaffee, während Text wie 'NVIDIA'S ODD START' und 'DINER TABLE AND' eingeblendet ist.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die sichtbaren Personen an einem Diner-Tisch passen direkt zur Erzählung über die Gründer am Diner-Tisch, auch wenn vier statt drei Personen dargestellt sind, erfüllt es den Zweck der Szene.",
+              "erforderliches_bild": ""
+            },
+            {
+              "index": 1,
+              "gesehen": "In einem Diner sitzt eine Frau mit einer Kaffeetasse, ein Mann hält verzweifelt die Hände vor das Gesicht, und ein anderer Mann sitzt mit verschränkten Armen und einem leichten Lächeln daneben.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die rhetorische Übergangsfrage passt zu der Szene, die drei Personen an einem Diner-Tisch im Dialog zeigt.",
+              "erforderliches_bild": ""
+            },
+            {
+              "index": 3,
+              "gesehen": "Drei Geschäftsleute bzw. Männer sitzen in einem Büro an einem Tisch vor einer weißen Tafel und unterhalten sich.",
+              "note": 3,
+              "passt": false,
+              "grund": "Das Bild zeigt drei Männer in einem Büro, was zwar zum Thema Gründer passen könnte, aber die genannte Szene der Namensfindung oder den Bezug zu 'NVision' und Toilettenpapier visualisiert es nicht.",
+              "erforderliches_bild": "Eine historische Illustration oder Darstellung, die die Namensfindung für Nvidia oder den Konflict um den Namen NVision veranschaulicht."
+            },
+            {
+              "index": 4,
+              "gesehen": "Eine weinende Frau in einer Kuche mit Blumentapete.",
+              "note": 2,
+              "passt": false,
+              "grund": "Das Bild zeigt eine weinende Frau, aber die Textstelle erklaert die Herkunft des Namens Nvidia von 'invidia' (lateinisch fuer Neid). Eine traurige Frau illustriert diesen Begriff nicht.",
+              "erforderliches_bild": "Eine historische Darstellung der Gruender im Restaurant oder eine Grafik, die den Namen Nvidia und dessen lateinischen Ursprung erklaert."
+            },
+            {
+              "index": 5,
+              "gesehen": "Ein Mann und eine Frau in Karohemden stehen in einem kargen Kellerraum mit Spindwänden, ein kleiner Röhrenmonitor im Hintergrund, darüber ein eingeblendeter Titel mit der Zahl 70 und Startups.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die Zahl 70 und das Start-up-Thema in der Erzählung werden durch die im Bild dargestellten Gründer und die Zahl im Titel gut illustriert.",
+              "erforderliches_bild": ""
+            },
+            {
+              "index": 6,
+              "gesehen": "Ein Mann mit Hut und Anzug steht in einem Raum vor Computermonitoren und sieht in die Kamera.",
+              "note": 3,
+              "passt": false,
+              "grund": "Die rhetorische Frage 'So what came next?' dient als Übergang, aber die Person im Büro zeigt keinen direkten Bezug zur Investition in CUDA-Software.",
+              "erforderliches_bild": "Eine Darstellung von Entwicklern an Computern, die an CUDA-Software arbeiten oder Diagramme zu Investitionen zeigen."
+            },
+            {
+              "index": 7,
+              "gesehen": "Ein Mann sitzt an einem Holztisch, trägt ein helles Hemd, arbeitet an einem Computermonitor mit grafischen Darstellungen und Linienstrukturen und schreibt mit einem Stift auf Papier.",
+              "note": 3,
+              "passt": false,
+              "grund": "Die gesprochene Zeile erwähnt die Investition von über einer Milliarde Dollar in CUDA-Software. Zu sehen ist ein Mann, der am Computer arbeitet und zeichnet, was die spezifische Software-Investition oder das CUDA-Ökosystem nicht darstellt.",
+              "erforderliches_bild": "Ein passendes Bild würde Grafiken, Diagramme oder Software-Architekturen zur CUDA-Entwicklung oder Finanzierungsdaten zeigen."
+            },
+            {
+              "index": 9,
+              "gesehen": "Ein Mann im grauen Anzug, mit Hut und Krawatte, sitzt an einem Diner-Tisch mit roter Lederbank und schaut ernst in die Kamera.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die gesprochene Textzeile behandelt den Ausweg aus der Diner-Sackgasse; das Bild zeigt passend einen Mann in genau diesem Diner-Setting am Tisch.",
+              "erforderliches_bild": ""
+            }
+          ],
+          "befunde": [
+            "Einstellung 3: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt drei Männer in einem Büro, was zwar zum Thema Gründer passen könnte, aber die genannte Szene der Namensfindung oder den Bezug zu 'NVision' und Toilettenpapier visualisiert es nicht.",
+            "Einstellung 4: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt eine weinende Frau, aber die Textstelle erklaert die Herkunft des Namens Nvidia von 'invidia' (lateinisch fuer Neid). Eine traurige Frau illustriert diesen Begriff nicht.",
+            "Einstellung 6: Bild passt nicht zum Sprechtext (3/10): Die rhetorische Frage 'So what came next?' dient als Übergang, aber die Person im Büro zeigt keinen direkten Bezug zur Investition in CUDA-Software.",
+            "Einstellung 7: Bild passt nicht zum Sprechtext (3/10): Die gesprochene Zeile erwähnt die Investition von über einer Milliarde Dollar in CUDA-Software. Zu sehen ist ein Mann, der am Computer arbeitet und zeichnet, was die spezifische Software-Investition oder das CUDA-Ökosystem nicht darstellt."
+          ],
+          "modelle": [
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest"
+          ],
+          "einstellungen": 12,
+          "ausgenommen": [
+            10,
+            11
+          ],
+          "vorgeprueft": [
+            2,
+            8
+          ],
+          "zitat_belegt": []
+        },
+        "bildbezug_pflicht": true,
+        "video_sha256": "d69560011d362ac4788bad8471f556bb98217a54bfcbe7aff7698861a20a8e40",
+        "prompt_version": "2026-11-26.1"
+      },
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [],
+        "modell": "gemini-3.5-flash-lite",
+        "zweitpruefer_modell": "openai/gpt-oss-120b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

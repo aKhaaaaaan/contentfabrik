@@ -1,23 +1,5 @@
 [
   {
-    "id": "44266588529",
-    "kanal": "business-origin-stories",
-    "datum": "2026-11-18",
-    "runden": [
-      {
-        "runde": 1,
-        "art": "produktion",
-        "status": "anbieterpause",
-        "exitcode": 4,
-        "grund": "Kostenloses KI-Kontingent aufgebraucht (Anbieter gesperrt): Textanbieter lieferte keine nutzbare Antwort: Groq voruebergehend gesperrt: HTTP429; Serverfrist 1000s",
-        "sekunden": 123.0
-      }
-    ],
-    "status": "gesperrt",
-    "grund": "Kostenloses KI-Kontingent aufgebraucht (Anbieter gesperrt): Textanbieter lieferte keine nutzbare Antwort: Groq voruebergehend gesperrt: HTTP429; Serverfrist 1000s",
-    "sekunden": 123.1
-  },
-  {
     "id": "44287741498",
     "kanal": "business-origin-stories",
     "datum": "2026-11-18",
@@ -21356,5 +21338,268 @@
     "grund": "",
     "sekunden": 2019.5,
     "upload_titel": "Comcast – FROM 5 CHANNELS TO 22 MILLION SUBSCRIBERS"
+  },
+  {
+    "id": "51009988519",
+    "kanal": "business-origin-stories",
+    "datum": "2026-12-22",
+    "runden": [
+      {
+        "runde": 1,
+        "art": "bau_fortsetzen",
+        "skript_s": 0.0,
+        "bau_s": 588.4,
+        "baufehler": "ValueError: Phase 6, Einstellung 12: kein passendes Hauptbild; kein Hintergrundersatz",
+        "status": "baufehler",
+        "sekunden": 589.5
+      },
+      {
+        "runde": 2,
+        "art": "bau_fortsetzen",
+        "skript_s": 0.0,
+        "bau_s": 270.7,
+        "pruefung_s": 82.1,
+        "note": null,
+        "sperrgruende": [
+          "Video-Note fehlt oder ist ungueltig",
+          "Video-Bewertung hook fehlt oder ist ungueltig",
+          "Video-bild_passt 2/10 unter 7/10",
+          "Video-Bewertung dynamik fehlt oder ist ungueltig",
+          "Video-Bewertung text fehlt oder ist ungueltig",
+          "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+          "Video-Bewertung tempo fehlt oder ist ungueltig",
+          "Video-Bewertung inhalt fehlt oder ist ungueltig",
+          "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+          "Video-Bewertung regeln fehlt oder ist ungueltig",
+          "Video-Bewertung story fehlt oder ist ungueltig",
+          "Einstellung 4: Bild passt nicht zum Sprechtext (3/10): Die gesprochenen Worte erwähnen die Suche nach einer Person mit bestimmter Vision und ingenieurtechnischen Fähigkeiten, aber das Bild zeigt nur zwei Männer in einem Büro ohne Bezug zum konkreten Einstellungsprozess der Gründer.",
+          "Einstellung 5: Bild passt nicht zum Sprechtext (2/10): Die Szene zeigt einen leeren Stuhl, der vage auf den unbesetzten CEO-Posten verweist, aber die konkrete Handlung der Zurückweisung von Kandidaten oder das offene Jobangebot wird nicht visuell erklärt.",
+          "Einstellung 6: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt lediglich eine stilisierte Illustration eines Mannes und Textlogos, aber weder Michael Moritz noch eine visuelle Darstellung der angedrohten Rückzahlung.",
+          "Einstellung 7: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich das Gesicht eines Mannes (möglicherweise Eric Schmidt), stellt jedoch nicht die konkrete Handlung der Namensnennung oder den Vorschlag durch John Doerr dar.",
+          "Einstellung 8: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt zwar eine gemalte Darstellung von Eric Schmidt, aber die bloße Abbildung eines Gesichts erklärt die in der Narration erwähnte mangelnde Begeisterung oder den inneren Widerstand gegenüber dem Jobantritt nicht visuell.",
+          "Einstellung 9: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine Gruppe von Geschäftsleuten, aber nicht die spezifische Übergabe oder Übernahme der CEO-Position von Eric Schmidt im Jahr 2001.",
+          "Einstellung 10: Bild passt nicht zum Sprechtext (3/10): Die gesprochene Phase erwähnt das Kaufen von Aktien im Wert von 1 Million, während die Illustration lediglich einen Händedruck zeigt.",
+          "Offenes Problem (schwer): Die gesprochenen Worte erwähnen die Suche nach einer Person mit bestimmter Vision und ingenieurtechnischen Fähigkeiten, aber das Bild zeigt nur zwei Männer in einem Büro ohne Bezug zum konkreten Einstellungsprozess der Gründer. Korrektur: Ein historisches Foto oder eine Darstellung von Investoren und den Google-Gründern Larry Page und Sergey Brin während der Personalsuche.",
+          "Offenes Problem (schwer): Die Szene zeigt einen leeren Stuhl, der vage auf den unbesetzten CEO-Posten verweist, aber die konkrete Handlung der Zurückweisung von Kandidaten oder das offene Jobangebot wird nicht visuell erklärt. Korrektur: Eine historische Darstellung von mehreren potenziellen CEO-Kandidaten, die abgelehnt wurden, oder ein leerer Konferenztisch mit Unterlagen.",
+          "Offenes Problem (schwer): Das Bild zeigt lediglich eine stilisierte Illustration eines Mannes und Textlogos, aber weder Michael Moritz noch eine visuelle Darstellung der angedrohten Rückzahlung. Korrektur: Ein Foto von Michael Moritz oder eine grafische Darstellung, die die Drohung einer Rückzahlung symbolisiert.",
+          "Offenes Problem (schwer): Das Bild zeigt lediglich das Gesicht eines Mannes (möglicherweise Eric Schmidt), stellt jedoch nicht die konkrete Handlung der Namensnennung oder den Vorschlag durch John Doerr dar. Korrektur: Ein historisches Foto oder eine Darstellung von John Doerr zusammen mit Eric Schmidt im Jahr 2001.",
+          "Offenes Problem (schwer): Das Bild zeigt zwar eine gemalte Darstellung von Eric Schmidt, aber die bloße Abbildung eines Gesichts erklärt die in der Narration erwähnte mangelnde Begeisterung oder den inneren Widerstand gegenüber dem Jobantritt nicht visuell. Korrektur: Eine historische Illustration oder Szene, die die zögerliche Haltung von Eric Schmidt bei den Verhandlungen oder ein skeptisches Treffen darstellt.",
+          "Offenes Problem (schwer): Das Bild zeigt eine Gruppe von Geschäftsleuten, aber nicht die spezifische Übergabe oder Übernahme der CEO-Position von Eric Schmidt im Jahr 2001. Korrektur: Eine historische oder illustrative Darstellung von Eric Schmidt, der im Jahr 2001 als CEO bei Google beginnt.",
+          "Offenes Problem (schwer): Die gesprochene Phase erwähnt das Kaufen von Aktien im Wert von 1 Million, während die Illustration lediglich einen Händedruck zeigt. Korrektur: Eine Illustration, die das Unterzeichnen von Aktienkaufverträgen oder den Erwerb von Aktien zeigt."
+        ],
+        "messung": {
+          "stimme_wiederverwendet": false,
+          "erzaehlstimme": "kokoro:bm_george",
+          "stimme": 47.1,
+          "zeitmarken": 4.1,
+          "tempo": 1.5,
+          "stimme_ersatz": false,
+          "stuecke_wiederverwendet": 10,
+          "stuecke_neu": 4,
+          "clips_und_stuecke": 166.5,
+          "bildpruefung": {
+            "befunde": [],
+            "einstellungen": 14,
+            "motive": 14,
+            "motive_min": 7
+          },
+          "effekte": 10,
+          "rendern": 52.2,
+          "gesamt": 270.2,
+          "videolaenge_s": 39.3,
+          "abschnitte_s": [
+            7.14,
+            3.24,
+            4.66,
+            4.16,
+            5.21,
+            9.96,
+            4.96
+          ],
+          "woerter": 98,
+          "clips": {
+            "witz": 1,
+            "archiv": 0
+          }
+        },
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "probleme": [
+          {
+            "zeit": "00:13.08",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 2,
+            "einstellung": 4,
+            "gesprochen": "They wanted similar vision and engineering skill.",
+            "fest": false,
+            "text": "Die gesprochenen Worte erwähnen die Suche nach einer Person mit bestimmter Vision und ingenieurtechnischen Fähigkeiten, aber das Bild zeigt nur zwei Männer in einem Büro ohne Bezug zum konkreten Einstellungsprozess der Gründer. Korrektur: Ein historisches Foto oder eine Darstellung von Investoren und den Google-Gründern Larry Page und Sergey Brin während der Personalsuche."
+          },
+          {
+            "zeit": "00:15.04",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 3,
+            "einstellung": 5,
+            "gesprochen": "Those rejections left the job open.",
+            "fest": false,
+            "text": "Die Szene zeigt einen leeren Stuhl, der vage auf den unbesetzten CEO-Posten verweist, aber die konkrete Handlung der Zurückweisung von Kandidaten oder das offene Jobangebot wird nicht visuell erklärt. Korrektur: Eine historische Darstellung von mehreren potenziellen CEO-Kandidaten, die abgelehnt wurden, oder ein leerer Konferenztisch mit Unterlagen."
+          },
+          {
+            "zeit": "00:16.82",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 3,
+            "einstellung": 6,
+            "gesprochen": "Sequoia's Michael Moritz threatened to demand repayment.",
+            "fest": false,
+            "text": "Das Bild zeigt lediglich eine stilisierte Illustration eines Mannes und Textlogos, aber weder Michael Moritz noch eine visuelle Darstellung der angedrohten Rückzahlung. Korrektur: Ein Foto von Michael Moritz oder eine grafische Darstellung, die die Drohung einer Rückzahlung symbolisiert."
+          },
+          {
+            "zeit": "00:19.20",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 4,
+            "einstellung": 7,
+            "gesprochen": "John Doerr proposed Eric Schmidt.",
+            "fest": false,
+            "text": "Das Bild zeigt lediglich das Gesicht eines Mannes (möglicherweise Eric Schmidt), stellt jedoch nicht die konkrete Handlung der Namensnennung oder den Vorschlag durch John Doerr dar. Korrektur: Ein historisches Foto oder eine Darstellung von John Doerr zusammen mit Eric Schmidt im Jahr 2001."
+          },
+          {
+            "zeit": "00:21.22",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 4,
+            "einstellung": 8,
+            "gesprochen": "But Schmidt wasn't initially enthusiastic about joining.",
+            "fest": false,
+            "text": "Das Bild zeigt zwar eine gemalte Darstellung von Eric Schmidt, aber die bloße Abbildung eines Gesichts erklärt die in der Narration erwähnte mangelnde Begeisterung oder den inneren Widerstand gegenüber dem Jobantritt nicht visuell. Korrektur: Eine historische Illustration oder Szene, die die zögerliche Haltung von Eric Schmidt bei den Verhandlungen oder ein skeptisches Treffen darstellt."
+          },
+          {
+            "zeit": "00:24.40",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 5,
+            "einstellung": 9,
+            "gesprochen": "In 2001, Schmidt became CEO and",
+            "fest": false,
+            "text": "Das Bild zeigt eine Gruppe von Geschäftsleuten, aber nicht die spezifische Übergabe oder Übernahme der CEO-Position von Eric Schmidt im Jahr 2001. Korrektur: Eine historische oder illustrative Darstellung von Eric Schmidt, der im Jahr 2001 als CEO bei Google beginnt."
+          },
+          {
+            "zeit": "00:27.64",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 5,
+            "einstellung": 10,
+            "gesprochen": "agreed to buy $1 million in preferred stock.",
+            "fest": false,
+            "text": "Die gesprochene Phase erwähnt das Kaufen von Aktien im Wert von 1 Million, während die Illustration lediglich einen Händedruck zeigt. Korrektur: Eine Illustration, die das Unterzeichnen von Aktienkaufverträgen oder den Erwerb von Aktien zeigt."
+          }
+        ],
+        "sekunden": 353.4,
+        "status": "geprueft"
+      },
+      {
+        "runde": 3,
+        "art": "korrektur",
+        "plan": {
+          "aktionen": [
+            {
+              "art": "bild",
+              "variante": "illustration",
+              "index": 2
+            },
+            {
+              "art": "bild",
+              "variante": "illustration",
+              "index": 3
+            },
+            {
+              "art": "bild",
+              "variante": "illustration",
+              "index": 4
+            },
+            {
+              "art": "bild",
+              "variante": "illustration",
+              "index": 5
+            }
+          ],
+          "einstellungen": {
+            "stimme": "bm_george",
+            "tempo": 1.05,
+            "untertitel_profil": "ruhig",
+            "musik_pegel": null,
+            "effekt_pegel": null
+          },
+          "offen": [],
+          "teile": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "schwerpunkt": "bild",
+          "prompt_version": "2026-11-26.1"
+        },
+        "skript_s": 3.5,
+        "bau_s": 340.1,
+        "baufehler": "ValueError: Phase 4, Einstellung 7: kein passendes Hauptbild; kein Hintergrundersatz",
+        "status": "baufehler",
+        "sekunden": 344.2,
+        "lernergebnis": {
+          "id": "51009988519-3",
+          "datum": "2026-12-22",
+          "vorher": null,
+          "nachher": null,
+          "vorher_gesperrt": true,
+          "nachher_gesperrt": true,
+          "sekunden": 344.3,
+          "aktionen": [
+            {
+              "art": "bild",
+              "variante": "illustration",
+              "index": 2
+            },
+            {
+              "art": "bild",
+              "variante": "illustration",
+              "index": 3
+            },
+            {
+              "art": "bild",
+              "variante": "illustration",
+              "index": 4
+            },
+            {
+              "art": "bild",
+              "variante": "illustration",
+              "index": 5
+            }
+          ],
+          "einstellungen": {
+            "stimme": "bm_george",
+            "tempo": 1.05,
+            "untertitel_profil": "ruhig",
+            "musik_pegel": null,
+            "effekt_pegel": null
+          },
+          "schwerpunkt": "bild",
+          "kategorien_vorher": {
+            "bild_passt": 2
+          },
+          "kategorien_nachher": {},
+          "auswertbar": false,
+          "prompt_version": "2026-11-26.1",
+          "verbessert": false
+        }
+      }
+    ],
+    "status": "gesendet",
+    "thema_eingabe": "Google",
+    "grund": "",
+    "sekunden": 1327.2,
+    "upload_titel": "HIRE A CEO, OR ELSE? GOOGLE'S $12.5M THREAT"
   }
 ]

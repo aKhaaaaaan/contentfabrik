@@ -1,31 +1,5 @@
 [
   {
-    "id": "44266588529",
-    "kanal": "ai-tools-explained",
-    "datum": "2026-11-18",
-    "runden": [
-      {
-        "runde": 1,
-        "art": "produktion",
-        "status": "anbieterpause",
-        "exitcode": 4,
-        "grund": "Kostenloses KI-Kontingent aufgebraucht (Anbieter gesperrt): Textanbieter lieferte keine nutzbare Antwort: Groq voruebergehend gesperrt: HTTP429; Serverfrist 1041s",
-        "sekunden": 105.2
-      },
-      {
-        "runde": 2,
-        "art": "produktion",
-        "status": "anbieterpause",
-        "exitcode": 4,
-        "grund": "Kostenloses KI-Kontingent aufgebraucht (Anbieter gesperrt): Textanbieter lieferte keine nutzbare Antwort: Groq voruebergehend gesperrt: HTTP429; Serverfrist 1041s",
-        "sekunden": 30.3
-      }
-    ],
-    "status": "gesperrt",
-    "grund": "Kostenloses KI-Kontingent aufgebraucht (Anbieter gesperrt): Textanbieter lieferte keine nutzbare Antwort: Groq voruebergehend gesperrt: HTTP429; Serverfrist 1041s",
-    "sekunden": 135.9
-  },
-  {
     "id": "44287741498",
     "kanal": "ai-tools-explained",
     "datum": "2026-11-18",
@@ -13112,5 +13086,36 @@
     "grund": "Faktenpruefung nicht bestanden",
     "sekunden": 206.6,
     "upload_titel": "Calmer Client Replies: ChatGPT Reply Basics | AI Tool #73"
+  },
+  {
+    "id": "51125569874",
+    "kanal": "ai-tools-explained",
+    "datum": "2026-12-22",
+    "runden": [
+      {
+        "runde": 1,
+        "art": "produktion",
+        "status": "skriptfehler",
+        "exitcode": 2,
+        "grund": "Faktenpruefung nicht bestanden",
+        "sperrgruende": [
+          "Faktenpruefung fehlt oder ist nicht bestanden",
+          "Skript-Note fehlt oder ist ungueltig",
+          "Skript-Einzelbewertungen fehlen"
+        ],
+        "story_note": null,
+        "story_schwaechen": [],
+        "skript_probleme": [
+          "Draft too long? Prompt 1: \"Shorten it.\" Nobody ordered a logo trilogy. - The source text for prompt engineering (\"Be clear and specific\", \"Iterative refinement\", \"Requesting a different tone\") does not contain the specific prompts \"Shorten it.\" or \"Make it friendly.\" as official or recommended prompts from OpenAI, but rather general advice on iterative refinement and requesting a tone (e.g., \"Explain this in a friendly and engaging tone.\"). The specific quotes and claims regarding these exact prompts are unsupported details.",
+          "Still grumpy? Prompt 2: \"Make it friendly.\" Your sarcasm can wait outside. - The exact prompt \"Make it friendly\" is an unsupported simplification of the source's example (\"Explain this in a friendly and engaging tone.\") and lacks the necessary context provided in the source."
+        ],
+        "sekunden": 176.0
+      }
+    ],
+    "status": "gesperrt",
+    "thema_eingabe": "Client wants the logo 2 pixels to the left: 3 ChatGPT prompts that turn office stress into a clear reply",
+    "grund": "Faktenpruefung nicht bestanden",
+    "sekunden": 192.2,
+    "upload_titel": "LOGO 2 PIXELS LEFT? 2 CHATGPT REPLY PROMPTS | AI Tool #73"
   }
 ]

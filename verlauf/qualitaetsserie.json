@@ -281303,6 +281303,90 @@
         "zweitpruefer_modell": "openai/gpt-oss-120b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "51068562821.1:ai-tools-explained",
+      "run_id": "51068562821",
+      "run_attempt": "1",
+      "kanal": "ai-tools-explained",
+      "datum_utc": "2026-12-22T13:34:13.219149+00:00",
+      "ereignis": "workflow_dispatch",
+      "commit": "916dac5a5b47f3c826ebf72c85b947f485b76b7e",
+      "produktionsversion": "3cab23f92e7c2041bbf9570353abc668190ac3abc626dc4dcf90e080dc5605ab",
+      "videoformat": "short",
+      "thema": "ChatGPT plans: when is upgrading worth it?",
+      "titel": [
+        "*CHATGPT* PLANS:",
+        "WHEN SHOULD YOU *PAY?*"
+      ],
+      "status": "gesperrt",
+      "video_sha256": null,
+      "video_gebaut": false,
+      "ki_story_note": 5,
+      "ki_video_note": null,
+      "prompt_version": null,
+      "sperrgruende": [
+        "Skript-Note 5/10 unter 7/10",
+        "Skript-spannung 5/10 unter 7/10",
+        "Skript-ueberraschung 4/10 unter 7/10",
+        "Skript-tempo 5/10 unter 7/10",
+        "Skript-aufloesung 6/10 unter 7/10",
+        "Skript-teilbarkeit 5/10 unter 6/10",
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Einzelbewertungen fehlen",
+        "Technik-Pruefung fehlt oder ist ungueltig",
+        "Unabhaengige Endton-/CTA-Pruefung fehlt oder ist nicht bestanden",
+        "Video-Problemliste fehlt oder ist ungueltig",
+        "Kein fertiges Video vorhanden"
+      ],
+      "einstellungen": 0,
+      "unterschiedliche_motive": 0,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "51068562821",
+        "kanal": "ai-tools-explained",
+        "datum": "2026-12-22",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 3,
+            "grund": "Skriptqualitaet unter Freigabe",
+            "sperrgruende": [
+              "Skript-Note 5/10 unter 7/10",
+              "Skript-spannung 5/10 unter 7/10",
+              "Skript-ueberraschung 4/10 unter 7/10",
+              "Skript-tempo 5/10 unter 7/10",
+              "Skript-aufloesung 6/10 unter 7/10",
+              "Skript-teilbarkeit 5/10 unter 6/10"
+            ],
+            "story_note": 5,
+            "story_schwaechen": [
+              "The sentence 'The free version's “available to everyone.” Awkward.' is filler that provides no new information or concrete reason to watch. Fix: 'The free tier limits your access to the most powerful reasoning models.'",
+              "The phrase 'more access to additional models and features' is vague marketing language that lacks the required concrete example. Fix: 'Upgrading unlocks full image generation and advanced data analysis.'",
+              "The call to action 'Like, share and save this video.' is placed before any real discovery or payoff. Fix: Move this sentence to follow the specific reveal about the K-12 educator plan."
+            ],
+            "skript_probleme": [],
+            "sekunden": 482.0
+          }
+        ],
+        "status": "gesperrt",
+        "trendcheck": "Claude-Redaktion (Plan vom 2026-12-22): ChatGPT: ChatGPT Plans Explained: Which One Is Worth It: 3.85 Punkte - YouTube-Ausreisser 14.4x Kanalschnitt, Format Geld sparen (Formattag)",
+        "thema_eingabe": "ChatGPT: ChatGPT Plans Explained: Which One Is Worth It",
+        "grund": "Skriptqualitaet unter Freigabe",
+        "sekunden": 492.7,
+        "upload_titel": "CHATGPT PLANS: WHEN SHOULD YOU PAY? | AI Tool #73"
+      },
+      "ki_pruefung": {},
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [],
+        "modell": "gemini-flash-lite-latest",
+        "zweitpruefer_modell": "openai/gpt-oss-120b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

@@ -12450,5 +12450,102 @@
   ],
   "abschnitte_s": null,
   "grund": "Faktenpruefung fehlt oder ist nicht bestanden; Skript-Note fehlt oder ist ungueltig; [unsupported tool claim] How do you reply without exploding? - The source does not contain any mention of replying without exploding; this claim is unsupported.; [unsupported tool claim] Tell ChatGPT you're replying"
+ },
+ {
+  "datum": "2026-12-23",
+  "thema": "Claude Code spending limits (the Meta glasses app claim is not supported by the supplied sources, so it was left out)",
+  "titel": [
+   "*Claude* *Code* *Budget?*",
+   "Set a limit first"
+  ],
+  "status": "faktenpruefung",
+  "note": null,
+  "hook": "Your Claude Code budget needs a bouncer.",
+  "quellen": [
+   "https://www.anthropic.com/engineering/claude-code-best-practices",
+   "https://en.wikipedia.org/wiki/Meta_smart_glasses",
+   "https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers",
+   "https://github.com/anthropics/claude-code/issues/107757"
+  ],
+  "einstellungen": {
+   "stimme": "am_michael",
+   "winkel": "AI that saves you money - what it costs, what the free option already does, and when paying is worth it; prices only from official pricing pages",
+   "format": "erklaerung",
+   "hook_art": "aussage",
+   "teile": 9,
+   "videoformat": "short",
+   "laenge": "kurz",
+   "story_note": null,
+   "tempo": 1.05,
+   "untertitel_profil": "ruhig",
+   "musik_pegel": 0,
+   "effekt_pegel": 1.0
+  },
+  "gliederung": [
+   "Your Claude Code budget needs a bouncer.",
+   "So who stops the spending?",
+   "Your prompt can beg, but compliance isn't",
+   "Running with -p? Set --max-budget-usd instead.",
+   "Be sure to like, share and save.",
+   "The twist: configured rules ignore Claude's opinion.",
+   "Claude Code applies deny rules every time.",
+   "With -p, --max-turns caps turns.",
+   "Your bill's bouncer? A spend limit."
+  ],
+  "abschnitte_s": null,
+  "grund": "Faktenpruefung fehlt oder ist nicht bestanden; Skript-Note fehlt oder ist ungueltig; [unsupported tool claim] With -p, --max-turns caps turns. - Source mentions --max-turns as a parameter for spend control but does not state that it caps the number of turns; the claim is unsupported."
+ },
+ {
+  "datum": "2026-12-23",
+  "thema": "Claude Code: give it a check so \"done\" means more than its own summary",
+  "titel": [
+   "*CLAUDE* SAYS DONE?",
+   "MAKE IT *PROVE* IT"
+  ],
+  "status": "gesendet",
+  "note": null,
+  "hook": "You hit run, and Claude Code's \"done\" falls apart.",
+  "quellen": [
+   "https://www.anthropic.com/engineering/claude-code-best-practices",
+   "https://en.wikipedia.org/wiki/Meta_smart_glasses",
+   "https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers",
+   "https://github.com/anthropics/claude-code/issues/107757"
+  ],
+  "einstellungen": {
+   "stimme": "am_michael",
+   "winkel": "AI that saves you time - one concrete task each tool does for you",
+   "format": "erklaerung",
+   "hook_art": "aussage",
+   "teile": 7,
+   "videoformat": "short",
+   "laenge": "kurz",
+   "story_note": 8,
+   "tempo": 1.0,
+   "untertitel_profil": "ruhig",
+   "musik_pegel": 0,
+   "effekt_pegel": 1.0,
+   "clips": {
+    "witz": 0,
+    "archiv": 0
+   }
+  },
+  "gliederung": [
+   "You hit run, and Claude Code's \"done\"",
+   "So who's checking this overconfident little coworker?",
+   "That's usually because Claude couldn't check its",
+   "Give Claude a check to run, like",
+   "Be sure to like, share and save",
+   "A polite CLAUDE.md line? Still Claude's call.",
+   "Claude says done? Ask for evidence."
+  ],
+  "abschnitte_s": [
+   3.82,
+   3.76,
+   2.24,
+   2.5,
+   2.56,
+   6.0,
+   1.85
+  ]
  }
 ]

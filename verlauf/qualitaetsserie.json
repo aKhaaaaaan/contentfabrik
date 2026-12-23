@@ -283174,6 +283174,760 @@
         "zweitpruefer_modell": "openai/gpt-oss-120b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "51312014480.1:ai-tools-explained",
+      "run_id": "51312014480",
+      "run_attempt": "1",
+      "kanal": "ai-tools-explained",
+      "datum_utc": "2026-12-23T10:57:16.689901+00:00",
+      "ereignis": "workflow_dispatch",
+      "commit": "501af37eb2bf5d5c4f82bfe3bac39e1f16cc7f97",
+      "produktionsversion": "3cab23f92e7c2041bbf9570353abc668190ac3abc626dc4dcf90e080dc5605ab",
+      "videoformat": "short",
+      "thema": "Claude Code: give it a check so \"done\" means more than its own summary",
+      "titel": [
+        "*CLAUDE* SAYS DONE?",
+        "MAKE IT *PROVE* IT"
+      ],
+      "status": "gesendet",
+      "video_sha256": "830b32806e0a1ad487d279566cdbaeb2a999c2b5358749d4a44ad0278bdaa580",
+      "video_gebaut": true,
+      "ki_story_note": 8,
+      "ki_video_note": null,
+      "prompt_version": "2026-11-26.1",
+      "sperrgruende": [
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Bewertung hook fehlt oder ist ungueltig",
+        "Video-bild_passt 2/10 unter 7/10",
+        "Video-Bewertung dynamik fehlt oder ist ungueltig",
+        "Video-Bewertung text fehlt oder ist ungueltig",
+        "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+        "Video-Bewertung tempo fehlt oder ist ungueltig",
+        "Video-Bewertung inhalt fehlt oder ist ungueltig",
+        "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+        "Video-Bewertung regeln fehlt oder ist ungueltig",
+        "Video-Bewertung story fehlt oder ist ungueltig",
+        "Einstellung 3: Bild passt nicht zum Sprechtext (5/10): Das Bild zeigt die Definition eines Reviewers, der Code gegen eine Spezifikation (SPEC.md) prüft. Die Sprachausgabe empfiehlt jedoch explizit, Claude einen Check wie 'Tests' zu geben. Da die visuelle Darstellung eine manuelle Code-Review-Logik und keine Testausführung zeigt, ist die spezifische Oper",
+        "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen Mann am Telefon, was eine allgemeine Handlung darstellt, aber keinen Bezug zur technischen Thematik der gesprochenen Worte ('Still Claude's call' im Kontext von CLAUDE.md und KI-Entscheidungsbefugnissen) hat. Es fehlt jede visuelle Referenz zu Software, Code oder der beschrieben",
+        "Einstellung 8: Bild passt nicht zum Sprechtext (4/10): Das Bild zeigt eine generische, stilisierte Figur und eine Text-Zusammenfassung, aber keinen konkreten visuellen Nachweis (wie Test-Logs oder Code-Output), der die Aussage 'Ask for evidence' (nach Beweisen fragen) illustriert. Es fehlt der Bezug zu einer tatsächlichen Software-Oberfläche oder einem ",
+        "Offenes Problem (schwer): Das Bild zeigt die Definition eines Reviewers, der Code gegen eine Spezifikation (SPEC.md) prüft. Die Sprachausgabe empfiehlt jedoch explizit, Claude einen Check wie 'Tests' zu geben. Da die visuelle Darstellung eine manuelle Code-Review-Logik und keine Testausführung zeigt, ist die spezifische Operation (Tests) nicht sichtbar. Korrektur: Ein Screenshot einer Testausführung (z. B. `npm test` oder `pytest`) im Terminal, der den grünen Erfolg oder die Details der durchgeführten Tests anzeigt.",
+        "Offenes Problem (schwer): Das Bild zeigt einen Mann am Telefon, was eine allgemeine Handlung darstellt, aber keinen Bezug zur technischen Thematik der gesprochenen Worte ('Still Claude's call' im Kontext von CLAUDE.md und KI-Entscheidungsbefugnissen) hat. Es fehlt jede visuelle Referenz zu Software, Code oder der beschriebenen Situation. Korrektur: Ein Screenshot einer Code-Datei (z. B. CLAUDE.md) mit einem Textfeld, das eine Anweisung an die KI enthält, oder eine schematische Darstellung, die zeigt, dass die KI die Kontrolle über die Ausführung behält.",
+        "Offenes Problem (schwer): Das Bild zeigt eine generische, stilisierte Figur und eine Text-Zusammenfassung, aber keinen konkreten visuellen Nachweis (wie Test-Logs oder Code-Output), der die Aussage 'Ask for evidence' (nach Beweisen fragen) illustriert. Es fehlt der Bezug zu einer tatsächlichen Software-Oberfläche oder einem technischen Ergebnis. Korrektur: Ein Screenshot einer Code-IDE oder eines Terminals, in dem neben dem 'Done'-Status von Claude Code konkrete Testergebnisse, Logs oder ein diff-Output als Beweis der Funktion sichtbar ist."
+      ],
+      "einstellungen": 9,
+      "unterschiedliche_motive": 9,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "51312014480",
+        "kanal": "ai-tools-explained",
+        "datum": "2026-12-23",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 2,
+            "grund": "Faktenpruefung nicht bestanden",
+            "sperrgruende": [
+              "Faktenpruefung fehlt oder ist nicht bestanden",
+              "Skript-Note fehlt oder ist ungueltig",
+              "Skript-Einzelbewertungen fehlen"
+            ],
+            "story_note": null,
+            "story_schwaechen": [],
+            "skript_probleme": [
+              "[unsupported tool claim] With -p, --max-turns caps turns. - Source mentions --max-turns as a parameter for spend control but does not state that it caps the number of turns; the claim is unsupported."
+            ],
+            "sekunden": 169.0
+          },
+          {
+            "runde": 2,
+            "art": "produktion",
+            "skript_s": 274.4,
+            "bau_s": 200.0,
+            "pruefung_s": 159.7,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 3: Bild passt nicht zum Sprechtext (5/10): Das Bild zeigt die Definition eines Reviewers, der Code gegen eine Spezifikation (SPEC.md) prüft. Die Sprachausgabe empfiehlt jedoch explizit, Claude einen Check wie 'Tests' zu geben. Da die visuelle Darstellung eine manuelle Code-Review-Logik und keine Testausführung zeigt, ist die spezifische Oper",
+              "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen Mann am Telefon, was eine allgemeine Handlung darstellt, aber keinen Bezug zur technischen Thematik der gesprochenen Worte ('Still Claude's call' im Kontext von CLAUDE.md und KI-Entscheidungsbefugnissen) hat. Es fehlt jede visuelle Referenz zu Software, Code oder der beschrieben",
+              "Einstellung 8: Bild passt nicht zum Sprechtext (4/10): Das Bild zeigt eine generische, stilisierte Figur und eine Text-Zusammenfassung, aber keinen konkreten visuellen Nachweis (wie Test-Logs oder Code-Output), der die Aussage 'Ask for evidence' (nach Beweisen fragen) illustriert. Es fehlt der Bezug zu einer tatsächlichen Software-Oberfläche oder einem ",
+              "Offenes Problem (schwer): Das Bild zeigt die Definition eines Reviewers, der Code gegen eine Spezifikation (SPEC.md) prüft. Die Sprachausgabe empfiehlt jedoch explizit, Claude einen Check wie 'Tests' zu geben. Da die visuelle Darstellung eine manuelle Code-Review-Logik und keine Testausführung zeigt, ist die spezifische Operation (Tests) nicht sichtbar. Korrektur: Ein Screenshot einer Testausführung (z. B. `npm test` oder `pytest`) im Terminal, der den grünen Erfolg oder die Details der durchgeführten Tests anzeigt.",
+              "Offenes Problem (schwer): Das Bild zeigt einen Mann am Telefon, was eine allgemeine Handlung darstellt, aber keinen Bezug zur technischen Thematik der gesprochenen Worte ('Still Claude's call' im Kontext von CLAUDE.md und KI-Entscheidungsbefugnissen) hat. Es fehlt jede visuelle Referenz zu Software, Code oder der beschriebenen Situation. Korrektur: Ein Screenshot einer Code-Datei (z. B. CLAUDE.md) mit einem Textfeld, das eine Anweisung an die KI enthält, oder eine schematische Darstellung, die zeigt, dass die KI die Kontrolle über die Ausführung behält.",
+              "Offenes Problem (schwer): Das Bild zeigt eine generische, stilisierte Figur und eine Text-Zusammenfassung, aber keinen konkreten visuellen Nachweis (wie Test-Logs oder Code-Output), der die Aussage 'Ask for evidence' (nach Beweisen fragen) illustriert. Es fehlt der Bezug zu einer tatsächlichen Software-Oberfläche oder einem technischen Ergebnis. Korrektur: Ein Screenshot einer Code-IDE oder eines Terminals, in dem neben dem 'Done'-Status von Claude Code konkrete Testergebnisse, Logs oder ein diff-Output als Beweis der Funktion sichtbar ist."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "gemini:Puck",
+              "stimme": 19.2,
+              "zeitmarken": 1.9,
+              "tempo": 1.0,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 0,
+              "stuecke_neu": 9,
+              "clips_und_stuecke": 138.8,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 9,
+                "motive": 9,
+                "motive_min": 4
+              },
+              "effekte": 10,
+              "rendern": 18.2,
+              "gesamt": 199.6,
+              "videolaenge_s": 22.7,
+              "abschnitte_s": [
+                3.82,
+                3.76,
+                2.24,
+                2.5,
+                2.56,
+                6.0,
+                1.85
+              ],
+              "woerter": 60,
+              "clips": {
+                "witz": 0,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:09.82",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 3,
+                "gesprochen": "Give Claude a check to run, like tests.",
+                "fest": true,
+                "text": "Das Bild zeigt die Definition eines Reviewers, der Code gegen eine Spezifikation (SPEC.md) prüft. Die Sprachausgabe empfiehlt jedoch explizit, Claude einen Check wie 'Tests' zu geben. Da die visuelle Darstellung eine manuelle Code-Review-Logik und keine Testausführung zeigt, ist die spezifische Operation (Tests) nicht sichtbar. Korrektur: Ein Screenshot einer Testausführung (z. B. `npm test` oder `pytest`) im Terminal, der den grünen Erfolg oder die Details der durchgeführten Tests anzeigt."
+              },
+              {
+                "zeit": "00:17.30",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 6,
+                "gesprochen": "Still Claude's call.",
+                "fest": true,
+                "text": "Das Bild zeigt einen Mann am Telefon, was eine allgemeine Handlung darstellt, aber keinen Bezug zur technischen Thematik der gesprochenen Worte ('Still Claude's call' im Kontext von CLAUDE.md und KI-Entscheidungsbefugnissen) hat. Es fehlt jede visuelle Referenz zu Software, Code oder der beschriebenen Situation. Korrektur: Ein Screenshot einer Code-Datei (z. B. CLAUDE.md) mit einem Textfeld, das eine Anweisung an die KI enthält, oder eine schematische Darstellung, die zeigt, dass die KI die Kontrolle über die Ausführung behält."
+              },
+              {
+                "zeit": "00:20.88",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 6,
+                "einstellung": 8,
+                "gesprochen": "Claude says done? Ask for evidence.",
+                "fest": false,
+                "text": "Das Bild zeigt eine generische, stilisierte Figur und eine Text-Zusammenfassung, aber keinen konkreten visuellen Nachweis (wie Test-Logs oder Code-Output), der die Aussage 'Ask for evidence' (nach Beweisen fragen) illustriert. Es fehlt der Bezug zu einer tatsächlichen Software-Oberfläche oder einem technischen Ergebnis. Korrektur: Ein Screenshot einer Code-IDE oder eines Terminals, in dem neben dem 'Done'-Status von Claude Code konkrete Testergebnisse, Logs oder ein diff-Output als Beweis der Funktion sichtbar ist."
+              }
+            ],
+            "sekunden": 635.3,
+            "status": "geprueft"
+          },
+          {
+            "runde": 3,
+            "art": "korrektur",
+            "status": "keine_korrektur",
+            "sekunden": 0.1
+          }
+        ],
+        "status": "gesendet",
+        "trendcheck": "Claude-Redaktion (Plan vom 2026-12-22): Claude Code: Claude Code Can Now Build Apps for Meta Glasses: 5.99 Punkte - YouTube-Ausreisser 31.7x Kanalschnitt",
+        "thema_eingabe": "Claude Code: Claude Code Can Now Build Apps for Meta Glasses",
+        "grund": "",
+        "sekunden": 839.8,
+        "upload_titel": "CLAUDE SAYS DONE? MAKE IT PROVE IT | AI Tool #74b"
+      },
+      "ki_pruefung": {
+        "note": null,
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "staerken": [],
+        "probleme": [
+          {
+            "zeit": "00:09.82",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 3,
+            "einstellung": 3,
+            "gesprochen": "Give Claude a check to run, like tests.",
+            "fest": true,
+            "text": "Das Bild zeigt die Definition eines Reviewers, der Code gegen eine Spezifikation (SPEC.md) prüft. Die Sprachausgabe empfiehlt jedoch explizit, Claude einen Check wie 'Tests' zu geben. Da die visuelle Darstellung eine manuelle Code-Review-Logik und keine Testausführung zeigt, ist die spezifische Operation (Tests) nicht sichtbar. Korrektur: Ein Screenshot einer Testausführung (z. B. `npm test` oder `pytest`) im Terminal, der den grünen Erfolg oder die Details der durchgeführten Tests anzeigt."
+          },
+          {
+            "zeit": "00:17.30",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 5,
+            "einstellung": 6,
+            "gesprochen": "Still Claude's call.",
+            "fest": true,
+            "text": "Das Bild zeigt einen Mann am Telefon, was eine allgemeine Handlung darstellt, aber keinen Bezug zur technischen Thematik der gesprochenen Worte ('Still Claude's call' im Kontext von CLAUDE.md und KI-Entscheidungsbefugnissen) hat. Es fehlt jede visuelle Referenz zu Software, Code oder der beschriebenen Situation. Korrektur: Ein Screenshot einer Code-Datei (z. B. CLAUDE.md) mit einem Textfeld, das eine Anweisung an die KI enthält, oder eine schematische Darstellung, die zeigt, dass die KI die Kontrolle über die Ausführung behält."
+          },
+          {
+            "zeit": "00:20.88",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 6,
+            "einstellung": 8,
+            "gesprochen": "Claude says done? Ask for evidence.",
+            "fest": false,
+            "text": "Das Bild zeigt eine generische, stilisierte Figur und eine Text-Zusammenfassung, aber keinen konkreten visuellen Nachweis (wie Test-Logs oder Code-Output), der die Aussage 'Ask for evidence' (nach Beweisen fragen) illustriert. Es fehlt der Bezug zu einer tatsächlichen Software-Oberfläche oder einem technischen Ergebnis. Korrektur: Ein Screenshot einer Code-IDE oder eines Terminals, in dem neben dem 'Done'-Status von Claude Code konkrete Testergebnisse, Logs oder ein diff-Output als Beweis der Funktion sichtbar ist."
+          }
+        ],
+        "fazit": "Bild-Text-Pruefung nicht bestanden",
+        "technik": {
+          "dauer_s": 22.8,
+          "fps": 29.9,
+          "lufs": -14.0,
+          "befunde": []
+        },
+        "audio_pruefung": {
+          "ok": true,
+          "befunde": [],
+          "treffer": [
+            {
+              "von_s": 12.66,
+              "bis_s": 14.54,
+              "text": "like share and save this video",
+              "mittlere_wortwahrscheinlichkeit": 0.988
+            }
+          ],
+          "fenster": [
+            {
+              "name": "schluss",
+              "von_s": 2.8000000000000007,
+              "bis_s": 23.3,
+              "erkannt": true
+            }
+          ],
+          "roh": {
+            "woerter": [
+              {
+                "w": "You",
+                "s": 0.0,
+                "e": 0.2,
+                "p": 0.9229359030723572
+              },
+              {
+                "w": "hit",
+                "s": 0.2,
+                "e": 0.36,
+                "p": 0.9934501051902771
+              },
+              {
+                "w": "run,",
+                "s": 0.36,
+                "e": 0.64,
+                "p": 0.7975703477859497
+              },
+              {
+                "w": "and",
+                "s": 0.86,
+                "e": 1.0,
+                "p": 0.9970901012420654
+              },
+              {
+                "w": "Cloud",
+                "s": 1.0,
+                "e": 1.3,
+                "p": 0.6842957735061646
+              },
+              {
+                "w": "Code's",
+                "s": 1.3,
+                "e": 1.74,
+                "p": 0.6914890259504318
+              },
+              {
+                "w": "done",
+                "s": 1.74,
+                "e": 2.06,
+                "p": 0.8772841691970825
+              },
+              {
+                "w": "falls",
+                "s": 2.06,
+                "e": 2.68,
+                "p": 0.9365223050117493
+              },
+              {
+                "w": "apart.",
+                "s": 2.68,
+                "e": 3.32,
+                "p": 0.997060239315033
+              },
+              {
+                "w": "So",
+                "s": 3.84,
+                "e": 3.9,
+                "p": 0.9768261909484863
+              },
+              {
+                "w": "who's",
+                "s": 3.9,
+                "e": 4.56,
+                "p": 0.8609156310558319
+              },
+              {
+                "w": "checking",
+                "s": 4.56,
+                "e": 4.9,
+                "p": 0.997527539730072
+              },
+              {
+                "w": "this",
+                "s": 4.9,
+                "e": 5.36,
+                "p": 0.9872244596481323
+              },
+              {
+                "w": "overconfident",
+                "s": 5.36,
+                "e": 6.6,
+                "p": 0.9336777528127035
+              },
+              {
+                "w": "little",
+                "s": 6.6,
+                "e": 6.84,
+                "p": 0.9347193837165833
+              },
+              {
+                "w": "coworker?",
+                "s": 6.84,
+                "e": 7.5,
+                "p": 0.9337894320487976
+              },
+              {
+                "w": "That's",
+                "s": 7.58,
+                "e": 7.76,
+                "p": 0.979354739189148
+              },
+              {
+                "w": "usually",
+                "s": 7.76,
+                "e": 8.04,
+                "p": 0.9977085590362549
+              },
+              {
+                "w": "because",
+                "s": 8.04,
+                "e": 8.36,
+                "p": 0.9881550073623657
+              },
+              {
+                "w": "Claude",
+                "s": 8.36,
+                "e": 8.58,
+                "p": 0.6600832343101501
+              },
+              {
+                "w": "couldn't",
+                "s": 8.58,
+                "e": 9.04,
+                "p": 0.9982820153236389
+              },
+              {
+                "w": "check",
+                "s": 9.04,
+                "e": 9.18,
+                "p": 0.9977622032165527
+              },
+              {
+                "w": "its",
+                "s": 9.18,
+                "e": 9.32,
+                "p": 0.8864620327949524
+              },
+              {
+                "w": "work.",
+                "s": 9.32,
+                "e": 9.56,
+                "p": 0.9950878024101257
+              },
+              {
+                "w": "Give",
+                "s": 9.86,
+                "e": 9.88,
+                "p": 0.9590604305267334
+              },
+              {
+                "w": "Claude",
+                "s": 9.88,
+                "e": 10.12,
+                "p": 0.9904403686523438
+              },
+              {
+                "w": "a",
+                "s": 10.12,
+                "e": 10.32,
+                "p": 0.9987934827804565
+              },
+              {
+                "w": "check",
+                "s": 10.32,
+                "e": 10.56,
+                "p": 0.9897422790527344
+              },
+              {
+                "w": "to",
+                "s": 10.56,
+                "e": 10.82,
+                "p": 0.990734338760376
+              },
+              {
+                "w": "run",
+                "s": 10.82,
+                "e": 11.06,
+                "p": 0.9881368279457092
+              },
+              {
+                "w": "like",
+                "s": 11.06,
+                "e": 11.42,
+                "p": 0.3552669286727905
+              },
+              {
+                "w": "tests.",
+                "s": 11.42,
+                "e": 11.84,
+                "p": 0.8007545471191406
+              },
+              {
+                "w": "Be",
+                "s": 12.32,
+                "e": 12.38,
+                "p": 0.9926256537437439
+              },
+              {
+                "w": "sure",
+                "s": 12.38,
+                "e": 12.52,
+                "p": 0.9995569586753845
+              },
+              {
+                "w": "to",
+                "s": 12.52,
+                "e": 12.66,
+                "p": 0.9974279999732971
+              },
+              {
+                "w": "like,",
+                "s": 12.66,
+                "e": 12.92,
+                "p": 0.9371709823608398
+              },
+              {
+                "w": "share,",
+                "s": 13.04,
+                "e": 13.38,
+                "p": 0.9956135749816895
+              },
+              {
+                "w": "and",
+                "s": 13.56,
+                "e": 13.62,
+                "p": 0.9992238283157349
+              },
+              {
+                "w": "save",
+                "s": 13.62,
+                "e": 13.94,
+                "p": 0.9966437816619873
+              },
+              {
+                "w": "this",
+                "s": 13.94,
+                "e": 14.24,
+                "p": 0.9988182187080383
+              },
+              {
+                "w": "video.",
+                "s": 14.24,
+                "e": 14.54,
+                "p": 0.9995742440223694
+              },
+              {
+                "w": "A",
+                "s": 15.2,
+                "e": 15.2,
+                "p": 0.2451997995376587
+              },
+              {
+                "w": "polite",
+                "s": 15.2,
+                "e": 15.32,
+                "p": 0.549128532409668
+              },
+              {
+                "w": "Claude",
+                "s": 15.32,
+                "e": 15.76,
+                "p": 0.29256945848464966
+              },
+              {
+                "w": ".md",
+                "s": 15.76,
+                "e": 16.18,
+                "p": 0.8008901476860046
+              },
+              {
+                "w": "line?",
+                "s": 16.18,
+                "e": 16.52,
+                "p": 0.9781190156936646
+              },
+              {
+                "w": "Still",
+                "s": 17.32,
+                "e": 17.66,
+                "p": 0.9827604293823242
+              },
+              {
+                "w": "Claude's",
+                "s": 17.66,
+                "e": 18.26,
+                "p": 0.8128302693367004
+              },
+              {
+                "w": "call.",
+                "s": 18.26,
+                "e": 18.4,
+                "p": 0.9222142100334167
+              },
+              {
+                "w": "Manner's",
+                "s": 19.02,
+                "e": 19.34,
+                "p": 0.6679076552391052
+              },
+              {
+                "w": "only",
+                "s": 19.34,
+                "e": 19.54,
+                "p": 0.9952136278152466
+              },
+              {
+                "w": "at",
+                "s": 19.54,
+                "e": 19.72,
+                "p": 0.6570333242416382
+              },
+              {
+                "w": "you",
+                "s": 19.72,
+                "e": 19.78,
+                "p": 0.9973402619361877
+              },
+              {
+                "w": "so",
+                "s": 19.78,
+                "e": 19.94,
+                "p": 0.995080828666687
+              },
+              {
+                "w": "far.",
+                "s": 19.94,
+                "e": 20.16,
+                "p": 0.999284565448761
+              },
+              {
+                "w": "Claude",
+                "s": 20.9,
+                "e": 21.04,
+                "p": 0.8897777795791626
+              },
+              {
+                "w": "says",
+                "s": 21.04,
+                "e": 21.28,
+                "p": 0.993137001991272
+              },
+              {
+                "w": "done.",
+                "s": 21.28,
+                "e": 21.52,
+                "p": 0.7983801960945129
+              },
+              {
+                "w": "Ask",
+                "s": 21.94,
+                "e": 21.98,
+                "p": 0.9883281588554382
+              },
+              {
+                "w": "for",
+                "s": 21.98,
+                "e": 22.24,
+                "p": 0.9982641339302063
+              },
+              {
+                "w": "evidence.",
+                "s": 22.24,
+                "e": 22.34,
+                "p": 0.9947356581687927
+              }
+            ],
+            "dauer_s": 22.6773125,
+            "sprache": "en"
+          },
+          "roh_key": "12248a579f728c0fb18afeb4f497a20d2f85cc748c3a6fb11456dcbea9322fc1",
+          "wiederverwendet": false,
+          "bibliothek_version": "1.2.1",
+          "erkennungsmodell": "base.en",
+          "einzelpruefungen": [
+            {
+              "modell": "base.en",
+              "ok": true,
+              "befunde": []
+            }
+          ],
+          "version": 1,
+          "video_sha256": "830b32806e0a1ad487d279566cdbaeb2a999c2b5358749d4a44ad0278bdaa580",
+          "einstellungen": {
+            "modell": "base.en",
+            "device": "cpu",
+            "compute_type": "int8",
+            "language": "en",
+            "word_timestamps": true,
+            "vad_filter": true,
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "beam_size": 5
+          },
+          "videoformat": "short",
+          "dauer_s": 22.8,
+          "methode": "Unveraendertes ASR-Rohtranskript der fertigen MP4; keine Skriptangleichung"
+        },
+        "bildpruefung": {
+          "befunde": [],
+          "einstellungen": 9,
+          "motive": 9,
+          "motive_min": 4
+        },
+        "bildbezug": {
+          "version": "2026-10-15.1",
+          "video_sha256": "830b32806e0a1ad487d279566cdbaeb2a999c2b5358749d4a44ad0278bdaa580",
+          "videoformat": "short",
+          "ok": false,
+          "pruefung": [
+            {
+              "index": 0,
+              "gesehen": "Ein geschockter Mann sitzt vor einem Computermonitor mit Quellcode und reagiert panisch, mit dem overlay Text DONE FALLS APART",
+              "note": 9,
+              "passt": true,
+              "grund": "Das Bild zeigt einen Mann in einer Schockreaktion beim Betrachten von Code am Monitor, was genau dem Ausspruch 'You hit run, and Claude Code's done falls apart' und dem opening_reaction_shot entspricht.",
+              "erforderliches_bild": "Nicht erforderlich"
+            },
+            {
+              "index": 1,
+              "gesehen": "In der Bildmitte ist ein Chat-Fenster mit der Aufschrift \"AI CHAT\" zu sehen, in dem eine grüne Sprechblase den Text \"So who's checking this overconfident little coworker?\" enthält, gefolgt von drei animierten Punkten im Chat-Verlauf.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt genau den gesprochenen Satz als Text in einem KI-Chat-Interface, was zur rhetorischen Frage des Sprechers über die Überprüfung des KI-Assistenten passt.",
+              "erforderliches_bild": "Ein passender Ersatz wäre beispielsweise eine Aufnahme von Programmiercode oder einem Testlauf in einer Entwicklungsumgebung."
+            },
+            {
+              "index": 2,
+              "gesehen": "Der Screenshot zeigt Text aus einer Dokumentation mit einer gelb markierten Hervorhebung: 'Claude said it was done and it wasn't quite, usually because it had no way to check its own work. See Give Claude a check to run.'",
+              "note": 8,
+              "passt": true,
+              "grund": "Der Text deckt sich exakt mit dem gesprochenen Thema, dass Claude seine Arbeit nicht selbst überprüfen konnte.",
+              "erforderliches_bild": "Ein Dokumentationsausschnitt mit der entsprechenden Handlungsanweisung."
+            },
+            {
+              "erforderliches_bild": "Ein Screenshot einer Testausführung (z. B. `npm test` oder `pytest`) im Terminal, der den grünen Erfolg oder die Details der durchgeführten Tests anzeigt.",
+              "gesehen": "Der Bildschirm zeigt ein Dokument mit einem Code-Block, der eine YAML-Definition für einen 'reviewer' (Name, Beschreibung, Tools) enthält. Darunter steht der Text 'Ask Claude to have the reviewer compare the rate limiter against SPEC.md'.",
+              "grund": "Das Bild zeigt die Definition eines Reviewers, der Code gegen eine Spezifikation (SPEC.md) prüft. Die Sprachausgabe empfiehlt jedoch explizit, Claude einen Check wie 'Tests' zu geben. Da die visuelle Darstellung eine manuelle Code-Review-Logik und keine Testausführung zeigt, ist die spezifische Operation (Tests) nicht sichtbar.",
+              "index": 3,
+              "note": 5,
+              "passt": false
+            },
+            {
+              "erforderliches_bild": "Ein Screenshot einer Code-Datei mit dem Namen CLAUDE.md, die eine kurze, höfliche Anweisung (z. B. 'Please be careful') enthält, oder eine grafische Darstellung, die den Konflikt zwischen einer höflichen Bitte und der tatsächlichen Ausführung durch die KI visualisiert.",
+              "gesehen": "Der Screenshot zeigt einen Ausschnitt aus einem Dokument oder einer Anleitung. Oben ist ein Textabschnitt zu sehen, der 'CLAUDE.md' erwähnt und erklärt, dass Claude diese Anweisungen befolgt, aber die endgültige Entscheidung ('Claude's call') bei ihm liegt. Darunter befindet sich ein grün hinterlegter Kasten mit einer Glühbirne, der dazu rät, nur Dinge zu notieren, die Claude nicht selbst finden kann. Der Text ist klar lesbar und thematisch auf die Konfiguration von Claude fokussiert.",
+              "grund": "Der sichtbare Text im Bild behandelt explizit die Funktionsweise und die Grenzen der 'CLAUDE.md'-Datei. Der Satz '...whether Claude follows that line on a given turn is still Claude's call' im Bild korrespondiert direkt mit dem gesprochenen Satz 'A polite CLAUDE.md line? Still Claude's call.' und erklärt visuell, warum höfliche Formulierungen in der Datei nicht garantiert werden.",
+              "index": 5,
+              "note": 10,
+              "passt": true
+            },
+            {
+              "erforderliches_bild": "Ein Screenshot einer Code-Datei (z. B. CLAUDE.md) mit einem Textfeld, das eine Anweisung an die KI enthält, oder eine schematische Darstellung, die zeigt, dass die KI die Kontrolle über die Ausführung behält.",
+              "gesehen": "Ein digitaler Illustration eines Mannes in einer Werkstatt, der einen alten schwarzen Telefonhörer ans Ohr hält und mit ernstem, skeptischem Gesichtsausdruck in die Kamera blickt. Im Hintergrund sind Werkzeuge an der Wand zu sehen.",
+              "grund": "Das Bild zeigt einen Mann am Telefon, was eine allgemeine Handlung darstellt, aber keinen Bezug zur technischen Thematik der gesprochenen Worte ('Still Claude's call' im Kontext von CLAUDE.md und KI-Entscheidungsbefugnissen) hat. Es fehlt jede visuelle Referenz zu Software, Code oder der beschriebenen Situation.",
+              "index": 6,
+              "note": 2,
+              "passt": false
+            },
+            {
+              "erforderliches_bild": "Ein Screenshot einer Code-Datei (z. B. CLAUDE.md), in dem eine höfliche Anweisung wie 'Please be careful' neben einem Code-Fehler oder einer fehlerhaften Ausgabe steht, um die Ineffektivität zu zeigen.",
+              "gesehen": "Ein gemalter Mann mit verschränkten Armen und einem selbstzufriedenen, leicht spöttischen Lächeln steht im Vordergrund. Hinter ihm steht ein humanoider Roboter mit sichtbarer Elektronik. Im Hintergrund ist ein Büro mit Fenstern und einem Monitor zu sehen.",
+              "grund": "Die Sprechzeile 'Manners only get you so far' (Höflichkeit reicht nur so weit) ist eine metaphorische Aussage über die Grenzen von höflichen Anweisungen an eine KI. Das Bild zeigt einen Menschen, der selbstbewusst neben einem Roboter steht, was die Beziehung zwischen Mensch und Maschine sowie die Skepsis gegenüber der KI visuell darstellt. Es ist eine passende Illustration für die abstrakte Aussage, da es die 'coworker'-Dynamik aus dem Kontext widerspiegelt.",
+              "index": 7,
+              "note": 8,
+              "passt": true
+            },
+            {
+              "erforderliches_bild": "Ein Screenshot einer Code-IDE oder eines Terminals, in dem neben dem 'Done'-Status von Claude Code konkrete Testergebnisse, Logs oder ein diff-Output als Beweis der Funktion sichtbar ist.",
+              "gesehen": "Der Bildausschnitt zeigt eine stilisierte Illustration eines Mannes mit blauen, digitalen Sonnenbrillen vor einer städtischen Silhouette mit Kränen und einer Brücke bei Sonnenuntergang. Oben ist ein Text-Overlay mit der Überschrift 'CLAUDE CODE' und einer Aufzählung von Stichpunkten zu sehen, darunter 'Hit run and Claude says done' und 'Give Claude a check like tests'.",
+              "grund": "Das Bild zeigt eine generische, stilisierte Figur und eine Text-Zusammenfassung, aber keinen konkreten visuellen Nachweis (wie Test-Logs oder Code-Output), der die Aussage 'Ask for evidence' (nach Beweisen fragen) illustriert. Es fehlt der Bezug zu einer tatsächlichen Software-Oberfläche oder einem technischen Ergebnis.",
+              "index": 8,
+              "note": 4,
+              "passt": false
+            }
+          ],
+          "befunde": [
+            "Einstellung 3: Bild passt nicht zum Sprechtext (5/10): Das Bild zeigt die Definition eines Reviewers, der Code gegen eine Spezifikation (SPEC.md) prüft. Die Sprachausgabe empfiehlt jedoch explizit, Claude einen Check wie 'Tests' zu geben. Da die visuelle Darstellung eine manuelle Code-Review-Logik und keine Testausführung zeigt, ist die spezifische Oper",
+            "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen Mann am Telefon, was eine allgemeine Handlung darstellt, aber keinen Bezug zur technischen Thematik der gesprochenen Worte ('Still Claude's call' im Kontext von CLAUDE.md und KI-Entscheidungsbefugnissen) hat. Es fehlt jede visuelle Referenz zu Software, Code oder der beschrieben",
+            "Einstellung 8: Bild passt nicht zum Sprechtext (4/10): Das Bild zeigt eine generische, stilisierte Figur und eine Text-Zusammenfassung, aber keinen konkreten visuellen Nachweis (wie Test-Logs oder Code-Output), der die Aussage 'Ask for evidence' (nach Beweisen fragen) illustriert. Es fehlt der Bezug zu einer tatsächlichen Software-Oberfläche oder einem "
+          ],
+          "modelle": [
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "groq:qwen/qwen3.8-27b",
+            "groq:qwen/qwen3.8-27b",
+            "groq:qwen/qwen3.8-27b",
+            "groq:qwen/qwen3.8-27b",
+            "groq:qwen/qwen3.8-27b"
+          ],
+          "einstellungen": 9,
+          "ausgenommen": [
+            4
+          ],
+          "vorgeprueft": [],
+          "zitat_belegt": []
+        },
+        "bildbezug_pflicht": true,
+        "video_sha256": "830b32806e0a1ad487d279566cdbaeb2a999c2b5358749d4a44ad0278bdaa580",
+        "prompt_version": "2026-11-26.1"
+      },
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "modell": "groq:openai/gpt-oss-120b",
+        "zweitpruefer_modell": null,
+        "zweitpruefer_anderer_anbieter": false
+      }
     }
   ]
 }

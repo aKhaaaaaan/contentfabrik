@@ -1,25 +1,44 @@
 {
   "version": 1,
   "modelle": {
-    "18b3ef0930af7cca6de34adf:gemini-3.8-flash": {
-      "grund": "Netzwerk-Zeitlimit",
-      "bis": 1798102846.4317906
+    "8c1eba443c0e93c86dc53df7:groq:openai/gpt-oss-120b": {
+      "grund": "HTTP429; Serverfrist 865s",
+      "bis": 1798106501.021296
+    },
+    "18b3ef0930af7cca6de34adf:gemini-flash-lite-latest": {
+      "grund": "voruebergehend ueberlastet",
+      "bis": 1798106696.4727933
     }
   },
   "zeitlimits": {
-    "18b3ef0930af7cca6de34adf:gemini-3-flash-preview": [
-      1798096590.9803941
-    ],
     "18b3ef0930af7cca6de34adf:gemini-3.8-flash": [
       1798100920.3304374,
       1798101442.9370148,
-      1798102306.4317906
+      1798102306.4317906,
+      1798102888.2621336,
+      1798104607.7200098,
+      1798105561.8231733
     ],
     "18b3ef0930af7cca6de34adf:gemini-3.6-flash": [
-      1798101257.5214927
+      1798101257.5214927,
+      1798104670.6159372,
+      1798105635.9753144
     ],
     "18b3ef0930af7cca6de34adf:gemini-3.5-flash": [
-      1798101294.4216082
+      1798101294.4216082,
+      1798103173.388634,
+      1798104753.569189,
+      1798105666.7925494
+    ],
+    "18b3ef0930af7cca6de34adf:gemini-flash-latest": [
+      1798102550.5263455,
+      1798102668.2774272,
+      1798102920.4426277,
+      1798104639.6845708
+    ],
+    "18b3ef0930af7cca6de34adf:gemini-3.1-flash-lite": [
+      1798105049.704836,
+      1798106076.038169
     ]
   }
 }

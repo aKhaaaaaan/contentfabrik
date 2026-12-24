@@ -1,31 +1,5 @@
 [
   {
-    "id": "44313258306",
-    "kanal": "business-origin-stories",
-    "datum": "2026-11-18",
-    "runden": [
-      {
-        "runde": 1,
-        "art": "produktion",
-        "status": "anbieterpause",
-        "exitcode": 4,
-        "grund": "Kostenloses KI-Kontingent aufgebraucht (Anbieter gesperrt): Textanbieter lieferte keine nutzbare Antwort: Groq voruebergehend gesperrt: HTTP429; Serverfrist 616s",
-        "sekunden": 91.3
-      },
-      {
-        "runde": 2,
-        "art": "produktion",
-        "status": "anbieterpause",
-        "exitcode": 4,
-        "grund": "Kostenloses KI-Kontingent aufgebraucht (Anbieter gesperrt): Textanbieter lieferte keine nutzbare Antwort: Groq voruebergehend gesperrt: HTTP429; Serverfrist 616s",
-        "sekunden": 52.6
-      }
-    ],
-    "status": "gesperrt",
-    "grund": "Kostenloses KI-Kontingent aufgebraucht (Anbieter gesperrt): Textanbieter lieferte keine nutzbare Antwort: Groq voruebergehend gesperrt: HTTP429; Serverfrist 616s",
-    "sekunden": 145.1
-  },
-  {
     "id": "44338503096",
     "kanal": "business-origin-stories",
     "datum": "2026-11-18",
@@ -21947,5 +21921,384 @@
     "grund": "",
     "sekunden": 1242.9,
     "upload_titel": "3 FAILED LAUNCHES: SPACEX ALMOST LOST IT ALL"
+  },
+  {
+    "id": "51544903662",
+    "kanal": "business-origin-stories",
+    "datum": "2026-12-24",
+    "runden": [
+      {
+        "runde": 1,
+        "art": "produktion",
+        "status": "skriptfehler",
+        "exitcode": 3,
+        "grund": "Skriptqualitaet unter Freigabe",
+        "sperrgruende": [
+          "Skript-hook 6/10 unter 7/10",
+          "Skript-aufloesung 5/10 unter 7/10"
+        ],
+        "story_note": 7,
+        "story_schwaechen": [
+          "Der erste Satz nennt nur die Behauptung \"The Pentagon branded Anthropic a supply chain risk\" ohne sofortige Neugier zu wecken – ein stärkeres Hook‑Statement sollte eine klare Frage oder ein überraschendes Versprechen enthalten, z. B. den verbesserten Hook oben.",
+          "Das Ende liefert keine klare Auflösung des Risikos; es bleibt offen, welche Folgen das Risiko‑Label für Anthropic hat – ergänze ein kurzes Fazit, z. B. dass das Label die Zusammenarbeit mit dem Militär blockiert und das Unternehmen zwingt, seine KI‑Einschränkungen beizubehalten."
+        ],
+        "skript_probleme": [],
+        "sekunden": 291.7
+      },
+      {
+        "runde": 2,
+        "art": "produktion",
+        "status": "skriptfehler",
+        "exitcode": 3,
+        "grund": "Skriptqualitaet unter Freigabe",
+        "sperrgruende": [
+          "Skript-ueberraschung 6/10 unter 7/10"
+        ],
+        "story_note": 7,
+        "story_schwaechen": [
+          "The sentence 'Claude was trained and ready, but Anthropic never hit launch then' is grammatically awkward and blunts the initial impact; replace with 'Claude was fully trained and ready, but Anthropic refused to release it.'",
+          "The explanation 'More safety testing, and avoiding a potentially dangerous race for stronger AI' is abstract and feels like a corporate summary; add a concrete consequence to explain what they feared would happen if they launched too soon."
+        ],
+        "skript_probleme": [],
+        "sekunden": 168.5
+      },
+      {
+        "runde": 3,
+        "art": "produktion",
+        "skript_s": 395.6,
+        "bau_s": 226.9,
+        "baufehler": "AnbieterNichtVerfuegbar: Textanbieter lieferte keine nutzbare Antwort: Groq HTTP400: Modell lieferte keine gueltige Schema-Antwort",
+        "status": "anbieterpause",
+        "sekunden": 1935.0
+      },
+      {
+        "runde": 4,
+        "art": "bau_fortsetzen",
+        "skript_s": 0.0,
+        "bau_s": 638.8,
+        "pruefung_s": 25.9,
+        "note": null,
+        "sperrgruende": [
+          "Video-Note fehlt oder ist ungueltig",
+          "Video-Bewertung hook fehlt oder ist ungueltig",
+          "Video-bild_passt 2/10 unter 7/10",
+          "Video-Bewertung dynamik fehlt oder ist ungueltig",
+          "Video-Bewertung text fehlt oder ist ungueltig",
+          "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+          "Video-Bewertung tempo fehlt oder ist ungueltig",
+          "Video-Bewertung inhalt fehlt oder ist ungueltig",
+          "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+          "Video-Bewertung regeln fehlt oder ist ungueltig",
+          "Video-Bewertung story fehlt oder ist ungueltig",
+          "Einstellung 1: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen Mechaniker und ein Auto in einer Werkstatt, jedoch keinen Bezug zu den nur 20 gebauten Autos von Subaru oder dem Grund dafür.",
+          "Einstellung 3: Bild passt nicht zum Sprechtext (3/10): The image shows a man holding a mechanical part, but it does not depict a motor scooter, nor is it clear that these are aircraft parts being repurposed as stated in the narration.",
+          "Einstellung 5: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt einen generischen Mann in einem Lagerraum, der nichts mit Subaru oder dem Modell 1500 zu tun hat. Es ist eine illustrative Szene, die den Inhalt der Erzählung über Lieferprobleme bei einem Autohersteller nicht visuell dokumentiert.",
+          "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine generische, stilisierte Werkstattszene. Es ist kein Subaru 1500 zu sehen, noch wird die Produktion von 20 Einheiten oder der Kontext der Einstellung dieser Produktion visuell vermittelt.",
+          "Einstellung 8: Bild passt nicht zum Sprechtext (3/10): Das gezeigte Bild stellt keinen Subaru-Boxermotor dar, sondern ein generisches, eher motorradähnlich anmutendes Aggregat mit einem VW-ähnlichen Logo, was nicht zu der narrativen Aussage über den Subaru-Boxermotor passt.",
+          "Offenes Problem (schwer): Das Bild zeigt einen Mechaniker und ein Auto in einer Werkstatt, jedoch keinen Bezug zu den nur 20 gebauten Autos von Subaru oder dem Grund dafür. Korrektur: Historische Archivaufnahme oder Illustration der begrenzten Produktion der ersten Subaru-Fahrzeuge in einer Fabrik.",
+          "Offenes Problem (schwer): The image shows a man holding a mechanical part, but it does not depict a motor scooter, nor is it clear that these are aircraft parts being repurposed as stated in the narration. Korrektur: An image showing historical aircraft parts being converted into or assembled as a motor scooter.",
+          "Offenes Problem (schwer): Das Bild zeigt einen generischen Mann in einem Lagerraum, der nichts mit Subaru oder dem Modell 1500 zu tun hat. Es ist eine illustrative Szene, die den Inhalt der Erzählung über Lieferprobleme bei einem Autohersteller nicht visuell dokumentiert. Korrektur: Ein historisches Foto oder eine schematische Darstellung des Subaru 1500, idealerweise mit einem Hinweis auf die begrenzte Produktion oder den Produktionsstandort.",
+          "Offenes Problem (schwer): Das Bild zeigt lediglich eine generische, stilisierte Werkstattszene. Es ist kein Subaru 1500 zu sehen, noch wird die Produktion von 20 Einheiten oder der Kontext der Einstellung dieser Produktion visuell vermittelt. Korrektur: Ein historisches Foto oder eine Darstellung des Subaru 1500 Fahrzeugs in einer Werkstattumgebung.",
+          "Offenes Problem (schwer): Das gezeigte Bild stellt keinen Subaru-Boxermotor dar, sondern ein generisches, eher motorradähnlich anmutendes Aggregat mit einem VW-ähnlichen Logo, was nicht zu der narrativen Aussage über den Subaru-Boxermotor passt. Korrektur: Ein technisches Bild oder eine Aufnahme, die den Subaru-Boxermotor in einem historischen oder modernen Subaru-Fahrzeug zeigt."
+        ],
+        "messung": {
+          "stimme_wiederverwendet": false,
+          "erzaehlstimme": "kokoro:bm_george",
+          "stimme": 35.7,
+          "zeitmarken": 3.2,
+          "tempo": 1.493,
+          "stimme_ersatz": false,
+          "stuecke_wiederverwendet": 0,
+          "stuecke_neu": 11,
+          "bilder_vereinfacht": 3,
+          "clips_und_stuecke": 551.5,
+          "bildpruefung": {
+            "befunde": [],
+            "einstellungen": 11,
+            "motive": 11,
+            "motive_min": 8
+          },
+          "effekte": 10,
+          "rendern": 40.6,
+          "gesamt": 637.8,
+          "videolaenge_s": 37.1,
+          "abschnitte_s": [
+            5.82,
+            3.68,
+            3.15,
+            3.28,
+            7.01,
+            9.15,
+            4.98
+          ],
+          "woerter": 100,
+          "clips": {
+            "witz": 1,
+            "archiv": 2
+          }
+        },
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "probleme": [
+          {
+            "zeit": "00:03.88",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 0,
+            "einstellung": 1,
+            "gesprochen": "So why just 20?",
+            "fest": false,
+            "text": "Das Bild zeigt einen Mechaniker und ein Auto in einer Werkstatt, jedoch keinen Bezug zu den nur 20 gebauten Autos von Subaru oder dem Grund dafür. Korrektur: Historische Archivaufnahme oder Illustration der begrenzten Produktion der ersten Subaru-Fahrzeuge in einer Fabrik."
+          },
+          {
+            "zeit": "00:09.50",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 2,
+            "einstellung": 3,
+            "gesprochen": "After the war, spare aircraft parts became something unexpected: a motor scooter.",
+            "fest": false,
+            "text": "The image shows a man holding a mechanical part, but it does not depict a motor scooter, nor is it clear that these are aircraft parts being repurposed as stated in the narration. Korrektur: An image showing historical aircraft parts being converted into or assembled as a motor scooter."
+          },
+          {
+            "zeit": "00:15.93",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 4,
+            "einstellung": 5,
+            "gesprochen": "Then multiple supply issues stopped the first Subaru, the",
+            "fest": false,
+            "text": "Das Bild zeigt einen generischen Mann in einem Lagerraum, der nichts mit Subaru oder dem Modell 1500 zu tun hat. Es ist eine illustrative Szene, die den Inhalt der Erzählung über Lieferprobleme bei einem Autohersteller nicht visuell dokumentiert. Korrektur: Ein historisches Foto oder eine schematische Darstellung des Subaru 1500, idealerweise mit einem Hinweis auf die begrenzte Produktion oder den Produktionsstandort."
+          },
+          {
+            "zeit": "00:19.44",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 4,
+            "einstellung": 6,
+            "gesprochen": "1500, at 20. Game over?",
+            "fest": false,
+            "text": "Das Bild zeigt lediglich eine generische, stilisierte Werkstattszene. Es ist kein Subaru 1500 zu sehen, noch wird die Produktion von 20 Einheiten oder der Kontext der Einstellung dieser Produktion visuell vermittelt. Korrektur: Ein historisches Foto oder eine Darstellung des Subaru 1500 Fahrzeugs in einer Werkstattumgebung."
+          },
+          {
+            "zeit": "00:27.00",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 5,
+            "einstellung": 8,
+            "gesprochen": "Dozens of vehicles followed, and one introduced Subaru's signature boxer engine.",
+            "fest": false,
+            "text": "Das gezeigte Bild stellt keinen Subaru-Boxermotor dar, sondern ein generisches, eher motorradähnlich anmutendes Aggregat mit einem VW-ähnlichen Logo, was nicht zu der narrativen Aussage über den Subaru-Boxermotor passt. Korrektur: Ein technisches Bild oder eine Aufnahme, die den Subaru-Boxermotor in einem historischen oder modernen Subaru-Fahrzeug zeigt."
+          }
+        ],
+        "sekunden": 665.6,
+        "status": "geprueft"
+      },
+      {
+        "runde": 5,
+        "art": "korrektur",
+        "plan": {
+          "aktionen": [
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 0
+            },
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 2
+            },
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 4
+            },
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 5
+            }
+          ],
+          "einstellungen": {
+            "stimme": "bm_george",
+            "tempo": 1.05,
+            "untertitel_profil": "ruhig",
+            "musik_pegel": null,
+            "effekt_pegel": null
+          },
+          "offen": [],
+          "teile": [
+            0,
+            2,
+            4,
+            5
+          ],
+          "schwerpunkt": "bild",
+          "prompt_version": "2026-11-26.1"
+        },
+        "skript_s": 2.1,
+        "bau_s": 810.2,
+        "pruefung_s": 26.1,
+        "note": null,
+        "sperrgruende": [
+          "Video-Note fehlt oder ist ungueltig",
+          "Video-Bewertung hook fehlt oder ist ungueltig",
+          "Video-bild_passt 2/10 unter 7/10",
+          "Video-Bewertung dynamik fehlt oder ist ungueltig",
+          "Video-Bewertung text fehlt oder ist ungueltig",
+          "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+          "Video-Bewertung tempo fehlt oder ist ungueltig",
+          "Video-Bewertung inhalt fehlt oder ist ungueltig",
+          "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+          "Video-Bewertung regeln fehlt oder ist ungueltig",
+          "Video-Bewertung story fehlt oder ist ungueltig",
+          "Einstellung 3: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt einen Handwerker mit Metall, aber keinen Motorroller und keine Flugzeugteile, wie im Text genannt.",
+          "Einstellung 5: Bild passt nicht zum Sprechtext (2/10): Die Erwahnung von Lieferengpaessen fuer den Subaru 1500 wird durch ein generisches bueroartiges Bild mit Personen im Hintergrund gezeigt, ohne Bezug zu Autos, Teilen oder Lieferketten.",
+          "Einstellung 6: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt einen Frontmotor in einem klassischen Fahrzeug, passt jedoch thematisch nicht zu den Problemen oder der Produktionsmenge des Subaru 1500.",
+          "Einstellung 8: Bild passt nicht zum Sprechtext (2/10): Die gesprochene Phase erwähnt Dutzende Fahrzeuge und den Boxermotor, doch das Bild zeigt nur einen Mann mit Hut und eine Textblase.",
+          "Offenes Problem (schwer): Das Bild zeigt einen Handwerker mit Metall, aber keinen Motorroller und keine Flugzeugteile, wie im Text genannt. Korrektur: Ein historisches Foto oder eine Illustration von ausgemusterten Flugzeugteilen, die zu einem Motorroller umgebaut werden.",
+          "Offenes Problem (schwer): Die Erwahnung von Lieferengpaessen fuer den Subaru 1500 wird durch ein generisches bueroartiges Bild mit Personen im Hintergrund gezeigt, ohne Bezug zu Autos, Teilen oder Lieferketten. Korrektur: Ein zeitgenoessisches Archivfoto oder eine historische Illustration der Fabrik oder von Teilen des Subaru 1500.",
+          "Offenes Problem (schwer): Das Bild zeigt einen Frontmotor in einem klassischen Fahrzeug, passt jedoch thematisch nicht zu den Problemen oder der Produktionsmenge des Subaru 1500. Korrektur: Ein historisches Foto oder eine Illustration des Subaru 1500 oder der Fabrik, in der die Produktion nach 20 Einheiten gestoppt wurde.",
+          "Offenes Problem (schwer): Die gesprochene Phase erwähnt Dutzende Fahrzeuge und den Boxermotor, doch das Bild zeigt nur einen Mann mit Hut und eine Textblase. Korrektur: Ein Foto oder eine Illustration von mehreren Subaru-Fahrzeugen sowie dem Boxermotor."
+        ],
+        "messung": {
+          "stimme_wiederverwendet": false,
+          "erzaehlstimme": "kokoro:bm_george",
+          "stimme": 35.6,
+          "zeitmarken": 3.1,
+          "tempo": 1.493,
+          "stimme_ersatz": false,
+          "stuecke_wiederverwendet": 2,
+          "stuecke_neu": 9,
+          "clips_und_stuecke": 493.8,
+          "bildpruefung": {
+            "befunde": [],
+            "einstellungen": 11,
+            "motive": 11,
+            "motive_min": 8
+          },
+          "effekte": 10,
+          "rendern": 39.7,
+          "gesamt": 809.9,
+          "videolaenge_s": 37.1,
+          "abschnitte_s": [
+            5.82,
+            3.68,
+            3.15,
+            3.28,
+            7.01,
+            9.15,
+            4.98
+          ],
+          "woerter": 100,
+          "clips": {
+            "witz": 1,
+            "archiv": 1
+          }
+        },
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "probleme": [
+          {
+            "zeit": "00:09.50",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 2,
+            "einstellung": 3,
+            "gesprochen": "After the war, spare aircraft parts became something unexpected: a motor scooter.",
+            "fest": false,
+            "text": "Das Bild zeigt einen Handwerker mit Metall, aber keinen Motorroller und keine Flugzeugteile, wie im Text genannt. Korrektur: Ein historisches Foto oder eine Illustration von ausgemusterten Flugzeugteilen, die zu einem Motorroller umgebaut werden."
+          },
+          {
+            "zeit": "00:15.93",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 4,
+            "einstellung": 5,
+            "gesprochen": "Then multiple supply issues stopped the first Subaru, the",
+            "fest": false,
+            "text": "Die Erwahnung von Lieferengpaessen fuer den Subaru 1500 wird durch ein generisches bueroartiges Bild mit Personen im Hintergrund gezeigt, ohne Bezug zu Autos, Teilen oder Lieferketten. Korrektur: Ein zeitgenoessisches Archivfoto oder eine historische Illustration der Fabrik oder von Teilen des Subaru 1500."
+          },
+          {
+            "zeit": "00:19.44",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 4,
+            "einstellung": 6,
+            "gesprochen": "1500, at 20. Game over?",
+            "fest": false,
+            "text": "Das Bild zeigt einen Frontmotor in einem klassischen Fahrzeug, passt jedoch thematisch nicht zu den Problemen oder der Produktionsmenge des Subaru 1500. Korrektur: Ein historisches Foto oder eine Illustration des Subaru 1500 oder der Fabrik, in der die Produktion nach 20 Einheiten gestoppt wurde."
+          },
+          {
+            "zeit": "00:27.00",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 5,
+            "einstellung": 8,
+            "gesprochen": "Dozens of vehicles followed, and one introduced Subaru's signature boxer engine.",
+            "fest": false,
+            "text": "Die gesprochene Phase erwähnt Dutzende Fahrzeuge und den Boxermotor, doch das Bild zeigt nur einen Mann mit Hut und eine Textblase. Korrektur: Ein Foto oder eine Illustration von mehreren Subaru-Fahrzeugen sowie dem Boxermotor."
+          }
+        ],
+        "sekunden": 840.8,
+        "status": "geprueft",
+        "lernergebnis": {
+          "id": "51544903662-5",
+          "datum": "2026-12-24",
+          "vorher": null,
+          "nachher": null,
+          "vorher_gesperrt": true,
+          "nachher_gesperrt": true,
+          "sekunden": 840.8,
+          "aktionen": [
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 0
+            },
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 2
+            },
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 4
+            },
+            {
+              "art": "bild",
+              "variante": "foto",
+              "index": 5
+            }
+          ],
+          "einstellungen": {
+            "stimme": "bm_george",
+            "tempo": 1.05,
+            "untertitel_profil": "ruhig",
+            "musik_pegel": null,
+            "effekt_pegel": null
+          },
+          "schwerpunkt": "bild",
+          "kategorien_vorher": {
+            "bild_passt": 2
+          },
+          "kategorien_nachher": {
+            "bild_passt": 2
+          },
+          "auswertbar": false,
+          "prompt_version": "2026-11-26.1",
+          "verbessert": false
+        }
+      }
+    ],
+    "status": "gesendet",
+    "trendcheck": "Claude-Redaktion (Plan vom 2026-12-24): Uber: 7.37 Punkte - YouTube-Ausreisser 9.5x Kanalschnitt, Wikipedia +5 % gegenueber Vormonat, heute in Google News (Judge sides with Amazon, Uber and Instacart over New York City law about deactivating drivers)",
+    "grund": "",
+    "sekunden": 3958.6,
+    "upload_titel": "Subaru's First Car: Only 20 Were Made"
   }
 ]

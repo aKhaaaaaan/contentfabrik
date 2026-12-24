@@ -285458,6 +285458,772 @@
       },
       "ki_pruefung": {},
       "faktenpruefung": null
+    },
+    {
+      "id": "51594036281.1:ai-tools-explained",
+      "run_id": "51594036281",
+      "run_attempt": "1",
+      "kanal": "ai-tools-explained",
+      "datum_utc": "2026-12-24T13:52:22.576244+00:00",
+      "ereignis": "workflow_dispatch",
+      "commit": "75dd96f26815497a72a04148b2f310a2f6518c53",
+      "produktionsversion": "3cab23f92e7c2041bbf9570353abc668190ac3abc626dc4dcf90e080dc5605ab",
+      "videoformat": "short",
+      "thema": "Claude Code: make “done” pass a check (Meta glasses app claim left out: the supplied sources don't support it)",
+      "titel": [
+        "*Claude* Said Done?",
+        "Who Gets the Last *Word?*"
+      ],
+      "status": "gesendet",
+      "video_sha256": "5af0c7e6363f471cff35c33e05edb85aa6cfe238e0002c31112feef53e1b2400",
+      "video_gebaut": true,
+      "ki_story_note": 8,
+      "ki_video_note": null,
+      "prompt_version": "2026-11-26.1",
+      "sperrgruende": [
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Bewertung hook fehlt oder ist ungueltig",
+        "Video-bild_passt 2/10 unter 7/10",
+        "Video-Bewertung dynamik fehlt oder ist ungueltig",
+        "Video-Bewertung text fehlt oder ist ungueltig",
+        "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+        "Video-Bewertung tempo fehlt oder ist ungueltig",
+        "Video-Bewertung inhalt fehlt oder ist ungueltig",
+        "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+        "Video-Bewertung regeln fehlt oder ist ungueltig",
+        "Video-Bewertung story fehlt oder ist ungueltig",
+        "Einstellung 0: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen fiktiven Roboter und einen kaputten Bildschirm, aber nicht die konkrete Situation eines Code-Assistenten der 'done' meldet und fehlschlägt.",
+        "Einstellung 2: Bild passt nicht zum Sprechtext (2/10): Die gesprochenen Wörter thematisieren, dass der Roboter seine Arbeit nicht prüfen konnte, während das Bild lediglich einen Roboter vor einem Laptop mit einem Kachelmuster zeigt.",
+        "Einstellung 3: Bild passt nicht zum Sprechtext (3/10): Die gezeigte Konfigurationsdatei beschreibt zwar einen Reviewer, zeigt aber nicht die im Text erwähnte konkrete Anweisung oder den ausgeführten Befehl zum Testen (\"Give it a check to run: tests or typecheck.\").",
+        "Einstellung 5: Bild passt nicht zum Sprechtext (3/10): Die Szene zeigt einen Roboter und einen Menschen in einer dramatischen Pose, bildet jedoch nicht die Konfiguration eines Stop-Hooks oder den Befehl 'done' ab.",
+        "Einstellung 7: Bild passt nicht zum Sprechtext (4/10): Die Szene zeigt einen Menschen und einen Roboter als Metapher für den 'merge approver', aber es fehlt die konkrete Darstellung des beschriebenen Merge-Prozesses oder einer Code-Freigabe.",
+        "Offenes Problem (schwer): Das Bild zeigt einen fiktiven Roboter und einen kaputten Bildschirm, aber nicht die konkrete Situation eines Code-Assistenten der 'done' meldet und fehlschlägt. Korrektur: Ein Screenshot eines Software-Terminals, in dem ein Code-Assistent eine Aufgabe fälschlicherweise als fertig meldet.",
+        "Offenes Problem (schwer): Die gesprochenen Wörter thematisieren, dass der Roboter seine Arbeit nicht prüfen konnte, während das Bild lediglich einen Roboter vor einem Laptop mit einem Kachelmuster zeigt. Korrektur: Ein Screenshot oder eine Grafik, die zeigt, wie Code-Tests oder Überprüfungen von Claude Code fehlschlagen.",
+        "Offenes Problem (schwer): Die gezeigte Konfigurationsdatei beschreibt zwar einen Reviewer, zeigt aber nicht die im Text erwähnte konkrete Anweisung oder den ausgeführten Befehl zum Testen (\"Give it a check to run: tests or typecheck.\"). Korrektur: Ein Screenshot oder eine Code-Ansicht, die den Befehl zum Ausführen von Tests oder Typechecks in Claude Code zeigt.",
+        "Offenes Problem (schwer): Die Szene zeigt einen Roboter und einen Menschen in einer dramatischen Pose, bildet jedoch nicht die Konfiguration eines Stop-Hooks oder den Befehl 'done' ab. Korrektur: Ein Screenshot einer Konfigurationsdatei oder Terminal-Oberfläche, die das Einrichten eines Stop-Hooks für 'done' zeigt.",
+        "Offenes Problem (schwer): Die Szene zeigt einen Menschen und einen Roboter als Metapher für den 'merge approver', aber es fehlt die konkrete Darstellung des beschriebenen Merge-Prozesses oder einer Code-Freigabe. Korrektur: Ein Screenshot einer Git-Oberfläche mit einer offenen Pull Request und der Schaltfläche für einen menschlichen Merge-Approver zur Freigabe."
+      ],
+      "einstellungen": 8,
+      "unterschiedliche_motive": 8,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "51594036281",
+        "kanal": "ai-tools-explained",
+        "datum": "2026-12-24",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "produktion",
+            "skript_s": 469.0,
+            "bau_s": 153.1,
+            "pruefung_s": 28.3,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 0: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen fiktiven Roboter und einen kaputten Bildschirm, aber nicht die konkrete Situation eines Code-Assistenten der 'done' meldet und fehlschlägt.",
+              "Einstellung 2: Bild passt nicht zum Sprechtext (2/10): Die gesprochenen Wörter thematisieren, dass der Roboter seine Arbeit nicht prüfen konnte, während das Bild lediglich einen Roboter vor einem Laptop mit einem Kachelmuster zeigt.",
+              "Einstellung 3: Bild passt nicht zum Sprechtext (3/10): Die gezeigte Konfigurationsdatei beschreibt zwar einen Reviewer, zeigt aber nicht die im Text erwähnte konkrete Anweisung oder den ausgeführten Befehl zum Testen (\"Give it a check to run: tests or typecheck.\").",
+              "Einstellung 5: Bild passt nicht zum Sprechtext (3/10): Die Szene zeigt einen Roboter und einen Menschen in einer dramatischen Pose, bildet jedoch nicht die Konfiguration eines Stop-Hooks oder den Befehl 'done' ab.",
+              "Einstellung 7: Bild passt nicht zum Sprechtext (4/10): Die Szene zeigt einen Menschen und einen Roboter als Metapher für den 'merge approver', aber es fehlt die konkrete Darstellung des beschriebenen Merge-Prozesses oder einer Code-Freigabe.",
+              "Offenes Problem (schwer): Das Bild zeigt einen fiktiven Roboter und einen kaputten Bildschirm, aber nicht die konkrete Situation eines Code-Assistenten der 'done' meldet und fehlschlägt. Korrektur: Ein Screenshot eines Software-Terminals, in dem ein Code-Assistent eine Aufgabe fälschlicherweise als fertig meldet.",
+              "Offenes Problem (schwer): Die gesprochenen Wörter thematisieren, dass der Roboter seine Arbeit nicht prüfen konnte, während das Bild lediglich einen Roboter vor einem Laptop mit einem Kachelmuster zeigt. Korrektur: Ein Screenshot oder eine Grafik, die zeigt, wie Code-Tests oder Überprüfungen von Claude Code fehlschlagen.",
+              "Offenes Problem (schwer): Die gezeigte Konfigurationsdatei beschreibt zwar einen Reviewer, zeigt aber nicht die im Text erwähnte konkrete Anweisung oder den ausgeführten Befehl zum Testen (\"Give it a check to run: tests or typecheck.\"). Korrektur: Ein Screenshot oder eine Code-Ansicht, die den Befehl zum Ausführen von Tests oder Typechecks in Claude Code zeigt.",
+              "Offenes Problem (schwer): Die Szene zeigt einen Roboter und einen Menschen in einer dramatischen Pose, bildet jedoch nicht die Konfiguration eines Stop-Hooks oder den Befehl 'done' ab. Korrektur: Ein Screenshot einer Konfigurationsdatei oder Terminal-Oberfläche, die das Einrichten eines Stop-Hooks für 'done' zeigt.",
+              "Offenes Problem (schwer): Die Szene zeigt einen Menschen und einen Roboter als Metapher für den 'merge approver', aber es fehlt die konkrete Darstellung des beschriebenen Merge-Prozesses oder einer Code-Freigabe. Korrektur: Ein Screenshot einer Git-Oberfläche mit einer offenen Pull Request und der Schaltfläche für einen menschlichen Merge-Approver zur Freigabe."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "gemini:Puck",
+              "stimme": 24.3,
+              "zeitmarken": 2.3,
+              "tempo": 1.03,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 0,
+              "stuecke_neu": 8,
+              "clips_und_stuecke": 86.4,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 8,
+                "motive": 8,
+                "motive_min": 4
+              },
+              "effekte": 10,
+              "rendern": 26.4,
+              "gesamt": 152.8,
+              "videolaenge_s": 25.0,
+              "abschnitte_s": [
+                4.04,
+                2.62,
+                3.18,
+                2.24,
+                2.88,
+                5.78,
+                4.28
+              ],
+              "woerter": 57,
+              "clips": {
+                "witz": 0,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:00.00",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 0,
+                "einstellung": 0,
+                "gesprochen": "Nightmare: Claude Code says “done,” and it isn't.",
+                "fest": false,
+                "text": "Das Bild zeigt einen fiktiven Roboter und einen kaputten Bildschirm, aber nicht die konkrete Situation eines Code-Assistenten der 'done' meldet und fehlschlägt. Korrektur: Ein Screenshot eines Software-Terminals, in dem ein Code-Assistent eine Aufgabe fälschlicherweise als fertig meldet."
+              },
+              {
+                "zeit": "00:06.66",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 2,
+                "einstellung": 2,
+                "gesprochen": "Usually, it couldn't check its work. Relatable, honestly.",
+                "fest": false,
+                "text": "Die gesprochenen Wörter thematisieren, dass der Roboter seine Arbeit nicht prüfen konnte, während das Bild lediglich einen Roboter vor einem Laptop mit einem Kachelmuster zeigt. Korrektur: Ein Screenshot oder eine Grafik, die zeigt, wie Code-Tests oder Überprüfungen von Claude Code fehlschlagen."
+              },
+              {
+                "zeit": "00:09.84",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 3,
+                "gesprochen": "Give it a check to run: tests or typecheck.",
+                "fest": true,
+                "text": "Die gezeigte Konfigurationsdatei beschreibt zwar einen Reviewer, zeigt aber nicht die im Text erwähnte konkrete Anweisung oder den ausgeführten Befehl zum Testen (\"Give it a check to run: tests or typecheck.\"). Korrektur: Ein Screenshot oder eine Code-Ansicht, die den Befehl zum Ausführen von Tests oder Typechecks in Claude Code zeigt."
+              },
+              {
+                "zeit": "00:14.96",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 5,
+                "gesprochen": "Plot twist: you can configure a Stop hook for “done.”",
+                "fest": true,
+                "text": "Die Szene zeigt einen Roboter und einen Menschen in einer dramatischen Pose, bildet jedoch nicht die Konfiguration eines Stop-Hooks oder den Befehl 'done' ab. Korrektur: Ein Screenshot einer Konfigurationsdatei oder Terminal-Oberfläche, die das Einrichten eines Stop-Hooks für 'done' zeigt."
+              },
+              {
+                "zeit": "00:23.06",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 6,
+                "einstellung": 7,
+                "gesprochen": "A human merge approver.",
+                "fest": false,
+                "text": "Die Szene zeigt einen Menschen und einen Roboter als Metapher für den 'merge approver', aber es fehlt die konkrete Darstellung des beschriebenen Merge-Prozesses oder einer Code-Freigabe. Korrektur: Ein Screenshot einer Git-Oberfläche mit einer offenen Pull Request und der Schaltfläche für einen menschlichen Merge-Approver zur Freigabe."
+              }
+            ],
+            "sekunden": 1564.1,
+            "status": "geprueft"
+          },
+          {
+            "runde": 2,
+            "art": "korrektur",
+            "status": "keine_korrektur",
+            "sekunden": 0.1
+          }
+        ],
+        "status": "gesendet",
+        "trendcheck": "Claude-Redaktion (Plan vom 2026-12-22): Claude Code: Claude Code Can Now Build Apps for Meta Glasses: 6.0 Punkte - YouTube-Ausreisser 35.0x Kanalschnitt",
+        "thema_eingabe": "Claude Code: Claude Code Can Now Build Apps for Meta Glasses",
+        "grund": "",
+        "sekunden": 1578.3,
+        "upload_titel": "Claude Said Done? Who Gets the Last Word? | AI Tool #75b"
+      },
+      "ki_pruefung": {
+        "note": null,
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "staerken": [],
+        "probleme": [
+          {
+            "zeit": "00:00.00",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 0,
+            "einstellung": 0,
+            "gesprochen": "Nightmare: Claude Code says “done,” and it isn't.",
+            "fest": false,
+            "text": "Das Bild zeigt einen fiktiven Roboter und einen kaputten Bildschirm, aber nicht die konkrete Situation eines Code-Assistenten der 'done' meldet und fehlschlägt. Korrektur: Ein Screenshot eines Software-Terminals, in dem ein Code-Assistent eine Aufgabe fälschlicherweise als fertig meldet."
+          },
+          {
+            "zeit": "00:06.66",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 2,
+            "einstellung": 2,
+            "gesprochen": "Usually, it couldn't check its work. Relatable, honestly.",
+            "fest": false,
+            "text": "Die gesprochenen Wörter thematisieren, dass der Roboter seine Arbeit nicht prüfen konnte, während das Bild lediglich einen Roboter vor einem Laptop mit einem Kachelmuster zeigt. Korrektur: Ein Screenshot oder eine Grafik, die zeigt, wie Code-Tests oder Überprüfungen von Claude Code fehlschlagen."
+          },
+          {
+            "zeit": "00:09.84",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 3,
+            "einstellung": 3,
+            "gesprochen": "Give it a check to run: tests or typecheck.",
+            "fest": true,
+            "text": "Die gezeigte Konfigurationsdatei beschreibt zwar einen Reviewer, zeigt aber nicht die im Text erwähnte konkrete Anweisung oder den ausgeführten Befehl zum Testen (\"Give it a check to run: tests or typecheck.\"). Korrektur: Ein Screenshot oder eine Code-Ansicht, die den Befehl zum Ausführen von Tests oder Typechecks in Claude Code zeigt."
+          },
+          {
+            "zeit": "00:14.96",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 5,
+            "einstellung": 5,
+            "gesprochen": "Plot twist: you can configure a Stop hook for “done.”",
+            "fest": true,
+            "text": "Die Szene zeigt einen Roboter und einen Menschen in einer dramatischen Pose, bildet jedoch nicht die Konfiguration eines Stop-Hooks oder den Befehl 'done' ab. Korrektur: Ein Screenshot einer Konfigurationsdatei oder Terminal-Oberfläche, die das Einrichten eines Stop-Hooks für 'done' zeigt."
+          },
+          {
+            "zeit": "00:23.06",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 6,
+            "einstellung": 7,
+            "gesprochen": "A human merge approver.",
+            "fest": false,
+            "text": "Die Szene zeigt einen Menschen und einen Roboter als Metapher für den 'merge approver', aber es fehlt die konkrete Darstellung des beschriebenen Merge-Prozesses oder einer Code-Freigabe. Korrektur: Ein Screenshot einer Git-Oberfläche mit einer offenen Pull Request und der Schaltfläche für einen menschlichen Merge-Approver zur Freigabe."
+          }
+        ],
+        "fazit": "Bild-Text-Pruefung nicht bestanden",
+        "technik": {
+          "dauer_s": 25.0,
+          "fps": 30.0,
+          "lufs": -14.1,
+          "befunde": []
+        },
+        "audio_pruefung": {
+          "ok": true,
+          "befunde": [],
+          "treffer": [
+            {
+              "von_s": 12.04,
+              "bis_s": 13.9,
+              "text": "like share and save this video",
+              "mittlere_wortwahrscheinlichkeit": 0.992
+            }
+          ],
+          "fenster": [
+            {
+              "name": "schluss",
+              "von_s": 5.0,
+              "bis_s": 25.5,
+              "erkannt": true
+            }
+          ],
+          "roh": {
+            "woerter": [
+              {
+                "w": "Nightmare?",
+                "s": 0.0,
+                "e": 0.5,
+                "p": 0.8429373502731323
+              },
+              {
+                "w": "Claude",
+                "s": 0.96,
+                "e": 1.2,
+                "p": 0.4757252633571625
+              },
+              {
+                "w": "code",
+                "s": 1.2,
+                "e": 1.44,
+                "p": 0.304505854845047
+              },
+              {
+                "w": "says",
+                "s": 1.44,
+                "e": 1.74,
+                "p": 0.9966503977775574
+              },
+              {
+                "w": "done,",
+                "s": 1.74,
+                "e": 2.12,
+                "p": 0.3180094063282013
+              },
+              {
+                "w": "and",
+                "s": 2.48,
+                "e": 2.74,
+                "p": 0.9962737560272217
+              },
+              {
+                "w": "it",
+                "s": 2.74,
+                "e": 3.0,
+                "p": 0.9934422969818115
+              },
+              {
+                "w": "isn't.",
+                "s": 3.0,
+                "e": 3.72,
+                "p": 0.9951724410057068
+              },
+              {
+                "w": "Who",
+                "s": 4.04,
+                "e": 4.08,
+                "p": 0.943511962890625
+              },
+              {
+                "w": "overrules",
+                "s": 4.08,
+                "e": 4.82,
+                "p": 0.8788015842437744
+              },
+              {
+                "w": "your",
+                "s": 4.82,
+                "e": 4.98,
+                "p": 0.9940134882926941
+              },
+              {
+                "w": "overconfident",
+                "s": 4.98,
+                "e": 5.76,
+                "p": 0.9428853193918864
+              },
+              {
+                "w": "robot",
+                "s": 5.76,
+                "e": 6.04,
+                "p": 0.993059515953064
+              },
+              {
+                "w": "intern?",
+                "s": 6.04,
+                "e": 6.32,
+                "p": 0.8382353782653809
+              },
+              {
+                "w": "Usually",
+                "s": 6.68,
+                "e": 6.86,
+                "p": 0.9856022000312805
+              },
+              {
+                "w": "it",
+                "s": 6.86,
+                "e": 7.16,
+                "p": 0.7100220918655396
+              },
+              {
+                "w": "couldn't",
+                "s": 7.16,
+                "e": 7.58,
+                "p": 0.9968817830085754
+              },
+              {
+                "w": "check",
+                "s": 7.58,
+                "e": 7.74,
+                "p": 0.9977892637252808
+              },
+              {
+                "w": "its",
+                "s": 7.74,
+                "e": 7.88,
+                "p": 0.8895367980003357
+              },
+              {
+                "w": "work,",
+                "s": 7.88,
+                "e": 8.14,
+                "p": 0.9946770668029785
+              },
+              {
+                "w": "relatable,",
+                "s": 8.46,
+                "e": 8.9,
+                "p": 0.977139413356781
+              },
+              {
+                "w": "honestly.",
+                "s": 8.94,
+                "e": 9.4,
+                "p": 0.9988349080085754
+              },
+              {
+                "w": "Give",
+                "s": 9.84,
+                "e": 9.86,
+                "p": 0.8860281705856323
+              },
+              {
+                "w": "it",
+                "s": 9.86,
+                "e": 9.94,
+                "p": 0.997771143913269
+              },
+              {
+                "w": "a",
+                "s": 9.94,
+                "e": 10.0,
+                "p": 0.9985979199409485
+              },
+              {
+                "w": "check",
+                "s": 10.0,
+                "e": 10.2,
+                "p": 0.9943095445632935
+              },
+              {
+                "w": "to",
+                "s": 10.2,
+                "e": 10.36,
+                "p": 0.9903635382652283
+              },
+              {
+                "w": "run",
+                "s": 10.36,
+                "e": 10.52,
+                "p": 0.993597149848938
+              },
+              {
+                "w": "tests",
+                "s": 10.52,
+                "e": 10.86,
+                "p": 0.9758452773094177
+              },
+              {
+                "w": "or",
+                "s": 10.86,
+                "e": 11.22,
+                "p": 0.7179325819015503
+              },
+              {
+                "w": "type",
+                "s": 11.22,
+                "e": 11.56,
+                "p": 0.733507513999939
+              },
+              {
+                "w": "check,",
+                "s": 11.56,
+                "e": 11.84,
+                "p": 0.954559862613678
+              },
+              {
+                "w": "like,",
+                "s": 12.04,
+                "e": 12.22,
+                "p": 0.9600896835327148
+              },
+              {
+                "w": "share,",
+                "s": 12.5,
+                "e": 12.78,
+                "p": 0.9971768856048584
+              },
+              {
+                "w": "and",
+                "s": 13.04,
+                "e": 13.08,
+                "p": 0.9992088675498962
+              },
+              {
+                "w": "save",
+                "s": 13.08,
+                "e": 13.4,
+                "p": 0.9955020546913147
+              },
+              {
+                "w": "this",
+                "s": 13.4,
+                "e": 13.62,
+                "p": 0.9984851479530334
+              },
+              {
+                "w": "video.",
+                "s": 13.62,
+                "e": 13.9,
+                "p": 0.9995328187942505
+              },
+              {
+                "w": "As",
+                "s": 14.72,
+                "e": 14.72,
+                "p": 0.007562585640698671
+              },
+              {
+                "w": "plot",
+                "s": 14.72,
+                "e": 15.46,
+                "p": 0.4408734142780304
+              },
+              {
+                "w": "twist,",
+                "s": 15.46,
+                "e": 15.78,
+                "p": 0.9877591729164124
+              },
+              {
+                "w": "you",
+                "s": 16.38,
+                "e": 16.72,
+                "p": 0.9936528205871582
+              },
+              {
+                "w": "can",
+                "s": 16.72,
+                "e": 17.02,
+                "p": 0.9989258646965027
+              },
+              {
+                "w": "configure",
+                "s": 17.02,
+                "e": 17.46,
+                "p": 0.998878538608551
+              },
+              {
+                "w": "a",
+                "s": 17.46,
+                "e": 17.88,
+                "p": 0.995323121547699
+              },
+              {
+                "w": "stop",
+                "s": 17.88,
+                "e": 18.16,
+                "p": 0.9673061966896057
+              },
+              {
+                "w": "hook",
+                "s": 18.16,
+                "e": 18.5,
+                "p": 0.9378713965415955
+              },
+              {
+                "w": "for",
+                "s": 18.5,
+                "e": 19.0,
+                "p": 0.9775042533874512
+              },
+              {
+                "w": "done.",
+                "s": 19.0,
+                "e": 19.76,
+                "p": 0.707004725933075
+              },
+              {
+                "w": "Sorry",
+                "s": 20.74,
+                "e": 20.74,
+                "p": 0.9115725755691528
+              },
+              {
+                "w": "robot,",
+                "s": 20.74,
+                "e": 21.06,
+                "p": 0.5077707767486572
+              },
+              {
+                "w": "last",
+                "s": 21.48,
+                "e": 21.56,
+                "p": 0.9837333559989929
+              },
+              {
+                "w": "word",
+                "s": 21.56,
+                "e": 21.94,
+                "p": 0.999259889125824
+              },
+              {
+                "w": "on",
+                "s": 21.94,
+                "e": 22.18,
+                "p": 0.9462108612060547
+              },
+              {
+                "w": "done,",
+                "s": 22.18,
+                "e": 22.58,
+                "p": 0.9731855988502502
+              },
+              {
+                "w": "a",
+                "s": 23.1,
+                "e": 23.16,
+                "p": 0.9843872785568237
+              },
+              {
+                "w": "human",
+                "s": 23.16,
+                "e": 23.7,
+                "p": 0.9838207960128784
+              },
+              {
+                "w": "merge",
+                "s": 23.7,
+                "e": 24.32,
+                "p": 0.7752261757850647
+              },
+              {
+                "w": "approver.",
+                "s": 24.32,
+                "e": 24.8,
+                "p": 0.9603934586048126
+              }
+            ],
+            "dauer_s": 24.9173125,
+            "sprache": "en"
+          },
+          "roh_key": "0d9f2a885f65d5164a5b734a9cbda2a706d9cc3aa226b1839d2eb754f0c0efd8",
+          "wiederverwendet": false,
+          "bibliothek_version": "1.2.1",
+          "erkennungsmodell": "base.en",
+          "einzelpruefungen": [
+            {
+              "modell": "base.en",
+              "ok": true,
+              "befunde": []
+            }
+          ],
+          "version": 1,
+          "video_sha256": "5af0c7e6363f471cff35c33e05edb85aa6cfe238e0002c31112feef53e1b2400",
+          "einstellungen": {
+            "modell": "base.en",
+            "device": "cpu",
+            "compute_type": "int8",
+            "language": "en",
+            "word_timestamps": true,
+            "vad_filter": true,
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "beam_size": 5
+          },
+          "videoformat": "short",
+          "dauer_s": 25.0,
+          "methode": "Unveraendertes ASR-Rohtranskript der fertigen MP4; keine Skriptangleichung"
+        },
+        "bildpruefung": {
+          "befunde": [],
+          "einstellungen": 8,
+          "motive": 8,
+          "motive_min": 4
+        },
+        "bildbezug": {
+          "version": "2026-10-15.1",
+          "video_sha256": "5af0c7e6363f471cff35c33e05edb85aa6cfe238e0002c31112feef53e1b2400",
+          "videoformat": "short",
+          "ok": false,
+          "pruefung": [
+            {
+              "index": 0,
+              "gesehen": "Ein gestylter Roboter in Bürokleidung zeigt einen Daumen nach oben neben einem roten Bildschirm mit Bruchlinien.",
+              "note": 2,
+              "passt": false,
+              "grund": "Das Bild zeigt einen fiktiven Roboter und einen kaputten Bildschirm, aber nicht die konkrete Situation eines Code-Assistenten der 'done' meldet und fehlschlägt.",
+              "erforderliches_bild": "Ein Screenshot eines Software-Terminals, in dem ein Code-Assistent eine Aufgabe fälschlicherweise als fertig meldet."
+            },
+            {
+              "index": 1,
+              "gesehen": "Ein gemaltes Bild zeigt einen Menschen, der mit ausgestreckter Hand auf einen traurigen Roboter in einem Büro blickt.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die Szene zeigt passend die humorvolle Metapher eines überforderten oder ermahnten Roboter-Internen aus dem Text.",
+              "erforderliches_bild": "Ein passendes Bild des Roboter-Internen."
+            },
+            {
+              "index": 2,
+              "gesehen": "Ein gemalter Roboter sitzt an einem Laptop, auf dessen Bildschirm ein grünes und rotes Gitternetz aus Kacheln zu sehen ist.",
+              "note": 2,
+              "passt": false,
+              "grund": "Die gesprochenen Wörter thematisieren, dass der Roboter seine Arbeit nicht prüfen konnte, während das Bild lediglich einen Roboter vor einem Laptop mit einem Kachelmuster zeigt.",
+              "erforderliches_bild": "Ein Screenshot oder eine Grafik, die zeigt, wie Code-Tests oder Überprüfungen von Claude Code fehlschlagen."
+            },
+            {
+              "index": 3,
+              "gesehen": "In der Bildmitte ist ein Code-Ausschnitt in einem gelben Kasten zu sehen, der yaml-ähnliche Konfigurationen (\"name: reviewer\", \"description: Reviews changed files against the tools: Read, Grep, Glob\") anzeigt.",
+              "note": 3,
+              "passt": false,
+              "grund": "Die gezeigte Konfigurationsdatei beschreibt zwar einen Reviewer, zeigt aber nicht die im Text erwähnte konkrete Anweisung oder den ausgeführten Befehl zum Testen (\"Give it a check to run: tests or typecheck.\").",
+              "erforderliches_bild": "Ein Screenshot oder eine Code-Ansicht, die den Befehl zum Ausführen von Tests oder Typechecks in Claude Code zeigt."
+            },
+            {
+              "index": 5,
+              "gesehen": "Ein Mann mit schwarzer Lederjacke, Brille und schwarzem Rollkragenpullover hebt erschrocken oder überrascht die Hände, während ein kleiner Roboter mit leuchtendem Auge und einem ausgefahrenen Arm auf ihn gerichtet ist.",
+              "note": 3,
+              "passt": false,
+              "grund": "Die Szene zeigt einen Roboter und einen Menschen in einer dramatischen Pose, bildet jedoch nicht die Konfiguration eines Stop-Hooks oder den Befehl 'done' ab.",
+              "erforderliches_bild": "Ein Screenshot einer Konfigurationsdatei oder Terminal-Oberfläche, die das Einrichten eines Stop-Hooks für 'done' zeigt."
+            },
+            {
+              "index": 6,
+              "gesehen": "Ein trauriger Roboter mit roter Krawatte steht vor einer roten Schranke, während ein Mensch im Vordergrund zusieht.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die Szene zeigt bildlich den menschlichen Vorgesetzten (Mensch im Vordergrund), der das letzte Wort hat und den Roboter vor einer Schranke aufhält, was zur Aussage 'Sorry, robot. Last word on done?' passt.",
+              "erforderliches_bild": ""
+            },
+            {
+              "index": 7,
+              "gesehen": "Ein gemalter Mann mit Sonnenbrille zeigt auf den Betrachter, daneben steht ein Roboter in Bürokleidung.",
+              "note": 4,
+              "passt": false,
+              "grund": "Die Szene zeigt einen Menschen und einen Roboter als Metapher für den 'merge approver', aber es fehlt die konkrete Darstellung des beschriebenen Merge-Prozesses oder einer Code-Freigabe.",
+              "erforderliches_bild": "Ein Screenshot einer Git-Oberfläche mit einer offenen Pull Request und der Schaltfläche für einen menschlichen Merge-Approver zur Freigabe."
+            }
+          ],
+          "befunde": [
+            "Einstellung 0: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen fiktiven Roboter und einen kaputten Bildschirm, aber nicht die konkrete Situation eines Code-Assistenten der 'done' meldet und fehlschlägt.",
+            "Einstellung 2: Bild passt nicht zum Sprechtext (2/10): Die gesprochenen Wörter thematisieren, dass der Roboter seine Arbeit nicht prüfen konnte, während das Bild lediglich einen Roboter vor einem Laptop mit einem Kachelmuster zeigt.",
+            "Einstellung 3: Bild passt nicht zum Sprechtext (3/10): Die gezeigte Konfigurationsdatei beschreibt zwar einen Reviewer, zeigt aber nicht die im Text erwähnte konkrete Anweisung oder den ausgeführten Befehl zum Testen (\"Give it a check to run: tests or typecheck.\").",
+            "Einstellung 5: Bild passt nicht zum Sprechtext (3/10): Die Szene zeigt einen Roboter und einen Menschen in einer dramatischen Pose, bildet jedoch nicht die Konfiguration eines Stop-Hooks oder den Befehl 'done' ab.",
+            "Einstellung 7: Bild passt nicht zum Sprechtext (4/10): Die Szene zeigt einen Menschen und einen Roboter als Metapher für den 'merge approver', aber es fehlt die konkrete Darstellung des beschriebenen Merge-Prozesses oder einer Code-Freigabe."
+          ],
+          "modelle": [
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest"
+          ],
+          "einstellungen": 8,
+          "ausgenommen": [
+            4
+          ],
+          "vorgeprueft": [],
+          "zitat_belegt": []
+        },
+        "bildbezug_pflicht": true,
+        "video_sha256": "5af0c7e6363f471cff35c33e05edb85aa6cfe238e0002c31112feef53e1b2400",
+        "prompt_version": "2026-11-26.1"
+      },
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [],
+        "modell": "gemini-flash-lite-latest",
+        "zweitpruefer_modell": "openai/gpt-oss-120b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

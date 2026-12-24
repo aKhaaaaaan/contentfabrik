@@ -285327,6 +285327,137 @@
         "zweitpruefer_modell": "openai/gpt-oss-120b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "51567814512.1:ai-tools-explained",
+      "run_id": "51567814512",
+      "run_attempt": "1",
+      "kanal": "ai-tools-explained",
+      "datum_utc": "2026-12-24T11:07:03.632256+00:00",
+      "ereignis": "workflow_dispatch",
+      "commit": "14a3026e4163ef2a5e79032396ce817e35fabfa4",
+      "produktionsversion": "3cab23f92e7c2041bbf9570353abc668190ac3abc626dc4dcf90e080dc5605ab",
+      "videoformat": "short",
+      "thema": null,
+      "titel": null,
+      "status": "gesperrt",
+      "video_sha256": null,
+      "video_gebaut": false,
+      "ki_story_note": null,
+      "ki_video_note": null,
+      "prompt_version": null,
+      "sperrgruende": [
+        "Faktenpruefung fehlt oder ist nicht bestanden",
+        "Skript-Note fehlt oder ist ungueltig",
+        "Skript-Einzelbewertungen fehlen",
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Einzelbewertungen fehlen",
+        "Technik-Pruefung fehlt oder ist ungueltig",
+        "Unabhaengige Endton-/CTA-Pruefung fehlt oder ist nicht bestanden",
+        "Video-Problemliste fehlt oder ist ungueltig",
+        "Kein fertiges Video vorhanden"
+      ],
+      "einstellungen": 0,
+      "unterschiedliche_motive": 0,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "51567814512",
+        "kanal": "ai-tools-explained",
+        "datum": "2026-12-24",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 2,
+            "grund": "Faktenpruefung nicht bestanden",
+            "sperrgruende": [
+              "Faktenpruefung fehlt oder ist nicht bestanden",
+              "Skript-Note fehlt oder ist ungueltig",
+              "Skript-Einzelbewertungen fehlen"
+            ],
+            "story_note": null,
+            "story_schwaechen": [],
+            "skript_probleme": [
+              "[unsupported tool claim] That tiny logo change needs a reply. - Unsupported claim; the source does not mention any logo change or need for a reply.",
+              "[unsupported tool claim] What should ChatGPT hear? - Unsupported question; the source provides no guidance on what ChatGPT should hear.",
+              "[unsupported tool claim] Be sure to like, share and save this video. - Unsupported instruction; the source does not contain any recommendation to like, share, or save a video.",
+              "[unsupported tool claim] First draft missed? - Unsupported statement; the source does not reference a 'first draft' being missed.",
+              "[unsupported tool claim] Review the response, then answer that tiny logo change. - Partially unsupported: source advises reviewing the response, but does not mention answering a tiny logo change."
+            ],
+            "sekunden": 134.9
+          },
+          {
+            "runde": 2,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 3,
+            "grund": "Skriptqualitaet unter Freigabe",
+            "sperrgruende": [
+              "Skript-spannung 6/10 unter 7/10",
+              "Skript-ueberraschung 5/10 unter 7/10"
+            ],
+            "story_note": 7,
+            "story_schwaechen": [
+              "\"Still weird? Third, add context or simplify.\" - This beat repeats the advice from the first rule (\"give ChatGPT clear, specific context\"), which prevents the script from offering a distinct third discovery. Fix: \"Third, set a specific output limit, like a single paragraph or a bulleted list.\"",
+              "\"Like, share and save this video.\" - The call to action is not narratively relevant to the topic of ChatGPT or client management. Fix: \"Like, share and save this video to help others master their prompts.\""
+            ],
+            "skript_probleme": [],
+            "sekunden": 499.9
+          },
+          {
+            "runde": 3,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 2,
+            "grund": "Faktenpruefung nicht bestanden",
+            "sperrgruende": [
+              "Faktenpruefung fehlt oder ist nicht bestanden",
+              "Skript-Note fehlt oder ist ungueltig",
+              "Skript-Einzelbewertungen fehlen"
+            ],
+            "story_note": null,
+            "story_schwaechen": [],
+            "skript_probleme": [
+              "\"Dare you go funny? OpenAI's guide lists \\\"humorous.\\\"\" The source lists \"humorous\" as an example of a descriptive adjective to indicate tone (\"Words like formal, informal, friendly, professional, humorous, or serious can help guide the model\"), not as a prompt specifically for a client's logo change or a \"funny\" category. Correction: Align the reference to OpenAI's guide with how it lists \"humorous\" for tone."
+            ],
+            "sekunden": 128.7
+          },
+          {
+            "runde": 4,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 3,
+            "grund": "Skriptqualitaet unter Freigabe",
+            "sperrgruende": [
+              "Skript-Note 6/10 unter 7/10",
+              "Skript-ueberraschung 5/10 unter 7/10",
+              "Skript-tempo 6/10 unter 7/10"
+            ],
+            "story_note": 6,
+            "story_schwaechen": [
+              "The line 'OpenAI says prompts can even be images.' introduces an unrelated fact about image prompts that breaks the causal flow between prompt refinements. Fix by replacing it with a step relevant to refining the email, such as specifying tone constraints.",
+              " The call to action 'Please like, share and save this.' omits the specific object 'this video'. Fix by phrasing it explicitly as 'Be sure to like, share and save this video.'"
+            ],
+            "skript_probleme": [],
+            "sekunden": 441.5
+          },
+          {
+            "runde": 5,
+            "art": "produktion",
+            "status": "anbieterpause",
+            "exitcode": 4,
+            "grund": "Kostenloses KI-Kontingent aufgebraucht (Anbieter gesperrt): Textanbieter lieferte keine nutzbare Antwort: Groq-Antwort verletzt das JSON-Schema",
+            "sekunden": 196.0
+          }
+        ],
+        "status": "gesperrt",
+        "thema_eingabe": "Client wants the logo 2 pixels to the left: 3 ChatGPT prompts that turn office stress into a clear reply",
+        "grund": "Kostenloses KI-Kontingent aufgebraucht (Anbieter gesperrt): Textanbieter lieferte keine nutzbare Antwort: Groq-Antwort verletzt das JSON-Schema",
+        "sekunden": 1419.9
+      },
+      "ki_pruefung": {},
+      "faktenpruefung": null
     }
   ]
 }

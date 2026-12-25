@@ -1,290 +1,5 @@
 [
   {
-    "id": "44357808994",
-    "kanal": "business-origin-stories",
-    "datum": "2026-11-18",
-    "runden": [
-      {
-        "runde": 1,
-        "art": "bau_fortsetzen",
-        "skript_s": 0.0,
-        "bau_s": 574.0,
-        "baufehler": "AnbieterNichtVerfuegbar: Einstellung 2: Bildpruefung nicht verfuegbar (Gemini-Kontingent und Groq-Vision) - kein Video aus Ersatzbildern",
-        "status": "anbieterpause",
-        "sekunden": 674.6
-      },
-      {
-        "runde": 2,
-        "art": "bau_fortsetzen",
-        "skript_s": 0.0,
-        "bau_s": 421.6,
-        "pruefung_s": 499.9,
-        "note": null,
-        "sperrgruende": [
-          "Video-Note fehlt oder ist ungueltig",
-          "Video-Bewertung hook fehlt oder ist ungueltig",
-          "Video-bild_passt 2/10 unter 7/10",
-          "Video-Bewertung dynamik fehlt oder ist ungueltig",
-          "Video-Bewertung text fehlt oder ist ungueltig",
-          "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
-          "Video-Bewertung tempo fehlt oder ist ungueltig",
-          "Video-Bewertung inhalt fehlt oder ist ungueltig",
-          "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
-          "Video-Bewertung regeln fehlt oder ist ungueltig",
-          "Video-Bewertung story fehlt oder ist ungueltig",
-          "Einstellung 1: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt ein beliebiges Bürogebäude, aber weder das Unternehmen Helsing noch das Startup-Umfeld oder eine konkrete Startup-Gründung in München.",
-          "Einstellung 2: Bild passt nicht zum Sprechtext (3/10): Die gesprochene Frage bezieht sich auf die Investoren von Helsing und Daniel Ek, gezeigt werden jedoch nur anonyme geschäftlich wirkende Männer ohne Bezug zur Finanzierung.",
-          "Einstellung 3: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt zwar m&ouml;glicherweise den genannten Gr&uuml;nder, aber es ist keine konkrete Dokumentation oder gesch&auml;ftliche Aktion der 100-Millionen-Finanzierungsrunde zu sehen.",
-          "Einstellung 5: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt einen Mann vor einem Monitor mit abstraktem Muster, aber keine Gründer oder ein KI-Software-Unternehmen.",
-          "Einstellung 7: Bild passt nicht zum Sprechtext (4/10): Die Szene zeigt eine symbolische Übergabe von Gegenständen zwischen zwei Personen, aber kein politisches Versprechen, Regierungen oder Rüstungsgüter.",
-          "Einstellung 11: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt eine generische, illustrierte Szene eines Handschlags, die keinerlei inhaltlichen Bezug zu einer Finanzierungsrunde, Unternehmensbewertung oder den genannten Personen herstellt.",
-          "Einstellung 12: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine allgemeine Szene von zwei Männern, die sich die Hand geben, was keine objektive oder grafische Darstellung einer Unternehmensbewertung von 12 Milliarden Euro ist.",
-          "Einstellung 13: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt eine neutrale oder freundliche Begrüßung/Handschlag zwischen zwei Personen, was in keinem inhaltlichen Zusammenhang zum Thema Boykott steht.",
-          "Offenes Problem (schwer): Das Bild zeigt ein beliebiges Bürogebäude, aber weder das Unternehmen Helsing noch das Startup-Umfeld oder eine konkrete Startup-Gründung in München. Korrektur: Ein passendes Bild würde das Firmengebäude oder das Team des Startups Helsing in München zeigen.",
-          "Offenes Problem (schwer): Die gesprochene Frage bezieht sich auf die Investoren von Helsing und Daniel Ek, gezeigt werden jedoch nur anonyme geschäftlich wirkende Männer ohne Bezug zur Finanzierung. Korrektur: Ein Bild von Daniel Ek oder eine grafische Darstellung der Investoren von Helsing.",
-          "Offenes Problem (schwer): Das Bild zeigt zwar m&ouml;glicherweise den genannten Gr&uuml;nder, aber es ist keine konkrete Dokumentation oder gesch&auml;ftliche Aktion der 100-Millionen-Finanzierungsrunde zu sehen. Korrektur: Ein Foto von Daniel Ek oder eine visuelle Darstellung der Investitionsrunde von Helsing.",
-          "Offenes Problem (schwer): Das Bild zeigt einen Mann vor einem Monitor mit abstraktem Muster, aber keine Gründer oder ein KI-Software-Unternehmen. Korrektur: Ein Foto oder eine Illustration von drei Mitgründern eines KI-Unternehmens.",
-          "Offenes Problem (schwer): Die Szene zeigt eine symbolische Übergabe von Gegenständen zwischen zwei Personen, aber kein politisches Versprechen, Regierungen oder Rüstungsgüter. Korrektur: Ein Dokument oder symbolisches Bild, das die Zusicherung von Helsing zeigt, nur an demokratische Regierungen zu verkaufen.",
-          "Offenes Problem (schwer): Das Bild zeigt eine generische, illustrierte Szene eines Handschlags, die keinerlei inhaltlichen Bezug zu einer Finanzierungsrunde, Unternehmensbewertung oder den genannten Personen herstellt. Korrektur: Ein Bild, das die genannten Personen (Daniel Ek) in einem geschäftlichen Kontext oder ein grafisches Diagramm/Infografik zur Unternehmensbewertung von Helsing zeigt.",
-          "Offenes Problem (schwer): Das Bild zeigt eine allgemeine Szene von zwei Männern, die sich die Hand geben, was keine objektive oder grafische Darstellung einer Unternehmensbewertung von 12 Milliarden Euro ist. Korrektur: Eine grafische Darstellung oder ein Finanzbericht, der die Unternehmensbewertung von 12 Milliarden Euro für Helsing zeigt.",
-          "Offenes Problem (schwer): Das Bild zeigt eine neutrale oder freundliche Begrüßung/Handschlag zwischen zwei Personen, was in keinem inhaltlichen Zusammenhang zum Thema Boykott steht. Korrektur: Szenen von protestierenden Musikern, Demonstranten oder Nachrichtenartikel/Grafiken, die den Spotify-Boykott thematisieren."
-        ],
-        "messung": {
-          "stimme_wiederverwendet": false,
-          "erzaehlstimme": "kokoro:bm_george",
-          "stimme": 50.9,
-          "zeitmarken": 4.1,
-          "tempo": 1.25,
-          "stimme_ersatz": false,
-          "stuecke_wiederverwendet": 2,
-          "stuecke_neu": 15,
-          "clips_und_stuecke": 299.2,
-          "bildpruefung": {
-            "befunde": [],
-            "einstellungen": 17,
-            "motive": 17,
-            "motive_min": 8
-          },
-          "effekte": 10,
-          "rendern": 66.6,
-          "gesamt": 421.2,
-          "videolaenge_s": 50.7,
-          "abschnitte_s": [
-            7.43,
-            7.78,
-            6.92,
-            4.74,
-            8.17,
-            9.73,
-            5.95
-          ],
-          "woerter": 97,
-          "clips": {
-            "witz": 2,
-            "archiv": 0
-          }
-        },
-        "kategorien": {
-          "bild_passt": 2
-        },
-        "probleme": [
-          {
-            "zeit": "00:04.46",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 0,
-            "einstellung": 1,
-            "gesprochen": "The cause: Helsing, a Munich startup.",
-            "fest": false,
-            "text": "Das Bild zeigt ein beliebiges Bürogebäude, aber weder das Unternehmen Helsing noch das Startup-Umfeld oder eine konkrete Startup-Gründung in München. Korrektur: Ein passendes Bild würde das Firmengebäude oder das Team des Startups Helsing in München zeigen."
-          },
-          {
-            "zeit": "00:07.43",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 1,
-            "einstellung": 2,
-            "gesprochen": "But who paid?",
-            "fest": false,
-            "text": "Die gesprochene Frage bezieht sich auf die Investoren von Helsing und Daniel Ek, gezeigt werden jedoch nur anonyme geschäftlich wirkende Männer ohne Bezug zur Finanzierung. Korrektur: Ein Bild von Daniel Ek oder eine grafische Darstellung der Investoren von Helsing."
-          },
-          {
-            "zeit": "00:09.34",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 1,
-            "einstellung": 3,
-            "gesprochen": "Spotify's founder Daniel Ek led Helsing's first €100 million round.",
-            "fest": false,
-            "text": "Das Bild zeigt zwar m&ouml;glicherweise den genannten Gr&uuml;nder, aber es ist keine konkrete Dokumentation oder gesch&auml;ftliche Aktion der 100-Millionen-Finanzierungsrunde zu sehen. Korrektur: Ein Foto von Daniel Ek oder eine visuelle Darstellung der Investitionsrunde von Helsing."
-          },
-          {
-            "zeit": "00:18.67",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 2,
-            "einstellung": 5,
-            "gesprochen": "an AI software company with three cofounders.",
-            "fest": false,
-            "text": "Das Bild zeigt einen Mann vor einem Monitor mit abstraktem Muster, aber keine Gründer oder ein KI-Software-Unternehmen. Korrektur: Ein Foto oder eine Illustration von drei Mitgründern eines KI-Unternehmens."
-          },
-          {
-            "zeit": "00:24.34",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 3,
-            "einstellung": 7,
-            "gesprochen": "Helsing pledges to sell only to democratic governments.",
-            "fest": false,
-            "text": "Die Szene zeigt eine symbolische Übergabe von Gegenständen zwischen zwei Personen, aber kein politisches Versprechen, Regierungen oder Rüstungsgüter. Korrektur: Ein Dokument oder symbolisches Bild, das die Zusicherung von Helsing zeigt, nur an demokratische Regierungen zu verkaufen."
-          },
-          {
-            "zeit": "00:35.04",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 5,
-            "einstellung": 11,
-            "gesprochen": "Ek's 2025 round of €600 million",
-            "fest": false,
-            "text": "Das Bild zeigt eine generische, illustrierte Szene eines Handschlags, die keinerlei inhaltlichen Bezug zu einer Finanzierungsrunde, Unternehmensbewertung oder den genannten Personen herstellt. Korrektur: Ein Bild, das die genannten Personen (Daniel Ek) in einem geschäftlichen Kontext oder ein grafisches Diagramm/Infografik zur Unternehmensbewertung von Helsing zeigt."
-          },
-          {
-            "zeit": "00:38.99",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 5,
-            "einstellung": 12,
-            "gesprochen": "valued Helsing at €12 billion.",
-            "fest": false,
-            "text": "Das Bild zeigt eine allgemeine Szene von zwei Männern, die sich die Hand geben, was keine objektive oder grafische Darstellung einer Unternehmensbewertung von 12 Milliarden Euro ist. Korrektur: Eine grafische Darstellung oder ein Finanzbericht, der die Unternehmensbewertung von 12 Milliarden Euro für Helsing zeigt."
-          },
-          {
-            "zeit": "00:42.94",
-            "art": "bild_passt_nicht",
-            "schwere": "schwer",
-            "phase": 5,
-            "einstellung": 13,
-            "gesprochen": "Boycotts returned.",
-            "fest": false,
-            "text": "Das Bild zeigt eine neutrale oder freundliche Begrüßung/Handschlag zwischen zwei Personen, was in keinem inhaltlichen Zusammenhang zum Thema Boykott steht. Korrektur: Szenen von protestierenden Musikern, Demonstranten oder Nachrichtenartikel/Grafiken, die den Spotify-Boykott thematisieren."
-          }
-        ],
-        "sekunden": 924.0,
-        "status": "geprueft"
-      },
-      {
-        "runde": 3,
-        "art": "korrektur",
-        "plan": {
-          "aktionen": [
-            {
-              "art": "bild",
-              "variante": "foto",
-              "index": 0
-            },
-            {
-              "art": "bild",
-              "variante": "foto",
-              "index": 1
-            },
-            {
-              "art": "bild",
-              "variante": "foto",
-              "index": 2
-            },
-            {
-              "art": "bild",
-              "variante": "foto",
-              "index": 3
-            },
-            {
-              "art": "bild",
-              "variante": "foto",
-              "index": 5
-            }
-          ],
-          "einstellungen": {
-            "stimme": "bm_george",
-            "tempo": 1.05,
-            "untertitel_profil": "ruhig",
-            "musik_pegel": null,
-            "effekt_pegel": null
-          },
-          "offen": [],
-          "teile": [
-            0,
-            1,
-            2,
-            3,
-            5
-          ],
-          "schwerpunkt": "bild",
-          "prompt_version": "2026-11-11.2"
-        },
-        "skript_s": 2.8,
-        "bau_s": 804.2,
-        "status": "zeitbudget",
-        "phase": "Video-Pruefung",
-        "sekunden": 872.7,
-        "lernergebnis": {
-          "id": "44357808994-3",
-          "datum": "2026-11-18",
-          "vorher": null,
-          "nachher": null,
-          "vorher_gesperrt": true,
-          "nachher_gesperrt": true,
-          "sekunden": 872.8,
-          "aktionen": [
-            {
-              "art": "bild",
-              "variante": "foto",
-              "index": 0
-            },
-            {
-              "art": "bild",
-              "variante": "foto",
-              "index": 1
-            },
-            {
-              "art": "bild",
-              "variante": "foto",
-              "index": 2
-            },
-            {
-              "art": "bild",
-              "variante": "foto",
-              "index": 3
-            },
-            {
-              "art": "bild",
-              "variante": "foto",
-              "index": 5
-            }
-          ],
-          "einstellungen": {
-            "stimme": "bm_george",
-            "tempo": 1.05,
-            "untertitel_profil": "ruhig",
-            "musik_pegel": null,
-            "effekt_pegel": null
-          },
-          "schwerpunkt": "bild",
-          "kategorien_vorher": {
-            "bild_passt": 2
-          },
-          "kategorien_nachher": {},
-          "auswertbar": false,
-          "prompt_version": "2026-11-11.2",
-          "verbessert": false
-        }
-      }
-    ],
-    "status": "gesendet",
-    "grund": "",
-    "sekunden": 2536.7,
-    "upload_titel": "Drones Split Spotify: Helsing's Funding Row"
-  },
-  {
     "id": "44487217069",
     "kanal": "business-origin-stories",
     "datum": "2026-11-19",
@@ -22409,5 +22124,110 @@
     "grund": "Video-Einzelbewertungen fehlen; 447.8 s ausserhalb der geplanten Langvideo-Laenge 480-600 s; Unabhaengige Endton-/CTA-Pruefung fehlt oder ist nicht bestanden; Gesamtbewertung nicht gelaufen (Bildpruefung sperrte vorher)",
     "sekunden": 3872.1,
     "upload_titel": "INTEL SAID NO: WHO BACKED TSMC?"
+  },
+  {
+    "id": "51808755242",
+    "kanal": "business-origin-stories",
+    "datum": "2026-12-25",
+    "runden": [
+      {
+        "runde": 1,
+        "art": "produktion",
+        "status": "skriptfehler",
+        "exitcode": 3,
+        "grund": "Skriptqualitaet unter Freigabe",
+        "sperrgruende": [
+          "Skript-tempo 6/10 unter 7/10"
+        ],
+        "story_note": 7,
+        "story_schwaechen": [
+          "\"And a lock appears later.\", this sentence describes a visual production instruction instead of providing a factual beat, stalling the narrative momentum., \"It sat finished in 2022, months before ChatGPT was even released.\"",
+          "\"First, Anthropic cited a need for further internal safety testing before release.\", the enumeration (First/Second) creates a dry, academic tone that slows down the natural spoken rhythm., \"Anthropic prioritized internal safety over a public launch to avoid a hazardous AI arms race.\""
+        ],
+        "skript_probleme": [],
+        "sekunden": 319.0
+      },
+      {
+        "runde": 2,
+        "art": "produktion",
+        "status": "skriptfehler",
+        "exitcode": 3,
+        "grund": "Skriptqualitaet unter Freigabe",
+        "sperrgruende": [
+          "Skript-ueberraschung 6/10 unter 7/10"
+        ],
+        "story_note": 7,
+        "story_schwaechen": [
+          "\"The roots go back to OpenAI. Its founders left over AI safety disagreements.\" Matters because providing background or explanation directly after the hook is a concrete weakness that stalls narrative momentum. Fix: Swap this with the evidence sentence so that the specific 2022 training date confirms"
+        ],
+        "skript_probleme": [],
+        "sekunden": 160.9
+      },
+      {
+        "runde": 3,
+        "art": "produktion",
+        "skript_s": 359.9,
+        "bau_s": 969.1,
+        "pruefung_s": 19.6,
+        "note": null,
+        "sperrgruende": [
+          "Video-Note fehlt oder ist ungueltig",
+          "Video-Einzelbewertungen fehlen",
+          "Gesprochenes Liken, Teilen UND Speichern im schluss nicht sicher erkannt",
+          "Unabhaengige Endton-/CTA-Pruefung fehlt oder ist nicht bestanden"
+        ],
+        "messung": {
+          "stimme_wiederverwendet": false,
+          "erzaehlstimme": "kokoro:bm_george",
+          "stimme": 48.0,
+          "zeitmarken": 4.4,
+          "tempo": 1.5,
+          "stimme_ersatz": false,
+          "stuecke_wiederverwendet": 0,
+          "stuecke_neu": 14,
+          "bilder_vereinfacht": 4,
+          "clips_und_stuecke": 846.6,
+          "bildpruefung": {
+            "befunde": [],
+            "einstellungen": 14,
+            "motive": 14,
+            "motive_min": 8
+          },
+          "effekte": 10,
+          "rendern": 51.9,
+          "gesamt": 968.0,
+          "videolaenge_s": 38.8,
+          "abschnitte_s": [
+            6.25,
+            5.22,
+            3.07,
+            4.07,
+            3.77,
+            9.27,
+            7.16
+          ],
+          "woerter": 100,
+          "clips": {
+            "witz": 1,
+            "archiv": 1
+          }
+        },
+        "kategorien": {},
+        "probleme": [],
+        "sekunden": 1349.8,
+        "status": "geprueft"
+      },
+      {
+        "runde": 4,
+        "art": "korrektur",
+        "status": "keine_korrektur",
+        "sekunden": 0.1
+      }
+    ],
+    "status": "gesperrt",
+    "trendcheck": "Anthropic: 10.79 Punkte - YouTube-Ausreisser 6.9x Kanalschnitt, Wikipedia -6 % gegenueber Vormonat, heute in Google News (Anthropic can’t keep up with its AI agents’ lies, study says), Hacker News 606 Punkte",
+    "grund": "Keine weitere gezielte Korrektur moeglich",
+    "sekunden": 1852.8,
+    "upload_titel": "ROLEX FOR PRISONERS: PAY AFTER THE WAR"
   }
 ]

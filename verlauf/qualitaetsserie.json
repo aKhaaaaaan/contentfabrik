@@ -289554,6 +289554,941 @@
         "zweitpruefer_modell": "qwen/qwen3.8-27b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "51964750858.1:business-origin-stories",
+      "run_id": "51964750858",
+      "run_attempt": "1",
+      "kanal": "business-origin-stories",
+      "datum_utc": "2026-12-26T16:47:05.063307+00:00",
+      "ereignis": "schedule",
+      "commit": "453941d201825b9d6ec9444f90fd009eee3b2253",
+      "produktionsversion": "da40024a0eebcc9ab3dc7467d9431f758821236115c2b61385adb46439dbce74",
+      "videoformat": "short",
+      "thema": "Morgan Stanley's 2005 fight over risk",
+      "titel": [
+        "*MORGAN* STANLEY'S BOSS",
+        "SAID NO. IT COST HIS *JOB*"
+      ],
+      "status": "gesendet",
+      "video_sha256": "b785a5d6c83bb1cefbbe76b9149d52b9cfffd7caf072d3931d4db463beabd916",
+      "video_gebaut": true,
+      "ki_story_note": 8,
+      "ki_video_note": null,
+      "prompt_version": "2026-11-26.1",
+      "sperrgruende": [
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Bewertung hook fehlt oder ist ungueltig",
+        "Video-bild_passt 2/10 unter 7/10",
+        "Video-Bewertung dynamik fehlt oder ist ungueltig",
+        "Video-Bewertung text fehlt oder ist ungueltig",
+        "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+        "Video-Bewertung tempo fehlt oder ist ungueltig",
+        "Video-Bewertung inhalt fehlt oder ist ungueltig",
+        "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+        "Video-Bewertung regeln fehlt oder ist ungueltig",
+        "Video-Bewertung story fehlt oder ist ungueltig",
+        "Einstellung 3: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich das Gesicht eines fiktiven Mannes, aber nicht die im Text erwähnte Kampagne oder beteiligte Personen.",
+        "Offenes Problem (schwer): Das Bild zeigt lediglich das Gesicht eines fiktiven Mannes, aber nicht die im Text erwähnte Kampagne oder beteiligte Personen. Korrektur: Eine historische Illustration oder Darstellung von protestierenden Bankern bzw. einer öffentlichen Kampagne gegen das Management."
+      ],
+      "einstellungen": 11,
+      "unterschiedliche_motive": 11,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "51964750858",
+        "kanal": "business-origin-stories",
+        "datum": "2026-12-26",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "bau_fortsetzen",
+            "skript_s": 0.0,
+            "bau_s": 633.2,
+            "pruefung_s": 218.5,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 3: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich das Gesicht eines fiktiven Mannes, aber nicht die im Text erwähnte Kampagne oder beteiligte Personen.",
+              "Offenes Problem (schwer): Das Bild zeigt lediglich das Gesicht eines fiktiven Mannes, aber nicht die im Text erwähnte Kampagne oder beteiligte Personen. Korrektur: Eine historische Illustration oder Darstellung von protestierenden Bankern bzw. einer öffentlichen Kampagne gegen das Management."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 46.0,
+              "zeitmarken": 3.9,
+              "tempo": 1.472,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 0,
+              "stuecke_neu": 11,
+              "bilder_vereinfacht": 4,
+              "clips_und_stuecke": 341.6,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 11,
+                "motive": 11,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 49.4,
+              "gesamt": 632.8,
+              "videolaenge_s": 37.7,
+              "abschnitte_s": [
+                5.84,
+                5.84,
+                4.6,
+                3.6,
+                5.5,
+                5.57,
+                6.71
+              ],
+              "woerter": 100,
+              "clips": {
+                "witz": 0,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:11.69",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 2,
+                "einstellung": 3,
+                "gesprochen": "Then former partners launched a very public campaign that threatened the firm. It",
+                "fest": false,
+                "text": "Das Bild zeigt lediglich das Gesicht eines fiktiven Mannes, aber nicht die im Text erwähnte Kampagne oder beteiligte Personen. Korrektur: Eine historische Illustration oder Darstellung von protestierenden Bankern bzw. einer öffentlichen Kampagne gegen das Management."
+              }
+            ],
+            "sekunden": 854.9,
+            "status": "geprueft"
+          },
+          {
+            "runde": 2,
+            "art": "korrektur",
+            "status": "keine_korrektur",
+            "sekunden": 0.6
+          }
+        ],
+        "status": "gesendet",
+        "thema_eingabe": "Morgan Stanley",
+        "grund": "",
+        "sekunden": 869.3,
+        "upload_titel": "MORGAN STANLEY'S BOSS: SAID NO. IT COST HIS JOB"
+      },
+      "ki_pruefung": {
+        "note": null,
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "staerken": [],
+        "probleme": [
+          {
+            "zeit": "00:11.69",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 2,
+            "einstellung": 3,
+            "gesprochen": "Then former partners launched a very public campaign that threatened the firm. It",
+            "fest": false,
+            "text": "Das Bild zeigt lediglich das Gesicht eines fiktiven Mannes, aber nicht die im Text erwähnte Kampagne oder beteiligte Personen. Korrektur: Eine historische Illustration oder Darstellung von protestierenden Bankern bzw. einer öffentlichen Kampagne gegen das Management."
+          }
+        ],
+        "fazit": "Bild-Text-Pruefung nicht bestanden",
+        "technik": {
+          "dauer_s": 37.7,
+          "fps": 30.0,
+          "lufs": -11.1,
+          "befunde": []
+        },
+        "audio_pruefung": {
+          "ok": true,
+          "befunde": [],
+          "treffer": [
+            {
+              "von_s": 33.04,
+              "bis_s": 34.5,
+              "text": "like share and save this video",
+              "mittlere_wortwahrscheinlichkeit": 0.895
+            }
+          ],
+          "fenster": [
+            {
+              "name": "schluss",
+              "von_s": 17.700000000000003,
+              "bis_s": 38.2,
+              "erkannt": true
+            }
+          ],
+          "roh": {
+            "woerter": [
+              {
+                "w": "Morgan",
+                "s": 0.0,
+                "e": 0.24,
+                "p": 0.9750356674194336
+              },
+              {
+                "w": "Stanley's",
+                "s": 0.24,
+                "e": 0.76,
+                "p": 0.9798547029495239
+              },
+              {
+                "w": "boss",
+                "s": 0.76,
+                "e": 0.96,
+                "p": 0.9807606935501099
+              },
+              {
+                "w": "refused",
+                "s": 0.96,
+                "e": 1.44,
+                "p": 0.9769182801246643
+              },
+              {
+                "w": "bigger",
+                "s": 1.44,
+                "e": 1.9,
+                "p": 0.9877612590789795
+              },
+              {
+                "w": "risks.",
+                "s": 1.9,
+                "e": 2.26,
+                "p": 0.9843504428863525
+              },
+              {
+                "w": "So",
+                "s": 3.36,
+                "e": 3.58,
+                "p": 0.9441488981246948
+              },
+              {
+                "w": "why",
+                "s": 3.58,
+                "e": 3.82,
+                "p": 0.9061836004257202
+              },
+              {
+                "w": "did",
+                "s": 3.82,
+                "e": 4.06,
+                "p": 0.9959956407546997
+              },
+              {
+                "w": "that",
+                "s": 4.06,
+                "e": 4.2,
+                "p": 0.9900222420692444
+              },
+              {
+                "w": "cost",
+                "s": 4.2,
+                "e": 4.44,
+                "p": 0.9965715408325195
+              },
+              {
+                "w": "him",
+                "s": 4.44,
+                "e": 4.66,
+                "p": 0.9903580546379089
+              },
+              {
+                "w": "his",
+                "s": 4.66,
+                "e": 4.84,
+                "p": 0.9974116683006287
+              },
+              {
+                "w": "job?",
+                "s": 4.84,
+                "e": 5.16,
+                "p": 0.9977099895477295
+              },
+              {
+                "w": "First",
+                "s": 5.86,
+                "e": 6.02,
+                "p": 0.7355085611343384
+              },
+              {
+                "w": "came",
+                "s": 6.02,
+                "e": 6.18,
+                "p": 0.10423695296049118
+              },
+              {
+                "w": "chaos.",
+                "s": 6.18,
+                "e": 6.42,
+                "p": 0.7674705982208252
+              },
+              {
+                "w": "In",
+                "s": 7.3,
+                "e": 7.34,
+                "p": 0.9935243129730225
+              },
+              {
+                "w": "March",
+                "s": 7.34,
+                "e": 7.5,
+                "p": 0.995649516582489
+              },
+              {
+                "w": "2005,",
+                "s": 7.5,
+                "e": 8.18,
+                "p": 0.9346534013748169
+              },
+              {
+                "w": "a",
+                "s": 8.54,
+                "e": 9.06,
+                "p": 0.9947546720504761
+              },
+              {
+                "w": "management",
+                "s": 9.06,
+                "e": 9.26,
+                "p": 0.9888807535171509
+              },
+              {
+                "w": "crisis",
+                "s": 9.26,
+                "e": 9.8,
+                "p": 0.9964175224304199
+              },
+              {
+                "w": "drove",
+                "s": 9.8,
+                "e": 10.26,
+                "p": 0.9887644052505493
+              },
+              {
+                "w": "key",
+                "s": 10.26,
+                "e": 10.54,
+                "p": 0.9708428978919983
+              },
+              {
+                "w": "employees",
+                "s": 10.54,
+                "e": 11.1,
+                "p": 0.996816098690033
+              },
+              {
+                "w": "out.",
+                "s": 11.1,
+                "e": 11.3,
+                "p": 0.9986116886138916
+              },
+              {
+                "w": "Then",
+                "s": 12.16,
+                "e": 12.28,
+                "p": 0.9489956498146057
+              },
+              {
+                "w": "former",
+                "s": 12.28,
+                "e": 12.5,
+                "p": 0.7618297338485718
+              },
+              {
+                "w": "partners",
+                "s": 12.5,
+                "e": 12.92,
+                "p": 0.9836322665214539
+              },
+              {
+                "w": "launched",
+                "s": 12.92,
+                "e": 13.36,
+                "p": 0.9848671555519104
+              },
+              {
+                "w": "a",
+                "s": 13.36,
+                "e": 13.68,
+                "p": 0.9975797533988953
+              },
+              {
+                "w": "very",
+                "s": 13.68,
+                "e": 13.84,
+                "p": 0.9890044331550598
+              },
+              {
+                "w": "public",
+                "s": 13.84,
+                "e": 14.16,
+                "p": 0.997121274471283
+              },
+              {
+                "w": "campaign",
+                "s": 14.16,
+                "e": 14.52,
+                "p": 0.9983342289924622
+              },
+              {
+                "w": "that",
+                "s": 14.96,
+                "e": 15.2,
+                "p": 0.9826123714447021
+              },
+              {
+                "w": "threatened",
+                "s": 15.2,
+                "e": 15.44,
+                "p": 0.9922542572021484
+              },
+              {
+                "w": "the",
+                "s": 15.44,
+                "e": 15.66,
+                "p": 0.9952084422111511
+              },
+              {
+                "w": "firm,",
+                "s": 15.66,
+                "e": 15.86,
+                "p": 0.9964430928230286
+              },
+              {
+                "w": "challenged",
+                "s": 16.16,
+                "e": 16.5,
+                "p": 0.9848629832267761
+              },
+              {
+                "w": "CEO",
+                "s": 16.5,
+                "e": 16.82,
+                "p": 0.5615251064300537
+              },
+              {
+                "w": "Philip",
+                "s": 16.82,
+                "e": 17.16,
+                "p": 0.596081554889679
+              },
+              {
+                "w": "Purcell's",
+                "s": 17.16,
+                "e": 17.82,
+                "p": 0.6790661911169688
+              },
+              {
+                "w": "refusal",
+                "s": 17.82,
+                "e": 17.82,
+                "p": 0.9984428286552429
+              },
+              {
+                "w": "to",
+                "s": 17.82,
+                "e": 18.18,
+                "p": 0.5889456272125244
+              },
+              {
+                "w": "aggressively",
+                "s": 18.18,
+                "e": 18.34,
+                "p": 0.9891977906227112
+              },
+              {
+                "w": "increase",
+                "s": 18.34,
+                "e": 18.78,
+                "p": 0.9959491491317749
+              },
+              {
+                "w": "borrowing",
+                "s": 18.78,
+                "e": 19.02,
+                "p": 0.9989595413208008
+              },
+              {
+                "w": "and",
+                "s": 19.02,
+                "e": 19.34,
+                "p": 0.9947740435600281
+              },
+              {
+                "w": "risk.",
+                "s": 19.34,
+                "e": 19.58,
+                "p": 0.9921025633811951
+              },
+              {
+                "w": "He",
+                "s": 19.92,
+                "e": 19.94,
+                "p": 0.9694022536277771
+              },
+              {
+                "w": "also",
+                "s": 19.94,
+                "e": 20.04,
+                "p": 0.9990243911743164
+              },
+              {
+                "w": "rejected",
+                "s": 20.04,
+                "e": 20.4,
+                "p": 0.9982896447181702
+              },
+              {
+                "w": "risk",
+                "s": 20.4,
+                "e": 20.78,
+                "p": 0.9016215801239014
+              },
+              {
+                "w": "of",
+                "s": 20.78,
+                "e": 20.94,
+                "p": 0.24521496891975403
+              },
+              {
+                "w": "subprime",
+                "s": 20.94,
+                "e": 21.22,
+                "p": 0.5977510139346123
+              },
+              {
+                "w": "home",
+                "s": 21.22,
+                "e": 21.42,
+                "p": 0.5885991454124451
+              },
+              {
+                "w": "loans,",
+                "s": 21.42,
+                "e": 21.6,
+                "p": 0.9967066645622253
+              },
+              {
+                "w": "but",
+                "s": 21.92,
+                "e": 22.08,
+                "p": 0.9467244148254395
+              },
+              {
+                "w": "the",
+                "s": 22.08,
+                "e": 22.14,
+                "p": 0.9972507357597351
+              },
+              {
+                "w": "firm",
+                "s": 22.14,
+                "e": 22.28,
+                "p": 0.9994291663169861
+              },
+              {
+                "w": "threatened",
+                "s": 22.28,
+                "e": 22.6,
+                "p": 0.9975646734237671
+              },
+              {
+                "w": "he",
+                "s": 22.6,
+                "e": 22.9,
+                "p": 0.9211524128913879
+              },
+              {
+                "w": "resigned",
+                "s": 22.9,
+                "e": 23.08,
+                "p": 0.9979523420333862
+              },
+              {
+                "w": "that",
+                "s": 23.08,
+                "e": 23.32,
+                "p": 0.6992032527923584
+              },
+              {
+                "w": "June.",
+                "s": 23.32,
+                "e": 23.48,
+                "p": 0.9847245216369629
+              },
+              {
+                "w": "Was",
+                "s": 24.4,
+                "e": 24.48,
+                "p": 0.9884265661239624
+              },
+              {
+                "w": "he",
+                "s": 24.48,
+                "e": 24.64,
+                "p": 0.9987099170684814
+              },
+              {
+                "w": "wrong?",
+                "s": 24.64,
+                "e": 24.84,
+                "p": 0.9904071688652039
+              },
+              {
+                "w": "Brutal",
+                "s": 25.82,
+                "e": 25.98,
+                "p": 0.7779668867588043
+              },
+              {
+                "w": "Twist,",
+                "s": 25.98,
+                "e": 26.16,
+                "p": 0.33561739325523376
+              },
+              {
+                "w": "by",
+                "s": 26.56,
+                "e": 26.74,
+                "p": 0.9689250588417053
+              },
+              {
+                "w": "2007,",
+                "s": 26.74,
+                "e": 27.26,
+                "p": 0.9972535967826843
+              },
+              {
+                "w": "those",
+                "s": 27.9,
+                "e": 28.14,
+                "p": 0.992228090763092
+              },
+              {
+                "w": "very",
+                "s": 28.14,
+                "e": 28.38,
+                "p": 0.9936221241950989
+              },
+              {
+                "w": "strategies",
+                "s": 28.38,
+                "e": 28.76,
+                "p": 0.9916852712631226
+              },
+              {
+                "w": "he's",
+                "s": 28.76,
+                "e": 28.98,
+                "p": 0.37457311898469925
+              },
+              {
+                "w": "forced",
+                "s": 28.98,
+                "e": 29.18,
+                "p": 0.9308174848556519
+              },
+              {
+                "w": "massive",
+                "s": 29.18,
+                "e": 29.5,
+                "p": 0.9605293273925781
+              },
+              {
+                "w": "right",
+                "s": 29.5,
+                "e": 29.92,
+                "p": 0.44794681668281555
+              },
+              {
+                "w": "downs.",
+                "s": 29.92,
+                "e": 30.26,
+                "p": 0.8824180960655212
+              },
+              {
+                "w": "The",
+                "s": 30.94,
+                "e": 31.0,
+                "p": 0.9646411538124084
+              },
+              {
+                "w": "risks",
+                "s": 31.0,
+                "e": 31.2,
+                "p": 0.9694785475730896
+              },
+              {
+                "w": "he",
+                "s": 31.2,
+                "e": 31.4,
+                "p": 0.992584764957428
+              },
+              {
+                "w": "refused,",
+                "s": 31.4,
+                "e": 31.68,
+                "p": 0.9950331449508667
+              },
+              {
+                "w": "later",
+                "s": 32.08,
+                "e": 32.22,
+                "p": 0.7368987202644348
+              },
+              {
+                "w": "bit",
+                "s": 32.22,
+                "e": 32.48,
+                "p": 0.9764671921730042
+              },
+              {
+                "w": "back,",
+                "s": 32.48,
+                "e": 32.72,
+                "p": 0.9950242638587952
+              },
+              {
+                "w": "like",
+                "s": 33.04,
+                "e": 33.2,
+                "p": 0.6428028345108032
+              },
+              {
+                "w": "share",
+                "s": 33.2,
+                "e": 33.44,
+                "p": 0.8578569889068604
+              },
+              {
+                "w": "and",
+                "s": 33.44,
+                "e": 33.8,
+                "p": 0.9114640951156616
+              },
+              {
+                "w": "save",
+                "s": 33.8,
+                "e": 34.0,
+                "p": 0.9761528968811035
+              },
+              {
+                "w": "this",
+                "s": 34.0,
+                "e": 34.2,
+                "p": 0.9851503968238831
+              },
+              {
+                "w": "video,",
+                "s": 34.2,
+                "e": 34.5,
+                "p": 0.9960169196128845
+              },
+              {
+                "w": "which",
+                "s": 34.84,
+                "e": 34.96,
+                "p": 0.9773040413856506
+              },
+              {
+                "w": "company",
+                "s": 34.96,
+                "e": 35.28,
+                "p": 0.9829400777816772
+              },
+              {
+                "w": "next,",
+                "s": 35.28,
+                "e": 35.62,
+                "p": 0.9243578910827637
+              },
+              {
+                "w": "comment",
+                "s": 36.06,
+                "e": 36.26,
+                "p": 0.9812290668487549
+              },
+              {
+                "w": "and",
+                "s": 36.26,
+                "e": 36.58,
+                "p": 0.9914904236793518
+              },
+              {
+                "w": "follow",
+                "s": 36.58,
+                "e": 36.8,
+                "p": 0.9962430000305176
+              },
+              {
+                "w": "for",
+                "s": 36.8,
+                "e": 37.1,
+                "p": 0.9768581390380859
+              },
+              {
+                "w": "more.",
+                "s": 37.1,
+                "e": 37.3,
+                "p": 0.9987955093383789
+              }
+            ],
+            "dauer_s": 37.6106875,
+            "sprache": "en"
+          },
+          "roh_key": "9e27f4d285499789099d78128a037afea3f2a64a0e95ba83e3a5bf6bbd7c3043",
+          "wiederverwendet": false,
+          "bibliothek_version": "1.2.1",
+          "erkennungsmodell": "base.en",
+          "einzelpruefungen": [
+            {
+              "modell": "base.en",
+              "ok": true,
+              "befunde": []
+            }
+          ],
+          "version": 1,
+          "video_sha256": "b785a5d6c83bb1cefbbe76b9149d52b9cfffd7caf072d3931d4db463beabd916",
+          "einstellungen": {
+            "modell": "base.en",
+            "device": "cpu",
+            "compute_type": "int8",
+            "language": "en",
+            "word_timestamps": true,
+            "vad_filter": true,
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "beam_size": 5
+          },
+          "videoformat": "short",
+          "dauer_s": 37.7,
+          "methode": "Unveraendertes ASR-Rohtranskript der fertigen MP4; keine Skriptangleichung"
+        },
+        "bildpruefung": {
+          "befunde": [],
+          "einstellungen": 11,
+          "motive": 11,
+          "motive_min": 8
+        },
+        "bildbezug": {
+          "version": "2026-10-15.1",
+          "video_sha256": "b785a5d6c83bb1cefbbe76b9149d52b9cfffd7caf072d3931d4db463beabd916",
+          "videoformat": "short",
+          "ok": false,
+          "pruefung": [
+            {
+              "index": 0,
+              "gesehen": "Ein gemaltes Bild eines Geschäftsmannes im Anzug an einem Schreibtisch, der mit der Hand abwehrend das Stopp-Signal zeigt, mit dem eingeblendeten Text 'BIGGER RISKS'.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt visuell passend die Metapher eines Chefs, der größere Risiken ablehnt (Stopp-Geste und Text), was exakt zur gesprochenen Aussage über Morgan Stanleys Chef passt.",
+              "erforderliches_bild": ""
+            },
+            {
+              "index": 1,
+              "gesehen": "Ein Mann im Anzug verlaesst mit einer Umzugskiste sein buero, im Hintergrund ein weiterer Mitarbeiter ebenfalls mit Kiste.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die Szene zeigt symbolisch den Verlust des Arbeitsplatzes eines Managers passend zu den Worten cost him his job.",
+              "erforderliches_bild": "Ein passendes Symbolbild zum Verlust des Arbeitsplatzes."
+            },
+            {
+              "index": 2,
+              "gesehen": "Drei Anzuege traegnde Geschaeftsleute in einem Buero, wovon einer telefoniert und zwei besorgt auf den Tisch schauen.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt eine dramatische Bueroszene mit gestressten Fuehrungskraeften und passt gut zu der erwaehnten Unternehmenskrise und dem Chaos bei Morgan Stanley im Jahr 2005.",
+              "erforderliches_bild": "Ein historisches Foto oder eine Illustration von Managern in einer Krisensituation im Buero."
+            },
+            {
+              "index": 3,
+              "gesehen": "Ein gemaltes Porträt eines Mannes mit Hut, Anzug und schmunzelndem Gesichtsausdruck vor einer Stadtkulisse.",
+              "note": 2,
+              "passt": false,
+              "grund": "Das Bild zeigt lediglich das Gesicht eines fiktiven Mannes, aber nicht die im Text erwähnte Kampagne oder beteiligte Personen.",
+              "erforderliches_bild": "Eine historische Illustration oder Darstellung von protestierenden Bankern bzw. einer öffentlichen Kampagne gegen das Management."
+            },
+            {
+              "erforderliches_bild": "Eine Illustration, die eine Konfrontation zwischen zwei Parteien zeigt, z. B. eine Gruppe von Kritikern, die auf einen einzelnen CEO zugehen, oder eine Szene, in der Dokumente mit Finanzdaten (Kredite, Risiken) im Vordergrund stehen und eine Ablehnung symbolisieren.",
+              "gesehen": "Eine stilisierte Illustration zeigt eine Szene in einem Besprechungsraum. Ein Mann in einem grauen Anzug und einem Hut mit einer goldenen Krawattennadel steht dominant über einem Tisch. Links lehnt sich ein Mann in einem dunklen Anzug vor, während rechts zwei weitere Männer in Anzügen sitzen und den stehenden Mann anstarren. Auf dem Tisch liegen Dokumente. Die Szene wirkt wie eine formelle Verhandlung oder Konfrontation.",
+              "grund": "Die Illustration zeigt eine allgemeine Konfrontation oder Verhandlungsszene in einem Büro. Sie visualisiert den Aspekt der 'Herausforderung' (challenged) durch die angespannte Atmosphäre und die Konfrontation der Figuren. Da es sich um ein abstraktes Ereignis handelt, ist die Darstellung der beteiligten Personen in einer relevanten Situation (Konflikt/Konfrontation) ein akzeptabler visueller Ersatz, auch wenn die spezifischen Details der 'Ablehnung von Krediten' nicht explizit gezeigt werden",
+              "index": 4,
+              "note": 7,
+              "passt": true
+            },
+            {
+              "erforderliches_bild": "Eine Illustration, die den Kontext von Immobilien oder Hypotheken visualisiert, z. B. ein Stapel von Kreditverträgen mit dem Wort 'Subprime', eine Familie, die einen Hausvertrag unterzeichnet, oder eine grafische Darstellung von steigenden Immobilienpreisen.",
+              "gesehen": "Eine stilisierte Illustration eines Mannes mit ernstem Gesichtsausdruck, der die Arme verschränkt und aus einem Fenster auf eine Wohnstra\u001fe mit Einfamilienh\u0004usern blickt.",
+              "grund": "Die Erz\u0004ahlung spricht von der Ablehnung von 'riskanteren Subprime-Immobilienkrediten'. Das Bild zeigt einen Mann, der auf Wohnh\u0004user blickt. Da es sich um ein abstraktes Ereignis (eine gesch\u0004aftsstrategische Entscheidung) handelt, ist die Darstellung der betroffenen Objekte (die Wohnh\u0004user) in Verbindung mit der Person (dem Entscheider) eine zul\u0004assige visuelle Erkl\u0004arung. Die H\u0004user im Hintergrund verankern das Thema 'Immobilienkredite' visuell.",
+              "index": 5,
+              "note": 8,
+              "passt": true
+            },
+            {
+              "erforderliches_bild": "Ein Bild, das eine formelle Kündigungssituation, ein leeres Büro oder eine symbolische Darstellung des Rücktritts (z.B. ein abgelegter Anzug oder ein leerer Schreibtisch) zeigt, um den konkreten Akt des Rücktritts visuell zu unterstreichen.",
+              "gesehen": "Ein Mann in einem dunklen Anzug steht mit gesenktem Kopf und ernstem Gesichtsausdruck vor einer offenen Tür. Im Hintergrund ist eine Wohnstra\u001fe mit H\u0004usern und 'For Sale'-Schildern zu sehen.",
+              "grund": "Die Erz\u0004hlung spricht von der Bedrohung des Unternehmens und dem R\u0004ucktritt des CEOs im Juni. Das Bild zeigt einen Mann in gesch\u0004ftlicher Kleidung, der traurig oder nachdenklich wirkt, vor dem Hintergrund einer Wohnstra\u001fe mit Immobilien zum Verkauf. Dies illustriert den Kontext der Subprime-Krise (H\u0004user) und die emotionale Last oder den R\u0004uckzug des F\u0004uhrers, was zur rhetorischen Frage 'War er falsch?' passt.",
+              "index": 6,
+              "note": 8,
+              "passt": true
+            },
+            {
+              "erforderliches_bild": "Ein Bild, das die finanziellen Verluste visualisiert, z.B. ein abfallender Kursgraph, rote Zahlen auf einem Finanzbericht oder eine leere Kasse.",
+              "gesehen": "Ein gemalter Mann in einem weißen Hemd und Krawatte sitzt in einem Büro mit Bücherregalen und einer grünen Lampe. Er hält sich die Stirn und hat einen besorgten, nachdenklichen Gesichtsausdruck.",
+              "grund": "Die Erzählung beschreibt ein abstraktes finanzielles Ereignis ('massive write-downs' durch Strategien). Das Bild zeigt eine Person in einer Situation, die Verzweiflung oder den Druck einer Krise ausdrückt. Da abstrakte Ereignisse wie finanzielle Verluste nicht direkt fotografiert werden können, ist die Darstellung der betroffenen Person in einer passenden emotionalen Situation (Krise/Verlust) ein zulässiger visueller Ersatz, der den Kontext der 'brutalen Wende' stützt.",
+              "index": 7,
+              "note": 7,
+              "passt": true
+            }
+          ],
+          "befunde": [
+            "Einstellung 3: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich das Gesicht eines fiktiven Mannes, aber nicht die im Text erwähnte Kampagne oder beteiligte Personen."
+          ],
+          "modelle": [
+            "gemini-3.5-flash-lite",
+            "gemini-3.5-flash-lite",
+            "gemini-3.5-flash-lite",
+            "gemini-3.5-flash-lite",
+            "groq:qwen/qwen3.8-27b",
+            "groq:qwen/qwen3.8-27b",
+            "groq:qwen/qwen3.8-27b",
+            "groq:qwen/qwen3.8-27b"
+          ],
+          "einstellungen": 11,
+          "ausgenommen": [
+            8,
+            9,
+            10
+          ],
+          "vorgeprueft": [],
+          "zitat_belegt": []
+        },
+        "bildbezug_pflicht": true,
+        "video_sha256": "b785a5d6c83bb1cefbbe76b9149d52b9cfffd7caf072d3931d4db463beabd916",
+        "prompt_version": "2026-11-26.1"
+      },
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [],
+        "modell": "gemini-flash-lite-latest",
+        "zweitpruefer_modell": "openai/gpt-oss-120b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

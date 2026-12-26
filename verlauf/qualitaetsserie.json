@@ -290638,6 +290638,711 @@
         "zweitpruefer_modell": "qwen/qwen3.8-27b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "51988135883.1:ai-tools-explained",
+      "run_id": "51988135883",
+      "run_attempt": "1",
+      "kanal": "ai-tools-explained",
+      "datum_utc": "2026-12-26T18:41:34.185526+00:00",
+      "ereignis": "schedule",
+      "commit": "7303c5f474cac35e572479dce64098ff61e6c857",
+      "produktionsversion": "3cab23f92e7c2041bbf9570353abc668190ac3abc626dc4dcf90e080dc5605ab",
+      "videoformat": "short",
+      "thema": "Claude Code: making Claude check its work before you trust \"done\"",
+      "titel": [
+        "*Claude* says done?",
+        "Make it *check* its work"
+      ],
+      "status": "gesendet",
+      "video_sha256": "832e17fd8597778183635816a5351f1bc50ddc155d62ffbf1ae7a43f2cd574fe",
+      "video_gebaut": true,
+      "ki_story_note": 8,
+      "ki_video_note": null,
+      "prompt_version": "2026-11-26.1",
+      "sperrgruende": [
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Bewertung hook fehlt oder ist ungueltig",
+        "Video-bild_passt 2/10 unter 7/10",
+        "Video-Bewertung dynamik fehlt oder ist ungueltig",
+        "Video-Bewertung text fehlt oder ist ungueltig",
+        "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+        "Video-Bewertung tempo fehlt oder ist ungueltig",
+        "Video-Bewertung inhalt fehlt oder ist ungueltig",
+        "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+        "Video-Bewertung regeln fehlt oder ist ungueltig",
+        "Video-Bewertung story fehlt oder ist ungueltig",
+        "Einstellung 1: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine Chat-Oberfläche mit der Frage als Text, aber keine technische Erklärung oder Demonstration des Prüfvorgangs.",
+        "Einstellung 3: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt lediglich den Titel eines Artikels \u0010Best practices for Claude Code\u0011, jedoch ist keine konkrete Anforderung von Beweisen (Evidence) für funktionierende Apps zu sehen.",
+        "Einstellung 7: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine gezeichnete Personenillustration und Textwerbung mit Engagement-Aufforderung, aber keinerlei Testumgebung, Code oder den geforderten Software-Prüfprozess.",
+        "Offenes Problem (schwer): Das Bild zeigt lediglich eine Chat-Oberfläche mit der Frage als Text, aber keine technische Erklärung oder Demonstration des Prüfvorgangs. Korrektur: Ein Screenshot oder eine Dokumentation, die das Konfigurieren des 'Stop hook' oder die Überprüfung durch Claude zeigt.",
+        "Offenes Problem (schwer): Das Bild zeigt lediglich den Titel eines Artikels \u0010Best practices for Claude Code\u0011, jedoch ist keine konkrete Anforderung von Beweisen (Evidence) für funktionierende Apps zu sehen. Korrektur: Ein Screenshot oder eine Dokumentation, die zeigt, wie man Beweise oder Testergebnisse von Claude Code anfordert.",
+        "Offenes Problem (schwer): Das Bild zeigt lediglich eine gezeichnete Personenillustration und Textwerbung mit Engagement-Aufforderung, aber keinerlei Testumgebung, Code oder den geforderten Software-Prüfprozess. Korrektur: Ein Screenshot einer Testkonfiguration oder Code-Tests, die das Ausführen von automatisierten Tests bei der Softwareentwicklung zeigen."
+      ],
+      "einstellungen": 8,
+      "unterschiedliche_motive": 8,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "51988135883",
+        "kanal": "ai-tools-explained",
+        "datum": "2026-12-26",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "bau_fortsetzen",
+            "skript_s": 0.0,
+            "bau_s": 259.7,
+            "pruefung_s": 26.5,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 1: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine Chat-Oberfläche mit der Frage als Text, aber keine technische Erklärung oder Demonstration des Prüfvorgangs.",
+              "Einstellung 3: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt lediglich den Titel eines Artikels \u0010Best practices for Claude Code\u0011, jedoch ist keine konkrete Anforderung von Beweisen (Evidence) für funktionierende Apps zu sehen.",
+              "Einstellung 7: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine gezeichnete Personenillustration und Textwerbung mit Engagement-Aufforderung, aber keinerlei Testumgebung, Code oder den geforderten Software-Prüfprozess.",
+              "Offenes Problem (schwer): Das Bild zeigt lediglich eine Chat-Oberfläche mit der Frage als Text, aber keine technische Erklärung oder Demonstration des Prüfvorgangs. Korrektur: Ein Screenshot oder eine Dokumentation, die das Konfigurieren des 'Stop hook' oder die Überprüfung durch Claude zeigt.",
+              "Offenes Problem (schwer): Das Bild zeigt lediglich den Titel eines Artikels \u0010Best practices for Claude Code\u0011, jedoch ist keine konkrete Anforderung von Beweisen (Evidence) für funktionierende Apps zu sehen. Korrektur: Ein Screenshot oder eine Dokumentation, die zeigt, wie man Beweise oder Testergebnisse von Claude Code anfordert.",
+              "Offenes Problem (schwer): Das Bild zeigt lediglich eine gezeichnete Personenillustration und Textwerbung mit Engagement-Aufforderung, aber keinerlei Testumgebung, Code oder den geforderten Software-Prüfprozess. Korrektur: Ein Screenshot einer Testkonfiguration oder Code-Tests, die das Ausführen von automatisierten Tests bei der Softwareentwicklung zeigen."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "gemini:Puck",
+              "stimme": 22.9,
+              "zeitmarken": 2.9,
+              "tempo": 1.0,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 0,
+              "stuecke_neu": 8,
+              "bilder_vereinfacht": 1,
+              "clips_und_stuecke": 166.8,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 8,
+                "motive": 8,
+                "motive_min": 4
+              },
+              "effekte": 11,
+              "rendern": 26.4,
+              "gesamt": 259.3,
+              "videolaenge_s": 22.0,
+              "abschnitte_s": [
+                3.08,
+                1.54,
+                2.92,
+                2.86,
+                2.56,
+                2.76,
+                3.98,
+                2.3
+              ],
+              "woerter": 57,
+              "clips": {
+                "witz": 0,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:03.08",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 1,
+                "einstellung": 1,
+                "gesprochen": "Who checked, optimism?",
+                "fest": true,
+                "text": "Das Bild zeigt lediglich eine Chat-Oberfläche mit der Frage als Text, aber keine technische Erklärung oder Demonstration des Prüfvorgangs. Korrektur: Ein Screenshot oder eine Dokumentation, die das Konfigurieren des 'Stop hook' oder die Überprüfung durch Claude zeigt."
+              },
+              {
+                "zeit": "00:07.54",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 3,
+                "gesprochen": "So request “evidence” that your app works.",
+                "fest": true,
+                "text": "Das Bild zeigt lediglich den Titel eines Artikels \u0010Best practices for Claude Code\u0011, jedoch ist keine konkrete Anforderung von Beweisen (Evidence) für funktionierende Apps zu sehen. Korrektur: Ein Screenshot oder eine Dokumentation, die zeigt, wie man Beweise oder Testergebnisse von Claude Code anfordert."
+              },
+              {
+                "zeit": "00:19.70",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 7,
+                "einstellung": 7,
+                "gesprochen": "Let “Tests” make your app earn “done.”",
+                "fest": false,
+                "text": "Das Bild zeigt lediglich eine gezeichnete Personenillustration und Textwerbung mit Engagement-Aufforderung, aber keinerlei Testumgebung, Code oder den geforderten Software-Prüfprozess. Korrektur: Ein Screenshot einer Testkonfiguration oder Code-Tests, die das Ausführen von automatisierten Tests bei der Softwareentwicklung zeigen."
+              }
+            ],
+            "sekunden": 1502.7,
+            "status": "geprueft"
+          },
+          {
+            "runde": 2,
+            "art": "korrektur",
+            "status": "keine_korrektur",
+            "sekunden": 0.1
+          }
+        ],
+        "status": "gesendet",
+        "thema_eingabe": "Claude Code: Claude Code Can Now Build Apps for Meta Glasses",
+        "grund": "",
+        "sekunden": 1512.1,
+        "upload_titel": "Claude says done? Make it check its work | AI Tool #77b"
+      },
+      "ki_pruefung": {
+        "note": null,
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "staerken": [],
+        "probleme": [
+          {
+            "zeit": "00:03.08",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 1,
+            "einstellung": 1,
+            "gesprochen": "Who checked, optimism?",
+            "fest": true,
+            "text": "Das Bild zeigt lediglich eine Chat-Oberfläche mit der Frage als Text, aber keine technische Erklärung oder Demonstration des Prüfvorgangs. Korrektur: Ein Screenshot oder eine Dokumentation, die das Konfigurieren des 'Stop hook' oder die Überprüfung durch Claude zeigt."
+          },
+          {
+            "zeit": "00:07.54",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 3,
+            "einstellung": 3,
+            "gesprochen": "So request “evidence” that your app works.",
+            "fest": true,
+            "text": "Das Bild zeigt lediglich den Titel eines Artikels \u0010Best practices for Claude Code\u0011, jedoch ist keine konkrete Anforderung von Beweisen (Evidence) für funktionierende Apps zu sehen. Korrektur: Ein Screenshot oder eine Dokumentation, die zeigt, wie man Beweise oder Testergebnisse von Claude Code anfordert."
+          },
+          {
+            "zeit": "00:19.70",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 7,
+            "einstellung": 7,
+            "gesprochen": "Let “Tests” make your app earn “done.”",
+            "fest": false,
+            "text": "Das Bild zeigt lediglich eine gezeichnete Personenillustration und Textwerbung mit Engagement-Aufforderung, aber keinerlei Testumgebung, Code oder den geforderten Software-Prüfprozess. Korrektur: Ein Screenshot einer Testkonfiguration oder Code-Tests, die das Ausführen von automatisierten Tests bei der Softwareentwicklung zeigen."
+          }
+        ],
+        "fazit": "Bild-Text-Pruefung nicht bestanden",
+        "technik": {
+          "dauer_s": 22.0,
+          "fps": 29.9,
+          "lufs": -14.0,
+          "befunde": []
+        },
+        "audio_pruefung": {
+          "ok": true,
+          "befunde": [],
+          "treffer": [
+            {
+              "von_s": 10.68,
+              "bis_s": 12.36,
+              "text": "like share and save this video",
+              "mittlere_wortwahrscheinlichkeit": 0.993
+            }
+          ],
+          "fenster": [
+            {
+              "name": "schluss",
+              "von_s": 2.0,
+              "bis_s": 22.5,
+              "erkannt": true
+            }
+          ],
+          "roh": {
+            "woerter": [
+              {
+                "w": "Claude",
+                "s": 0.0,
+                "e": 0.26,
+                "p": 0.22438250482082367
+              },
+              {
+                "w": "says",
+                "s": 0.26,
+                "e": 0.7,
+                "p": 0.9952457547187805
+              },
+              {
+                "w": "done,",
+                "s": 0.7,
+                "e": 1.14,
+                "p": 0.4391772150993347
+              },
+              {
+                "w": "but",
+                "s": 1.48,
+                "e": 1.58,
+                "p": 0.9978210926055908
+              },
+              {
+                "w": "your",
+                "s": 1.58,
+                "e": 1.7,
+                "p": 0.9912539124488831
+              },
+              {
+                "w": "app",
+                "s": 1.7,
+                "e": 1.92,
+                "p": 0.9969467520713806
+              },
+              {
+                "w": "won't",
+                "s": 1.92,
+                "e": 2.26,
+                "p": 0.9991081058979034
+              },
+              {
+                "w": "run.",
+                "s": 2.26,
+                "e": 2.54,
+                "p": 0.999277651309967
+              },
+              {
+                "w": "Who",
+                "s": 3.1,
+                "e": 3.12,
+                "p": 0.9742574691772461
+              },
+              {
+                "w": "checked",
+                "s": 3.12,
+                "e": 3.36,
+                "p": 0.9934718608856201
+              },
+              {
+                "w": "optimism?",
+                "s": 3.36,
+                "e": 4.12,
+                "p": 0.5206896662712097
+              },
+              {
+                "w": "Usually",
+                "s": 4.68,
+                "e": 5.04,
+                "p": 0.8540772199630737
+              },
+              {
+                "w": "Claude",
+                "s": 5.04,
+                "e": 5.42,
+                "p": 0.5352581739425659
+              },
+              {
+                "w": "couldn't",
+                "s": 5.42,
+                "e": 5.92,
+                "p": 0.997612863779068
+              },
+              {
+                "w": "check",
+                "s": 5.92,
+                "e": 6.28,
+                "p": 0.9979875087738037
+              },
+              {
+                "w": "its",
+                "s": 6.28,
+                "e": 6.54,
+                "p": 0.9204731583595276
+              },
+              {
+                "w": "own",
+                "s": 6.54,
+                "e": 6.76,
+                "p": 0.9968917965888977
+              },
+              {
+                "w": "work.",
+                "s": 6.76,
+                "e": 7.1,
+                "p": 0.9986613988876343
+              },
+              {
+                "w": "So",
+                "s": 7.54,
+                "e": 7.56,
+                "p": 0.9826298952102661
+              },
+              {
+                "w": "request",
+                "s": 7.56,
+                "e": 7.96,
+                "p": 0.888144850730896
+              },
+              {
+                "w": "evidence",
+                "s": 7.96,
+                "e": 8.66,
+                "p": 0.9790353775024414
+              },
+              {
+                "w": "that",
+                "s": 8.66,
+                "e": 9.3,
+                "p": 0.9954610466957092
+              },
+              {
+                "w": "your",
+                "s": 9.3,
+                "e": 9.4,
+                "p": 0.9971016049385071
+              },
+              {
+                "w": "app",
+                "s": 9.4,
+                "e": 9.66,
+                "p": 0.997600257396698
+              },
+              {
+                "w": "works.",
+                "s": 9.66,
+                "e": 9.96,
+                "p": 0.9993151426315308
+              },
+              {
+                "w": "Be",
+                "s": 10.42,
+                "e": 10.44,
+                "p": 0.9956706762313843
+              },
+              {
+                "w": "sure",
+                "s": 10.44,
+                "e": 10.56,
+                "p": 0.9997411370277405
+              },
+              {
+                "w": "to",
+                "s": 10.56,
+                "e": 10.68,
+                "p": 0.9976668357849121
+              },
+              {
+                "w": "like,",
+                "s": 10.68,
+                "e": 10.88,
+                "p": 0.9708179831504822
+              },
+              {
+                "w": "share,",
+                "s": 11.02,
+                "e": 11.34,
+                "p": 0.9979619979858398
+              },
+              {
+                "w": "and",
+                "s": 11.58,
+                "e": 11.64,
+                "p": 0.9994376301765442
+              },
+              {
+                "w": "save",
+                "s": 11.64,
+                "e": 11.94,
+                "p": 0.9947304725646973
+              },
+              {
+                "w": "this",
+                "s": 11.94,
+                "e": 12.14,
+                "p": 0.997087299823761
+              },
+              {
+                "w": "video.",
+                "s": 12.14,
+                "e": 12.36,
+                "p": 0.9997679591178894
+              },
+              {
+                "w": "So",
+                "s": 13.08,
+                "e": 13.26,
+                "p": 0.8972615003585815
+              },
+              {
+                "w": "can",
+                "s": 13.26,
+                "e": 13.46,
+                "p": 0.9612327218055725
+              },
+              {
+                "w": "it",
+                "s": 13.46,
+                "e": 13.56,
+                "p": 0.9823488593101501
+              },
+              {
+                "w": "just",
+                "s": 13.56,
+                "e": 13.72,
+                "p": 0.9983086585998535
+              },
+              {
+                "w": "run",
+                "s": 13.72,
+                "e": 14.14,
+                "p": 0.9982761144638062
+              },
+              {
+                "w": "itself?",
+                "s": 14.14,
+                "e": 14.64,
+                "p": 0.9947174191474915
+              },
+              {
+                "w": "Configure",
+                "s": 15.72,
+                "e": 16.1,
+                "p": 0.9716102778911591
+              },
+              {
+                "w": "a",
+                "s": 16.1,
+                "e": 16.26,
+                "p": 0.9977854490280151
+              },
+              {
+                "w": "stop",
+                "s": 16.26,
+                "e": 16.64,
+                "p": 0.976909875869751
+              },
+              {
+                "w": "hook,",
+                "s": 16.64,
+                "e": 17.0,
+                "p": 0.8947018384933472
+              },
+              {
+                "w": "an",
+                "s": 17.3,
+                "e": 17.32,
+                "p": 0.9566096067428589
+              },
+              {
+                "w": "automatic",
+                "s": 17.32,
+                "e": 17.72,
+                "p": 0.9972889423370361
+              },
+              {
+                "w": "check",
+                "s": 17.72,
+                "e": 18.08,
+                "p": 0.9987371563911438
+              },
+              {
+                "w": "when",
+                "s": 18.08,
+                "e": 18.3,
+                "p": 0.9634937047958374
+              },
+              {
+                "w": "Claude",
+                "s": 18.3,
+                "e": 18.5,
+                "p": 0.9965548515319824
+              },
+              {
+                "w": "finishes.",
+                "s": 18.5,
+                "e": 18.82,
+                "p": 0.9992892742156982
+              },
+              {
+                "w": "Let",
+                "s": 19.7,
+                "e": 19.7,
+                "p": 0.9214568734169006
+              },
+              {
+                "w": "tests",
+                "s": 19.7,
+                "e": 19.96,
+                "p": 0.8742063641548157
+              },
+              {
+                "w": "make",
+                "s": 19.96,
+                "e": 20.34,
+                "p": 0.997907280921936
+              },
+              {
+                "w": "your",
+                "s": 20.34,
+                "e": 20.62,
+                "p": 0.9978614449501038
+              },
+              {
+                "w": "app",
+                "s": 20.62,
+                "e": 21.04,
+                "p": 0.9972283244132996
+              },
+              {
+                "w": "earn",
+                "s": 21.04,
+                "e": 21.26,
+                "p": 0.922439455986023
+              },
+              {
+                "w": "done.",
+                "s": 21.26,
+                "e": 21.72,
+                "p": 0.9919916987419128
+              }
+            ],
+            "dauer_s": 21.888,
+            "sprache": "en"
+          },
+          "roh_key": "ba28caf1672a0093b9d77db85d526445a107f1404ef33e0f9469ef64b23fdc6d",
+          "wiederverwendet": false,
+          "bibliothek_version": "1.2.1",
+          "erkennungsmodell": "base.en",
+          "einzelpruefungen": [
+            {
+              "modell": "base.en",
+              "ok": true,
+              "befunde": []
+            }
+          ],
+          "version": 1,
+          "video_sha256": "832e17fd8597778183635816a5351f1bc50ddc155d62ffbf1ae7a43f2cd574fe",
+          "einstellungen": {
+            "modell": "base.en",
+            "device": "cpu",
+            "compute_type": "int8",
+            "language": "en",
+            "word_timestamps": true,
+            "vad_filter": true,
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "beam_size": 5
+          },
+          "videoformat": "short",
+          "dauer_s": 22.0,
+          "methode": "Unveraendertes ASR-Rohtranskript der fertigen MP4; keine Skriptangleichung"
+        },
+        "bildpruefung": {
+          "befunde": [],
+          "einstellungen": 8,
+          "motive": 8,
+          "motive_min": 4
+        },
+        "bildbezug": {
+          "version": "2026-10-15.1",
+          "video_sha256": "832e17fd8597778183635816a5351f1bc50ddc155d62ffbf1ae7a43f2cd574fe",
+          "videoformat": "short",
+          "ok": false,
+          "pruefung": [
+            {
+              "index": 0,
+              "gesehen": "Eine gezeichnete Nahaufnahme eines jungen Mannes mit weit aufgerissenen Augen und offenem Mund vor einem Laptop und beleuchteten Fenstern, der rechte Hand hebt und schockiert schaut.",
+              "note": 10,
+              "passt": true,
+              "grund": "Es handelt sich um einen Eröffnungsschuss (opening_reaction_shot), bei dem ein Gesicht seine Schock- und Unglaubensreaktion auf die gesprochenen Worte zeigt.",
+              "erforderliches_bild": ""
+            },
+            {
+              "index": 1,
+              "gesehen": "Ein Chatfenster mit der Aufschrift AI CHAT und einer Sprechblase mit dem Text 'Who checked, optimism?' sowie drei Ladepunkten darunter.",
+              "note": 2,
+              "passt": false,
+              "grund": "Das Bild zeigt lediglich eine Chat-Oberfläche mit der Frage als Text, aber keine technische Erklärung oder Demonstration des Prüfvorgangs.",
+              "erforderliches_bild": "Ein Screenshot oder eine Dokumentation, die das Konfigurieren des 'Stop hook' oder die Überprüfung durch Claude zeigt."
+            },
+            {
+              "index": 2,
+              "gesehen": "Ein Screenshot einer Benutzeroberfläche zeigt Textpunkte, wobei einer davon gelb umrandet ist: 'Claude said it was done and it wasn't quite, usually because it had no way to check its own work.'",
+              "note": 8,
+              "passt": true,
+              "grund": "Der sichtbare Screenshot zeigt genau den im Text angesprochenen Punkt, dass Claude oft die Arbeit nicht selbst überprüfen kann.",
+              "erforderliches_bild": "Kein Ersatz erforderlich, da der Text direkt im Bild gezeigt wird."
+            },
+            {
+              "index": 3,
+              "gesehen": "Ein Bildschirmfoto mit dem hervorgehobenen Text Best practices for Claude Code sowie Einleitungstext darunter.",
+              "note": 3,
+              "passt": false,
+              "grund": "Das Bild zeigt lediglich den Titel eines Artikels \u0010Best practices for Claude Code\u0011, jedoch ist keine konkrete Anforderung von Beweisen (Evidence) für funktionierende Apps zu sehen.",
+              "erforderliches_bild": "Ein Screenshot oder eine Dokumentation, die zeigt, wie man Beweise oder Testergebnisse von Claude Code anfordert."
+            },
+            {
+              "index": 5,
+              "gesehen": "Ein Screenshot zeigt die Benutzeroberfläche eines KI-Chat-Fensters mit der grünen Sprechblase und der Frage \"So can the check run itself?\", gefolgt von drei Punkten im Ladezustand.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die sichtbare Frage im Chat-Interface stimmt exakt mit der gesprochenen Frage im Text überein.",
+              "erforderliches_bild": "Nicht erforderlich."
+            },
+            {
+              "index": 6,
+              "gesehen": "Ein Dokumenten- oder Blog-Ausschnitt mit hervorgehobener Textzeile 'Enforce the check with a Stop hook' und darunterliegendem Erklärungs-Text zu `.claude/settings.json`.",
+              "note": 9,
+              "passt": true,
+              "grund": "Das Bild zeigt direkt die Dokumentation und das Konzept zum Konfigurieren eines Stop-Hooks für Claude Code, wie im gesprochenen Text beschrieben.",
+              "erforderliches_bild": "Ein passender Screenshot der Code-Konfiguration für den Stop-Hook."
+            },
+            {
+              "index": 7,
+              "gesehen": "Ein gemaltes Porträt eines Mannes mit Sonnenbrille vor einer Stadt- und Kran-Kulisse sowie eine Social-Media-Sprechblase mit Text.",
+              "note": 2,
+              "passt": false,
+              "grund": "Das Bild zeigt lediglich eine gezeichnete Personenillustration und Textwerbung mit Engagement-Aufforderung, aber keinerlei Testumgebung, Code oder den geforderten Software-Prüfprozess.",
+              "erforderliches_bild": "Ein Screenshot einer Testkonfiguration oder Code-Tests, die das Ausführen von automatisierten Tests bei der Softwareentwicklung zeigen."
+            }
+          ],
+          "befunde": [
+            "Einstellung 1: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine Chat-Oberfläche mit der Frage als Text, aber keine technische Erklärung oder Demonstration des Prüfvorgangs.",
+            "Einstellung 3: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt lediglich den Titel eines Artikels \u0010Best practices for Claude Code\u0011, jedoch ist keine konkrete Anforderung von Beweisen (Evidence) für funktionierende Apps zu sehen.",
+            "Einstellung 7: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine gezeichnete Personenillustration und Textwerbung mit Engagement-Aufforderung, aber keinerlei Testumgebung, Code oder den geforderten Software-Prüfprozess."
+          ],
+          "modelle": [
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest"
+          ],
+          "einstellungen": 8,
+          "ausgenommen": [
+            4
+          ],
+          "vorgeprueft": [],
+          "zitat_belegt": []
+        },
+        "bildbezug_pflicht": true,
+        "video_sha256": "832e17fd8597778183635816a5351f1bc50ddc155d62ffbf1ae7a43f2cd574fe",
+        "prompt_version": "2026-11-26.1"
+      },
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [],
+        "modell": "gemini-flash-lite-latest",
+        "zweitpruefer_modell": "openai/gpt-oss-120b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

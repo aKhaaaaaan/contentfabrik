@@ -289387,6 +289387,173 @@
         "zweitpruefer_modell": "openai/gpt-oss-120b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "51964750858.1:ai-tools-explained",
+      "run_id": "51964750858",
+      "run_attempt": "1",
+      "kanal": "ai-tools-explained",
+      "datum_utc": "2026-12-26T16:30:18.382045+00:00",
+      "ereignis": "schedule",
+      "commit": "453941d201825b9d6ec9444f90fd009eee3b2253",
+      "produktionsversion": "3cab23f92e7c2041bbf9570353abc668190ac3abc626dc4dcf90e080dc5605ab",
+      "videoformat": "short",
+      "thema": "Answering a client's logo request with three ChatGPT prompt moves",
+      "titel": [
+        "*LOGO* TWEAK EMAIL?",
+        "3 *ChatGPT* Prompt Moves"
+      ],
+      "status": "gesperrt",
+      "video_sha256": null,
+      "video_gebaut": false,
+      "ki_story_note": 6,
+      "ki_video_note": null,
+      "prompt_version": null,
+      "sperrgruende": [
+        "Skript-Note 6/10 unter 7/10",
+        "Skript-hook 6/10 unter 7/10",
+        "Skript-spannung 6/10 unter 7/10",
+        "Skript-ueberraschung 4/10 unter 7/10",
+        "Skript-aufloesung 6/10 unter 7/10",
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Einzelbewertungen fehlen",
+        "Technik-Pruefung fehlt oder ist ungueltig",
+        "Unabhaengige Endton-/CTA-Pruefung fehlt oder ist nicht bestanden",
+        "Video-Problemliste fehlt oder ist ungueltig",
+        "Kein fertiges Video vorhanden"
+      ],
+      "einstellungen": 0,
+      "unterschiedliche_motive": 0,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "51964750858",
+        "kanal": "ai-tools-explained",
+        "datum": "2026-12-26",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 3,
+            "grund": "Skriptqualitaet unter Freigabe",
+            "sperrgruende": [
+              "Skript-hook 6/10 unter 7/10"
+            ],
+            "story_note": 7,
+            "story_schwaechen": [
+              "The third sentence contains a source citation ('OpenAI’s tip') which is a concrete hook weakness that stalls momentum; fix by stating the advice directly as 'Just tell ChatGPT to use a friendly tone.'",
+              "The call to action uses the phrase 'this goblin trap' instead of 'this video', which fails the requirement for an explicit request; fix by using 'Like, share and save this video' to ensure clarity."
+            ],
+            "skript_probleme": [],
+            "sekunden": 454.5
+          },
+          {
+            "runde": 2,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 3,
+            "grund": "Skriptqualitaet unter Freigabe",
+            "sperrgruende": [
+              "Skript-Note 5/10 unter 7/10",
+              "Skript-spannung 6/10 unter 7/10",
+              "Skript-ueberraschung 3/10 unter 7/10",
+              "Skript-tempo 6/10 unter 7/10",
+              "Skript-teilbarkeit 4/10 unter 6/10"
+            ],
+            "story_note": 5,
+            "story_schwaechen": [
+              "\"Prompt 1, get specific: 'Write a reply confirming I'll move their logo 2 pixels left.'\" - This prompt provides no value as a tool example because the human input is longer and more complex than simply writing the confirmation manually.",
+              "\"Prompt 3: 'Keep it professional.'\" - This is redundant list filler that fails to teach a distinct new lesson or discovery beyond the previous beat's instruction to refine the tone."
+            ],
+            "skript_probleme": [],
+            "sekunden": 541.6
+          },
+          {
+            "runde": 3,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 2,
+            "grund": "Faktenpruefung nicht bestanden",
+            "sperrgruende": [
+              "Faktenpruefung fehlt oder ist nicht bestanden",
+              "Skript-Note fehlt oder ist ungueltig",
+              "Skript-Einzelbewertungen fehlen"
+            ],
+            "story_note": null,
+            "story_schwaechen": [],
+            "skript_probleme": [
+              "Your vague ChatGPT prompt is a brutal trap.: The emotional intensifier 'brutal' and the claim that it is a 'trap' are unsupported by the source, which simply advises to be clear and specific and avoid ambiguity."
+            ],
+            "sekunden": 128.2
+          },
+          {
+            "runde": 4,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 2,
+            "grund": "Faktenpruefung nicht bestanden",
+            "sperrgruende": [
+              "Faktenpruefung fehlt oder ist nicht bestanden",
+              "Skript-Note fehlt oder ist ungueltig",
+              "Skript-Einzelbewertungen fehlen"
+            ],
+            "story_note": null,
+            "story_schwaechen": [],
+            "skript_probleme": [
+              "The narration claims: 'Prompt 1: tell ChatGPT, \"Confirm the 2-pixel move. Ask which file.\"' while claiming to be 'Based on OpenAI Help guidance.' The OpenAI help documentation provided defines prompt engineering as designing prompts to guide model responses but does not provide or endorse specific prompts for business communication scenarios like responding to logo change requests.",
+              "The narration claims: 'Prompt 2: \"Make it friendly.\"' and 'Prompt 3: \"Shorten it. Less groveling.\"' and implies these are specific methods validated by OpenAI. The source text mentions 'Use descriptive adjectives to indicate the tone' and 'Iterative refinement' as general principles, but the specific prompts provided in the draft are not contained in or directly sourced from the provided OpenAI documentation.",
+              "[second checker] Your client wants the logo 2 pixels left. - The source does not mention any client request or a 2‑pixel logo shift; this claim is unsupported and the numeric detail is invented.",
+              "[second checker] Prompt 1: tell ChatGPT, \"Confirm the 2-pixel move. Ask which file.\" - The source does not provide this exact prompt wording or any mention of a 2‑pixel move; the numeric detail is invented and the prompt is unsupported.",
+              "[second checker] Those 2 pixels went from eruption to friendly question. - The source provides no information about any 2‑pixel movement or a transformation from “eruption” to a friendly question; the numeric detail is invented and the claim is unsupported.",
+              "[unsupported tool claim] Can you reply without erupting like a volcano? - The source contains no reference to “erupting like a volcano” or any similar metaphor; the claim is unsupported.",
+              "[unsupported tool claim] Like, share and save this video. - The source is a documentation page about prompt engineering and contains no call‑to‑action about liking, sharing, or saving a video; the statement is unsupported.",
+              "[unsupported tool claim] But stiff reply? - The source does not discuss a “stiff reply” or any related concept; the statement is unsupported.",
+              "[unsupported tool claim] Prompt 2: \"Make it friendly.\" - The source does not provide this exact prompt; while it mentions using adjectives to request tone, the specific wording is not documented, making the claim unsupported.",
+              "[unsupported tool claim] Read it, then refine. - The source mentions iterative refinement but does not contain the exact phrase “Read it, then refine”; the statement is unsupported.",
+              "[unsupported tool claim] Prompt 3: \"Shorten it. Less groveling.\" - The source does not include this exact prompt; the claim is unsupported."
+            ],
+            "sekunden": 145.4
+          },
+          {
+            "runde": 5,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 3,
+            "grund": "Skriptqualitaet unter Freigabe",
+            "sperrgruende": [
+              "Skript-Note 6/10 unter 7/10",
+              "Skript-hook 6/10 unter 7/10",
+              "Skript-spannung 6/10 unter 7/10",
+              "Skript-ueberraschung 4/10 unter 7/10",
+              "Skript-aufloesung 6/10 unter 7/10"
+            ],
+            "story_note": 6,
+            "story_schwaechen": [
+              "The opening promise of resolving email dread is not followed up with concrete steps, leaving viewers unsure how to achieve the stated outcome.",
+              "The narration lacks a clear payoff before the end, ending abruptly with a vague statement rather than a satisfying resolution.",
+              "There is no genuine “I did not know that” moment; the content repeats familiar advice without fresh insight.",
+              "The required LIKE, SHARE, SAVE call is placed too early (second sentence), breaking the rule that it must appear in the middle after the first payoff.",
+              "The script does not use a real turning point or beat wendung to shift from problem to solution, making the flow feel flat."
+            ],
+            "skript_probleme": [],
+            "sekunden": 386.2
+          }
+        ],
+        "status": "gesperrt",
+        "thema_eingabe": "Client wants the logo 2 pixels to the left: 3 ChatGPT prompts that turn office stress into a clear reply",
+        "grund": "Skriptqualitaet unter Freigabe",
+        "sekunden": 1663.2,
+        "upload_titel": "LOGO TWEAK EMAIL? 3 ChatGPT Prompt Moves | AI Tool #77"
+      },
+      "ki_pruefung": {},
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [],
+        "modell": "gemini-3.1-flash-lite",
+        "zweitpruefer_modell": "qwen/qwen3.8-27b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

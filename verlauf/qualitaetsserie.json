@@ -292086,6 +292086,1286 @@
         "zweitpruefer_modell": "openai/gpt-oss-120b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "52130176361.1:business-origin-stories",
+      "run_id": "52130176361",
+      "run_attempt": "1",
+      "kanal": "business-origin-stories",
+      "datum_utc": "2026-12-27T17:39:06.870645+00:00",
+      "ereignis": "schedule",
+      "commit": "82dafed8618e508464fee0338f6076d85f50be76",
+      "produktionsversion": "da40024a0eebcc9ab3dc7467d9431f758821236115c2b61385adb46439dbce74",
+      "videoformat": "short",
+      "thema": "Taco Bell: the line across the street",
+      "titel": [
+        "THE *LINE* ACROSS",
+        "STARTED *TACO* *BELL*"
+      ],
+      "status": "gesendet",
+      "video_sha256": "45a26cd64f3c8535360c94d99202fcd246f7b9e0f19d6442aa0088cd2e9595e5",
+      "video_gebaut": true,
+      "ki_story_note": 8,
+      "ki_video_note": null,
+      "prompt_version": "2026-11-26.1",
+      "sperrgruende": [
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Bewertung hook fehlt oder ist ungueltig",
+        "Video-bild_passt 3/10 unter 7/10",
+        "Video-Bewertung dynamik fehlt oder ist ungueltig",
+        "Video-Bewertung text fehlt oder ist ungueltig",
+        "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+        "Video-Bewertung tempo fehlt oder ist ungueltig",
+        "Video-Bewertung inhalt fehlt oder ist ungueltig",
+        "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+        "Video-Bewertung regeln fehlt oder ist ungueltig",
+        "Video-Bewertung story fehlt oder ist ungueltig",
+        "Einstellung 8: Bild passt nicht zum Sprechtext (3/10): Die Szene zeigt zwei Köche beim Zubereiten von Speisen in einer Küche, jedoch werden Taco-Tia oder El Taco weder visuell noch konkret in ihrer historischen Entstehung dargestellt.",
+        "Offenes Problem (schwer): Die Szene zeigt zwei Köche beim Zubereiten von Speisen in einer Küche, jedoch werden Taco-Tia oder El Taco weder visuell noch konkret in ihrer historischen Entstehung dargestellt. Korrektur: Historische Fotos oder Darstellungen der Gründer von Taco-Tia und El Taco oder entsprechende Restaurantfronten aus der Epoche."
+      ],
+      "einstellungen": 13,
+      "unterschiedliche_motive": 12,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "52130176361",
+        "kanal": "business-origin-stories",
+        "datum": "2026-12-27",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "bau_fortsetzen",
+            "skript_s": 0.0,
+            "bau_s": 774.9,
+            "pruefung_s": 34.6,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 3/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 4: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt einen generellen Koch in einer Küche, aber weder Mitla noch die spezifische Entstehungsgeschichte der Tacos oder das Treffen mit den Besitzern.",
+              "Einstellung 7: Bild passt nicht zum Sprechtext (3/10): Die gesprochene Frage bezieht sich auf die geschäftliche Entwicklung, aber das Bild zeigt nur einen traurigen Mann ohne Bezug zum Unternehmer Glen Bell oder seinen Tacos.",
+              "Einstellung 8: Bild passt nicht zum Sprechtext (3/10): Der Sprecher erwähnt die Gründung von Taco-Tia und El Taco, aber das Bild zeigt lediglich eine generische Person an einem Straßenstand, ohne jeglichen Bezug zu den genannten Unternehmen oder deren tatsächlicher Gründung.",
+              "Einstellung 9: Bild passt nicht zum Sprechtext (4/10): Das Bild zeigt eine generische Interaktion zwischen einem Kunden und einer Bedienung, die nicht spezifisch die Entwicklung oder den Erfolg von Taco Bell darstellt, wie es die Narration behauptet.",
+              "Einstellung 10: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine generische Menschenmenge, die eine unendliche Schlange darstellt, bietet aber keinen inhaltlichen oder historischen Bezug zu Taco Bell oder der spezifischen Zahl von 2 Milliarden Kunden.",
+              "Offenes Problem (schwer): Das Bild zeigt einen generellen Koch in einer Küche, aber weder Mitla noch die spezifische Entstehungsgeschichte der Tacos oder das Treffen mit den Besitzern. Korrektur: Eine historische Illustration oder Darstellung, wie Glen Bell die Küche von Mitla besucht und lernt, wie Tacos gemacht werden.",
+              "Offenes Problem (schwer): Die gesprochene Frage bezieht sich auf die geschäftliche Entwicklung, aber das Bild zeigt nur einen traurigen Mann ohne Bezug zum Unternehmer Glen Bell oder seinen Tacos. Korrektur: Eine historische Aufnahme eines frühen Taco-Tia- oder El-Taco-Standes von Glen Bell.",
+              "Offenes Problem (schwer): Der Sprecher erwähnt die Gründung von Taco-Tia und El Taco, aber das Bild zeigt lediglich eine generische Person an einem Straßenstand, ohne jeglichen Bezug zu den genannten Unternehmen oder deren tatsächlicher Gründung. Korrektur: Ein historisches Foto oder eine Darstellung der Taco-Tia- oder El-Taco-Standorte oder ein Bild, das Glen Bell bei seiner Arbeit an einem dieser spezifischen Konzepte zeigt.",
+              "Offenes Problem (schwer): Das Bild zeigt eine generische Interaktion zwischen einem Kunden und einer Bedienung, die nicht spezifisch die Entwicklung oder den Erfolg von Taco Bell darstellt, wie es die Narration behauptet. Korrektur: Ein Bild, das die Expansion von Taco Bell, eine historische Aufnahme der Filialen oder eine grafische Darstellung des Kundenwachstums zeigt.",
+              "Offenes Problem (schwer): Das Bild zeigt eine generische Menschenmenge, die eine unendliche Schlange darstellt, bietet aber keinen inhaltlichen oder historischen Bezug zu Taco Bell oder der spezifischen Zahl von 2 Milliarden Kunden. Korrektur: Eine Grafik oder ein Foto, das die wachsende Popularität von Taco Bell oder eine Darstellung der jährlichen Kundenzahlen im Kontext der Fast-Food-Kette visualisiert."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 46.1,
+              "zeitmarken": 4.2,
+              "tempo": 1.362,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 0,
+              "stuecke_neu": 13,
+              "bilder_vereinfacht": 1,
+              "clips_und_stuecke": 603.5,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 13,
+                "motive": 13,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 50.3,
+              "gesamt": 774.4,
+              "videolaenge_s": 38.0,
+              "abschnitte_s": [
+                5.79,
+                4.1,
+                4.58,
+                5.59,
+                5.06,
+                7.35,
+                5.48
+              ],
+              "woerter": 99,
+              "clips": {
+                "witz": 0,
+                "archiv": 1
+              }
+            },
+            "kategorien": {
+              "bild_passt": 3
+            },
+            "probleme": [
+              {
+                "zeit": "00:11.92",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 2,
+                "einstellung": 4,
+                "gesprochen": "Eventually, Mitla's owners let him see how they're made.",
+                "fest": false,
+                "text": "Das Bild zeigt einen generellen Koch in einer Küche, aber weder Mitla noch die spezifische Entstehungsgeschichte der Tacos oder das Treffen mit den Besitzern. Korrektur: Eine historische Illustration oder Darstellung, wie Glen Bell die Küche von Mitla besucht und lernt, wie Tacos gemacht werden."
+              },
+              {
+                "zeit": "00:20.07",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 7,
+                "gesprochen": "So was that the winner? Not yet.",
+                "fest": false,
+                "text": "Die gesprochene Frage bezieht sich auf die geschäftliche Entwicklung, aber das Bild zeigt nur einen traurigen Mann ohne Bezug zum Unternehmer Glen Bell oder seinen Tacos. Korrektur: Eine historische Aufnahme eines frühen Taco-Tia- oder El-Taco-Standes von Glen Bell."
+              },
+              {
+                "zeit": "00:22.86",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 8,
+                "gesprochen": "He also started Taco-Tia and El Taco.",
+                "fest": false,
+                "text": "Der Sprecher erwähnt die Gründung von Taco-Tia und El Taco, aber das Bild zeigt lediglich eine generische Person an einem Straßenstand, ohne jeglichen Bezug zu den genannten Unternehmen oder deren tatsächlicher Gründung. Korrektur: Ein historisches Foto oder eine Darstellung der Taco-Tia- oder El-Taco-Standorte oder ein Bild, das Glen Bell bei seiner Arbeit an einem dieser spezifischen Konzepte zeigt."
+              },
+              {
+                "zeit": "00:25.13",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 9,
+                "gesprochen": "Taco Bell clicked.",
+                "fest": false,
+                "text": "Das Bild zeigt eine generische Interaktion zwischen einem Kunden und einer Bedienung, die nicht spezifisch die Entwicklung oder den Erfolg von Taco Bell darstellt, wie es die Narration behauptet. Korrektur: Ein Bild, das die Expansion von Taco Bell, eine historische Aufnahme der Filialen oder eine grafische Darstellung des Kundenwachstums zeigt."
+              },
+              {
+                "zeit": "00:27.12",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 10,
+                "gesprochen": "Forget one line: by 2023, over 2 billion customers yearly.",
+                "fest": false,
+                "text": "Das Bild zeigt eine generische Menschenmenge, die eine unendliche Schlange darstellt, bietet aber keinen inhaltlichen oder historischen Bezug zu Taco Bell oder der spezifischen Zahl von 2 Milliarden Kunden. Korrektur: Eine Grafik oder ein Foto, das die wachsende Popularität von Taco Bell oder eine Darstellung der jährlichen Kundenzahlen im Kontext der Fast-Food-Kette visualisiert."
+              }
+            ],
+            "sekunden": 812.4,
+            "status": "geprueft"
+          },
+          {
+            "runde": 2,
+            "art": "korrektur",
+            "plan": {
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 2
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 4
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 5
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "offen": [],
+              "teile": [
+                2,
+                4,
+                5
+              ],
+              "schwerpunkt": "bild",
+              "prompt_version": "2026-11-26.1"
+            },
+            "skript_s": 2.6,
+            "bau_s": 453.2,
+            "pruefung_s": 24.4,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 7: Bild passt nicht zum Sprechtext (4/10): Die Szene zeigt zwar die Übergabe eines Tacos, passt aber thematisch nicht zu der Frage nach den Gründungsversuchen oder verschiedenen Restaurants wie Taco-Tia und El Taco.",
+              "Einstellung 8: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen nachdenklichen Mann in einem Diner, was nicht die Gründung oder den Betrieb der Restaurants Taco-Tia und El Taco darstellt.",
+              "Offenes Problem (schwer): Die Szene zeigt zwar die Übergabe eines Tacos, passt aber thematisch nicht zu der Frage nach den Gründungsversuchen oder verschiedenen Restaurants wie Taco-Tia und El Taco. Korrektur: Ein historisches Foto oder eine Illustration von verschiedenen Restaurantfassaden wie Taco-Tia oder El Taco.",
+              "Offenes Problem (schwer): Das Bild zeigt einen nachdenklichen Mann in einem Diner, was nicht die Gründung oder den Betrieb der Restaurants Taco-Tia und El Taco darstellt. Korrektur: Historische Fotos oder Schilder der Restaurants Taco-Tia oder El Taco."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 45.0,
+              "zeitmarken": 4.0,
+              "tempo": 1.362,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 8,
+              "stuecke_neu": 5,
+              "clips_und_stuecke": 346.0,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 13,
+                "motive": 11,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 49.1,
+              "gesamt": 452.9,
+              "videolaenge_s": 38.0,
+              "abschnitte_s": [
+                5.79,
+                4.1,
+                4.58,
+                5.59,
+                5.06,
+                7.35,
+                5.48
+              ],
+              "woerter": 99,
+              "clips": {
+                "witz": 1,
+                "archiv": 1
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:20.07",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 7,
+                "gesprochen": "So was that the winner? Not yet.",
+                "fest": false,
+                "text": "Die Szene zeigt zwar die Übergabe eines Tacos, passt aber thematisch nicht zu der Frage nach den Gründungsversuchen oder verschiedenen Restaurants wie Taco-Tia und El Taco. Korrektur: Ein historisches Foto oder eine Illustration von verschiedenen Restaurantfassaden wie Taco-Tia oder El Taco."
+              },
+              {
+                "zeit": "00:22.86",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 8,
+                "gesprochen": "He also started Taco-Tia and El Taco.",
+                "fest": false,
+                "text": "Das Bild zeigt einen nachdenklichen Mann in einem Diner, was nicht die Gründung oder den Betrieb der Restaurants Taco-Tia und El Taco darstellt. Korrektur: Historische Fotos oder Schilder der Restaurants Taco-Tia oder El Taco."
+              }
+            ],
+            "sekunden": 483.2,
+            "status": "geprueft",
+            "lernergebnis": {
+              "id": "52130176361-2",
+              "datum": "2026-12-27",
+              "vorher": null,
+              "nachher": null,
+              "vorher_gesperrt": true,
+              "nachher_gesperrt": true,
+              "sekunden": 483.2,
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 2
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 4
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 5
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "schwerpunkt": "bild",
+              "kategorien_vorher": {
+                "bild_passt": 3
+              },
+              "kategorien_nachher": {
+                "bild_passt": 2
+              },
+              "auswertbar": false,
+              "prompt_version": "2026-11-26.1",
+              "verbessert": false
+            }
+          },
+          {
+            "runde": 3,
+            "art": "korrektur",
+            "plan": {
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 4
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "offen": [],
+              "teile": [
+                4
+              ],
+              "schwerpunkt": "bild",
+              "prompt_version": "2026-11-26.1"
+            },
+            "skript_s": 2.3,
+            "bau_s": 416.3,
+            "pruefung_s": 12.9,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 3/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 8: Bild passt nicht zum Sprechtext (3/10): Die Szene zeigt zwei Köche beim Zubereiten von Speisen in einer Küche, jedoch werden Taco-Tia oder El Taco weder visuell noch konkret in ihrer historischen Entstehung dargestellt.",
+              "Offenes Problem (schwer): Die Szene zeigt zwei Köche beim Zubereiten von Speisen in einer Küche, jedoch werden Taco-Tia oder El Taco weder visuell noch konkret in ihrer historischen Entstehung dargestellt. Korrektur: Historische Fotos oder Darstellungen der Gründer von Taco-Tia und El Taco oder entsprechende Restaurantfronten aus der Epoche."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 45.2,
+              "zeitmarken": 4.1,
+              "tempo": 1.362,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 11,
+              "stuecke_neu": 2,
+              "clips_und_stuecke": 182.5,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 13,
+                "motive": 12,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 52.0,
+              "gesamt": 415.2,
+              "videolaenge_s": 38.0,
+              "abschnitte_s": [
+                5.79,
+                4.1,
+                4.58,
+                5.59,
+                5.06,
+                7.35,
+                5.48
+              ],
+              "woerter": 99,
+              "clips": {
+                "witz": 1,
+                "archiv": 2
+              }
+            },
+            "kategorien": {
+              "bild_passt": 3
+            },
+            "probleme": [
+              {
+                "zeit": "00:22.86",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 8,
+                "gesprochen": "He also started Taco-Tia and El Taco.",
+                "fest": false,
+                "text": "Die Szene zeigt zwei Köche beim Zubereiten von Speisen in einer Küche, jedoch werden Taco-Tia oder El Taco weder visuell noch konkret in ihrer historischen Entstehung dargestellt. Korrektur: Historische Fotos oder Darstellungen der Gründer von Taco-Tia und El Taco oder entsprechende Restaurantfronten aus der Epoche."
+              }
+            ],
+            "sekunden": 434.2,
+            "status": "geprueft",
+            "lernergebnis": {
+              "id": "52130176361-3",
+              "datum": "2026-12-27",
+              "vorher": null,
+              "nachher": null,
+              "vorher_gesperrt": true,
+              "nachher_gesperrt": true,
+              "sekunden": 434.2,
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 4
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "schwerpunkt": "bild",
+              "kategorien_vorher": {
+                "bild_passt": 2
+              },
+              "kategorien_nachher": {
+                "bild_passt": 3
+              },
+              "auswertbar": false,
+              "prompt_version": "2026-11-26.1",
+              "verbessert": false
+            }
+          },
+          {
+            "runde": 4,
+            "art": "korrektur",
+            "status": "korrekturgrenze",
+            "sekunden": 0.0
+          }
+        ],
+        "status": "gesendet",
+        "thema_eingabe": "Taco Bell",
+        "grund": "",
+        "sekunden": 1942.8,
+        "upload_titel": "THE LINE ACROSS: STARTED TACO BELL"
+      },
+      "ki_pruefung": {
+        "note": null,
+        "kategorien": {
+          "bild_passt": 3
+        },
+        "staerken": [],
+        "probleme": [
+          {
+            "zeit": "00:22.86",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 4,
+            "einstellung": 8,
+            "gesprochen": "He also started Taco-Tia and El Taco.",
+            "fest": false,
+            "text": "Die Szene zeigt zwei Köche beim Zubereiten von Speisen in einer Küche, jedoch werden Taco-Tia oder El Taco weder visuell noch konkret in ihrer historischen Entstehung dargestellt. Korrektur: Historische Fotos oder Darstellungen der Gründer von Taco-Tia und El Taco oder entsprechende Restaurantfronten aus der Epoche."
+          }
+        ],
+        "fazit": "Bild-Text-Pruefung nicht bestanden",
+        "technik": {
+          "dauer_s": 38.0,
+          "fps": 30.0,
+          "lufs": -11.2,
+          "befunde": []
+        },
+        "audio_pruefung": {
+          "ok": true,
+          "befunde": [],
+          "treffer": [
+            {
+              "von_s": 32.88,
+              "bis_s": 34.52,
+              "text": "like share and save this video",
+              "mittlere_wortwahrscheinlichkeit": 0.958
+            }
+          ],
+          "fenster": [
+            {
+              "name": "schluss",
+              "von_s": 18.0,
+              "bis_s": 38.5,
+              "erkannt": true
+            }
+          ],
+          "roh": {
+            "woerter": [
+              {
+                "w": "Taco",
+                "s": 0.0,
+                "e": 0.14,
+                "p": 0.09522990137338638
+              },
+              {
+                "w": "Bell",
+                "s": 0.14,
+                "e": 0.48,
+                "p": 0.9500622749328613
+              },
+              {
+                "w": "began",
+                "s": 0.48,
+                "e": 0.96,
+                "p": 0.8411731719970703
+              },
+              {
+                "w": "with",
+                "s": 0.96,
+                "e": 1.38,
+                "p": 0.9872313141822815
+              },
+              {
+                "w": "another",
+                "s": 1.38,
+                "e": 1.5,
+                "p": 0.9912379384040833
+              },
+              {
+                "w": "restaurant's",
+                "s": 1.5,
+                "e": 2.22,
+                "p": 0.9546872079372406
+              },
+              {
+                "w": "long",
+                "s": 2.22,
+                "e": 2.4,
+                "p": 0.9873477220535278
+              },
+              {
+                "w": "line.",
+                "s": 2.4,
+                "e": 2.76,
+                "p": 0.9738402366638184
+              },
+              {
+                "w": "So",
+                "s": 3.8,
+                "e": 4.1,
+                "p": 0.9129091501235962
+              },
+              {
+                "w": "what",
+                "s": 4.1,
+                "e": 4.24,
+                "p": 0.8696808815002441
+              },
+              {
+                "w": "was",
+                "s": 4.24,
+                "e": 4.38,
+                "p": 0.9973651766777039
+              },
+              {
+                "w": "pulling",
+                "s": 4.38,
+                "e": 4.6,
+                "p": 0.9974976181983948
+              },
+              {
+                "w": "them",
+                "s": 4.6,
+                "e": 4.88,
+                "p": 0.9915353059768677
+              },
+              {
+                "w": "in?",
+                "s": 4.88,
+                "e": 5.1,
+                "p": 0.9926942586898804
+              },
+              {
+                "w": "Glen",
+                "s": 5.68,
+                "e": 5.88,
+                "p": 0.2276013344526291
+              },
+              {
+                "w": "Bell",
+                "s": 5.88,
+                "e": 6.12,
+                "p": 0.8036369681358337
+              },
+              {
+                "w": "had",
+                "s": 6.12,
+                "e": 6.42,
+                "p": 0.9933943152427673
+              },
+              {
+                "w": "a",
+                "s": 6.42,
+                "e": 6.46,
+                "p": 0.9789284467697144
+              },
+              {
+                "w": "hot",
+                "s": 6.46,
+                "e": 6.6,
+                "p": 0.991570234298706
+              },
+              {
+                "w": "dog",
+                "s": 6.6,
+                "e": 6.78,
+                "p": 0.9689225554466248
+              },
+              {
+                "w": "stand",
+                "s": 6.78,
+                "e": 7.08,
+                "p": 0.9677198529243469
+              },
+              {
+                "w": "across",
+                "s": 7.08,
+                "e": 7.6,
+                "p": 0.36378052830696106
+              },
+              {
+                "w": "the",
+                "s": 7.6,
+                "e": 7.8,
+                "p": 0.9981334805488586
+              },
+              {
+                "w": "street,",
+                "s": 7.8,
+                "e": 8.06,
+                "p": 0.9949803948402405
+              },
+              {
+                "w": "hardshell",
+                "s": 8.36,
+                "e": 8.6,
+                "p": 0.39235246181488037
+              },
+              {
+                "w": "tacos",
+                "s": 8.6,
+                "e": 8.84,
+                "p": 0.7185796499252319
+              },
+              {
+                "w": "drew",
+                "s": 8.84,
+                "e": 9.16,
+                "p": 0.9919033646583557
+              },
+              {
+                "w": "lines.",
+                "s": 9.16,
+                "e": 9.42,
+                "p": 0.9923102855682373
+              },
+              {
+                "w": "He",
+                "s": 9.92,
+                "e": 9.94,
+                "p": 0.9860174059867859
+              },
+              {
+                "w": "tried",
+                "s": 9.94,
+                "e": 10.18,
+                "p": 0.9975541234016418
+              },
+              {
+                "w": "reverse",
+                "s": 10.18,
+                "e": 10.64,
+                "p": 0.9798689484596252
+              },
+              {
+                "w": "engineering",
+                "s": 10.64,
+                "e": 10.96,
+                "p": 0.8897097706794739
+              },
+              {
+                "w": "them.",
+                "s": 10.96,
+                "e": 11.42,
+                "p": 0.9898052215576172
+              },
+              {
+                "w": "Eventually,",
+                "s": 12.12,
+                "e": 12.12,
+                "p": 0.9662429094314575
+              },
+              {
+                "w": "mittlers",
+                "s": 12.36,
+                "e": 12.58,
+                "p": 0.6107271909713745
+              },
+              {
+                "w": "owners",
+                "s": 12.58,
+                "e": 12.78,
+                "p": 0.6350792050361633
+              },
+              {
+                "w": "let",
+                "s": 12.78,
+                "e": 13.14,
+                "p": 0.9650753736495972
+              },
+              {
+                "w": "him",
+                "s": 13.14,
+                "e": 13.22,
+                "p": 0.993401825428009
+              },
+              {
+                "w": "see",
+                "s": 13.22,
+                "e": 13.4,
+                "p": 0.9967233538627625
+              },
+              {
+                "w": "how",
+                "s": 13.4,
+                "e": 13.66,
+                "p": 0.9965052604675293
+              },
+              {
+                "w": "they",
+                "s": 13.66,
+                "e": 13.84,
+                "p": 0.9980754852294922
+              },
+              {
+                "w": "are",
+                "s": 13.84,
+                "e": 13.9,
+                "p": 0.7802556157112122
+              },
+              {
+                "w": "made.",
+                "s": 13.9,
+                "e": 14.12,
+                "p": 0.9990647435188293
+              },
+              {
+                "w": "Chef",
+                "s": 14.6,
+                "e": 14.6,
+                "p": 0.7720879316329956
+              },
+              {
+                "w": "Gloria",
+                "s": 14.6,
+                "e": 14.84,
+                "p": 0.9479662179946899
+              },
+              {
+                "w": "Hoyl",
+                "s": 14.84,
+                "e": 15.22,
+                "p": 0.5814946889877319
+              },
+              {
+                "w": "taught",
+                "s": 15.22,
+                "e": 15.48,
+                "p": 0.995492696762085
+              },
+              {
+                "w": "him",
+                "s": 15.48,
+                "e": 15.62,
+                "p": 0.9978623986244202
+              },
+              {
+                "w": "his",
+                "s": 15.62,
+                "e": 15.68,
+                "p": 0.5585113167762756
+              },
+              {
+                "w": "style.",
+                "s": 15.68,
+                "e": 15.98,
+                "p": 0.996542751789093
+              },
+              {
+                "w": "In",
+                "s": 16.66,
+                "e": 16.74,
+                "p": 0.9961937665939331
+              },
+              {
+                "w": "1951,",
+                "s": 16.74,
+                "e": 17.3,
+                "p": 0.9910138249397278
+              },
+              {
+                "w": "he",
+                "s": 18.48,
+                "e": 18.58,
+                "p": 0.9974076151847839
+              },
+              {
+                "w": "opened",
+                "s": 18.58,
+                "e": 18.8,
+                "p": 0.9989656209945679
+              },
+              {
+                "w": "a",
+                "s": 18.8,
+                "e": 18.98,
+                "p": 0.9886216521263123
+              },
+              {
+                "w": "taco",
+                "s": 18.98,
+                "e": 19.18,
+                "p": 0.882749617099762
+              },
+              {
+                "w": "stand.",
+                "s": 19.18,
+                "e": 19.62,
+                "p": 0.9985163807868958
+              },
+              {
+                "w": "So",
+                "s": 20.42,
+                "e": 20.7,
+                "p": 0.9881796836853027
+              },
+              {
+                "w": "was",
+                "s": 20.7,
+                "e": 20.94,
+                "p": 0.9777441620826721
+              },
+              {
+                "w": "that",
+                "s": 20.94,
+                "e": 21.16,
+                "p": 0.9930311441421509
+              },
+              {
+                "w": "the",
+                "s": 21.16,
+                "e": 21.36,
+                "p": 0.9961130619049072
+              },
+              {
+                "w": "winner,",
+                "s": 21.36,
+                "e": 21.56,
+                "p": 0.9985914826393127
+              },
+              {
+                "w": "not",
+                "s": 21.96,
+                "e": 22.16,
+                "p": 0.9979775547981262
+              },
+              {
+                "w": "yet.",
+                "s": 22.16,
+                "e": 22.36,
+                "p": 0.9990472197532654
+              },
+              {
+                "w": "He",
+                "s": 22.86,
+                "e": 22.9,
+                "p": 0.9882795810699463
+              },
+              {
+                "w": "also",
+                "s": 22.9,
+                "e": 23.0,
+                "p": 0.9976730942726135
+              },
+              {
+                "w": "started",
+                "s": 23.0,
+                "e": 23.42,
+                "p": 0.997431218624115
+              },
+              {
+                "w": "Taco",
+                "s": 23.42,
+                "e": 23.68,
+                "p": 0.5843584537506104
+              },
+              {
+                "w": "Tier",
+                "s": 23.68,
+                "e": 23.96,
+                "p": 0.2931588590145111
+              },
+              {
+                "w": "and",
+                "s": 23.96,
+                "e": 24.32,
+                "p": 0.8535534143447876
+              },
+              {
+                "w": "El",
+                "s": 24.32,
+                "e": 24.44,
+                "p": 0.7202584743499756
+              },
+              {
+                "w": "Taco.",
+                "s": 24.44,
+                "e": 24.62,
+                "p": 0.7415214776992798
+              },
+              {
+                "w": "Taco",
+                "s": 25.46,
+                "e": 25.64,
+                "p": 0.943549394607544
+              },
+              {
+                "w": "Bell",
+                "s": 25.64,
+                "e": 26.1,
+                "p": 0.9725772142410278
+              },
+              {
+                "w": "clicked.",
+                "s": 26.1,
+                "e": 26.38,
+                "p": 0.9797443151473999
+              },
+              {
+                "w": "6.",
+                "s": 26.38,
+                "e": 26.46,
+                "p": 0.12689465284347534
+              },
+              {
+                "w": "Forget",
+                "s": 27.74,
+                "e": 27.74,
+                "p": 0.920418918132782
+              },
+              {
+                "w": "online",
+                "s": 27.74,
+                "e": 28.0,
+                "p": 0.2469649314880371
+              },
+              {
+                "w": "by",
+                "s": 28.0,
+                "e": 28.74,
+                "p": 0.7883415818214417
+              },
+              {
+                "w": "2023",
+                "s": 28.74,
+                "e": 29.88,
+                "p": 0.9794250130653381
+              },
+              {
+                "w": "over",
+                "s": 29.88,
+                "e": 30.34,
+                "p": 0.8831740617752075
+              },
+              {
+                "w": "2",
+                "s": 30.34,
+                "e": 30.58,
+                "p": 0.894795835018158
+              },
+              {
+                "w": "billion",
+                "s": 30.58,
+                "e": 30.92,
+                "p": 0.9446215629577637
+              },
+              {
+                "w": "customers",
+                "s": 30.92,
+                "e": 31.3,
+                "p": 0.966535747051239
+              },
+              {
+                "w": "yearly.",
+                "s": 31.3,
+                "e": 31.7,
+                "p": 0.9940122961997986
+              },
+              {
+                "w": "Be",
+                "s": 32.54,
+                "e": 32.54,
+                "p": 0.9866923689842224
+              },
+              {
+                "w": "sure",
+                "s": 32.54,
+                "e": 32.74,
+                "p": 0.9980815649032593
+              },
+              {
+                "w": "to",
+                "s": 32.74,
+                "e": 32.88,
+                "p": 0.9890323281288147
+              },
+              {
+                "w": "like,",
+                "s": 32.88,
+                "e": 33.08,
+                "p": 0.9329637289047241
+              },
+              {
+                "w": "share",
+                "s": 33.28,
+                "e": 33.52,
+                "p": 0.9971383810043335
+              },
+              {
+                "w": "and",
+                "s": 33.52,
+                "e": 33.8,
+                "p": 0.8456741571426392
+              },
+              {
+                "w": "save",
+                "s": 33.8,
+                "e": 34.02,
+                "p": 0.9867693185806274
+              },
+              {
+                "w": "this",
+                "s": 34.02,
+                "e": 34.22,
+                "p": 0.989004909992218
+              },
+              {
+                "w": "video.",
+                "s": 34.22,
+                "e": 34.52,
+                "p": 0.9978986978530884
+              },
+              {
+                "w": "Which",
+                "s": 34.98,
+                "e": 35.02,
+                "p": 0.9815585017204285
+              },
+              {
+                "w": "company",
+                "s": 35.02,
+                "e": 35.32,
+                "p": 0.983109712600708
+              },
+              {
+                "w": "next?",
+                "s": 35.32,
+                "e": 35.76,
+                "p": 0.9528416395187378
+              },
+              {
+                "w": "Comment",
+                "s": 36.22,
+                "e": 36.42,
+                "p": 0.9922257661819458
+              },
+              {
+                "w": "and",
+                "s": 36.42,
+                "e": 36.76,
+                "p": 0.9922857284545898
+              },
+              {
+                "w": "follow",
+                "s": 36.76,
+                "e": 37.0,
+                "p": 0.9765927195549011
+              },
+              {
+                "w": "for",
+                "s": 37.0,
+                "e": 37.36,
+                "p": 0.9895098209381104
+              },
+              {
+                "w": "more.",
+                "s": 37.36,
+                "e": 37.56,
+                "p": 0.9991267323493958
+              }
+            ],
+            "dauer_s": 37.952,
+            "sprache": "en"
+          },
+          "roh_key": "a1785fbcf9d8d25fae93e44a237f804d98b954957713cac29bf2ef31a5f9ccf7",
+          "wiederverwendet": false,
+          "bibliothek_version": "1.2.1",
+          "erkennungsmodell": "base.en",
+          "einzelpruefungen": [
+            {
+              "modell": "base.en",
+              "ok": true,
+              "befunde": []
+            }
+          ],
+          "version": 1,
+          "video_sha256": "45a26cd64f3c8535360c94d99202fcd246f7b9e0f19d6442aa0088cd2e9595e5",
+          "einstellungen": {
+            "modell": "base.en",
+            "device": "cpu",
+            "compute_type": "int8",
+            "language": "en",
+            "word_timestamps": true,
+            "vad_filter": true,
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "beam_size": 5
+          },
+          "videoformat": "short",
+          "dauer_s": 38.0,
+          "methode": "Unveraendertes ASR-Rohtranskript der fertigen MP4; keine Skriptangleichung"
+        },
+        "bildpruefung": {
+          "befunde": [],
+          "einstellungen": 13,
+          "motive": 12,
+          "motive_min": 8
+        },
+        "bildbezug": {
+          "version": "2026-10-15.1",
+          "video_sha256": "45a26cd64f3c8535360c94d99202fcd246f7b9e0f19d6442aa0088cd2e9595e5",
+          "videoformat": "short",
+          "ok": false,
+          "pruefung": [
+            {
+              "index": 0,
+              "gesehen": "Eine historische Illustration zeigt eine lange Schlange von Menschen vor einem Taco-Stand, während ein Mitarbeiter gerade einen Taco an einen Kunden an der Theke übergibt.",
+              "note": 9,
+              "passt": true,
+              "grund": "Das Bild zeigt direkt die im Text erwähnte lange Schlange vor dem Restaurant und passt hervorragend zur Handlung.",
+              "erforderliches_bild": ""
+            },
+            {
+              "index": 1,
+              "gesehen": "Ein Mann im Vordergrund schaut zu einer langen Menschenschlange vor einem Restaurant mit roten Ziegeln herueber.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die sichtbare Warteschlange vor dem Restaurant passt zum erzählten langen Andrang bei einem anderen Restaurant in der Vergangenheit.",
+              "erforderliches_bild": "Keine Änderung erforderlich."
+            },
+            {
+              "index": 2,
+              "gesehen": "Eine bemalte Illustration zeigt Hände, die einen gefüllten Taco mit Hackfleisch, Salat und Käse zubereiten, daneben Schüsseln mit Zutaten.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die gesprochenen Wörter erwähnen hartschalige Tacos, und das Bild zeigt genau die Zubereitung eines solchen Tacos.",
+              "erforderliches_bild": "Nicht erforderlich"
+            },
+            {
+              "index": 5,
+              "gesehen": "Ein Koch im weissen Kittel und Kochhut reicht durch ein Fenster eine Taco-Portion an eine Kundin weiter, im Hintergrund ist ein historischer LKW zu sehen.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die Szene zeigt einen Koch bei der Zubereitung und Übergabe von Tacos, was gut zu der Erwähnung der Köchin und des Taco-Stils passt.",
+              "erforderliches_bild": "Ein historisch gestaltetes Bild einer Köchin in einer Küche, die die Zubereitung von Tacos zeigt."
+            },
+            {
+              "index": 6,
+              "gesehen": "Ein älterer Mann in einem hellen Hemd und Hut bereitet draußen an einem Stand Tacos zu, während eine lächelnde Frau mit Sonnenbrille und geblümtem Kleid zuschaut und ein historisches Auto im Hintergrund steht.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die Szene zeigt passend die im Text erwähnte Eröffnung beziehungsweise den Betrieb eines Tacos Stands im historischen Stil.",
+              "erforderliches_bild": "Ein historischer Taco-Stand mit dem Gründer bei der Zubereitung."
+            },
+            {
+              "index": 8,
+              "gesehen": "Ein Mann und eine Frau in Kochkleidung bereiten in einer Küche gemeinsam Essen zu.",
+              "note": 3,
+              "passt": false,
+              "grund": "Die Szene zeigt zwei Köche beim Zubereiten von Speisen in einer Küche, jedoch werden Taco-Tia oder El Taco weder visuell noch konkret in ihrer historischen Entstehung dargestellt.",
+              "erforderliches_bild": "Historische Fotos oder Darstellungen der Gründer von Taco-Tia und El Taco oder entsprechende Restaurantfronten aus der Epoche."
+            },
+            {
+              "index": 9,
+              "gesehen": "Eine historische Illustration zeigt einen Koch, der an einem Verkaufsfenster eines Taco-Standes einem Kunden einen Taco reicht, während eine lange Menschenschlange wartet.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die historische Illustration zeigt den Erfolg und die wachsende Beliebtheit der Taco-Stände mit einer langen Schlange von Kunden, was zu dem erzählten Durchbruch 'Taco Bell clicked' passt.",
+              "erforderliches_bild": "Keines, das Bild passt."
+            },
+            {
+              "index": 10,
+              "gesehen": "Ein digitaler Textbildschirm auf dunklem Hintergrund mit der großen orangen Ziffer '2', dem weißen Text 'BILLION CUSTOMERS' und dem türkisen Text 'FORGET ONE LINE' in einem Kasten.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt den im Text erwähnten Meilenstein von 2 Milliarden Kunden und greift das visuelle Thema 'Forget one line' auf, das als Übergang zur Aussage über die Kundenzahlen dient.",
+              "erforderliches_bild": "Kein Ersatz erforderlich."
+            }
+          ],
+          "befunde": [
+            "Einstellung 8: Bild passt nicht zum Sprechtext (3/10): Die Szene zeigt zwei Köche beim Zubereiten von Speisen in einer Küche, jedoch werden Taco-Tia oder El Taco weder visuell noch konkret in ihrer historischen Entstehung dargestellt."
+          ],
+          "modelle": [
+            "gemini-3.5-flash-lite",
+            "gemini-3.5-flash-lite",
+            "gemini-3.5-flash-lite",
+            "gemini-3.5-flash-lite",
+            "gemini-3.5-flash-lite",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-3.1-flash-lite"
+          ],
+          "einstellungen": 13,
+          "ausgenommen": [
+            11,
+            12
+          ],
+          "vorgeprueft": [
+            3,
+            4,
+            7
+          ],
+          "zitat_belegt": []
+        },
+        "bildbezug_pflicht": true,
+        "video_sha256": "45a26cd64f3c8535360c94d99202fcd246f7b9e0f19d6442aa0088cd2e9595e5",
+        "prompt_version": "2026-11-26.1"
+      },
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [],
+        "modell": "gemini-flash-lite-latest",
+        "zweitpruefer_modell": "openai/gpt-oss-120b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

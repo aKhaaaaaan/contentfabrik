@@ -291343,6 +291343,749 @@
         "zweitpruefer_modell": "openai/gpt-oss-120b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "52130176361.1:ai-tools-explained",
+      "run_id": "52130176361",
+      "run_attempt": "1",
+      "kanal": "ai-tools-explained",
+      "datum_utc": "2026-12-27T17:04:11.809052+00:00",
+      "ereignis": "schedule",
+      "commit": "82dafed8618e508464fee0338f6076d85f50be76",
+      "produktionsversion": "3cab23f92e7c2041bbf9570353abc668190ac3abc626dc4dcf90e080dc5605ab",
+      "videoformat": "short",
+      "thema": "Claude Projects: stop re-explaining your job, and know what the free account includes",
+      "titel": [
+        "STOP RE-EXPLAINING",
+        "*Claude* Projects: Free Limit"
+      ],
+      "status": "gesendet",
+      "video_sha256": "70de598a3fe0afeb77eb800be16bcc4eacdf0ca4b257e6202eb4a78033199ba8",
+      "video_gebaut": true,
+      "ki_story_note": 8,
+      "ki_video_note": null,
+      "prompt_version": "2026-11-26.1",
+      "sperrgruende": [
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Bewertung hook fehlt oder ist ungueltig",
+        "Video-bild_passt 2/10 unter 7/10",
+        "Video-Bewertung dynamik fehlt oder ist ungueltig",
+        "Video-Bewertung text fehlt oder ist ungueltig",
+        "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+        "Video-Bewertung tempo fehlt oder ist ungueltig",
+        "Video-Bewertung inhalt fehlt oder ist ungueltig",
+        "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+        "Video-Bewertung regeln fehlt oder ist ungueltig",
+        "Video-Bewertung story fehlt oder ist ungueltig",
+        "Einstellung 1: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt lediglich die Textnachricht als Teil einer Chat-Oberfläche, jedoch keinen konkreten Hinweis auf die Antwort zur gestellten Frage bezüglich der Kostenfreiheit der Funktion.",
+        "Einstellung 5: Bild passt nicht zum Sprechtext (3/10): Das gezeigte Bild zeigt eine stilisierte Figur, die Papier hält, stellt jedoch keine tatsächliche Benutzeroberfläche oder Dokumentenverwaltung in Claude dar, die den Prozess des Dokumenten-Uploads verdeutlichen würde.",
+        "Einstellung 8: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine grafische Illustration und bietet keinen Einblick in die Benutzeroberfläche von Claude oder wie man dort tatsächlich 'Project Instructions' hinzufügt.",
+        "Offenes Problem (schwer): Das Bild zeigt lediglich die Textnachricht als Teil einer Chat-Oberfläche, jedoch keinen konkreten Hinweis auf die Antwort zur gestellten Frage bezüglich der Kostenfreiheit der Funktion. Korrektur: Ein Screenshot oder eine Grafik, die die Preisübersicht oder eine offizielle Bestätigung der Claude-Benutzeroberfläche zeigt, aus der hervorgeht, dass Projekte im kostenlosen Konto enthalten sind.",
+        "Offenes Problem (schwer): Das gezeigte Bild zeigt eine stilisierte Figur, die Papier hält, stellt jedoch keine tatsächliche Benutzeroberfläche oder Dokumentenverwaltung in Claude dar, die den Prozess des Dokumenten-Uploads verdeutlichen würde. Korrektur: Eine Bildschirmaufnahme der Claude-Benutzeroberfläche, die den Upload-Bereich für Dokumente oder die erfolgreiche Anzeige hochgeladener Dateien innerhalb eines Projekts zeigt.",
+        "Offenes Problem (schwer): Das Bild zeigt lediglich eine grafische Illustration und bietet keinen Einblick in die Benutzeroberfläche von Claude oder wie man dort tatsächlich 'Project Instructions' hinzufügt. Korrektur: Ein Screenshot der Claude-Benutzeroberfläche, der das Eingabefeld für Projektanweisungen zeigt."
+      ],
+      "einstellungen": 9,
+      "unterschiedliche_motive": 9,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "52130176361",
+        "kanal": "ai-tools-explained",
+        "datum": "2026-12-27",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "bau_fortsetzen",
+            "skript_s": 0.0,
+            "bau_s": 326.6,
+            "pruefung_s": 26.2,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 1: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt lediglich die Textnachricht als Teil einer Chat-Oberfläche, jedoch keinen konkreten Hinweis auf die Antwort zur gestellten Frage bezüglich der Kostenfreiheit der Funktion.",
+              "Einstellung 5: Bild passt nicht zum Sprechtext (3/10): Das gezeigte Bild zeigt eine stilisierte Figur, die Papier hält, stellt jedoch keine tatsächliche Benutzeroberfläche oder Dokumentenverwaltung in Claude dar, die den Prozess des Dokumenten-Uploads verdeutlichen würde.",
+              "Einstellung 8: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine grafische Illustration und bietet keinen Einblick in die Benutzeroberfläche von Claude oder wie man dort tatsächlich 'Project Instructions' hinzufügt.",
+              "Offenes Problem (schwer): Das Bild zeigt lediglich die Textnachricht als Teil einer Chat-Oberfläche, jedoch keinen konkreten Hinweis auf die Antwort zur gestellten Frage bezüglich der Kostenfreiheit der Funktion. Korrektur: Ein Screenshot oder eine Grafik, die die Preisübersicht oder eine offizielle Bestätigung der Claude-Benutzeroberfläche zeigt, aus der hervorgeht, dass Projekte im kostenlosen Konto enthalten sind.",
+              "Offenes Problem (schwer): Das gezeigte Bild zeigt eine stilisierte Figur, die Papier hält, stellt jedoch keine tatsächliche Benutzeroberfläche oder Dokumentenverwaltung in Claude dar, die den Prozess des Dokumenten-Uploads verdeutlichen würde. Korrektur: Eine Bildschirmaufnahme der Claude-Benutzeroberfläche, die den Upload-Bereich für Dokumente oder die erfolgreiche Anzeige hochgeladener Dateien innerhalb eines Projekts zeigt.",
+              "Offenes Problem (schwer): Das Bild zeigt lediglich eine grafische Illustration und bietet keinen Einblick in die Benutzeroberfläche von Claude oder wie man dort tatsächlich 'Project Instructions' hinzufügt. Korrektur: Ein Screenshot der Claude-Benutzeroberfläche, der das Eingabefeld für Projektanweisungen zeigt."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "gemini:Puck",
+              "stimme": 23.8,
+              "zeitmarken": 2.5,
+              "tempo": 1.128,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 0,
+              "stuecke_neu": 9,
+              "clips_und_stuecke": 258.1,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 9,
+                "motive": 9,
+                "motive_min": 4
+              },
+              "effekte": 11,
+              "rendern": 25.1,
+              "gesamt": 326.2,
+              "videolaenge_s": 25.0,
+              "abschnitte_s": [
+                3.42,
+                3.08,
+                1.88,
+                1.64,
+                4.3,
+                4.0,
+                3.62,
+                3.07
+              ],
+              "woerter": 60,
+              "clips": {
+                "witz": 0,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:03.42",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 1,
+                "einstellung": 1,
+                "gesprochen": "Like onboarding a goldfish. Is escape free?",
+                "fest": true,
+                "text": "Das Bild zeigt lediglich die Textnachricht als Teil einer Chat-Oberfläche, jedoch keinen konkreten Hinweis auf die Antwort zur gestellten Frage bezüglich der Kostenfreiheit der Funktion. Korrektur: Ein Screenshot oder eine Grafik, die die Preisübersicht oder eine offizielle Bestätigung der Claude-Benutzeroberfläche zeigt, aus der hervorgeht, dass Projekte im kostenlosen Konto enthalten sind."
+              },
+              {
+                "zeit": "00:11.78",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 5,
+                "gesprochen": "Your paperwork finally works.",
+                "fest": true,
+                "text": "Das gezeigte Bild zeigt eine stilisierte Figur, die Papier hält, stellt jedoch keine tatsächliche Benutzeroberfläche oder Dokumentenverwaltung in Claude dar, die den Prozess des Dokumenten-Uploads verdeutlichen würde. Korrektur: Eine Bildschirmaufnahme der Claude-Benutzeroberfläche, die den Upload-Bereich für Dokumente oder die erfolgreiche Anzeige hochgeladener Dateien innerhalb eines Projekts zeigt."
+              },
+              {
+                "zeit": "00:21.94",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 7,
+                "einstellung": 8,
+                "gesprochen": "Add project instructions, then stop re-explaining your job.",
+                "fest": false,
+                "text": "Das Bild zeigt lediglich eine grafische Illustration und bietet keinen Einblick in die Benutzeroberfläche von Claude oder wie man dort tatsächlich 'Project Instructions' hinzufügt. Korrektur: Ein Screenshot der Claude-Benutzeroberfläche, der das Eingabefeld für Projektanweisungen zeigt."
+              }
+            ],
+            "sekunden": 1570.4,
+            "status": "geprueft"
+          },
+          {
+            "runde": 2,
+            "art": "korrektur",
+            "status": "keine_korrektur",
+            "sekunden": 0.1
+          }
+        ],
+        "status": "gesendet",
+        "thema_eingabe": "Claude: Claude’s Opus 5.6 just built a better GTA than Rockstar games…",
+        "grund": "",
+        "sekunden": 1607.5,
+        "upload_titel": "STOP RE-EXPLAINING: Claude Projects: Free Limit | AI Tool #78b"
+      },
+      "ki_pruefung": {
+        "note": null,
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "staerken": [],
+        "probleme": [
+          {
+            "zeit": "00:03.42",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 1,
+            "einstellung": 1,
+            "gesprochen": "Like onboarding a goldfish. Is escape free?",
+            "fest": true,
+            "text": "Das Bild zeigt lediglich die Textnachricht als Teil einer Chat-Oberfläche, jedoch keinen konkreten Hinweis auf die Antwort zur gestellten Frage bezüglich der Kostenfreiheit der Funktion. Korrektur: Ein Screenshot oder eine Grafik, die die Preisübersicht oder eine offizielle Bestätigung der Claude-Benutzeroberfläche zeigt, aus der hervorgeht, dass Projekte im kostenlosen Konto enthalten sind."
+          },
+          {
+            "zeit": "00:11.78",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 4,
+            "einstellung": 5,
+            "gesprochen": "Your paperwork finally works.",
+            "fest": true,
+            "text": "Das gezeigte Bild zeigt eine stilisierte Figur, die Papier hält, stellt jedoch keine tatsächliche Benutzeroberfläche oder Dokumentenverwaltung in Claude dar, die den Prozess des Dokumenten-Uploads verdeutlichen würde. Korrektur: Eine Bildschirmaufnahme der Claude-Benutzeroberfläche, die den Upload-Bereich für Dokumente oder die erfolgreiche Anzeige hochgeladener Dateien innerhalb eines Projekts zeigt."
+          },
+          {
+            "zeit": "00:21.94",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 7,
+            "einstellung": 8,
+            "gesprochen": "Add project instructions, then stop re-explaining your job.",
+            "fest": false,
+            "text": "Das Bild zeigt lediglich eine grafische Illustration und bietet keinen Einblick in die Benutzeroberfläche von Claude oder wie man dort tatsächlich 'Project Instructions' hinzufügt. Korrektur: Ein Screenshot der Claude-Benutzeroberfläche, der das Eingabefeld für Projektanweisungen zeigt."
+          }
+        ],
+        "fazit": "Bild-Text-Pruefung nicht bestanden",
+        "technik": {
+          "dauer_s": 25.0,
+          "fps": 29.9,
+          "lufs": -14.1,
+          "befunde": []
+        },
+        "audio_pruefung": {
+          "ok": true,
+          "befunde": [],
+          "treffer": [
+            {
+              "von_s": 8.36,
+              "bis_s": 9.56,
+              "text": "like share and save this video",
+              "mittlere_wortwahrscheinlichkeit": 0.989
+            }
+          ],
+          "fenster": [
+            {
+              "name": "schluss",
+              "von_s": 5.0,
+              "bis_s": 25.5,
+              "erkannt": true
+            }
+          ],
+          "roh": {
+            "woerter": [
+              {
+                "w": "Re",
+                "s": 0.0,
+                "e": 0.24,
+                "p": 0.4944218397140503
+              },
+              {
+                "w": "-explaining",
+                "s": 0.24,
+                "e": 0.88,
+                "p": 0.8940936724344889
+              },
+              {
+                "w": "your",
+                "s": 0.88,
+                "e": 1.08,
+                "p": 0.9964720010757446
+              },
+              {
+                "w": "job",
+                "s": 1.08,
+                "e": 1.36,
+                "p": 0.9981704950332642
+              },
+              {
+                "w": "to",
+                "s": 1.36,
+                "e": 1.52,
+                "p": 0.9928826093673706
+              },
+              {
+                "w": "clawed",
+                "s": 1.52,
+                "e": 1.92,
+                "p": 0.4905296340584755
+              },
+              {
+                "w": "is",
+                "s": 1.92,
+                "e": 2.16,
+                "p": 0.9127580523490906
+              },
+              {
+                "w": "pure",
+                "s": 2.16,
+                "e": 2.48,
+                "p": 0.9826802611351013
+              },
+              {
+                "w": "torture,",
+                "s": 2.48,
+                "e": 3.04,
+                "p": 0.987387478351593
+              },
+              {
+                "w": "like",
+                "s": 3.38,
+                "e": 3.44,
+                "p": 0.9655561447143555
+              },
+              {
+                "w": "onboarding",
+                "s": 3.44,
+                "e": 4.12,
+                "p": 0.8967966735363007
+              },
+              {
+                "w": "a",
+                "s": 4.12,
+                "e": 4.24,
+                "p": 0.9927878975868225
+              },
+              {
+                "w": "goldfish.",
+                "s": 4.24,
+                "e": 4.84,
+                "p": 0.9282277226448059
+              },
+              {
+                "w": "Is",
+                "s": 5.4,
+                "e": 5.44,
+                "p": 0.9372417330741882
+              },
+              {
+                "w": "escape",
+                "s": 5.44,
+                "e": 5.66,
+                "p": 0.7346828579902649
+              },
+              {
+                "w": "free?",
+                "s": 5.66,
+                "e": 6.0,
+                "p": 0.957156777381897
+              },
+              {
+                "w": "Yes!",
+                "s": 6.42,
+                "e": 6.58,
+                "p": 0.9776244163513184
+              },
+              {
+                "w": "Free",
+                "s": 6.9,
+                "e": 6.96,
+                "p": 0.9668094515800476
+              },
+              {
+                "w": "accounts",
+                "s": 6.96,
+                "e": 7.22,
+                "p": 0.9668719172477722
+              },
+              {
+                "w": "get",
+                "s": 7.22,
+                "e": 7.56,
+                "p": 0.9880538582801819
+              },
+              {
+                "w": "projects.",
+                "s": 7.56,
+                "e": 7.92,
+                "p": 0.9920529127120972
+              },
+              {
+                "w": "Like,",
+                "s": 8.36,
+                "e": 8.4,
+                "p": 0.9961673617362976
+              },
+              {
+                "w": "share,",
+                "s": 8.6,
+                "e": 8.78,
+                "p": 0.9520848393440247
+              },
+              {
+                "w": "and",
+                "s": 8.94,
+                "e": 8.98,
+                "p": 0.9957404136657715
+              },
+              {
+                "w": "save",
+                "s": 8.98,
+                "e": 9.18,
+                "p": 0.9976800084114075
+              },
+              {
+                "w": "this",
+                "s": 9.18,
+                "e": 9.32,
+                "p": 0.9920179843902588
+              },
+              {
+                "w": "video.",
+                "s": 9.32,
+                "e": 9.56,
+                "p": 0.9993528723716736
+              },
+              {
+                "w": "Upload",
+                "s": 9.96,
+                "e": 9.96,
+                "p": 0.7973307967185974
+              },
+              {
+                "w": "documents,",
+                "s": 9.96,
+                "e": 10.4,
+                "p": 0.9774352312088013
+              },
+              {
+                "w": "text,",
+                "s": 10.62,
+                "e": 10.86,
+                "p": 0.9844273924827576
+              },
+              {
+                "w": "or",
+                "s": 11.14,
+                "e": 11.18,
+                "p": 0.9985703229904175
+              },
+              {
+                "w": "code.",
+                "s": 11.18,
+                "e": 11.4,
+                "p": 0.9984710812568665
+              },
+              {
+                "w": "Your",
+                "s": 11.78,
+                "e": 11.8,
+                "p": 0.9938153028488159
+              },
+              {
+                "w": "paperwork",
+                "s": 11.8,
+                "e": 12.16,
+                "p": 0.9866992235183716
+              },
+              {
+                "w": "finally",
+                "s": 12.16,
+                "e": 12.9,
+                "p": 0.9848317503929138
+              },
+              {
+                "w": "works.",
+                "s": 12.9,
+                "e": 13.28,
+                "p": 0.9996819496154785
+              },
+              {
+                "w": "Free",
+                "s": 14.62,
+                "e": 14.62,
+                "p": 0.808233916759491
+              },
+              {
+                "w": "stops",
+                "s": 14.62,
+                "e": 15.34,
+                "p": 0.6236564517021179
+              },
+              {
+                "w": "at",
+                "s": 15.34,
+                "e": 15.62,
+                "p": 0.9955841898918152
+              },
+              {
+                "w": "five",
+                "s": 15.62,
+                "e": 15.9,
+                "p": 0.760442852973938
+              },
+              {
+                "w": "projects.",
+                "s": 15.9,
+                "e": 16.44,
+                "p": 0.9987469911575317
+              },
+              {
+                "w": "Choose",
+                "s": 17.2,
+                "e": 17.2,
+                "p": 0.9885789155960083
+              },
+              {
+                "w": "your",
+                "s": 17.2,
+                "e": 17.44,
+                "p": 0.99803227186203
+              },
+              {
+                "w": "headaches.",
+                "s": 17.44,
+                "e": 17.74,
+                "p": 0.9479773640632629
+              },
+              {
+                "w": "Paid",
+                "s": 18.3,
+                "e": 18.36,
+                "p": 0.9726277589797974
+              },
+              {
+                "w": "plans",
+                "s": 18.36,
+                "e": 18.64,
+                "p": 0.9966440200805664
+              },
+              {
+                "w": "can",
+                "s": 18.64,
+                "e": 18.94,
+                "p": 0.9982764720916748
+              },
+              {
+                "w": "expand",
+                "s": 18.94,
+                "e": 19.22,
+                "p": 0.9970067143440247
+              },
+              {
+                "w": "knowledge",
+                "s": 19.22,
+                "e": 19.56,
+                "p": 0.9955627918243408
+              },
+              {
+                "w": "capacity",
+                "s": 19.56,
+                "e": 20.04,
+                "p": 0.9970409274101257
+              },
+              {
+                "w": "up",
+                "s": 20.04,
+                "e": 20.32,
+                "p": 0.9360488653182983
+              },
+              {
+                "w": "to",
+                "s": 20.32,
+                "e": 20.52,
+                "p": 0.9993546605110168
+              },
+              {
+                "w": "10x.",
+                "s": 20.52,
+                "e": 21.18,
+                "p": 0.7181901186704636
+              },
+              {
+                "w": "Add",
+                "s": 21.94,
+                "e": 22.04,
+                "p": 0.9639871120452881
+              },
+              {
+                "w": "project",
+                "s": 22.04,
+                "e": 22.44,
+                "p": 0.9660776853561401
+              },
+              {
+                "w": "instructions,",
+                "s": 22.44,
+                "e": 22.74,
+                "p": 0.996406614780426
+              },
+              {
+                "w": "then",
+                "s": 23.32,
+                "e": 23.4,
+                "p": 0.9978364109992981
+              },
+              {
+                "w": "stop",
+                "s": 23.4,
+                "e": 23.7,
+                "p": 0.9934816360473633
+              },
+              {
+                "w": "re",
+                "s": 23.7,
+                "e": 23.98,
+                "p": 0.990803599357605
+              },
+              {
+                "w": "-explaining",
+                "s": 23.98,
+                "e": 24.3,
+                "p": 0.9762831727663676
+              },
+              {
+                "w": "your",
+                "s": 24.3,
+                "e": 24.46,
+                "p": 0.9983260035514832
+              },
+              {
+                "w": "job.",
+                "s": 24.46,
+                "e": 24.68,
+                "p": 0.9973844885826111
+              }
+            ],
+            "dauer_s": 24.896,
+            "sprache": "en"
+          },
+          "roh_key": "a4b77052b2b556388e96879e0a627460b3313c306425fb4dfe2038ae841587d4",
+          "wiederverwendet": false,
+          "bibliothek_version": "1.2.1",
+          "erkennungsmodell": "base.en",
+          "einzelpruefungen": [
+            {
+              "modell": "base.en",
+              "ok": true,
+              "befunde": []
+            }
+          ],
+          "version": 1,
+          "video_sha256": "70de598a3fe0afeb77eb800be16bcc4eacdf0ca4b257e6202eb4a78033199ba8",
+          "einstellungen": {
+            "modell": "base.en",
+            "device": "cpu",
+            "compute_type": "int8",
+            "language": "en",
+            "word_timestamps": true,
+            "vad_filter": true,
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "beam_size": 5
+          },
+          "videoformat": "short",
+          "dauer_s": 25.0,
+          "methode": "Unveraendertes ASR-Rohtranskript der fertigen MP4; keine Skriptangleichung"
+        },
+        "bildpruefung": {
+          "befunde": [],
+          "einstellungen": 9,
+          "motive": 9,
+          "motive_min": 4
+        },
+        "bildbezug": {
+          "version": "2026-10-15.1",
+          "video_sha256": "70de598a3fe0afeb77eb800be16bcc4eacdf0ca4b257e6202eb4a78033199ba8",
+          "videoformat": "short",
+          "ok": false,
+          "pruefung": [
+            {
+              "index": 0,
+              "gesehen": "Close-up portrait of a stressed man in a leather jacket holding his head with both hands, with overlay text 'JOB TO CLAUDE' across his face.",
+              "note": 8,
+              "passt": true,
+              "grund": "Matches the opening reaction shot requirement for the frustrating sentiment of re-explaining a job.",
+              "erforderliches_bild": "not applicable"
+            },
+            {
+              "index": 1,
+              "gesehen": "Ein dunkelgrünes Chat-Fenster mit der Textblase 'Like onboarding a goldfish. Is escape free?' und drei blinkenden Auslassungspunkten darunter.",
+              "note": 3,
+              "passt": false,
+              "grund": "Das Bild zeigt lediglich die Textnachricht als Teil einer Chat-Oberfläche, jedoch keinen konkreten Hinweis auf die Antwort zur gestellten Frage bezüglich der Kostenfreiheit der Funktion.",
+              "erforderliches_bild": "Ein Screenshot oder eine Grafik, die die Preisübersicht oder eine offizielle Bestätigung der Claude-Benutzeroberfläche zeigt, aus der hervorgeht, dass Projekte im kostenlosen Konto enthalten sind."
+            },
+            {
+              "index": 2,
+              "gesehen": "A close-up view of a text box with a yellow border stating: 'Projects are available to all users, including those with free Claude accounts. Free users can create a maximum of five projects.'",
+              "note": 10,
+              "passt": true,
+              "grund": "The text in the image directly confirms the spoken information that free accounts get access to projects.",
+              "erforderliches_bild": "None"
+            },
+            {
+              "index": 4,
+              "gesehen": "Ein Textdokument mit der Überschrift 'Project knowledge' und einem gelben Kasten, in dem steht, dass man Dokumente, Text, Code oder andere Dateien in die Wissensdatenbank eines Projekts hochladen kann.",
+              "note": 8,
+              "passt": true,
+              "grund": "Der Text im gelben Kasten des Bildes erläutert exakt die im Ton beschriebene Funktionalität des Hochladens von Dokumenten, Text oder Code in die Wissensdatenbank eines Claude-Projekts.",
+              "erforderliches_bild": "Nicht erforderlich."
+            },
+            {
+              "index": 5,
+              "gesehen": "Ein Mann mit Sonnenbrille und Lederjacke sitzt an einem Tisch und hält ein weißes Blatt Papier.",
+              "note": 3,
+              "passt": false,
+              "grund": "Das gezeigte Bild zeigt eine stilisierte Figur, die Papier hält, stellt jedoch keine tatsächliche Benutzeroberfläche oder Dokumentenverwaltung in Claude dar, die den Prozess des Dokumenten-Uploads verdeutlichen würde.",
+              "erforderliches_bild": "Eine Bildschirmaufnahme der Claude-Benutzeroberfläche, die den Upload-Bereich für Dokumente oder die erfolgreiche Anzeige hochgeladener Dateien innerhalb eines Projekts zeigt."
+            },
+            {
+              "index": 6,
+              "gesehen": "Das Bild zeigt den Text 'STOPS AT FIVE PROJECTS' in einem türkisfarbenen Kasten und 'CHOOSE YOUR HEADACHES' in einem gelben Kasten auf einem dunklen Hintergrund.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die im Bild gezeigten Texte entsprechen direkt den gesprochenen Worten 'Free stops at five projects' und 'Choose your headaches', was den Punkt der Einschränkung im kostenlosen Account visuell bestätigt.",
+              "erforderliches_bild": "Das vorliegende Bild ist ausreichend."
+            },
+            {
+              "index": 7,
+              "gesehen": "Ein gelb umrandetes Textfeld, das beschreibt, wie Claude bei bezahlten Tarifen die Kapazität für Projektwissen durch RAG um das Zehnfache erweitert.",
+              "note": 10,
+              "passt": true,
+              "grund": "Der Text im Bild bestätigt direkt die gesprochene Information, dass bezahlte Pläne die Wissenskapazität um das Zehnfache erweitern können.",
+              "erforderliches_bild": "n/a"
+            },
+            {
+              "index": 8,
+              "gesehen": "Ein stilisiertes Bild eines Mannes mit Sonnenbrille, in der sich Zahlen spiegeln, vor einer Hintergrundkulisse mit Kränen und einer Brücke bei Sonnenuntergang.",
+              "note": 2,
+              "passt": false,
+              "grund": "Das Bild zeigt lediglich eine grafische Illustration und bietet keinen Einblick in die Benutzeroberfläche von Claude oder wie man dort tatsächlich 'Project Instructions' hinzufügt.",
+              "erforderliches_bild": "Ein Screenshot der Claude-Benutzeroberfläche, der das Eingabefeld für Projektanweisungen zeigt."
+            }
+          ],
+          "befunde": [
+            "Einstellung 1: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt lediglich die Textnachricht als Teil einer Chat-Oberfläche, jedoch keinen konkreten Hinweis auf die Antwort zur gestellten Frage bezüglich der Kostenfreiheit der Funktion.",
+            "Einstellung 5: Bild passt nicht zum Sprechtext (3/10): Das gezeigte Bild zeigt eine stilisierte Figur, die Papier hält, stellt jedoch keine tatsächliche Benutzeroberfläche oder Dokumentenverwaltung in Claude dar, die den Prozess des Dokumenten-Uploads verdeutlichen würde.",
+            "Einstellung 8: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine grafische Illustration und bietet keinen Einblick in die Benutzeroberfläche von Claude oder wie man dort tatsächlich 'Project Instructions' hinzufügt."
+          ],
+          "modelle": [
+            "gemini-3.5-flash-lite",
+            "gemini-3.1-flash-lite",
+            "gemini-3.1-flash-lite",
+            "gemini-3.1-flash-lite",
+            "gemini-3.1-flash-lite",
+            "gemini-3.1-flash-lite",
+            "gemini-3.1-flash-lite",
+            "gemini-3.1-flash-lite"
+          ],
+          "einstellungen": 9,
+          "ausgenommen": [
+            3
+          ],
+          "vorgeprueft": [],
+          "zitat_belegt": []
+        },
+        "bildbezug_pflicht": true,
+        "video_sha256": "70de598a3fe0afeb77eb800be16bcc4eacdf0ca4b257e6202eb4a78033199ba8",
+        "prompt_version": "2026-11-26.1"
+      },
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [],
+        "modell": "gemini-flash-lite-latest",
+        "zweitpruefer_modell": "openai/gpt-oss-120b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

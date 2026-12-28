@@ -295530,6 +295530,775 @@
         "zweitpruefer_modell": null,
         "zweitpruefer_anderer_anbieter": false
       }
+    },
+    {
+      "id": "52277976956.1:ai-tools-explained",
+      "run_id": "52277976956",
+      "run_attempt": "1",
+      "kanal": "ai-tools-explained",
+      "datum_utc": "2026-12-28T11:34:54.093354+00:00",
+      "ereignis": "workflow_dispatch",
+      "commit": "9745e102c12534f77cbf77679cde4e61dd6b5a5e",
+      "produktionsversion": "3cab23f92e7c2041bbf9570353abc668190ac3abc626dc4dcf90e080dc5605ab",
+      "videoformat": "short",
+      "thema": "Client wants the logo 2 pixels to the left: ChatGPT prompts for a clear reply",
+      "titel": [
+        "2 *PIXELS* LEFT?",
+        "*CHATGPT* REPLY PROMPTS"
+      ],
+      "status": "gesendet",
+      "video_sha256": "1363b7961673a5cfdf0ecce03ff58e77a8354a9e8e4e6f44136b9f088f7cbc11",
+      "video_gebaut": true,
+      "ki_story_note": 8,
+      "ki_video_note": null,
+      "prompt_version": "2026-11-26.1",
+      "sperrgruende": [
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Bewertung hook fehlt oder ist ungueltig",
+        "Video-bild_passt 2/10 unter 7/10",
+        "Video-Bewertung dynamik fehlt oder ist ungueltig",
+        "Video-Bewertung text fehlt oder ist ungueltig",
+        "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+        "Video-Bewertung tempo fehlt oder ist ungueltig",
+        "Video-Bewertung inhalt fehlt oder ist ungueltig",
+        "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+        "Video-Bewertung regeln fehlt oder ist ungueltig",
+        "Video-Bewertung story fehlt oder ist ungueltig",
+        "Einstellung 5: Bild passt nicht zum Sprechtext (4/10): Das Bild zeigt zwei geschockte Männer im Büro, was zwar zum Ton von 'Was wenn die erste Antwort fehlschlägt' passt, aber die konkrete Handlung des Überprüfens und Verfeinerns eines Prompts wird nicht visuell dargestellt.",
+        "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen lächelnden Mann in einem Büro, aber keinen Bezug zu Tonfall oder Humor im Kontext von Prompts.",
+        "Einstellung 7: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine grafische Darstellung mit Text und einer Person im gemalten Stil, aber keinen Bezug zu den konkreten Anweisungen oder den erwähnten zwei Pixeln.",
+        "Offenes Problem (schwer): Das Bild zeigt zwei geschockte Männer im Büro, was zwar zum Ton von 'Was wenn die erste Antwort fehlschlägt' passt, aber die konkrete Handlung des Überprüfens und Verfeinerns eines Prompts wird nicht visuell dargestellt. Korrektur: Ein Screenshot eines Chat-Fensters, das zeigt, wie ein ungenauer Prompt überprüft und durch einen verfeinerten Prompt korrigiert wird.",
+        "Offenes Problem (schwer): Das Bild zeigt einen lächelnden Mann in einem Büro, aber keinen Bezug zu Tonfall oder Humor im Kontext von Prompts. Korrektur: Ein Chat-Interface mit einer Prompt-Beispielnachfrage, die einen bestimmten Tonfall wie 'humorvoll' verlangt.",
+        "Offenes Problem (schwer): Das Bild zeigt lediglich eine grafische Darstellung mit Text und einer Person im gemalten Stil, aber keinen Bezug zu den konkreten Anweisungen oder den erwähnten zwei Pixeln. Korrektur: Ein Screenshot oder eine Grafik, die zeigt, wie präzise Anweisungen für das Verschieben von Pixeln in ChatGPT eingegeben werden."
+      ],
+      "einstellungen": 8,
+      "unterschiedliche_motive": 8,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "52277976956",
+        "kanal": "ai-tools-explained",
+        "datum": "2026-12-28",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 2,
+            "grund": "Faktenpruefung nicht bestanden",
+            "sperrgruende": [
+              "Faktenpruefung fehlt oder ist nicht bestanden",
+              "Skript-Note fehlt oder ist ungueltig",
+              "Skript-Einzelbewertungen fehlen"
+            ],
+            "story_note": null,
+            "story_schwaechen": [],
+            "skript_probleme": [
+              "\"A tiny logo change shouldn't feel this terrifying.\" and \"Your temper survives.\" are unsupported emotional intensifiers/claims not found in the source documentation, which only discusses general prompt engineering best practices without mentioning logo change requests or managing temper.",
+              "\"Try: “Confirm I'll make their tiny logo change.”\", \"Reads like a hostage note? Refine it: “Make it shorter.”\", and \"Then add the tone: “Friendly, professional.”\" are specific invented prompts and examples not sourced from the OpenAI help page, which only provides abstract examples like \"Explain this in a friendly and engaging tone.\""
+            ],
+            "sekunden": 167.9
+          },
+          {
+            "runde": 2,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 2,
+            "grund": "Faktenpruefung nicht bestanden",
+            "sperrgruende": [
+              "Faktenpruefung fehlt oder ist nicht bestanden",
+              "Skript-Note fehlt oder ist ungueltig",
+              "Skript-Einzelbewertungen fehlen"
+            ],
+            "story_note": null,
+            "story_schwaechen": [],
+            "skript_probleme": [
+              "\"Imagine one tiny client request causing total panic.\" - The source documentation does not mention clients causing panic, emotional states, or hypothetical client requests. This is unsupported dramatic framing.",
+              "\"So how do you answer without crying?\" - The source does not contain any references to crying or emotional distress related to prompts.",
+              "\"Sounds like a hostage note?\" - The source does not discuss hostage notes or compare prompt outputs to them.",
+              "\"Tiny client request, officially house-trained.\" - The source documentation makes no reference to clients or house-training requests."
+            ],
+            "sekunden": 156.4
+          },
+          {
+            "runde": 3,
+            "art": "produktion",
+            "status": "skriptfehler",
+            "exitcode": 3,
+            "grund": "Skriptqualitaet unter Freigabe",
+            "sperrgruende": [
+              "Skript-Note 6/10 unter 7/10",
+              "Skript-spannung 6/10 unter 7/10",
+              "Skript-ueberraschung 4/10 unter 7/10",
+              "Skript-tempo 6/10 unter 7/10",
+              "Skript-aufloesung 5/10 unter 7/10",
+              "Skript-teilbarkeit 5/10 unter 6/10"
+            ],
+            "story_note": 6,
+            "story_schwaechen": [
+              "The ending \"It's just 2 polite pixels\" does not fully resolve the hook's promise of dealing with a demanding client. - Viewers expect a clear takeaway or concrete tip that explains why those two pixels matter and how to handle the request. - Conclude with a brief, actionable tip such as \"Always conf",
+              "The script lacks a genuine surprise or \"I didn't know that\" moment. - Surprise boosts retention and makes the short more shareable. - Add a quick fact, e.g., \"Did you know that a 2‑pixel shift can change a logo's perceived balance by 15%?\""
+            ],
+            "skript_probleme": [],
+            "sekunden": 456.8
+          },
+          {
+            "runde": 4,
+            "art": "produktion",
+            "skript_s": 535.7,
+            "bau_s": 488.7,
+            "pruefung_s": 21.4,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 5: Bild passt nicht zum Sprechtext (4/10): Das Bild zeigt zwei geschockte Männer im Büro, was zwar zum Ton von 'Was wenn die erste Antwort fehlschlägt' passt, aber die konkrete Handlung des Überprüfens und Verfeinerns eines Prompts wird nicht visuell dargestellt.",
+              "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen lächelnden Mann in einem Büro, aber keinen Bezug zu Tonfall oder Humor im Kontext von Prompts.",
+              "Einstellung 7: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine grafische Darstellung mit Text und einer Person im gemalten Stil, aber keinen Bezug zu den konkreten Anweisungen oder den erwähnten zwei Pixeln.",
+              "Offenes Problem (schwer): Das Bild zeigt zwei geschockte Männer im Büro, was zwar zum Ton von 'Was wenn die erste Antwort fehlschlägt' passt, aber die konkrete Handlung des Überprüfens und Verfeinerns eines Prompts wird nicht visuell dargestellt. Korrektur: Ein Screenshot eines Chat-Fensters, das zeigt, wie ein ungenauer Prompt überprüft und durch einen verfeinerten Prompt korrigiert wird.",
+              "Offenes Problem (schwer): Das Bild zeigt einen lächelnden Mann in einem Büro, aber keinen Bezug zu Tonfall oder Humor im Kontext von Prompts. Korrektur: Ein Chat-Interface mit einer Prompt-Beispielnachfrage, die einen bestimmten Tonfall wie 'humorvoll' verlangt.",
+              "Offenes Problem (schwer): Das Bild zeigt lediglich eine grafische Darstellung mit Text und einer Person im gemalten Stil, aber keinen Bezug zu den konkreten Anweisungen oder den erwähnten zwei Pixeln. Korrektur: Ein Screenshot oder eine Grafik, die zeigt, wie präzise Anweisungen für das Verschieben von Pixeln in ChatGPT eingegeben werden."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "gemini:Puck",
+              "stimme": 20.1,
+              "zeitmarken": 2.1,
+              "tempo": 1.0,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 0,
+              "stuecke_neu": 8,
+              "bilder_vereinfacht": 3,
+              "clips_und_stuecke": 391.3,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 8,
+                "motive": 8,
+                "motive_min": 4
+              },
+              "effekte": 10,
+              "rendern": 19.3,
+              "gesamt": 487.5,
+              "videolaenge_s": 22.6,
+              "abschnitte_s": [
+                3.34,
+                2.2,
+                4.74,
+                1.64,
+                4.6,
+                3.46,
+                2.58
+              ],
+              "woerter": 59,
+              "clips": {
+                "witz": 2,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:14.40",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 5,
+                "gesprochen": "Review, then refine your prompt.",
+                "fest": true,
+                "text": "Das Bild zeigt zwei geschockte Männer im Büro, was zwar zum Ton von 'Was wenn die erste Antwort fehlschlägt' passt, aber die konkrete Handlung des Überprüfens und Verfeinerns eines Prompts wird nicht visuell dargestellt. Korrektur: Ein Screenshot eines Chat-Fensters, das zeigt, wie ein ungenauer Prompt überprüft und durch einen verfeinerten Prompt korrigiert wird."
+              },
+              {
+                "zeit": "00:16.52",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 6,
+                "gesprochen": "Name a tone. Even \"humorous,\" if you're brave.",
+                "fest": true,
+                "text": "Das Bild zeigt einen lächelnden Mann in einem Büro, aber keinen Bezug zu Tonfall oder Humor im Kontext von Prompts. Korrektur: Ein Chat-Interface mit einer Prompt-Beispielnachfrage, die einen bestimmten Tonfall wie 'humorvoll' verlangt."
+              },
+              {
+                "zeit": "00:19.98",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 6,
+                "einstellung": 7,
+                "gesprochen": "Those 2 pixels? Just clear directions now.",
+                "fest": false,
+                "text": "Das Bild zeigt lediglich eine grafische Darstellung mit Text und einer Person im gemalten Stil, aber keinen Bezug zu den konkreten Anweisungen oder den erwähnten zwei Pixeln. Korrektur: Ein Screenshot oder eine Grafik, die zeigt, wie präzise Anweisungen für das Verschieben von Pixeln in ChatGPT eingegeben werden."
+              }
+            ],
+            "sekunden": 2266.5,
+            "status": "geprueft"
+          },
+          {
+            "runde": 5,
+            "art": "korrektur",
+            "status": "keine_korrektur",
+            "sekunden": 0.1
+          }
+        ],
+        "status": "gesendet",
+        "thema_eingabe": "Client wants the logo 2 pixels to the left: 3 ChatGPT prompts that turn office stress into a clear reply",
+        "grund": "",
+        "sekunden": 3063.8,
+        "upload_titel": "2 PIXELS LEFT? CHATGPT REPLY PROMPTS | AI Tool #79c"
+      },
+      "ki_pruefung": {
+        "note": null,
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "staerken": [],
+        "probleme": [
+          {
+            "zeit": "00:14.40",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 4,
+            "einstellung": 5,
+            "gesprochen": "Review, then refine your prompt.",
+            "fest": true,
+            "text": "Das Bild zeigt zwei geschockte Männer im Büro, was zwar zum Ton von 'Was wenn die erste Antwort fehlschlägt' passt, aber die konkrete Handlung des Überprüfens und Verfeinerns eines Prompts wird nicht visuell dargestellt. Korrektur: Ein Screenshot eines Chat-Fensters, das zeigt, wie ein ungenauer Prompt überprüft und durch einen verfeinerten Prompt korrigiert wird."
+          },
+          {
+            "zeit": "00:16.52",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 5,
+            "einstellung": 6,
+            "gesprochen": "Name a tone. Even \"humorous,\" if you're brave.",
+            "fest": true,
+            "text": "Das Bild zeigt einen lächelnden Mann in einem Büro, aber keinen Bezug zu Tonfall oder Humor im Kontext von Prompts. Korrektur: Ein Chat-Interface mit einer Prompt-Beispielnachfrage, die einen bestimmten Tonfall wie 'humorvoll' verlangt."
+          },
+          {
+            "zeit": "00:19.98",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 6,
+            "einstellung": 7,
+            "gesprochen": "Those 2 pixels? Just clear directions now.",
+            "fest": false,
+            "text": "Das Bild zeigt lediglich eine grafische Darstellung mit Text und einer Person im gemalten Stil, aber keinen Bezug zu den konkreten Anweisungen oder den erwähnten zwei Pixeln. Korrektur: Ein Screenshot oder eine Grafik, die zeigt, wie präzise Anweisungen für das Verschieben von Pixeln in ChatGPT eingegeben werden."
+          }
+        ],
+        "fazit": "Bild-Text-Pruefung nicht bestanden",
+        "technik": {
+          "dauer_s": 22.5,
+          "fps": 29.9,
+          "lufs": -13.9,
+          "befunde": []
+        },
+        "audio_pruefung": {
+          "ok": true,
+          "befunde": [],
+          "treffer": [
+            {
+              "von_s": 10.28,
+              "bis_s": 11.58,
+              "text": "like share and save this video",
+              "mittlere_wortwahrscheinlichkeit": 0.979
+            }
+          ],
+          "fenster": [
+            {
+              "name": "schluss",
+              "von_s": 2.5,
+              "bis_s": 23.0,
+              "erkannt": true
+            }
+          ],
+          "roh": {
+            "woerter": [
+              {
+                "w": "Imagine",
+                "s": 0.0,
+                "e": 0.4,
+                "p": 0.9295251965522766
+              },
+              {
+                "w": "this,",
+                "s": 0.4,
+                "e": 0.64,
+                "p": 0.9931461811065674
+              },
+              {
+                "w": "move",
+                "s": 0.94,
+                "e": 1.28,
+                "p": 0.9794428944587708
+              },
+              {
+                "w": "the",
+                "s": 1.28,
+                "e": 1.44,
+                "p": 0.9940263032913208
+              },
+              {
+                "w": "logo",
+                "s": 1.44,
+                "e": 1.66,
+                "p": 0.9920666217803955
+              },
+              {
+                "w": "two",
+                "s": 1.66,
+                "e": 2.08,
+                "p": 0.6920217871665955
+              },
+              {
+                "w": "pixels",
+                "s": 2.08,
+                "e": 2.48,
+                "p": 0.9777863621711731
+              },
+              {
+                "w": "left.",
+                "s": 2.48,
+                "e": 2.84,
+                "p": 0.9985315799713135
+              },
+              {
+                "w": "How",
+                "s": 3.46,
+                "e": 3.46,
+                "p": 0.9848953485488892
+              },
+              {
+                "w": "do",
+                "s": 3.46,
+                "e": 3.82,
+                "p": 0.9851815104484558
+              },
+              {
+                "w": "you",
+                "s": 3.82,
+                "e": 3.9,
+                "p": 0.9974690675735474
+              },
+              {
+                "w": "prompt",
+                "s": 3.9,
+                "e": 4.16,
+                "p": 0.9856435060501099
+              },
+              {
+                "w": "Chachi",
+                "s": 4.16,
+                "e": 4.56,
+                "p": 0.3767257034778595
+              },
+              {
+                "w": "PT's",
+                "s": 4.56,
+                "e": 5.1,
+                "p": 0.6855615079402924
+              },
+              {
+                "w": "reply?",
+                "s": 5.1,
+                "e": 5.3,
+                "p": 0.9825314879417419
+              },
+              {
+                "w": "Be",
+                "s": 5.58,
+                "e": 5.6,
+                "p": 0.8764612674713135
+              },
+              {
+                "w": "precise,",
+                "s": 5.6,
+                "e": 6.06,
+                "p": 0.9979028701782227
+              },
+              {
+                "w": "what",
+                "s": 6.44,
+                "e": 6.6,
+                "p": 0.9849338531494141
+              },
+              {
+                "w": "moves,",
+                "s": 6.6,
+                "e": 6.96,
+                "p": 0.9953694939613342
+              },
+              {
+                "w": "which",
+                "s": 7.06,
+                "e": 7.3,
+                "p": 0.9964027404785156
+              },
+              {
+                "w": "way,",
+                "s": 7.3,
+                "e": 7.58,
+                "p": 0.9989135265350342
+              },
+              {
+                "w": "how",
+                "s": 7.8,
+                "e": 8.08,
+                "p": 0.9956423044204712
+              },
+              {
+                "w": "far?",
+                "s": 8.08,
+                "e": 8.32,
+                "p": 0.9966913461685181
+              },
+              {
+                "w": "Add",
+                "s": 8.86,
+                "e": 9.04,
+                "p": 0.9721413850784302
+              },
+              {
+                "w": "context.",
+                "s": 9.04,
+                "e": 9.56,
+                "p": 0.9572832584381104
+              },
+              {
+                "w": "Like,",
+                "s": 10.28,
+                "e": 10.34,
+                "p": 0.9898335933685303
+              },
+              {
+                "w": "share,",
+                "s": 10.54,
+                "e": 10.72,
+                "p": 0.9302170276641846
+              },
+              {
+                "w": "and",
+                "s": 10.92,
+                "e": 10.96,
+                "p": 0.9970118999481201
+              },
+              {
+                "w": "save",
+                "s": 10.96,
+                "e": 11.2,
+                "p": 0.9638317227363586
+              },
+              {
+                "w": "this",
+                "s": 11.2,
+                "e": 11.34,
+                "p": 0.9950965046882629
+              },
+              {
+                "w": "video.",
+                "s": 11.34,
+                "e": 11.58,
+                "p": 0.9995253086090088
+              },
+              {
+                "w": "What",
+                "s": 11.94,
+                "e": 11.94,
+                "p": 0.9764153361320496
+              },
+              {
+                "w": "if",
+                "s": 11.94,
+                "e": 12.04,
+                "p": 0.9957862496376038
+              },
+              {
+                "w": "the",
+                "s": 12.04,
+                "e": 12.16,
+                "p": 0.9948740601539612
+              },
+              {
+                "w": "first",
+                "s": 12.16,
+                "e": 12.38,
+                "p": 0.998417854309082
+              },
+              {
+                "w": "reply",
+                "s": 12.38,
+                "e": 12.62,
+                "p": 0.9988774657249451
+              },
+              {
+                "w": "misses?",
+                "s": 12.62,
+                "e": 13.02,
+                "p": 0.9962461590766907
+              },
+              {
+                "w": "Don't",
+                "s": 13.6,
+                "e": 13.76,
+                "p": 0.9979692697525024
+              },
+              {
+                "w": "marry",
+                "s": 13.76,
+                "e": 13.94,
+                "p": 0.9471403360366821
+              },
+              {
+                "w": "it.",
+                "s": 13.94,
+                "e": 14.22,
+                "p": 0.9977943897247314
+              },
+              {
+                "w": "Review,",
+                "s": 14.64,
+                "e": 14.64,
+                "p": 0.9594225883483887
+              },
+              {
+                "w": "then",
+                "s": 15.02,
+                "e": 15.16,
+                "p": 0.9963100552558899
+              },
+              {
+                "w": "refine",
+                "s": 15.16,
+                "e": 15.54,
+                "p": 0.993885338306427
+              },
+              {
+                "w": "your",
+                "s": 15.54,
+                "e": 15.9,
+                "p": 0.9824222922325134
+              },
+              {
+                "w": "prompt.",
+                "s": 15.9,
+                "e": 16.12,
+                "p": 0.9992606043815613
+              },
+              {
+                "w": "Name",
+                "s": 16.58,
+                "e": 16.58,
+                "p": 0.8949578404426575
+              },
+              {
+                "w": "a",
+                "s": 16.58,
+                "e": 16.68,
+                "p": 0.9577454328536987
+              },
+              {
+                "w": "tone.",
+                "s": 16.68,
+                "e": 16.84,
+                "p": 0.994114339351654
+              },
+              {
+                "w": "Even",
+                "s": 17.34,
+                "e": 17.5,
+                "p": 0.9949787259101868
+              },
+              {
+                "w": "humorists,",
+                "s": 17.5,
+                "e": 18.62,
+                "p": 0.4098256081342697
+              },
+              {
+                "w": "if",
+                "s": 18.72,
+                "e": 18.9,
+                "p": 0.997786283493042
+              },
+              {
+                "w": "you're",
+                "s": 18.9,
+                "e": 19.1,
+                "p": 0.9960236549377441
+              },
+              {
+                "w": "brave.",
+                "s": 19.1,
+                "e": 19.32,
+                "p": 0.9990897178649902
+              },
+              {
+                "w": "Those",
+                "s": 19.96,
+                "e": 20.02,
+                "p": 0.9787589311599731
+              },
+              {
+                "w": "two",
+                "s": 20.02,
+                "e": 20.26,
+                "p": 0.997442364692688
+              },
+              {
+                "w": "pixels,",
+                "s": 20.26,
+                "e": 20.6,
+                "p": 0.9968475699424744
+              },
+              {
+                "w": "just",
+                "s": 20.9,
+                "e": 21.1,
+                "p": 0.997320830821991
+              },
+              {
+                "w": "clear",
+                "s": 21.1,
+                "e": 21.44,
+                "p": 0.9966275095939636
+              },
+              {
+                "w": "directions",
+                "s": 21.44,
+                "e": 22.02,
+                "p": 0.9976922273635864
+              },
+              {
+                "w": "now.",
+                "s": 22.02,
+                "e": 22.38,
+                "p": 0.9727994203567505
+              }
+            ],
+            "dauer_s": 22.4853125,
+            "sprache": "en"
+          },
+          "roh_key": "461bd01417c95df1a92435ed31d6c4d178d4a23805fda3ed280ea6ee5fea8cb1",
+          "wiederverwendet": false,
+          "bibliothek_version": "1.2.1",
+          "erkennungsmodell": "base.en",
+          "einzelpruefungen": [
+            {
+              "modell": "base.en",
+              "ok": true,
+              "befunde": []
+            }
+          ],
+          "version": 1,
+          "video_sha256": "1363b7961673a5cfdf0ecce03ff58e77a8354a9e8e4e6f44136b9f088f7cbc11",
+          "einstellungen": {
+            "modell": "base.en",
+            "device": "cpu",
+            "compute_type": "int8",
+            "language": "en",
+            "word_timestamps": true,
+            "vad_filter": true,
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "beam_size": 5
+          },
+          "videoformat": "short",
+          "dauer_s": 22.5,
+          "methode": "Unveraendertes ASR-Rohtranskript der fertigen MP4; keine Skriptangleichung"
+        },
+        "bildpruefung": {
+          "befunde": [],
+          "einstellungen": 8,
+          "motive": 8,
+          "motive_min": 4
+        },
+        "bildbezug": {
+          "version": "2026-10-15.1",
+          "video_sha256": "1363b7961673a5cfdf0ecce03ff58e77a8354a9e8e4e6f44136b9f088f7cbc11",
+          "videoformat": "short",
+          "ok": false,
+          "pruefung": [
+            {
+              "index": 0,
+              "gesehen": "Close-up einer erschrockenen Frau mit aufgerissenen Augen, die auf einen Bildschirm blickt; im Vordergrund Text 'THE LOGO 2'.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild ist als opening_reaction_shot gekennzeichnet und zeigt eine passende Schreckensreaktion auf den irritierenden Kundenwunsch bezüglich der Logo-Verschiebung.",
+              "erforderliches_bild": ""
+            },
+            {
+              "index": 1,
+              "gesehen": "Ein Chat-Interface mit der Aufschrift AI CHAT und einer grünen Sprechblase, in der die Frage 'How do you prompt ChatGPT's reply?' steht, darunter drei animierte Punkte.",
+              "note": 9,
+              "passt": true,
+              "grund": "Das Bild zeigt genau die Frage, die in den gesprochenen Worten gestellt wird, in einem Chat-Design, was direkt zum Thema des Promptens von ChatGPT passt.",
+              "erforderliches_bild": "Ein passendes Chat-Interface mit der entsprechenden Frage."
+            },
+            {
+              "index": 5,
+              "gesehen": "Zwei Männer in einem Büro schauen geschockt auf einen Computerbildschirm, während einer von ihnen eine Kaffeetasse hält.",
+              "note": 4,
+              "passt": false,
+              "grund": "Das Bild zeigt zwei geschockte Männer im Büro, was zwar zum Ton von 'Was wenn die erste Antwort fehlschlägt' passt, aber die konkrete Handlung des Überprüfens und Verfeinerns eines Prompts wird nicht visuell dargestellt.",
+              "erforderliches_bild": "Ein Screenshot eines Chat-Fensters, das zeigt, wie ein ungenauer Prompt überprüft und durch einen verfeinerten Prompt korrigiert wird."
+            },
+            {
+              "index": 6,
+              "gesehen": "Ein Mann im braunen Jackett steht vor einem Fenster und lächelt in die Kamera, während er einen grünen Block hält.",
+              "note": 2,
+              "passt": false,
+              "grund": "Das Bild zeigt einen lächelnden Mann in einem Büro, aber keinen Bezug zu Tonfall oder Humor im Kontext von Prompts.",
+              "erforderliches_bild": "Ein Chat-Interface mit einer Prompt-Beispielnachfrage, die einen bestimmten Tonfall wie 'humorvoll' verlangt."
+            },
+            {
+              "index": 7,
+              "gesehen": "Ein Mann mit Sonnenbrille und Zigarre, im Hintergrund ein gemalter Sonnenuntergang und ein Kran, darüber ein eingeblendeter Textkasten mit Anweisungen zu ChatGPT.",
+              "note": 2,
+              "passt": false,
+              "grund": "Das Bild zeigt lediglich eine grafische Darstellung mit Text und einer Person im gemalten Stil, aber keinen Bezug zu den konkreten Anweisungen oder den erwähnten zwei Pixeln.",
+              "erforderliches_bild": "Ein Screenshot oder eine Grafik, die zeigt, wie präzise Anweisungen für das Verschieben von Pixeln in ChatGPT eingegeben werden."
+            }
+          ],
+          "befunde": [
+            "Einstellung 5: Bild passt nicht zum Sprechtext (4/10): Das Bild zeigt zwei geschockte Männer im Büro, was zwar zum Ton von 'Was wenn die erste Antwort fehlschlägt' passt, aber die konkrete Handlung des Überprüfens und Verfeinerns eines Prompts wird nicht visuell dargestellt.",
+            "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen lächelnden Mann in einem Büro, aber keinen Bezug zu Tonfall oder Humor im Kontext von Prompts.",
+            "Einstellung 7: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine grafische Darstellung mit Text und einer Person im gemalten Stil, aber keinen Bezug zu den konkreten Anweisungen oder den erwähnten zwei Pixeln."
+          ],
+          "modelle": [
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-3.5-flash-lite",
+            "gemini-3.5-flash-lite"
+          ],
+          "einstellungen": 8,
+          "ausgenommen": [
+            3
+          ],
+          "vorgeprueft": [
+            2,
+            4
+          ],
+          "zitat_belegt": []
+        },
+        "bildbezug_pflicht": true,
+        "video_sha256": "1363b7961673a5cfdf0ecce03ff58e77a8354a9e8e4e6f44136b9f088f7cbc11",
+        "prompt_version": "2026-11-26.1"
+      },
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [],
+        "modell": "gemini-3.5-flash-lite",
+        "zweitpruefer_modell": "openai/gpt-oss-120b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

@@ -1,56 +1,5 @@
 [
   {
-    "id": "45002596408",
-    "kanal": "ai-tools-explained",
-    "datum": "2026-11-22",
-    "runden": [
-      {
-        "runde": 1,
-        "art": "produktion",
-        "status": "skriptfehler",
-        "exitcode": 1,
-        "grund": "RuntimeError: Keine belegte KI-Anwendung gefunden; keine unbelegte Skriptanfrage (skript.py:870)",
-        "sekunden": 1.0
-      },
-      {
-        "runde": 2,
-        "art": "produktion",
-        "status": "skriptfehler",
-        "exitcode": 1,
-        "grund": "RuntimeError: Keine belegte KI-Anwendung gefunden; keine unbelegte Skriptanfrage (skript.py:870)",
-        "sekunden": 0.7
-      },
-      {
-        "runde": 3,
-        "art": "produktion",
-        "status": "skriptfehler",
-        "exitcode": 1,
-        "grund": "RuntimeError: Keine belegte KI-Anwendung gefunden; keine unbelegte Skriptanfrage (skript.py:870)",
-        "sekunden": 0.6
-      },
-      {
-        "runde": 4,
-        "art": "produktion",
-        "status": "skriptfehler",
-        "exitcode": 1,
-        "grund": "RuntimeError: Keine belegte KI-Anwendung gefunden; keine unbelegte Skriptanfrage (skript.py:870)",
-        "sekunden": 0.6
-      },
-      {
-        "runde": 5,
-        "art": "produktion",
-        "status": "skriptfehler",
-        "exitcode": 1,
-        "grund": "RuntimeError: Keine belegte KI-Anwendung gefunden; keine unbelegte Skriptanfrage (skript.py:870)",
-        "sekunden": 0.7
-      }
-    ],
-    "status": "gesperrt",
-    "thema_eingabe": "cobanov/ps5lm (remake)",
-    "grund": "RuntimeError: Keine belegte KI-Anwendung gefunden; keine unbelegte Skriptanfrage (skript.py:870)",
-    "sekunden": 3.8
-  },
-  {
     "id": "45013644706",
     "kanal": "ai-tools-explained",
     "datum": "2026-11-22",
@@ -12197,5 +12146,136 @@
     "grund": "",
     "sekunden": 1607.5,
     "upload_titel": "STOP RE-EXPLAINING: Claude Projects: Free Limit | AI Tool #78b"
+  },
+  {
+    "id": "52256146036",
+    "kanal": "ai-tools-explained",
+    "datum": "2026-12-28",
+    "runden": [
+      {
+        "runde": 1,
+        "art": "produktion",
+        "skript_s": 433.1,
+        "bau_s": 336.9,
+        "pruefung_s": 23.6,
+        "note": null,
+        "sperrgruende": [
+          "Video-Note fehlt oder ist ungueltig",
+          "Video-Bewertung hook fehlt oder ist ungueltig",
+          "Video-bild_passt 2/10 unter 7/10",
+          "Video-Bewertung dynamik fehlt oder ist ungueltig",
+          "Video-Bewertung text fehlt oder ist ungueltig",
+          "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+          "Video-Bewertung tempo fehlt oder ist ungueltig",
+          "Video-Bewertung inhalt fehlt oder ist ungueltig",
+          "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+          "Video-Bewertung regeln fehlt oder ist ungueltig",
+          "Video-Bewertung story fehlt oder ist ungueltig",
+          "Einstellung 0: Bild passt nicht zum Sprechtext (4/10): Die Szene zeigt einen erschreckten Programmierer, aber weder Code noch eine konkrete Demo oder die Gefährdung eines Produkts wie im gesprochenen Satz 'ChatGPT's code could torch your demo'.",
+          "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Der Textausschnitt zeigt lediglich allgemeine Informationen und belegt nicht die gesprochene Operation, dass Codex Tests ausführt.",
+          "Einstellung 7: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt lediglich einen hervorgehobenen Textabschnitt eines Artikels, aber nicht die im gesprochenen Text erwähnten Pull-Requests oder Änderungen zur Überprüfung.",
+          "Einstellung 8: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine stilisierte Illustration eines Mannes mit Sonnenbrille und Kränen im Hintergrund, ohne Bezug zur gesprochenen Warnung, vor einer Demo zu testen.",
+          "Offenes Problem (schwer): Die Szene zeigt einen erschreckten Programmierer, aber weder Code noch eine konkrete Demo oder die Gefährdung eines Produkts wie im gesprochenen Satz 'ChatGPT's code could torch your demo'. Korrektur: Ein naher Blick auf einen fehlerhaften Programmcode oder eine scheiternde Demoanwendung.",
+          "Offenes Problem (schwer): Der Textausschnitt zeigt lediglich allgemeine Informationen und belegt nicht die gesprochene Operation, dass Codex Tests ausführt. Korrektur: Ein Bildschirm, der den OpenAI-Coding-Agenten Codex bei der Ausführung von Tests zeigt.",
+          "Offenes Problem (schwer): Das Bild zeigt lediglich einen hervorgehobenen Textabschnitt eines Artikels, aber nicht die im gesprochenen Text erwähnten Pull-Requests oder Änderungen zur Überprüfung. Korrektur: Ein Screenshot einer Software-Oberfläche mit vorgeschlagenen Pull-Requests oder Code-Änderungen.",
+          "Offenes Problem (schwer): Das Bild zeigt lediglich eine stilisierte Illustration eines Mannes mit Sonnenbrille und Kränen im Hintergrund, ohne Bezug zur gesprochenen Warnung, vor einer Demo zu testen. Korrektur: Ein Screenshot einer Code-Testumgebung oder von Unit-Tests, die vor einer Live-Demo laufen."
+        ],
+        "messung": {
+          "stimme_wiederverwendet": false,
+          "erzaehlstimme": "gemini:Puck",
+          "stimme": 28.1,
+          "zeitmarken": 3.6,
+          "tempo": 1.02,
+          "stimme_ersatz": false,
+          "stuecke_wiederverwendet": 0,
+          "stuecke_neu": 9,
+          "clips_und_stuecke": 235.0,
+          "bildpruefung": {
+            "befunde": [],
+            "einstellungen": 9,
+            "motive": 9,
+            "motive_min": 4
+          },
+          "effekte": 12,
+          "rendern": 30.7,
+          "gesamt": 336.4,
+          "videolaenge_s": 25.0,
+          "abschnitte_s": [
+            2.4,
+            1.16,
+            2.82,
+            4.38,
+            1.42,
+            1.32,
+            4.9,
+            3.84,
+            2.78
+          ],
+          "woerter": 60,
+          "clips": {
+            "witz": 0,
+            "archiv": 0
+          }
+        },
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "probleme": [
+          {
+            "zeit": "00:00.00",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 0,
+            "einstellung": 0,
+            "gesprochen": "ChatGPT's code could torch your demo.",
+            "fest": false,
+            "text": "Die Szene zeigt einen erschreckten Programmierer, aber weder Code noch eine konkrete Demo oder die Gefährdung eines Produkts wie im gesprochenen Satz 'ChatGPT's code could torch your demo'. Korrektur: Ein naher Blick auf einen fehlerhaften Programmcode oder eine scheiternde Demoanwendung."
+          },
+          {
+            "zeit": "00:13.50",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 6,
+            "einstellung": 6,
+            "gesprochen": "OpenAI's coding agent Codex can run tests.",
+            "fest": true,
+            "text": "Der Textausschnitt zeigt lediglich allgemeine Informationen und belegt nicht die gesprochene Operation, dass Codex Tests ausführt. Korrektur: Ein Bildschirm, der den OpenAI-Coding-Agenten Codex bei der Ausführung von Tests zeigt."
+          },
+          {
+            "zeit": "00:18.40",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 7,
+            "einstellung": 7,
+            "gesprochen": "It proposes pull requests: changes for you to review.",
+            "fest": true,
+            "text": "Das Bild zeigt lediglich einen hervorgehobenen Textabschnitt eines Artikels, aber nicht die im gesprochenen Text erwähnten Pull-Requests oder Änderungen zur Überprüfung. Korrektur: Ein Screenshot einer Software-Oberfläche mit vorgeschlagenen Pull-Requests oder Code-Änderungen."
+          },
+          {
+            "zeit": "00:22.24",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 8,
+            "einstellung": 8,
+            "gesprochen": "So test before your demo catches fire.",
+            "fest": false,
+            "text": "Das Bild zeigt lediglich eine stilisierte Illustration eines Mannes mit Sonnenbrille und Kränen im Hintergrund, ohne Bezug zur gesprochenen Warnung, vor einer Demo zu testen. Korrektur: Ein Screenshot einer Code-Testumgebung oder von Unit-Tests, die vor einer Live-Demo laufen."
+          }
+        ],
+        "sekunden": 794.4,
+        "status": "geprueft"
+      },
+      {
+        "runde": 2,
+        "art": "korrektur",
+        "status": "keine_korrektur",
+        "sekunden": 0.1
+      }
+    ],
+    "status": "gesendet",
+    "thema_eingabe": "ChatGPT writes code, but wrong answers can sound plausible (remake)",
+    "grund": "",
+    "sekunden": 823.5,
+    "upload_titel": "CHATGPT CODE BUG? TEST BEFORE YOUR DEMO | AI Tool #79b"
   }
 ]

@@ -293366,6 +293366,775 @@
         "zweitpruefer_modell": "openai/gpt-oss-120b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "52256146036.1:ai-tools-explained",
+      "run_id": "52256146036",
+      "run_attempt": "1",
+      "kanal": "ai-tools-explained",
+      "datum_utc": "2026-12-28T08:39:44.587619+00:00",
+      "ereignis": "workflow_dispatch",
+      "commit": "3f4fb39f42180c6718e3c5327884d7241c1bf9f9",
+      "produktionsversion": "3cab23f92e7c2041bbf9570353abc668190ac3abc626dc4dcf90e080dc5605ab",
+      "videoformat": "short",
+      "thema": "ChatGPT writes code, but wrong answers can sound plausible",
+      "titel": [
+        "*CHATGPT* *CODE* BUG?",
+        "TEST BEFORE YOUR DEMO"
+      ],
+      "status": "gesendet",
+      "video_sha256": "adb972762093c4fb3eabf1f2094e906ca9483a23c65d005ab2aa4887e19989e3",
+      "video_gebaut": true,
+      "ki_story_note": 7,
+      "ki_video_note": null,
+      "prompt_version": "2026-11-26.1",
+      "sperrgruende": [
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Bewertung hook fehlt oder ist ungueltig",
+        "Video-bild_passt 2/10 unter 7/10",
+        "Video-Bewertung dynamik fehlt oder ist ungueltig",
+        "Video-Bewertung text fehlt oder ist ungueltig",
+        "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+        "Video-Bewertung tempo fehlt oder ist ungueltig",
+        "Video-Bewertung inhalt fehlt oder ist ungueltig",
+        "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+        "Video-Bewertung regeln fehlt oder ist ungueltig",
+        "Video-Bewertung story fehlt oder ist ungueltig",
+        "Einstellung 0: Bild passt nicht zum Sprechtext (4/10): Die Szene zeigt einen erschreckten Programmierer, aber weder Code noch eine konkrete Demo oder die Gefährdung eines Produkts wie im gesprochenen Satz 'ChatGPT's code could torch your demo'.",
+        "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Der Textausschnitt zeigt lediglich allgemeine Informationen und belegt nicht die gesprochene Operation, dass Codex Tests ausführt.",
+        "Einstellung 7: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt lediglich einen hervorgehobenen Textabschnitt eines Artikels, aber nicht die im gesprochenen Text erwähnten Pull-Requests oder Änderungen zur Überprüfung.",
+        "Einstellung 8: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine stilisierte Illustration eines Mannes mit Sonnenbrille und Kränen im Hintergrund, ohne Bezug zur gesprochenen Warnung, vor einer Demo zu testen.",
+        "Offenes Problem (schwer): Die Szene zeigt einen erschreckten Programmierer, aber weder Code noch eine konkrete Demo oder die Gefährdung eines Produkts wie im gesprochenen Satz 'ChatGPT's code could torch your demo'. Korrektur: Ein naher Blick auf einen fehlerhaften Programmcode oder eine scheiternde Demoanwendung.",
+        "Offenes Problem (schwer): Der Textausschnitt zeigt lediglich allgemeine Informationen und belegt nicht die gesprochene Operation, dass Codex Tests ausführt. Korrektur: Ein Bildschirm, der den OpenAI-Coding-Agenten Codex bei der Ausführung von Tests zeigt.",
+        "Offenes Problem (schwer): Das Bild zeigt lediglich einen hervorgehobenen Textabschnitt eines Artikels, aber nicht die im gesprochenen Text erwähnten Pull-Requests oder Änderungen zur Überprüfung. Korrektur: Ein Screenshot einer Software-Oberfläche mit vorgeschlagenen Pull-Requests oder Code-Änderungen.",
+        "Offenes Problem (schwer): Das Bild zeigt lediglich eine stilisierte Illustration eines Mannes mit Sonnenbrille und Kränen im Hintergrund, ohne Bezug zur gesprochenen Warnung, vor einer Demo zu testen. Korrektur: Ein Screenshot einer Code-Testumgebung oder von Unit-Tests, die vor einer Live-Demo laufen."
+      ],
+      "einstellungen": 9,
+      "unterschiedliche_motive": 9,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "52256146036",
+        "kanal": "ai-tools-explained",
+        "datum": "2026-12-28",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "produktion",
+            "skript_s": 433.1,
+            "bau_s": 336.9,
+            "pruefung_s": 23.6,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 0: Bild passt nicht zum Sprechtext (4/10): Die Szene zeigt einen erschreckten Programmierer, aber weder Code noch eine konkrete Demo oder die Gefährdung eines Produkts wie im gesprochenen Satz 'ChatGPT's code could torch your demo'.",
+              "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Der Textausschnitt zeigt lediglich allgemeine Informationen und belegt nicht die gesprochene Operation, dass Codex Tests ausführt.",
+              "Einstellung 7: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt lediglich einen hervorgehobenen Textabschnitt eines Artikels, aber nicht die im gesprochenen Text erwähnten Pull-Requests oder Änderungen zur Überprüfung.",
+              "Einstellung 8: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine stilisierte Illustration eines Mannes mit Sonnenbrille und Kränen im Hintergrund, ohne Bezug zur gesprochenen Warnung, vor einer Demo zu testen.",
+              "Offenes Problem (schwer): Die Szene zeigt einen erschreckten Programmierer, aber weder Code noch eine konkrete Demo oder die Gefährdung eines Produkts wie im gesprochenen Satz 'ChatGPT's code could torch your demo'. Korrektur: Ein naher Blick auf einen fehlerhaften Programmcode oder eine scheiternde Demoanwendung.",
+              "Offenes Problem (schwer): Der Textausschnitt zeigt lediglich allgemeine Informationen und belegt nicht die gesprochene Operation, dass Codex Tests ausführt. Korrektur: Ein Bildschirm, der den OpenAI-Coding-Agenten Codex bei der Ausführung von Tests zeigt.",
+              "Offenes Problem (schwer): Das Bild zeigt lediglich einen hervorgehobenen Textabschnitt eines Artikels, aber nicht die im gesprochenen Text erwähnten Pull-Requests oder Änderungen zur Überprüfung. Korrektur: Ein Screenshot einer Software-Oberfläche mit vorgeschlagenen Pull-Requests oder Code-Änderungen.",
+              "Offenes Problem (schwer): Das Bild zeigt lediglich eine stilisierte Illustration eines Mannes mit Sonnenbrille und Kränen im Hintergrund, ohne Bezug zur gesprochenen Warnung, vor einer Demo zu testen. Korrektur: Ein Screenshot einer Code-Testumgebung oder von Unit-Tests, die vor einer Live-Demo laufen."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "gemini:Puck",
+              "stimme": 28.1,
+              "zeitmarken": 3.6,
+              "tempo": 1.02,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 0,
+              "stuecke_neu": 9,
+              "clips_und_stuecke": 235.0,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 9,
+                "motive": 9,
+                "motive_min": 4
+              },
+              "effekte": 12,
+              "rendern": 30.7,
+              "gesamt": 336.4,
+              "videolaenge_s": 25.0,
+              "abschnitte_s": [
+                2.4,
+                1.16,
+                2.82,
+                4.38,
+                1.42,
+                1.32,
+                4.9,
+                3.84,
+                2.78
+              ],
+              "woerter": 60,
+              "clips": {
+                "witz": 0,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:00.00",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 0,
+                "einstellung": 0,
+                "gesprochen": "ChatGPT's code could torch your demo.",
+                "fest": false,
+                "text": "Die Szene zeigt einen erschreckten Programmierer, aber weder Code noch eine konkrete Demo oder die Gefährdung eines Produkts wie im gesprochenen Satz 'ChatGPT's code could torch your demo'. Korrektur: Ein naher Blick auf einen fehlerhaften Programmcode oder eine scheiternde Demoanwendung."
+              },
+              {
+                "zeit": "00:13.50",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 6,
+                "einstellung": 6,
+                "gesprochen": "OpenAI's coding agent Codex can run tests.",
+                "fest": true,
+                "text": "Der Textausschnitt zeigt lediglich allgemeine Informationen und belegt nicht die gesprochene Operation, dass Codex Tests ausführt. Korrektur: Ein Bildschirm, der den OpenAI-Coding-Agenten Codex bei der Ausführung von Tests zeigt."
+              },
+              {
+                "zeit": "00:18.40",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 7,
+                "einstellung": 7,
+                "gesprochen": "It proposes pull requests: changes for you to review.",
+                "fest": true,
+                "text": "Das Bild zeigt lediglich einen hervorgehobenen Textabschnitt eines Artikels, aber nicht die im gesprochenen Text erwähnten Pull-Requests oder Änderungen zur Überprüfung. Korrektur: Ein Screenshot einer Software-Oberfläche mit vorgeschlagenen Pull-Requests oder Code-Änderungen."
+              },
+              {
+                "zeit": "00:22.24",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 8,
+                "einstellung": 8,
+                "gesprochen": "So test before your demo catches fire.",
+                "fest": false,
+                "text": "Das Bild zeigt lediglich eine stilisierte Illustration eines Mannes mit Sonnenbrille und Kränen im Hintergrund, ohne Bezug zur gesprochenen Warnung, vor einer Demo zu testen. Korrektur: Ein Screenshot einer Code-Testumgebung oder von Unit-Tests, die vor einer Live-Demo laufen."
+              }
+            ],
+            "sekunden": 794.4,
+            "status": "geprueft"
+          },
+          {
+            "runde": 2,
+            "art": "korrektur",
+            "status": "keine_korrektur",
+            "sekunden": 0.1
+          }
+        ],
+        "status": "gesendet",
+        "thema_eingabe": "ChatGPT writes code, but wrong answers can sound plausible (remake)",
+        "grund": "",
+        "sekunden": 823.5,
+        "upload_titel": "CHATGPT CODE BUG? TEST BEFORE YOUR DEMO | AI Tool #79b"
+      },
+      "ki_pruefung": {
+        "note": null,
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "staerken": [],
+        "probleme": [
+          {
+            "zeit": "00:00.00",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 0,
+            "einstellung": 0,
+            "gesprochen": "ChatGPT's code could torch your demo.",
+            "fest": false,
+            "text": "Die Szene zeigt einen erschreckten Programmierer, aber weder Code noch eine konkrete Demo oder die Gefährdung eines Produkts wie im gesprochenen Satz 'ChatGPT's code could torch your demo'. Korrektur: Ein naher Blick auf einen fehlerhaften Programmcode oder eine scheiternde Demoanwendung."
+          },
+          {
+            "zeit": "00:13.50",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 6,
+            "einstellung": 6,
+            "gesprochen": "OpenAI's coding agent Codex can run tests.",
+            "fest": true,
+            "text": "Der Textausschnitt zeigt lediglich allgemeine Informationen und belegt nicht die gesprochene Operation, dass Codex Tests ausführt. Korrektur: Ein Bildschirm, der den OpenAI-Coding-Agenten Codex bei der Ausführung von Tests zeigt."
+          },
+          {
+            "zeit": "00:18.40",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 7,
+            "einstellung": 7,
+            "gesprochen": "It proposes pull requests: changes for you to review.",
+            "fest": true,
+            "text": "Das Bild zeigt lediglich einen hervorgehobenen Textabschnitt eines Artikels, aber nicht die im gesprochenen Text erwähnten Pull-Requests oder Änderungen zur Überprüfung. Korrektur: Ein Screenshot einer Software-Oberfläche mit vorgeschlagenen Pull-Requests oder Code-Änderungen."
+          },
+          {
+            "zeit": "00:22.24",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 8,
+            "einstellung": 8,
+            "gesprochen": "So test before your demo catches fire.",
+            "fest": false,
+            "text": "Das Bild zeigt lediglich eine stilisierte Illustration eines Mannes mit Sonnenbrille und Kränen im Hintergrund, ohne Bezug zur gesprochenen Warnung, vor einer Demo zu testen. Korrektur: Ein Screenshot einer Code-Testumgebung oder von Unit-Tests, die vor einer Live-Demo laufen."
+          }
+        ],
+        "fazit": "Bild-Text-Pruefung nicht bestanden",
+        "technik": {
+          "dauer_s": 25.0,
+          "fps": 29.9,
+          "lufs": -14.0,
+          "befunde": []
+        },
+        "audio_pruefung": {
+          "ok": true,
+          "befunde": [],
+          "treffer": [
+            {
+              "von_s": 10.64,
+              "bis_s": 11.8,
+              "text": "like share and save this video",
+              "mittlere_wortwahrscheinlichkeit": 0.991
+            }
+          ],
+          "fenster": [
+            {
+              "name": "schluss",
+              "von_s": 5.0,
+              "bis_s": 25.5,
+              "erkannt": true
+            }
+          ],
+          "roh": {
+            "woerter": [
+              {
+                "w": "JatchyBT's",
+                "s": 0.0,
+                "e": 0.76,
+                "p": 0.5021589308977127
+              },
+              {
+                "w": "code",
+                "s": 0.76,
+                "e": 0.98,
+                "p": 0.9716563820838928
+              },
+              {
+                "w": "could",
+                "s": 0.98,
+                "e": 1.18,
+                "p": 0.9469174146652222
+              },
+              {
+                "w": "torch",
+                "s": 1.18,
+                "e": 1.42,
+                "p": 0.8544692397117615
+              },
+              {
+                "w": "your",
+                "s": 1.42,
+                "e": 1.7,
+                "p": 0.9971961975097656
+              },
+              {
+                "w": "demo.",
+                "s": 1.7,
+                "e": 1.96,
+                "p": 0.9935617446899414
+              },
+              {
+                "w": "Would",
+                "s": 2.4,
+                "e": 2.42,
+                "p": 0.9315831065177917
+              },
+              {
+                "w": "you",
+                "s": 2.42,
+                "e": 2.54,
+                "p": 0.9975398778915405
+              },
+              {
+                "w": "spot",
+                "s": 2.54,
+                "e": 2.76,
+                "p": 0.9985986351966858
+              },
+              {
+                "w": "the",
+                "s": 2.76,
+                "e": 2.92,
+                "p": 0.9966475367546082
+              },
+              {
+                "w": "bug",
+                "s": 2.92,
+                "e": 3.04,
+                "p": 0.9943175911903381
+              },
+              {
+                "w": "first?",
+                "s": 3.04,
+                "e": 3.24,
+                "p": 0.9928035140037537
+              },
+              {
+                "w": "It's",
+                "s": 3.58,
+                "e": 3.7,
+                "p": 0.7828609943389893
+              },
+              {
+                "w": "wrong",
+                "s": 3.7,
+                "e": 3.86,
+                "p": 0.9855393171310425
+              },
+              {
+                "w": "answers",
+                "s": 3.86,
+                "e": 4.32,
+                "p": 0.7081478834152222
+              },
+              {
+                "w": "can",
+                "s": 4.32,
+                "e": 4.62,
+                "p": 0.9800078868865967
+              },
+              {
+                "w": "sound",
+                "s": 4.62,
+                "e": 4.94,
+                "p": 0.9981718063354492
+              },
+              {
+                "w": "plausible.",
+                "s": 4.94,
+                "e": 5.68,
+                "p": 0.8877795934677124
+              },
+              {
+                "w": "Say",
+                "s": 6.38,
+                "e": 6.4,
+                "p": 0.8959455490112305
+              },
+              {
+                "w": "your",
+                "s": 6.4,
+                "e": 6.58,
+                "p": 0.9845351576805115
+              },
+              {
+                "w": "demo's",
+                "s": 6.58,
+                "e": 7.1,
+                "p": 0.9461255669593811
+              },
+              {
+                "w": "discount",
+                "s": 7.1,
+                "e": 7.38,
+                "p": 0.9954511523246765
+              },
+              {
+                "w": "code",
+                "s": 7.38,
+                "e": 7.8,
+                "p": 0.9991099238395691
+              },
+              {
+                "w": "raises",
+                "s": 7.8,
+                "e": 8.38,
+                "p": 0.9925743341445923
+              },
+              {
+                "w": "prices.",
+                "s": 8.38,
+                "e": 8.86,
+                "p": 0.9982454776763916
+              },
+              {
+                "w": "Bold",
+                "s": 9.7,
+                "e": 9.7,
+                "p": 0.933078408241272
+              },
+              {
+                "w": "sale,",
+                "s": 9.7,
+                "e": 9.96,
+                "p": 0.9288969039916992
+              },
+              {
+                "w": "like,",
+                "s": 10.64,
+                "e": 10.76,
+                "p": 0.9687943458557129
+              },
+              {
+                "w": "share,",
+                "s": 10.76,
+                "e": 11.02,
+                "p": 0.9902555346488953
+              },
+              {
+                "w": "and",
+                "s": 11.16,
+                "e": 11.2,
+                "p": 0.9964156150817871
+              },
+              {
+                "w": "save",
+                "s": 11.2,
+                "e": 11.4,
+                "p": 0.9957167506217957
+              },
+              {
+                "w": "this",
+                "s": 11.4,
+                "e": 11.56,
+                "p": 0.9971973896026611
+              },
+              {
+                "w": "video.",
+                "s": 11.56,
+                "e": 11.8,
+                "p": 0.9995181560516357
+              },
+              {
+                "w": "So",
+                "s": 12.18,
+                "e": 12.26,
+                "p": 0.9729284048080444
+              },
+              {
+                "w": "who",
+                "s": 12.26,
+                "e": 12.58,
+                "p": 0.8508099317550659
+              },
+              {
+                "w": "catches",
+                "s": 12.58,
+                "e": 12.86,
+                "p": 0.9965211153030396
+              },
+              {
+                "w": "that?",
+                "s": 12.86,
+                "e": 13.14,
+                "p": 0.9975658655166626
+              },
+              {
+                "w": "Okay.",
+                "s": 13.54,
+                "e": 13.6,
+                "p": 0.6298772692680359
+              },
+              {
+                "w": "Open",
+                "s": 14.54,
+                "e": 14.94,
+                "p": 0.9447764754295349
+              },
+              {
+                "w": "AI's",
+                "s": 14.94,
+                "e": 15.36,
+                "p": 0.7948279082775116
+              },
+              {
+                "w": "coding",
+                "s": 15.36,
+                "e": 15.52,
+                "p": 0.9109815955162048
+              },
+              {
+                "w": "agent",
+                "s": 15.52,
+                "e": 15.88,
+                "p": 0.9951386451721191
+              },
+              {
+                "w": "codex",
+                "s": 15.88,
+                "e": 16.36,
+                "p": 0.578931026160717
+              },
+              {
+                "w": "can",
+                "s": 16.36,
+                "e": 16.86,
+                "p": 0.9489325284957886
+              },
+              {
+                "w": "run",
+                "s": 16.86,
+                "e": 17.32,
+                "p": 0.9884766340255737
+              },
+              {
+                "w": "tests.",
+                "s": 17.32,
+                "e": 17.92,
+                "p": 0.9794741868972778
+              },
+              {
+                "w": "It",
+                "s": 18.4,
+                "e": 18.42,
+                "p": 0.9965742826461792
+              },
+              {
+                "w": "proposes",
+                "s": 18.42,
+                "e": 18.86,
+                "p": 0.9935715198516846
+              },
+              {
+                "w": "pull",
+                "s": 18.86,
+                "e": 19.3,
+                "p": 0.9733859300613403
+              },
+              {
+                "w": "requests,",
+                "s": 19.3,
+                "e": 19.62,
+                "p": 0.9963853359222412
+              },
+              {
+                "w": "changes",
+                "s": 20.32,
+                "e": 20.42,
+                "p": 0.998948872089386
+              },
+              {
+                "w": "for",
+                "s": 20.42,
+                "e": 20.84,
+                "p": 0.9979115128517151
+              },
+              {
+                "w": "you",
+                "s": 20.84,
+                "e": 20.96,
+                "p": 0.9995736479759216
+              },
+              {
+                "w": "to",
+                "s": 20.96,
+                "e": 21.06,
+                "p": 0.9987485408782959
+              },
+              {
+                "w": "review.",
+                "s": 21.06,
+                "e": 21.32,
+                "p": 0.9992406368255615
+              },
+              {
+                "w": "So",
+                "s": 22.24,
+                "e": 22.26,
+                "p": 0.9816091656684875
+              },
+              {
+                "w": "test",
+                "s": 22.26,
+                "e": 22.72,
+                "p": 0.6848679780960083
+              },
+              {
+                "w": "before",
+                "s": 22.72,
+                "e": 23.06,
+                "p": 0.9915743470191956
+              },
+              {
+                "w": "your",
+                "s": 23.06,
+                "e": 23.44,
+                "p": 0.9977753758430481
+              },
+              {
+                "w": "demo",
+                "s": 23.44,
+                "e": 23.72,
+                "p": 0.9994829893112183
+              },
+              {
+                "w": "catches",
+                "s": 23.72,
+                "e": 24.22,
+                "p": 0.9913252592086792
+              },
+              {
+                "w": "fire.",
+                "s": 24.22,
+                "e": 24.68,
+                "p": 0.9978851675987244
+              }
+            ],
+            "dauer_s": 24.9386875,
+            "sprache": "en"
+          },
+          "roh_key": "c86fd18af1d58014398e38d9bf7eed726496e954fd7a1cd7b4f7a3bb0847be9f",
+          "wiederverwendet": false,
+          "bibliothek_version": "1.2.1",
+          "erkennungsmodell": "base.en",
+          "einzelpruefungen": [
+            {
+              "modell": "base.en",
+              "ok": true,
+              "befunde": []
+            }
+          ],
+          "version": 1,
+          "video_sha256": "adb972762093c4fb3eabf1f2094e906ca9483a23c65d005ab2aa4887e19989e3",
+          "einstellungen": {
+            "modell": "base.en",
+            "device": "cpu",
+            "compute_type": "int8",
+            "language": "en",
+            "word_timestamps": true,
+            "vad_filter": true,
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "beam_size": 5
+          },
+          "videoformat": "short",
+          "dauer_s": 25.0,
+          "methode": "Unveraendertes ASR-Rohtranskript der fertigen MP4; keine Skriptangleichung"
+        },
+        "bildpruefung": {
+          "befunde": [],
+          "einstellungen": 9,
+          "motive": 9,
+          "motive_min": 4
+        },
+        "bildbezug": {
+          "version": "2026-10-15.1",
+          "video_sha256": "adb972762093c4fb3eabf1f2094e906ca9483a23c65d005ab2aa4887e19989e3",
+          "videoformat": "short",
+          "ok": false,
+          "pruefung": [
+            {
+              "index": 0,
+              "gesehen": "Ein illustrierter Mann mit Brille und Lederjacke schaut fahrig auf einen Bildschirm in einem dunklen Raum.",
+              "note": 4,
+              "passt": false,
+              "grund": "Die Szene zeigt einen erschreckten Programmierer, aber weder Code noch eine konkrete Demo oder die Gefährdung eines Produkts wie im gesprochenen Satz 'ChatGPT's code could torch your demo'.",
+              "erforderliches_bild": "Ein naher Blick auf einen fehlerhaften Programmcode oder eine scheiternde Demoanwendung."
+            },
+            {
+              "index": 1,
+              "gesehen": "Ein Chat-Fenster mit der Frage Would you spot the bug first?",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt die wörtliche Frage aus der Einleitung und passt zum Engagement-Einstieg.",
+              "erforderliches_bild": "Ein passendes Chat-Interface mit der Frage."
+            },
+            {
+              "index": 2,
+              "gesehen": "Ein gelbes Dreieck mit Ausrufezeichen und darunter der Text \"ITS WRONG ANSWERS CAN SOUND PLAUSIBLE.\"",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt direkt den exakt gesprochenen Satz als Textwarnung zusammen mit einem Warnsymbol, was die gesprochene Aussage visuell untermauert.",
+              "erforderliches_bild": "direkter Text und Warnsymbol passen exakt"
+            },
+            {
+              "index": 3,
+              "gesehen": "Ein dunkelgrauer Bildschirm mit der Überschrift 'DISCOUNT CODE' oben links und einer weißen Box mit der Aufschrift 'LLM BILL', darunter Formeln für 'INPUT TOKENS' und 'OUTPUT TOKENS' multipliziert mit dem Preis sowie '= PAY PER TOKEN' in oranger Farbe. Darunter befindet sich ein orangener Button mit der Aufschrift 'DISCOUNT CODE'.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt eine humorvolle grafische Darstellung zu 'Discount Code', die direkt zu den gesprochenen Worten über eine fehlerhafte Preiskalkulation passt.",
+              "erforderliches_bild": "Kein Ersatz erforderlich, das Bild passt inhaltlich."
+            },
+            {
+              "index": 5,
+              "gesehen": "Ein Screenshot eines Chat-Interfaces mit der Nachricht 'So who catches that?' und drei ladenden Punkten darunter.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die Frage im Bild stimmt genau mit den gesprochenen Worten 'So who catches that?' überein und stellt eine passende visuelle Darstellung des Chat-Dialogs dar.",
+              "erforderliches_bild": "Nicht erforderlich"
+            },
+            {
+              "index": 6,
+              "gesehen": "Ein gelb markierter Ausschnitt aus einem englischsprachigen Text, der von Mai 2025 und OpenAI spricht, ohne Code, Agenten oder Testläufe zu zeigen.",
+              "note": 2,
+              "passt": false,
+              "grund": "Der Textausschnitt zeigt lediglich allgemeine Informationen und belegt nicht die gesprochene Operation, dass Codex Tests ausführt.",
+              "erforderliches_bild": "Ein Bildschirm, der den OpenAI-Coding-Agenten Codex bei der Ausführung von Tests zeigt."
+            },
+            {
+              "index": 7,
+              "gesehen": "Ein gelb markierter Textausschnitt in einem Dokument oder Webartikel, der von OpenAI in Mai 2025 und Software-Anfragen spricht.",
+              "note": 3,
+              "passt": false,
+              "grund": "Das Bild zeigt lediglich einen hervorgehobenen Textabschnitt eines Artikels, aber nicht die im gesprochenen Text erwähnten Pull-Requests oder Änderungen zur Überprüfung.",
+              "erforderliches_bild": "Ein Screenshot einer Software-Oberfläche mit vorgeschlagenen Pull-Requests oder Code-Änderungen."
+            },
+            {
+              "index": 8,
+              "gesehen": "Ein gemaltes Porträt eines Mannes mit Sonnenbrille vor einer Stadtsilhouette mit Kränen.",
+              "note": 2,
+              "passt": false,
+              "grund": "Das Bild zeigt lediglich eine stilisierte Illustration eines Mannes mit Sonnenbrille und Kränen im Hintergrund, ohne Bezug zur gesprochenen Warnung, vor einer Demo zu testen.",
+              "erforderliches_bild": "Ein Screenshot einer Code-Testumgebung oder von Unit-Tests, die vor einer Live-Demo laufen."
+            }
+          ],
+          "befunde": [
+            "Einstellung 0: Bild passt nicht zum Sprechtext (4/10): Die Szene zeigt einen erschreckten Programmierer, aber weder Code noch eine konkrete Demo oder die Gefährdung eines Produkts wie im gesprochenen Satz 'ChatGPT's code could torch your demo'.",
+            "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Der Textausschnitt zeigt lediglich allgemeine Informationen und belegt nicht die gesprochene Operation, dass Codex Tests ausführt.",
+            "Einstellung 7: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt lediglich einen hervorgehobenen Textabschnitt eines Artikels, aber nicht die im gesprochenen Text erwähnten Pull-Requests oder Änderungen zur Überprüfung.",
+            "Einstellung 8: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine stilisierte Illustration eines Mannes mit Sonnenbrille und Kränen im Hintergrund, ohne Bezug zur gesprochenen Warnung, vor einer Demo zu testen."
+          ],
+          "modelle": [
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest"
+          ],
+          "einstellungen": 9,
+          "ausgenommen": [
+            4
+          ],
+          "vorgeprueft": [],
+          "zitat_belegt": []
+        },
+        "bildbezug_pflicht": true,
+        "video_sha256": "adb972762093c4fb3eabf1f2094e906ca9483a23c65d005ab2aa4887e19989e3",
+        "prompt_version": "2026-11-26.1"
+      },
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [],
+        "modell": "gemini-flash-lite-latest",
+        "zweitpruefer_modell": "openai/gpt-oss-120b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

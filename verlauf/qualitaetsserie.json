@@ -297488,6 +297488,784 @@
         "zweitpruefer_modell": "openai/gpt-oss-120b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "52415592994.1:business-origin-stories",
+      "run_id": "52415592994",
+      "run_attempt": "1",
+      "kanal": "business-origin-stories",
+      "datum_utc": "2026-12-29T00:43:53.302675+00:00",
+      "ereignis": "schedule",
+      "commit": "b3b36665fcc87cdb11a8e199dbacb048aa5f57ef",
+      "produktionsversion": "da40024a0eebcc9ab3dc7467d9431f758821236115c2b61385adb46439dbce74",
+      "videoformat": "short",
+      "thema": "Mercedes-Benz: the daughter behind the Mercedes name",
+      "titel": [
+        "MERCEDES: THE NAME",
+        "CAME FROM A *DAUGHTER*"
+      ],
+      "status": "gesperrt",
+      "video_sha256": "1a705b88addd29f4e4f2f960cb829d20ffe0c1cfde0f12206dc2a1f06ad6b59b",
+      "video_gebaut": true,
+      "ki_story_note": 8,
+      "ki_video_note": null,
+      "prompt_version": null,
+      "sperrgruende": [
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Einzelbewertungen fehlen",
+        "Gesprochenes Liken, Teilen UND Speichern im schluss nicht sicher erkannt",
+        "Unabhaengige Endton-/CTA-Pruefung fehlt oder ist nicht bestanden"
+      ],
+      "einstellungen": 12,
+      "unterschiedliche_motive": 12,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "52415592994",
+        "kanal": "business-origin-stories",
+        "datum": "2026-12-29",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "bau_fortsetzen",
+            "skript_s": 0.0,
+            "bau_s": 324.6,
+            "pruefung_s": 16.9,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Einzelbewertungen fehlen",
+              "Gesprochenes Liken, Teilen UND Speichern im schluss nicht sicher erkannt",
+              "Unabhaengige Endton-/CTA-Pruefung fehlt oder ist nicht bestanden"
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 19.6,
+              "zeitmarken": 2.4,
+              "tempo": 1.464,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 0,
+              "stuecke_neu": 12,
+              "clips_und_stuecke": 255.4,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 12,
+                "motive": 12,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 31.4,
+              "gesamt": 323.4,
+              "videolaenge_s": 38.2,
+              "abschnitte_s": [
+                6.09,
+                3.43,
+                4.29,
+                6.1,
+                6.2,
+                6.35,
+                5.78
+              ],
+              "woerter": 95,
+              "clips": {
+                "witz": 2,
+                "archiv": 1
+              }
+            },
+            "kategorien": {},
+            "probleme": [],
+            "sekunden": 345.0,
+            "status": "geprueft"
+          },
+          {
+            "runde": 2,
+            "art": "korrektur",
+            "status": "keine_korrektur",
+            "sekunden": 0.1
+          }
+        ],
+        "status": "gesperrt",
+        "thema_eingabe": "Mercedes-Benz",
+        "grund": "Keine weitere gezielte Korrektur moeglich",
+        "sekunden": 346.3,
+        "upload_titel": "MERCEDES: THE NAME, CAME FROM A DAUGHTER"
+      },
+      "ki_pruefung": {
+        "note": null,
+        "staerken": [],
+        "probleme": [],
+        "fazit": "Technik-/Endton-Pruefung nicht bestanden",
+        "technik": {
+          "dauer_s": 38.3,
+          "fps": 30.0,
+          "lufs": -11.2,
+          "befunde": [
+            "Gesprochenes Liken, Teilen UND Speichern im schluss nicht sicher erkannt"
+          ]
+        },
+        "audio_pruefung": {
+          "ok": false,
+          "befunde": [
+            "Gesprochenes Liken, Teilen UND Speichern im schluss nicht sicher erkannt"
+          ],
+          "treffer": [],
+          "fenster": [
+            {
+              "name": "schluss",
+              "von_s": 18.299999999999997,
+              "bis_s": 38.8,
+              "erkannt": false
+            }
+          ],
+          "roh": {
+            "woerter": [
+              {
+                "w": "Every",
+                "s": 0.0,
+                "e": 0.2,
+                "p": 0.8399931192398071
+              },
+              {
+                "w": "Mercedes",
+                "s": 0.2,
+                "e": 0.42,
+                "p": 0.9844908118247986
+              },
+              {
+                "w": "-Benz",
+                "s": 0.42,
+                "e": 0.9,
+                "p": 0.7267330139875412
+              },
+              {
+                "w": "on",
+                "s": 0.9,
+                "e": 1.24,
+                "p": 0.9501707553863525
+              },
+              {
+                "w": "the",
+                "s": 1.24,
+                "e": 1.38,
+                "p": 0.9969514608383179
+              },
+              {
+                "w": "road",
+                "s": 1.38,
+                "e": 1.6,
+                "p": 0.9818360805511475
+              },
+              {
+                "w": "carries",
+                "s": 1.6,
+                "e": 2.1,
+                "p": 0.9873647093772888
+              },
+              {
+                "w": "a",
+                "s": 2.1,
+                "e": 2.42,
+                "p": 0.9941197633743286
+              },
+              {
+                "w": "daughter's",
+                "s": 2.42,
+                "e": 2.82,
+                "p": 0.9912388622760773
+              },
+              {
+                "w": "name.",
+                "s": 2.82,
+                "e": 3.02,
+                "p": 0.9992438554763794
+              },
+              {
+                "w": "So",
+                "s": 4.14,
+                "e": 4.36,
+                "p": 0.9821042418479919
+              },
+              {
+                "w": "whose",
+                "s": 4.36,
+                "e": 4.5,
+                "p": 0.681518018245697
+              },
+              {
+                "w": "daughter",
+                "s": 4.5,
+                "e": 4.8,
+                "p": 0.9995571970939636
+              },
+              {
+                "w": "was",
+                "s": 4.8,
+                "e": 5.12,
+                "p": 0.9981503486633301
+              },
+              {
+                "w": "she?",
+                "s": 5.12,
+                "e": 5.38,
+                "p": 0.9970671534538269
+              },
+              {
+                "w": "He",
+                "s": 6.02,
+                "e": 6.16,
+                "p": 0.8907034993171692
+              },
+              {
+                "w": "is",
+                "s": 6.16,
+                "e": 6.22,
+                "p": 0.9458357691764832
+              },
+              {
+                "w": "the",
+                "s": 6.22,
+                "e": 6.36,
+                "p": 0.991950273513794
+              },
+              {
+                "w": "twist",
+                "s": 6.36,
+                "e": 6.5,
+                "p": 0.9499871730804443
+              },
+              {
+                "w": "her",
+                "s": 6.5,
+                "e": 6.86,
+                "p": 0.8118828535079956
+              },
+              {
+                "w": "father",
+                "s": 6.86,
+                "e": 7.04,
+                "p": 0.9964959025382996
+              },
+              {
+                "w": "wasn't",
+                "s": 7.04,
+                "e": 7.22,
+                "p": 0.9691340923309326
+              },
+              {
+                "w": "Bens",
+                "s": 7.22,
+                "e": 7.36,
+                "p": 0.2342354729771614
+              },
+              {
+                "w": "or",
+                "s": 7.36,
+                "e": 7.62,
+                "p": 0.8699295520782471
+              },
+              {
+                "w": "Daimler.",
+                "s": 7.62,
+                "e": 7.92,
+                "p": 0.7751967906951904
+              },
+              {
+                "w": "He",
+                "s": 8.24,
+                "e": 8.28,
+                "p": 0.9894453883171082
+              },
+              {
+                "w": "was",
+                "s": 8.28,
+                "e": 8.36,
+                "p": 0.9986810088157654
+              },
+              {
+                "w": "Emil",
+                "s": 8.36,
+                "e": 8.54,
+                "p": 0.525765061378479
+              },
+              {
+                "w": "Gelinek.",
+                "s": 8.54,
+                "e": 9.24,
+                "p": 0.4866078197956085
+              },
+              {
+                "w": "This",
+                "s": 9.56,
+                "e": 9.58,
+                "p": 0.9392383098602295
+              },
+              {
+                "w": "Austrian",
+                "s": 9.58,
+                "e": 9.86,
+                "p": 0.9955677390098572
+              },
+              {
+                "w": "entrepreneur",
+                "s": 9.86,
+                "e": 10.1,
+                "p": 0.9884236454963684
+              },
+              {
+                "w": "promoted",
+                "s": 10.1,
+                "e": 10.78,
+                "p": 0.9965819716453552
+              },
+              {
+                "w": "Daimler",
+                "s": 10.78,
+                "e": 11.14,
+                "p": 0.9527873992919922
+              },
+              {
+                "w": "cars",
+                "s": 11.14,
+                "e": 11.3,
+                "p": 0.9270257949829102
+              },
+              {
+                "w": "to",
+                "s": 11.3,
+                "e": 11.6,
+                "p": 0.9982661604881287
+              },
+              {
+                "w": "high",
+                "s": 11.6,
+                "e": 11.72,
+                "p": 0.9571877717971802
+              },
+              {
+                "w": "society,",
+                "s": 11.72,
+                "e": 12.08,
+                "p": 0.9852846264839172
+              },
+              {
+                "w": "including",
+                "s": 12.52,
+                "e": 12.68,
+                "p": 0.9991395473480225
+              },
+              {
+                "w": "the",
+                "s": 12.68,
+                "e": 12.92,
+                "p": 0.9925832748413086
+              },
+              {
+                "w": "Rothscal",
+                "s": 12.92,
+                "e": 13.26,
+                "p": 0.4520646135012309
+              },
+              {
+                "w": "family.",
+                "s": 13.26,
+                "e": 13.56,
+                "p": 0.9116047620773315
+              },
+              {
+                "w": "At",
+                "s": 14.14,
+                "e": 14.24,
+                "p": 0.9959994554519653
+              },
+              {
+                "w": "a",
+                "s": 14.24,
+                "e": 14.32,
+                "p": 0.9944615960121155
+              },
+              {
+                "w": "nice",
+                "s": 14.32,
+                "e": 14.46,
+                "p": 0.9838737845420837
+              },
+              {
+                "w": "race",
+                "s": 14.46,
+                "e": 14.76,
+                "p": 0.995341420173645
+              },
+              {
+                "w": "in",
+                "s": 14.76,
+                "e": 15.08,
+                "p": 0.937076985836029
+              },
+              {
+                "w": "1",
+                "s": 15.08,
+                "e": 15.24,
+                "p": 0.581292986869812
+              },
+              {
+                "w": ",899,",
+                "s": 15.24,
+                "e": 15.94,
+                "p": 0.9109018743038177
+              },
+              {
+                "w": "he",
+                "s": 17.14,
+                "e": 17.32,
+                "p": 0.9958979487419128
+              },
+              {
+                "w": "drove",
+                "s": 17.32,
+                "e": 17.48,
+                "p": 0.999127209186554
+              },
+              {
+                "w": "under",
+                "s": 17.48,
+                "e": 17.78,
+                "p": 0.99637371301651
+              },
+              {
+                "w": "the",
+                "s": 17.78,
+                "e": 17.92,
+                "p": 0.993089497089386
+              },
+              {
+                "w": "pseudonym",
+                "s": 17.92,
+                "e": 18.26,
+                "p": 0.3990989327430725
+              },
+              {
+                "w": "Messier",
+                "s": 18.26,
+                "e": 19.04,
+                "p": 0.52115049213171
+              },
+              {
+                "w": "-Mercedes.",
+                "s": 19.04,
+                "e": 19.38,
+                "p": 0.6751729249954224
+              },
+              {
+                "w": "Then",
+                "s": 20.42,
+                "e": 20.5,
+                "p": 0.9536956548690796
+              },
+              {
+                "w": "1901",
+                "s": 20.5,
+                "e": 21.1,
+                "p": 0.8167216181755066
+              },
+              {
+                "w": "brought",
+                "s": 21.1,
+                "e": 22.06,
+                "p": 0.8870898485183716
+              },
+              {
+                "w": "the",
+                "s": 22.06,
+                "e": 22.26,
+                "p": 0.9938012957572937
+              },
+              {
+                "w": "Mercedes",
+                "s": 22.26,
+                "e": 22.54,
+                "p": 0.9960921406745911
+              },
+              {
+                "w": "35",
+                "s": 22.54,
+                "e": 23.22,
+                "p": 0.9356978535652161
+              },
+              {
+                "w": "HP,",
+                "s": 23.22,
+                "e": 23.56,
+                "p": 0.7535070180892944
+              },
+              {
+                "w": "named",
+                "s": 24.22,
+                "e": 24.32,
+                "p": 0.9984319806098938
+              },
+              {
+                "w": "after",
+                "s": 24.32,
+                "e": 24.62,
+                "p": 0.9992201328277588
+              },
+              {
+                "w": "his",
+                "s": 24.62,
+                "e": 24.8,
+                "p": 0.9987071752548218
+              },
+              {
+                "w": "daughter,",
+                "s": 24.8,
+                "e": 25.02,
+                "p": 0.9993521571159363
+              },
+              {
+                "w": "Mercedes.",
+                "s": 25.36,
+                "e": 25.56,
+                "p": 0.6847952008247375
+              },
+              {
+                "w": "In",
+                "s": 25.56,
+                "e": 26.22,
+                "p": 0.35823845863342285
+              },
+              {
+                "w": "1926,",
+                "s": 26.22,
+                "e": 27.62,
+                "p": 0.92135089635849
+              },
+              {
+                "w": "Daimlers",
+                "s": 28.02,
+                "e": 28.42,
+                "p": 0.5840835769971212
+              },
+              {
+                "w": "and",
+                "s": 28.42,
+                "e": 28.66,
+                "p": 0.7529460191726685
+              },
+              {
+                "w": "Bents'",
+                "s": 28.66,
+                "e": 28.84,
+                "p": 0.5851240158081055
+              },
+              {
+                "w": "companies",
+                "s": 29.04,
+                "e": 29.22,
+                "p": 0.962460994720459
+              },
+              {
+                "w": "merged,",
+                "s": 29.22,
+                "e": 29.74,
+                "p": 0.9943037629127502
+              },
+              {
+                "w": "putting",
+                "s": 30.22,
+                "e": 30.38,
+                "p": 0.9846002459526062
+              },
+              {
+                "w": "her",
+                "s": 30.38,
+                "e": 30.56,
+                "p": 0.9913291931152344
+              },
+              {
+                "w": "name",
+                "s": 30.56,
+                "e": 30.76,
+                "p": 0.9993104934692383
+              },
+              {
+                "w": "right",
+                "s": 30.76,
+                "e": 31.1,
+                "p": 0.9409642815589905
+              },
+              {
+                "w": "beside",
+                "s": 31.1,
+                "e": 31.48,
+                "p": 0.9989988207817078
+              },
+              {
+                "w": "Bents.",
+                "s": 31.48,
+                "e": 31.8,
+                "p": 0.9497344791889191
+              },
+              {
+                "w": "Like",
+                "s": 32.42,
+                "e": 32.54,
+                "p": 0.6853375434875488
+              },
+              {
+                "w": "share",
+                "s": 32.54,
+                "e": 32.74,
+                "p": 0.4144398868083954
+              },
+              {
+                "w": "and",
+                "s": 32.74,
+                "e": 33.16,
+                "p": 0.8081938624382019
+              },
+              {
+                "w": "save",
+                "s": 33.16,
+                "e": 33.36,
+                "p": 0.8912936449050903
+              },
+              {
+                "w": "this",
+                "s": 33.36,
+                "e": 33.54,
+                "p": 0.8766686320304871
+              },
+              {
+                "w": "daughter's",
+                "s": 33.54,
+                "e": 34.0,
+                "p": 0.9483431875705719
+              },
+              {
+                "w": "surprising",
+                "s": 34.0,
+                "e": 34.36,
+                "p": 0.9763892292976379
+              },
+              {
+                "w": "car",
+                "s": 34.36,
+                "e": 34.68,
+                "p": 0.903528094291687
+              },
+              {
+                "w": "story.",
+                "s": 34.68,
+                "e": 35.0,
+                "p": 0.9808669090270996
+              },
+              {
+                "w": "Which",
+                "s": 35.46,
+                "e": 35.5,
+                "p": 0.9908443093299866
+              },
+              {
+                "w": "company",
+                "s": 35.5,
+                "e": 35.82,
+                "p": 0.9898366332054138
+              },
+              {
+                "w": "next?",
+                "s": 35.82,
+                "e": 36.14,
+                "p": 0.9686892628669739
+              },
+              {
+                "w": "Comment",
+                "s": 36.72,
+                "e": 36.8,
+                "p": 0.9919044375419617
+              },
+              {
+                "w": "and",
+                "s": 36.8,
+                "e": 37.14,
+                "p": 0.9912520051002502
+              },
+              {
+                "w": "follow",
+                "s": 37.14,
+                "e": 37.36,
+                "p": 0.9900078773498535
+              },
+              {
+                "w": "for",
+                "s": 37.36,
+                "e": 37.66,
+                "p": 0.9752295017242432
+              },
+              {
+                "w": "more.",
+                "s": 37.66,
+                "e": 37.86,
+                "p": 0.9994127750396729
+              }
+            ],
+            "dauer_s": 38.1866875,
+            "sprache": "en"
+          },
+          "roh_key": "0e727db0fef57ec67bc59b7c05addd54cfbf359020aa3e7ff5195abda09911fe",
+          "wiederverwendet": false,
+          "bibliothek_version": "1.2.1",
+          "erkennungsmodell": "base.en",
+          "einzelpruefungen": [
+            {
+              "modell": "base.en",
+              "ok": false,
+              "befunde": [
+                "Gesprochenes Liken, Teilen UND Speichern im schluss nicht sicher erkannt"
+              ]
+            },
+            {
+              "modell": "small.en",
+              "ok": false,
+              "befunde": [
+                "Gesprochenes Liken, Teilen UND Speichern im schluss nicht sicher erkannt"
+              ]
+            }
+          ],
+          "version": 1,
+          "video_sha256": "1a705b88addd29f4e4f2f960cb829d20ffe0c1cfde0f12206dc2a1f06ad6b59b",
+          "einstellungen": {
+            "modell": "base.en",
+            "device": "cpu",
+            "compute_type": "int8",
+            "language": "en",
+            "word_timestamps": true,
+            "vad_filter": true,
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "beam_size": 5
+          },
+          "videoformat": "short",
+          "dauer_s": 38.3,
+          "methode": "Unveraendertes ASR-Rohtranskript der fertigen MP4; keine Skriptangleichung"
+        },
+        "bildpruefung": {
+          "befunde": [],
+          "einstellungen": 12,
+          "motive": 12,
+          "motive_min": 8
+        },
+        "video_sha256": "1a705b88addd29f4e4f2f960cb829d20ffe0c1cfde0f12206dc2a1f06ad6b59b"
+      },
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [
+          "Every Mercedes-Benz on the road carries a daughter's name. - The source only explains that the brand name \"Mercedes\" comes from Emil Jellinek's daughter; it does not state that every individual Mercedes‑Benz vehicle carries a daughter's name, making the claim unsupported."
+        ],
+        "modell": "gemini-3.5-flash-lite",
+        "zweitpruefer_modell": "openai/gpt-oss-120b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

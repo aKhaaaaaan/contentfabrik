@@ -302938,6 +302938,955 @@
         "zweitpruefer_modell": "openai/gpt-oss-120b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "52711228743.1:ai-tools-explained",
+      "run_id": "52711228743",
+      "run_attempt": "1",
+      "kanal": "ai-tools-explained",
+      "datum_utc": "2026-12-30T08:38:40.263187+00:00",
+      "ereignis": "workflow_dispatch",
+      "commit": "77734c12f923c0f32738661fc7538cfb92db2298",
+      "produktionsversion": "3cab23f92e7c2041bbf9570353abc668190ac3abc626dc4dcf90e080dc5605ab",
+      "videoformat": "short",
+      "thema": "Claude Code email exposure and the built-in privacy mod (topic changed: the supplied sources don't support the claim that 80% of the system prompt was deleted)",
+      "titel": [
+        "*Claude* *Code* Spilled",
+        "Your *Email?* The Fix"
+      ],
+      "status": "gesendet",
+      "video_sha256": "3fd8760bd654e62c96db80d96276a27a3ae5341626e0f2b6944828907ed5ad8c",
+      "video_gebaut": true,
+      "ki_story_note": 8,
+      "ki_video_note": null,
+      "prompt_version": "2026-11-26.1",
+      "sperrgruende": [
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Bewertung hook fehlt oder ist ungueltig",
+        "Video-bild_passt 2/10 unter 7/10",
+        "Video-Bewertung dynamik fehlt oder ist ungueltig",
+        "Video-Bewertung text fehlt oder ist ungueltig",
+        "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+        "Video-Bewertung tempo fehlt oder ist ungueltig",
+        "Video-Bewertung inhalt fehlt oder ist ungueltig",
+        "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+        "Video-Bewertung regeln fehlt oder ist ungueltig",
+        "Video-Bewertung story fehlt oder ist ungueltig",
+        "Einstellung 0: Bild passt nicht zum Sprechtext (3/10): Die Grafik ist lediglich eine generische, illustrierte Metapher für das Versenden von Daten und zeigt keinen konkreten Beweis oder Code bezüglich Claude Code oder dem Auslesen von E-Mail-Adressen.",
+        "Einstellung 3: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine generische Repository-Infokarte von Claude Code, jedoch nicht die erwähnte Erweiterung cc-plugin-privacy oder deren Blockierfunktion.",
+        "Einstellung 4: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt nur einen unvollständigen Terminal-Bildschirm ohne Versionsnummern oder den Befehl cc-plugin-privacy.",
+        "Einstellung 8: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen Mann in einer Lederjacke, der eine Hand ausstreckt, aber es gibt keinen Bezug zum Thema App-Updates, Fehlermeldungen oder dem Schutz von E-Mail-Adressen.",
+        "Offenes Problem (schwer): Die Grafik ist lediglich eine generische, illustrierte Metapher für das Versenden von Daten und zeigt keinen konkreten Beweis oder Code bezüglich Claude Code oder dem Auslesen von E-Mail-Adressen. Korrektur: Ein Screenshot des tatsächlichen Codes oder der Software-Schnittstelle von Claude Code, die den E-Mail-Zugriff oder die Datenschutzeinstellung demonstriert.",
+        "Offenes Problem (schwer): Das Bild zeigt eine generische Repository-Infokarte von Claude Code, jedoch nicht die erwähnte Erweiterung cc-plugin-privacy oder deren Blockierfunktion. Korrektur: Ein Screenshot der Software-Konfiguration oder des Code-Repositories, in dem das Plugin cc-plugin-privacy oder dessen Aktivierung zu sehen ist.",
+        "Offenes Problem (schwer): Das Bild zeigt nur einen unvollständigen Terminal-Bildschirm ohne Versionsnummern oder den Befehl cc-plugin-privacy. Korrektur: Ein Screenshot des Terminals, der die genannte Version v2.1.317 oder das Plugin-Update anzeigt.",
+        "Offenes Problem (schwer): Das Bild zeigt einen Mann in einer Lederjacke, der eine Hand ausstreckt, aber es gibt keinen Bezug zum Thema App-Updates, Fehlermeldungen oder dem Schutz von E-Mail-Adressen. Korrektur: Ein Screenshot einer Software-Oberfläche, die ein Update anzeigt oder eine E-Mail-Schutzfunktion demonstriert."
+      ],
+      "einstellungen": 9,
+      "unterschiedliche_motive": 9,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "52711228743",
+        "kanal": "ai-tools-explained",
+        "datum": "2026-12-30",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "bau_fortsetzen",
+            "skript_s": 0.0,
+            "bau_s": 252.6,
+            "pruefung_s": 82.0,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 0: Bild passt nicht zum Sprechtext (3/10): Die Grafik ist lediglich eine generische, illustrierte Metapher für das Versenden von Daten und zeigt keinen konkreten Beweis oder Code bezüglich Claude Code oder dem Auslesen von E-Mail-Adressen.",
+              "Einstellung 3: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine generische Repository-Infokarte von Claude Code, jedoch nicht die erwähnte Erweiterung cc-plugin-privacy oder deren Blockierfunktion.",
+              "Einstellung 4: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt nur einen unvollständigen Terminal-Bildschirm ohne Versionsnummern oder den Befehl cc-plugin-privacy.",
+              "Einstellung 8: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen Mann in einer Lederjacke, der eine Hand ausstreckt, aber es gibt keinen Bezug zum Thema App-Updates, Fehlermeldungen oder dem Schutz von E-Mail-Adressen.",
+              "Offenes Problem (schwer): Die Grafik ist lediglich eine generische, illustrierte Metapher für das Versenden von Daten und zeigt keinen konkreten Beweis oder Code bezüglich Claude Code oder dem Auslesen von E-Mail-Adressen. Korrektur: Ein Screenshot des tatsächlichen Codes oder der Software-Schnittstelle von Claude Code, die den E-Mail-Zugriff oder die Datenschutzeinstellung demonstriert.",
+              "Offenes Problem (schwer): Das Bild zeigt eine generische Repository-Infokarte von Claude Code, jedoch nicht die erwähnte Erweiterung cc-plugin-privacy oder deren Blockierfunktion. Korrektur: Ein Screenshot der Software-Konfiguration oder des Code-Repositories, in dem das Plugin cc-plugin-privacy oder dessen Aktivierung zu sehen ist.",
+              "Offenes Problem (schwer): Das Bild zeigt nur einen unvollständigen Terminal-Bildschirm ohne Versionsnummern oder den Befehl cc-plugin-privacy. Korrektur: Ein Screenshot des Terminals, der die genannte Version v2.1.317 oder das Plugin-Update anzeigt.",
+              "Offenes Problem (schwer): Das Bild zeigt einen Mann in einer Lederjacke, der eine Hand ausstreckt, aber es gibt keinen Bezug zum Thema App-Updates, Fehlermeldungen oder dem Schutz von E-Mail-Adressen. Korrektur: Ein Screenshot einer Software-Oberfläche, die ein Update anzeigt oder eine E-Mail-Schutzfunktion demonstriert."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "gemini:Puck",
+              "stimme": 20.1,
+              "zeitmarken": 3.0,
+              "tempo": 1.076,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 0,
+              "stuecke_neu": 9,
+              "clips_und_stuecke": 78.1,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 9,
+                "motive": 9,
+                "motive_min": 4
+              },
+              "effekte": 14,
+              "rendern": 30.1,
+              "gesamt": 252.3,
+              "videolaenge_s": 25.0,
+              "abschnitte_s": [
+                2.56,
+                3.02,
+                4.1,
+                6.08,
+                1.52,
+                2.0,
+                2.68,
+                3.06
+              ],
+              "woerter": 58,
+              "clips": {
+                "witz": 0,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:00.00",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 0,
+                "einstellung": 0,
+                "gesprochen": "Claude Code was handing websites your email.",
+                "fest": false,
+                "text": "Die Grafik ist lediglich eine generische, illustrierte Metapher für das Versenden von Daten und zeigt keinen konkreten Beweis oder Code bezüglich Claude Code oder dem Auslesen von E-Mail-Adressen. Korrektur: Ein Screenshot des tatsächlichen Codes oder der Software-Schnittstelle von Claude Code, die den E-Mail-Zugriff oder die Datenschutzeinstellung demonstriert."
+              },
+              {
+                "zeit": "00:09.68",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 3,
+                "gesprochen": "Enter cc-plugin-privacy, blocking",
+                "fest": false,
+                "text": "Das Bild zeigt eine generische Repository-Infokarte von Claude Code, jedoch nicht die erwähnte Erweiterung cc-plugin-privacy oder deren Blockierfunktion. Korrektur: Ein Screenshot der Software-Konfiguration oder des Code-Repositories, in dem das Plugin cc-plugin-privacy oder dessen Aktivierung zu sehen ist."
+              },
+              {
+                "zeit": "00:12.72",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 4,
+                "gesprochen": "this in v2.1.317 and later.",
+                "fest": false,
+                "text": "Das Bild zeigt nur einen unvollständigen Terminal-Bildschirm ohne Versionsnummern oder den Befehl cc-plugin-privacy. Korrektur: Ein Screenshot des Terminals, der die genannte Version v2.1.317 oder das Plugin-Update anzeigt."
+              },
+              {
+                "zeit": "00:21.96",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 7,
+                "einstellung": 8,
+                "gesprochen": "Update, report any gaps, and keep that email yours.",
+                "fest": false,
+                "text": "Das Bild zeigt einen Mann in einer Lederjacke, der eine Hand ausstreckt, aber es gibt keinen Bezug zum Thema App-Updates, Fehlermeldungen oder dem Schutz von E-Mail-Adressen. Korrektur: Ein Screenshot einer Software-Oberfläche, die ein Update anzeigt oder eine E-Mail-Schutzfunktion demonstriert."
+              }
+            ],
+            "sekunden": 337.8,
+            "status": "geprueft"
+          },
+          {
+            "runde": 2,
+            "art": "korrektur",
+            "plan": {
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 0
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 3
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 7
+                }
+              ],
+              "einstellungen": {
+                "stimme": "am_michael",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "offen": [],
+              "teile": [
+                0,
+                3,
+                7
+              ],
+              "schwerpunkt": "bild",
+              "prompt_version": "2026-11-26.1"
+            },
+            "skript_s": 2.7,
+            "bau_s": 182.9,
+            "pruefung_s": 18.2,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 0: Bild passt nicht zum Sprechtext (3/10): Die Grafik ist lediglich eine generische, illustrierte Metapher für das Versenden von Daten und zeigt keinen konkreten Beweis oder Code bezüglich Claude Code oder dem Auslesen von E-Mail-Adressen.",
+              "Einstellung 3: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt allgemeine Code-Zeilen in einem Terminal, aber die spezifische Erwähnung oder Konfiguration des cc-plugin-privacy Pakets ist nicht zu sehen.",
+              "Einstellung 4: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt allgemeine Konfigurationsdateien und Codezeilen, aber keine spezifische Erwähnung oder visuelle Darstellung von cc-plugin-privacy oder der Version v2.1.317.",
+              "Einstellung 8: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen Mann in einer Lederjacke, der eine Hand ausstreckt, aber es gibt keinen Bezug zum Thema App-Updates, Fehlermeldungen oder dem Schutz von E-Mail-Adressen.",
+              "Offenes Problem (schwer): Die Grafik ist lediglich eine generische, illustrierte Metapher für das Versenden von Daten und zeigt keinen konkreten Beweis oder Code bezüglich Claude Code oder dem Auslesen von E-Mail-Adressen. Korrektur: Ein Screenshot des tatsächlichen Codes oder der Software-Schnittstelle von Claude Code, die den E-Mail-Zugriff oder die Datenschutzeinstellung demonstriert.",
+              "Offenes Problem (schwer): Das Bild zeigt allgemeine Code-Zeilen in einem Terminal, aber die spezifische Erwähnung oder Konfiguration des cc-plugin-privacy Pakets ist nicht zu sehen. Korrektur: Ein Code- oder Terminal-Ausschnitt, der explizit das cc-plugin-privacy Plugin oder dessen Konfiguration zeigt.",
+              "Offenes Problem (schwer): Das Bild zeigt allgemeine Konfigurationsdateien und Codezeilen, aber keine spezifische Erwähnung oder visuelle Darstellung von cc-plugin-privacy oder der Version v2.1.317. Korrektur: Ein Screenshot oder eine Dokumentation, die das cc-plugin-privacy oder die Versionsnummer v2.1.317 zeigt.",
+              "Offenes Problem (schwer): Das Bild zeigt einen Mann in einer Lederjacke, der eine Hand ausstreckt, aber es gibt keinen Bezug zum Thema App-Updates, Fehlermeldungen oder dem Schutz von E-Mail-Adressen. Korrektur: Ein Screenshot einer Software-Oberfläche, die ein Update anzeigt oder eine E-Mail-Schutzfunktion demonstriert."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": true,
+              "erzaehlstimme": "gemini:Puck",
+              "tempo": 1.076,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 5,
+              "stuecke_neu": 4,
+              "clips_und_stuecke": 44.6,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 9,
+                "motive": 9,
+                "motive_min": 4
+              },
+              "effekte": 14,
+              "rendern": 31.4,
+              "gesamt": 182.7,
+              "videolaenge_s": 25.0,
+              "abschnitte_s": [
+                2.56,
+                3.02,
+                4.1,
+                6.08,
+                1.52,
+                2.0,
+                2.68,
+                3.06
+              ],
+              "woerter": 58,
+              "clips": {
+                "witz": 0,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:00.00",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 0,
+                "einstellung": 0,
+                "gesprochen": "Claude Code was handing websites your email.",
+                "fest": false,
+                "text": "Die Grafik ist lediglich eine generische, illustrierte Metapher für das Versenden von Daten und zeigt keinen konkreten Beweis oder Code bezüglich Claude Code oder dem Auslesen von E-Mail-Adressen. Korrektur: Ein Screenshot des tatsächlichen Codes oder der Software-Schnittstelle von Claude Code, die den E-Mail-Zugriff oder die Datenschutzeinstellung demonstriert."
+              },
+              {
+                "zeit": "00:09.68",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 3,
+                "gesprochen": "Enter cc-plugin-privacy, blocking",
+                "fest": false,
+                "text": "Das Bild zeigt allgemeine Code-Zeilen in einem Terminal, aber die spezifische Erwähnung oder Konfiguration des cc-plugin-privacy Pakets ist nicht zu sehen. Korrektur: Ein Code- oder Terminal-Ausschnitt, der explizit das cc-plugin-privacy Plugin oder dessen Konfiguration zeigt."
+              },
+              {
+                "zeit": "00:12.72",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 4,
+                "gesprochen": "this in v2.1.317 and later.",
+                "fest": false,
+                "text": "Das Bild zeigt allgemeine Konfigurationsdateien und Codezeilen, aber keine spezifische Erwähnung oder visuelle Darstellung von cc-plugin-privacy oder der Version v2.1.317. Korrektur: Ein Screenshot oder eine Dokumentation, die das cc-plugin-privacy oder die Versionsnummer v2.1.317 zeigt."
+              },
+              {
+                "zeit": "00:21.96",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 7,
+                "einstellung": 8,
+                "gesprochen": "Update, report any gaps, and keep that email yours.",
+                "fest": false,
+                "text": "Das Bild zeigt einen Mann in einer Lederjacke, der eine Hand ausstreckt, aber es gibt keinen Bezug zum Thema App-Updates, Fehlermeldungen oder dem Schutz von E-Mail-Adressen. Korrektur: Ein Screenshot einer Software-Oberfläche, die ein Update anzeigt oder eine E-Mail-Schutzfunktion demonstriert."
+              }
+            ],
+            "sekunden": 207.0,
+            "status": "geprueft",
+            "lernergebnis": {
+              "id": "52711228743-2",
+              "datum": "2026-12-30",
+              "vorher": null,
+              "nachher": null,
+              "vorher_gesperrt": true,
+              "nachher_gesperrt": true,
+              "sekunden": 207.0,
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 0
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 3
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 7
+                }
+              ],
+              "einstellungen": {
+                "stimme": "am_michael",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "schwerpunkt": "bild",
+              "kategorien_vorher": {
+                "bild_passt": 2
+              },
+              "kategorien_nachher": {
+                "bild_passt": 2
+              },
+              "auswertbar": false,
+              "prompt_version": "2026-11-26.1",
+              "verbessert": false
+            }
+          }
+        ],
+        "status": "gesendet",
+        "thema_eingabe": "Claude Code: Why Claude Code deleted 80% of its system prompt",
+        "grund": "",
+        "sekunden": 613.3,
+        "upload_titel": "Claude Code Spilled: Your Email? The Fix | AI Tool #81b"
+      },
+      "ki_pruefung": {
+        "note": null,
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "staerken": [],
+        "probleme": [
+          {
+            "zeit": "00:00.00",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 0,
+            "einstellung": 0,
+            "gesprochen": "Claude Code was handing websites your email.",
+            "fest": false,
+            "text": "Die Grafik ist lediglich eine generische, illustrierte Metapher für das Versenden von Daten und zeigt keinen konkreten Beweis oder Code bezüglich Claude Code oder dem Auslesen von E-Mail-Adressen. Korrektur: Ein Screenshot des tatsächlichen Codes oder der Software-Schnittstelle von Claude Code, die den E-Mail-Zugriff oder die Datenschutzeinstellung demonstriert."
+          },
+          {
+            "zeit": "00:09.68",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 3,
+            "einstellung": 3,
+            "gesprochen": "Enter cc-plugin-privacy, blocking",
+            "fest": false,
+            "text": "Das Bild zeigt eine generische Repository-Infokarte von Claude Code, jedoch nicht die erwähnte Erweiterung cc-plugin-privacy oder deren Blockierfunktion. Korrektur: Ein Screenshot der Software-Konfiguration oder des Code-Repositories, in dem das Plugin cc-plugin-privacy oder dessen Aktivierung zu sehen ist."
+          },
+          {
+            "zeit": "00:12.72",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 3,
+            "einstellung": 4,
+            "gesprochen": "this in v2.1.317 and later.",
+            "fest": false,
+            "text": "Das Bild zeigt nur einen unvollständigen Terminal-Bildschirm ohne Versionsnummern oder den Befehl cc-plugin-privacy. Korrektur: Ein Screenshot des Terminals, der die genannte Version v2.1.317 oder das Plugin-Update anzeigt."
+          },
+          {
+            "zeit": "00:21.96",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 7,
+            "einstellung": 8,
+            "gesprochen": "Update, report any gaps, and keep that email yours.",
+            "fest": false,
+            "text": "Das Bild zeigt einen Mann in einer Lederjacke, der eine Hand ausstreckt, aber es gibt keinen Bezug zum Thema App-Updates, Fehlermeldungen oder dem Schutz von E-Mail-Adressen. Korrektur: Ein Screenshot einer Software-Oberfläche, die ein Update anzeigt oder eine E-Mail-Schutzfunktion demonstriert."
+          }
+        ],
+        "fazit": "Bild-Text-Pruefung nicht bestanden",
+        "technik": {
+          "dauer_s": 25.0,
+          "fps": 30.0,
+          "lufs": -14.1,
+          "befunde": []
+        },
+        "audio_pruefung": {
+          "ok": true,
+          "befunde": [],
+          "treffer": [
+            {
+              "von_s": 15.74,
+              "bis_s": 17.02,
+              "text": "like share and save this video",
+              "mittlere_wortwahrscheinlichkeit": 0.986
+            }
+          ],
+          "fenster": [
+            {
+              "name": "schluss",
+              "von_s": 5.0,
+              "bis_s": 25.5,
+              "erkannt": true
+            }
+          ],
+          "roh": {
+            "woerter": [
+              {
+                "w": "Quadcode",
+                "s": 0.0,
+                "e": 0.54,
+                "p": 0.34489117562770844
+              },
+              {
+                "w": "was",
+                "s": 0.54,
+                "e": 0.74,
+                "p": 0.9866827726364136
+              },
+              {
+                "w": "handing",
+                "s": 0.74,
+                "e": 1.06,
+                "p": 0.9474340677261353
+              },
+              {
+                "w": "websites",
+                "s": 1.06,
+                "e": 1.48,
+                "p": 0.9727689623832703
+              },
+              {
+                "w": "your",
+                "s": 1.48,
+                "e": 1.78,
+                "p": 0.9795181155204773
+              },
+              {
+                "w": "email,",
+                "s": 1.78,
+                "e": 2.16,
+                "p": 0.9239394664764404
+              },
+              {
+                "w": "like",
+                "s": 2.46,
+                "e": 2.56,
+                "p": 0.9758383631706238
+              },
+              {
+                "w": "an",
+                "s": 2.56,
+                "e": 2.82,
+                "p": 0.9101842045783997
+              },
+              {
+                "w": "oversharing",
+                "s": 2.82,
+                "e": 3.44,
+                "p": 0.8205035030841827
+              },
+              {
+                "w": "waiter.",
+                "s": 3.44,
+                "e": 3.88,
+                "p": 0.962563693523407
+              },
+              {
+                "w": "What",
+                "s": 4.56,
+                "e": 4.56,
+                "p": 0.9477443099021912
+              },
+              {
+                "w": "stops",
+                "s": 4.56,
+                "e": 4.94,
+                "p": 0.9823198914527893
+              },
+              {
+                "w": "it?",
+                "s": 4.94,
+                "e": 5.34,
+                "p": 0.9975520968437195
+              },
+              {
+                "w": "One",
+                "s": 5.58,
+                "e": 5.68,
+                "p": 0.9700629711151123
+              },
+              {
+                "w": "user",
+                "s": 5.68,
+                "e": 5.9,
+                "p": 0.9874470829963684
+              },
+              {
+                "w": "blames",
+                "s": 5.9,
+                "e": 6.22,
+                "p": 0.9962981343269348
+              },
+              {
+                "w": "it",
+                "s": 6.22,
+                "e": 6.44,
+                "p": 0.9937232136726379
+              },
+              {
+                "w": "for",
+                "s": 6.44,
+                "e": 6.6,
+                "p": 0.9958339929580688
+              },
+              {
+                "w": "dozens",
+                "s": 6.6,
+                "e": 7.1,
+                "p": 0.9924446940422058
+              },
+              {
+                "w": "of",
+                "s": 7.1,
+                "e": 7.56,
+                "p": 0.9975589513778687
+              },
+              {
+                "w": "scam",
+                "s": 7.56,
+                "e": 7.72,
+                "p": 0.9079024195671082
+              },
+              {
+                "w": "emails",
+                "s": 7.72,
+                "e": 8.22,
+                "p": 0.9887686967849731
+              },
+              {
+                "w": "daily.",
+                "s": 8.22,
+                "e": 8.62,
+                "p": 0.9913809895515442
+              },
+              {
+                "w": "Enter",
+                "s": 9.68,
+                "e": 9.68,
+                "p": 0.9636188745498657
+              },
+              {
+                "w": "cc",
+                "s": 9.68,
+                "e": 10.2,
+                "p": 0.08202299475669861
+              },
+              {
+                "w": "-plugin",
+                "s": 10.2,
+                "e": 11.06,
+                "p": 0.6876099109649658
+              },
+              {
+                "w": "-privacy,",
+                "s": 11.06,
+                "e": 12.02,
+                "p": 0.9669486880302429
+              },
+              {
+                "w": "blocking",
+                "s": 12.32,
+                "e": 12.58,
+                "p": 0.9939026832580566
+              },
+              {
+                "w": "this",
+                "s": 12.58,
+                "e": 12.86,
+                "p": 0.9599974155426025
+              },
+              {
+                "w": "in",
+                "s": 12.86,
+                "e": 13.08,
+                "p": 0.984210729598999
+              },
+              {
+                "w": "v2",
+                "s": 13.08,
+                "e": 13.6,
+                "p": 0.826613038778305
+              },
+              {
+                "w": ".1",
+                "s": 13.6,
+                "e": 14.04,
+                "p": 0.9932026565074921
+              },
+              {
+                "w": ".317",
+                "s": 14.04,
+                "e": 14.5,
+                "p": 0.8047098219394684
+              },
+              {
+                "w": "and",
+                "s": 14.5,
+                "e": 15.12,
+                "p": 0.7181466221809387
+              },
+              {
+                "w": "later.",
+                "s": 15.12,
+                "e": 15.32,
+                "p": 0.9913846254348755
+              },
+              {
+                "w": "Like,",
+                "s": 15.74,
+                "e": 15.74,
+                "p": 0.9953492283821106
+              },
+              {
+                "w": "share,",
+                "s": 15.92,
+                "e": 16.12,
+                "p": 0.9469707608222961
+              },
+              {
+                "w": "and",
+                "s": 16.3,
+                "e": 16.32,
+                "p": 0.9930470585823059
+              },
+              {
+                "w": "save",
+                "s": 16.32,
+                "e": 16.56,
+                "p": 0.9919754862785339
+              },
+              {
+                "w": "this",
+                "s": 16.56,
+                "e": 16.7,
+                "p": 0.9894554018974304
+              },
+              {
+                "w": "video,",
+                "s": 16.7,
+                "e": 17.02,
+                "p": 0.999241828918457
+              },
+              {
+                "w": "it's",
+                "s": 17.22,
+                "e": 17.38,
+                "p": 0.964160144329071
+              },
+              {
+                "w": "enabled",
+                "s": 17.38,
+                "e": 17.74,
+                "p": 0.9924032688140869
+              },
+              {
+                "w": "by",
+                "s": 17.74,
+                "e": 18.28,
+                "p": 0.9961555600166321
+              },
+              {
+                "w": "default.",
+                "s": 18.28,
+                "e": 18.62,
+                "p": 0.9994345307350159
+              },
+              {
+                "w": "Miss",
+                "s": 19.28,
+                "e": 19.28,
+                "p": 0.6251434683799744
+              },
+              {
+                "w": "the",
+                "s": 19.28,
+                "e": 19.42,
+                "p": 0.917382001876831
+              },
+              {
+                "w": "chaos?",
+                "s": 19.42,
+                "e": 19.62,
+                "p": 0.9700165390968323
+              },
+              {
+                "w": "Slash",
+                "s": 20.2,
+                "e": 20.2,
+                "p": 0.8020808100700378
+              },
+              {
+                "w": "plugins?",
+                "s": 20.2,
+                "e": 20.42,
+                "p": 0.7038955688476562
+              },
+              {
+                "w": "Turns",
+                "s": 20.72,
+                "e": 20.76,
+                "p": 0.777862012386322
+              },
+              {
+                "w": "it",
+                "s": 20.76,
+                "e": 20.94,
+                "p": 0.9987183809280396
+              },
+              {
+                "w": "off.",
+                "s": 20.94,
+                "e": 21.04,
+                "p": 0.9984558820724487
+              },
+              {
+                "w": "Update,",
+                "s": 21.94,
+                "e": 21.94,
+                "p": 0.9738381505012512
+              },
+              {
+                "w": "report",
+                "s": 22.24,
+                "e": 22.4,
+                "p": 0.98799067735672
+              },
+              {
+                "w": "any",
+                "s": 22.4,
+                "e": 22.8,
+                "p": 0.9595369696617126
+              },
+              {
+                "w": "gaps,",
+                "s": 22.8,
+                "e": 23.06,
+                "p": 0.9814109206199646
+              },
+              {
+                "w": "and",
+                "s": 23.36,
+                "e": 23.44,
+                "p": 0.9980790615081787
+              },
+              {
+                "w": "keep",
+                "s": 23.44,
+                "e": 23.68,
+                "p": 0.9976522326469421
+              },
+              {
+                "w": "that",
+                "s": 23.68,
+                "e": 23.9,
+                "p": 0.9918166995048523
+              },
+              {
+                "w": "email",
+                "s": 23.9,
+                "e": 24.26,
+                "p": 0.994321346282959
+              },
+              {
+                "w": "yours.",
+                "s": 24.26,
+                "e": 24.62,
+                "p": 0.93843674659729
+              }
+            ],
+            "dauer_s": 24.9386875,
+            "sprache": "en"
+          },
+          "roh_key": "1a6306293581cc6f8fbf58d53fee5d673668ce4cd7e4e1ab3928986ad5706b1c",
+          "wiederverwendet": false,
+          "bibliothek_version": "1.2.1",
+          "erkennungsmodell": "base.en",
+          "einzelpruefungen": [
+            {
+              "modell": "base.en",
+              "ok": true,
+              "befunde": []
+            }
+          ],
+          "version": 1,
+          "video_sha256": "3fd8760bd654e62c96db80d96276a27a3ae5341626e0f2b6944828907ed5ad8c",
+          "einstellungen": {
+            "modell": "base.en",
+            "device": "cpu",
+            "compute_type": "int8",
+            "language": "en",
+            "word_timestamps": true,
+            "vad_filter": true,
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "beam_size": 5
+          },
+          "videoformat": "short",
+          "dauer_s": 25.0,
+          "methode": "Unveraendertes ASR-Rohtranskript der fertigen MP4; keine Skriptangleichung"
+        },
+        "bildpruefung": {
+          "befunde": [],
+          "einstellungen": 9,
+          "motive": 9,
+          "motive_min": 4
+        },
+        "bildbezug": {
+          "version": "2026-10-15.1",
+          "video_sha256": "3fd8760bd654e62c96db80d96276a27a3ae5341626e0f2b6944828907ed5ad8c",
+          "videoformat": "short",
+          "ok": false,
+          "pruefung": [
+            {
+              "index": 0,
+              "gesehen": "Eine illustrierte Grafik zeigt stilisierte Briefumschläge, die von links aus einem Bildschirm auf der rechten Seite zu zwei Browserfenstern fliegen. Darüber steht im Overlay der Text 'HANDING WEBSITES'.",
+              "note": 3,
+              "passt": false,
+              "grund": "Die Grafik ist lediglich eine generische, illustrierte Metapher für das Versenden von Daten und zeigt keinen konkreten Beweis oder Code bezüglich Claude Code oder dem Auslesen von E-Mail-Adressen.",
+              "erforderliches_bild": "Ein Screenshot des tatsächlichen Codes oder der Software-Schnittstelle von Claude Code, die den E-Mail-Zugriff oder die Datenschutzeinstellung demonstriert."
+            },
+            {
+              "index": 1,
+              "gesehen": "Ein gemalter Kellner mit breitem Lächeln, Fliege und einer Weste, der auf einem silbernen Tablett eine große Menge Briefe und Umschläge anbietet, während eine Frau daneben erschrocken und mit aufgerissenem Mund blickt.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt eine humorvolle Illustration eines übertriebenen Kellners, der eine Masse von Briefen und Post serviert, was exakt dem gesprochenen Vergleich eines \"oversharing waiter\" entspricht.",
+              "erforderliches_bild": "Kein Ersatz erforderlich, da das Bild perfekt zur Metapher passt."
+            },
+            {
+              "index": 2,
+              "gesehen": "Eine gezeichnete Illustration zeigt einen frustrierten jungen Mann, der sich mit beiden Händen an den Kopf fasst, während von einem Laptop brennende Briefe und E-Mail-Umschläge auf ihn einströmen.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die gesprochenen Wörter beschreiben einen Nutzer, der durch Dutzende Spam-Mails verärgert ist; das Bild zeigt genau diese Situation als Illustration eines gestressten Menschen im E-Mail-Chaos.",
+              "erforderliches_bild": "Keines, das Bild passt als Illustration zur Erwähnung der Spam-Mails."
+            },
+            {
+              "index": 3,
+              "gesehen": "In der Bildmitte ist eine Informationskarte mit der Aufschrift anthropics/claude-code und Code-Metriken zu sehen, darüber der Text The fix.",
+              "note": 3,
+              "passt": false,
+              "grund": "Das Bild zeigt eine generische Repository-Infokarte von Claude Code, jedoch nicht die erwähnte Erweiterung cc-plugin-privacy oder deren Blockierfunktion.",
+              "erforderliches_bild": "Ein Screenshot der Software-Konfiguration oder des Code-Repositories, in dem das Plugin cc-plugin-privacy oder dessen Aktivierung zu sehen ist."
+            },
+            {
+              "index": 4,
+              "gesehen": "In dem Bild ist ein dunkler Terminal-Hintergrund mit abgeschnittenem Text und zwei leeren horizontalen Linien zu sehen.",
+              "note": 2,
+              "passt": false,
+              "grund": "Das Bild zeigt nur einen unvollständigen Terminal-Bildschirm ohne Versionsnummern oder den Befehl cc-plugin-privacy.",
+              "erforderliches_bild": "Ein Screenshot des Terminals, der die genannte Version v2.1.317 oder das Plugin-Update anzeigt."
+            },
+            {
+              "index": 6,
+              "gesehen": "Ein grünes Textfeld mit der Aufschrift IT'S ENABLED BY DEFAULT vor dunklem Hintergrund.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt genau den zitierten Spruch 'It's enabled by default' als hervorgehobenen Text, was direkt zur Narration passt.",
+              "erforderliches_bild": "Keine Änderung erforderlich."
+            },
+            {
+              "index": 7,
+              "gesehen": "Ein digitaler Bildschirm zeigt ein helles Kuvert-Symbol in einem grün leuchtenden Schutzschild, darunter ein Schieberegler in der Benutzeroberfläche.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die Benutzeroberfläche mit dem Schutzschild und dem Schieberegler visualisiert passend die Steuerung und Absicherung des E-Mail-Datenschutzes für Claude Code.",
+              "erforderliches_bild": "Ein Screenshot der Plugin-Verwaltung oder des Befehls /plugins in der Konsole."
+            },
+            {
+              "index": 8,
+              "gesehen": "Ein digital gemalter Mann mit Sonnenbrille und Lederjacke zeigt mit offener Hand nach vorne, während im Hintergrund ein sonnengewärmtes Stadtpanorama durch ein Fenster zu sehen ist.",
+              "note": 2,
+              "passt": false,
+              "grund": "Das Bild zeigt einen Mann in einer Lederjacke, der eine Hand ausstreckt, aber es gibt keinen Bezug zum Thema App-Updates, Fehlermeldungen oder dem Schutz von E-Mail-Adressen.",
+              "erforderliches_bild": "Ein Screenshot einer Software-Oberfläche, die ein Update anzeigt oder eine E-Mail-Schutzfunktion demonstriert."
+            }
+          ],
+          "befunde": [
+            "Einstellung 0: Bild passt nicht zum Sprechtext (3/10): Die Grafik ist lediglich eine generische, illustrierte Metapher für das Versenden von Daten und zeigt keinen konkreten Beweis oder Code bezüglich Claude Code oder dem Auslesen von E-Mail-Adressen.",
+            "Einstellung 3: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine generische Repository-Infokarte von Claude Code, jedoch nicht die erwähnte Erweiterung cc-plugin-privacy oder deren Blockierfunktion.",
+            "Einstellung 4: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt nur einen unvollständigen Terminal-Bildschirm ohne Versionsnummern oder den Befehl cc-plugin-privacy.",
+            "Einstellung 8: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt einen Mann in einer Lederjacke, der eine Hand ausstreckt, aber es gibt keinen Bezug zum Thema App-Updates, Fehlermeldungen oder dem Schutz von E-Mail-Adressen."
+          ],
+          "modelle": [
+            "gemini-3.5-flash-lite",
+            "gemini-3.5-flash-lite",
+            "gemini-3.5-flash-lite",
+            "gemini-3.5-flash-lite",
+            "gemini-3.5-flash-lite",
+            "gemini-3.5-flash-lite",
+            "gemini-3.5-flash-lite",
+            "gemini-3.5-flash-lite"
+          ],
+          "einstellungen": 9,
+          "ausgenommen": [
+            5
+          ],
+          "vorgeprueft": [],
+          "zitat_belegt": []
+        },
+        "bildbezug_pflicht": true,
+        "video_sha256": "3fd8760bd654e62c96db80d96276a27a3ae5341626e0f2b6944828907ed5ad8c",
+        "prompt_version": "2026-11-26.1"
+      },
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [],
+        "modell": "gemini-flash-lite-latest",
+        "zweitpruefer_modell": "openai/gpt-oss-120b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

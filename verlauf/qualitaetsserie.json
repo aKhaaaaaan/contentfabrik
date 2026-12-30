@@ -303887,6 +303887,1508 @@
         "zweitpruefer_modell": "openai/gpt-oss-120b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "52711228743.1:business-origin-stories",
+      "run_id": "52711228743",
+      "run_attempt": "1",
+      "kanal": "business-origin-stories",
+      "datum_utc": "2026-12-30T09:08:09.318799+00:00",
+      "ereignis": "workflow_dispatch",
+      "commit": "77734c12f923c0f32738661fc7538cfb92db2298",
+      "produktionsversion": "da40024a0eebcc9ab3dc7467d9431f758821236115c2b61385adb46439dbce74",
+      "videoformat": "short",
+      "thema": "Starbucks: the bean shop that sold no drinks",
+      "titel": [
+        "*STARBUCKS* SOLD BEANS,",
+        "NOT A SINGLE *DRINK*"
+      ],
+      "status": "gesendet",
+      "video_sha256": "295460822728866f7f5e56bc76f5d4bd9f29e6b326220eba7243303f41ea483d",
+      "video_gebaut": true,
+      "ki_story_note": 9,
+      "ki_video_note": null,
+      "prompt_version": "2026-11-26.1",
+      "sperrgruende": [
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Bewertung hook fehlt oder ist ungueltig",
+        "Video-bild_passt 2/10 unter 7/10",
+        "Video-Bewertung dynamik fehlt oder ist ungueltig",
+        "Video-Bewertung text fehlt oder ist ungueltig",
+        "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+        "Video-Bewertung tempo fehlt oder ist ungueltig",
+        "Video-Bewertung inhalt fehlt oder ist ungueltig",
+        "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+        "Video-Bewertung regeln fehlt oder ist ungueltig",
+        "Video-Bewertung story fehlt oder ist ungueltig",
+        "Einstellung 7: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt keine Investoren oder eine geschäftliche Beziehung zwischen Starbucks und Il Giornale, sondern nur eine abstrakte Farbkomposition.",
+        "Einstellung 8: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt keinerlei Bezug zum Kauf eines Unternehmens, zu Personen oder einem geschäftlichen Umfeld, sondern wirkt rein dekorativ und abstrakt.",
+        "Einstellung 9: Bild passt nicht zum Sprechtext (4/10): Die Abbildung zeigt ein generisches Treffen zweier Männer in einem Geschäft, was das Erzählen über die Namensgebung von Cafés nicht visuell erklärt oder belegt.",
+        "Einstellung 10: Bild passt nicht zum Sprechtext (5/10): Die gesprochenen Wörter erwähnen die weltgrößte Kaffeehauskette und bitten um Likes und Teilen, aber das Bild zeigt nur einen anonymen Barista beim Kochen von Kaffee ohne jeglichen Bezug zu den Handlungsaufforderungen oder der Kette.",
+        "Offenes Problem (schwer): Das Bild zeigt keine Investoren oder eine geschäftliche Beziehung zwischen Starbucks und Il Giornale, sondern nur eine abstrakte Farbkomposition. Korrektur: Ein historisches Foto oder eine Illustration von Howard Schultz im Gespräch mit den Starbucks-Gründern oder ein Dokument, das die Investition von Starbucks in Il Giornale darstellt.",
+        "Offenes Problem (schwer): Das Bild zeigt keinerlei Bezug zum Kauf eines Unternehmens, zu Personen oder einem geschäftlichen Umfeld, sondern wirkt rein dekorativ und abstrakt. Korrektur: Ein historisches Foto oder eine Illustration, die Howard Schultz zeigt oder den Moment der Übernahme von Starbucks durch seine Firma darstellt.",
+        "Offenes Problem (schwer): Die Abbildung zeigt ein generisches Treffen zweier Männer in einem Geschäft, was das Erzählen über die Namensgebung von Cafés nicht visuell erklärt oder belegt. Korrektur: Ein Bild, das die Umbenennung der Cafés oder das Branding von Il Giornale in Starbucks illustriert.",
+        "Offenes Problem (schwer): Die gesprochenen Wörter erwähnen die weltgrößte Kaffeehauskette und bitten um Likes und Teilen, aber das Bild zeigt nur einen anonymen Barista beim Kochen von Kaffee ohne jeglichen Bezug zu den Handlungsaufforderungen oder der Kette. Korrektur: Ein modernes Kaffeehaus oder eine Grafik, die das Wachstum von Starbucks darstellt."
+      ],
+      "einstellungen": 12,
+      "unterschiedliche_motive": 12,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "52711228743",
+        "kanal": "business-origin-stories",
+        "datum": "2026-12-30",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "bau_fortsetzen",
+            "skript_s": 0.0,
+            "bau_s": 397.7,
+            "pruefung_s": 62.8,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 3/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 2: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt einen fiktiven, modernen Mann in einem Café, nicht die drei Gründer im Jahr 1971 in Seattle.",
+              "Einstellung 4: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt lediglich eine Person, die spricht, ohne dass Howard Schultz identifizierbar wäre oder irgendein Bezug zur geschäftlichen Entscheidung über den Verkauf von gebrühtem Kaffee erkennbar wäre.",
+              "Einstellung 5: Bild passt nicht zum Sprechtext (4/10): Die Szene zeigt eine Person in einem Lagerraum, die weggehen könnte, aber es gibt keinen direkten visuellen Kontext, der die spezifische Erzählung über Starbucks-Gründer oder den geschäftlichen Abschied von Schultz darstellt.",
+              "Einstellung 6: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine generische, stilisierte Person in einem Café oder Laden, aber keinen Bezug zu Howard Schultz, Il Giornale oder der Gründung dieser Unternehmung.",
+              "Einstellung 7: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine Gruppe von Männern in Anzügen, die intensiv auf etwas schauen, was jedoch keine inhaltliche Verbindung zur Aussage über Investitionen in 'Il Giornale' oder die Firmengeschichte von Starbucks herstellt.",
+              "Einstellung 8: Bild passt nicht zum Sprechtext (4/10): The image shows two generic men shaking hands, which is a common depiction of a business deal or acquisition, but it does not contain any historical or identifying elements related to Howard Schultz or the 1987 acquisition of Starbucks.",
+              "Einstellung 9: Bild passt nicht zum Sprechtext (4/10): The image shows a group of men in suits, which is a generic representation of business, but it does not depict Howard Schultz, his cafés, or the process of his business acquiring the Starbucks name as described in the narration.",
+              "Einstellung 10: Bild passt nicht zum Sprechtext (4/10): Die Illustration zeigt eine allgemeine Szene in einem Café, die zwar zum Thema Kaffee passt, aber nicht die historische Entwicklung oder den Status von Starbucks als größter Kaffeekette illustriert, wie im Satz behauptet.",
+              "Offenes Problem (schwer): Das Bild zeigt einen fiktiven, modernen Mann in einem Café, nicht die drei Gründer im Jahr 1971 in Seattle. Korrektur: Historische Aufnahmen oder Illustrationen des ersten Starbucks-Ladens von 1971 mit den Gründern.",
+              "Offenes Problem (schwer): Das Bild zeigt lediglich eine Person, die spricht, ohne dass Howard Schultz identifizierbar wäre oder irgendein Bezug zur geschäftlichen Entscheidung über den Verkauf von gebrühtem Kaffee erkennbar wäre. Korrektur: Ein Foto von Howard Schultz aus dem Jahr 1982 oder ein Archivbild der damaligen Starbucks-Filiale, das die Arbeitssituation verdeutlicht.",
+              "Offenes Problem (schwer): Die Szene zeigt eine Person in einem Lagerraum, die weggehen könnte, aber es gibt keinen direkten visuellen Kontext, der die spezifische Erzählung über Starbucks-Gründer oder den geschäftlichen Abschied von Schultz darstellt. Korrektur: Eine Darstellung der Gründer in einem 1970er Jahre Starbucks-Laden oder eine Illustration, die Howard Schultz zeigt, wie er einen Laden verlässt.",
+              "Offenes Problem (schwer): Das Bild zeigt eine generische, stilisierte Person in einem Café oder Laden, aber keinen Bezug zu Howard Schultz, Il Giornale oder der Gründung dieser Unternehmung. Korrektur: Ein historisches Foto oder eine Darstellung von Howard Schultz in seinem ersten Il Giornale Café.",
+              "Offenes Problem (schwer): Das Bild zeigt eine Gruppe von Männern in Anzügen, die intensiv auf etwas schauen, was jedoch keine inhaltliche Verbindung zur Aussage über Investitionen in 'Il Giornale' oder die Firmengeschichte von Starbucks herstellt. Korrektur: Ein Bild, das symbolisch oder historisch den Moment der Investition von Starbucks in Il Giornale darstellt, etwa durch Dokumente oder eine bildliche Darstellung der Geschäftsbeziehung.",
+              "Offenes Problem (schwer): The image shows two generic men shaking hands, which is a common depiction of a business deal or acquisition, but it does not contain any historical or identifying elements related to Howard Schultz or the 1987 acquisition of Starbucks. Korrektur: A more relevant image would be an archival photograph of Howard Schultz during that era, or a visual representation of the Starbucks branding transition from the original store to the cafe model.",
+              "Offenes Problem (schwer): The image shows a group of men in suits, which is a generic representation of business, but it does not depict Howard Schultz, his cafés, or the process of his business acquiring the Starbucks name as described in the narration. Korrektur: An image showing Howard Schultz in front of an Il Giornale café or a visual representation of the transition where his café adopted the Starbucks branding.",
+              "Offenes Problem (schwer): Die Illustration zeigt eine allgemeine Szene in einem Café, die zwar zum Thema Kaffee passt, aber nicht die historische Entwicklung oder den Status von Starbucks als größter Kaffeekette illustriert, wie im Satz behauptet. Korrektur: Ein historisches Foto oder eine grafische Darstellung, die die Expansion oder die weltweite Verbreitung der Starbucks-Filialen zeigt."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 46.9,
+              "zeitmarken": 4.0,
+              "tempo": 1.5,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 0,
+              "stuecke_neu": 12,
+              "bilder_vereinfacht": 1,
+              "clips_und_stuecke": 181.4,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 12,
+                "motive": 11,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 52.1,
+              "gesamt": 397.3,
+              "videolaenge_s": 39.8,
+              "abschnitte_s": [
+                5.58,
+                6.19,
+                5.12,
+                3.94,
+                4.83,
+                5.86,
+                8.3
+              ],
+              "woerter": 103,
+              "clips": {
+                "witz": 0,
+                "archiv": 1
+              }
+            },
+            "kategorien": {
+              "bild_passt": 3
+            },
+            "probleme": [
+              {
+                "zeit": "00:05.58",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 1,
+                "einstellung": 2,
+                "gesprochen": "Its three founders opened in Seattle in 1971",
+                "fest": false,
+                "text": "Das Bild zeigt einen fiktiven, modernen Mann in einem Café, nicht die drei Gründer im Jahr 1971 in Seattle. Korrektur: Historische Aufnahmen oder Illustrationen des ersten Starbucks-Ladens von 1971 mit den Gründern."
+              },
+              {
+                "zeit": "00:11.77",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 2,
+                "einstellung": 4,
+                "gesprochen": "In 1982, they hired Howard Schultz, who pushed them to sell brewed coffee.",
+                "fest": false,
+                "text": "Das Bild zeigt lediglich eine Person, die spricht, ohne dass Howard Schultz identifizierbar wäre oder irgendein Bezug zur geschäftlichen Entscheidung über den Verkauf von gebrühtem Kaffee erkennbar wäre. Korrektur: Ein Foto von Howard Schultz aus dem Jahr 1982 oder ein Archivbild der damaligen Starbucks-Filiale, das die Arbeitssituation verdeutlicht."
+              },
+              {
+                "zeit": "00:16.89",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 5,
+                "gesprochen": "But the founders didn't want to stray far from beans, so Schultz left. He",
+                "fest": false,
+                "text": "Die Szene zeigt eine Person in einem Lagerraum, die weggehen könnte, aber es gibt keinen direkten visuellen Kontext, der die spezifische Erzählung über Starbucks-Gründer oder den geschäftlichen Abschied von Schultz darstellt. Korrektur: Eine Darstellung der Gründer in einem 1970er Jahre Starbucks-Laden oder eine Illustration, die Howard Schultz zeigt, wie er einen Laden verlässt."
+              },
+              {
+                "zeit": "00:20.83",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 6,
+                "gesprochen": "then started his own café, Il Giornale.",
+                "fest": false,
+                "text": "Das Bild zeigt eine generische, stilisierte Person in einem Café oder Laden, aber keinen Bezug zu Howard Schultz, Il Giornale oder der Gründung dieser Unternehmung. Korrektur: Ein historisches Foto oder eine Darstellung von Howard Schultz in seinem ersten Il Giornale Café."
+              },
+              {
+                "zeit": "00:22.88",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 7,
+                "gesprochen": "Its first investor? Starbucks itself.",
+                "fest": false,
+                "text": "Das Bild zeigt eine Gruppe von Männern in Anzügen, die intensiv auf etwas schauen, was jedoch keine inhaltliche Verbindung zur Aussage über Investitionen in 'Il Giornale' oder die Firmengeschichte von Starbucks herstellt. Korrektur: Ein Bild, das symbolisch oder historisch den Moment der Investition von Starbucks in Il Giornale darstellt, etwa durch Dokumente oder eine bildliche Darstellung der Geschäftsbeziehung."
+              },
+              {
+                "zeit": "00:25.65",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 8,
+                "gesprochen": "In 1987, he bought Starbucks.",
+                "fest": false,
+                "text": "The image shows two generic men shaking hands, which is a common depiction of a business deal or acquisition, but it does not contain any historical or identifying elements related to Howard Schultz or the 1987 acquisition of Starbucks. Korrektur: A more relevant image would be an archival photograph of Howard Schultz during that era, or a visual representation of the Starbucks branding transition from the original store to the cafe model."
+              },
+              {
+                "zeit": "00:28.34",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 9,
+                "gesprochen": "His cafés took its name.",
+                "fest": false,
+                "text": "The image shows a group of men in suits, which is a generic representation of business, but it does not depict Howard Schultz, his cafés, or the process of his business acquiring the Starbucks name as described in the narration. Korrektur: An image showing Howard Schultz in front of an Il Giornale café or a visual representation of the transition where his café adopted the Starbucks branding."
+              },
+              {
+                "zeit": "00:31.51",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 6,
+                "einstellung": 10,
+                "gesprochen": "That drinkless shop? Now the world's largest coffeehouse chain.",
+                "fest": false,
+                "text": "Die Illustration zeigt eine allgemeine Szene in einem Café, die zwar zum Thema Kaffee passt, aber nicht die historische Entwicklung oder den Status von Starbucks als größter Kaffeekette illustriert, wie im Satz behauptet. Korrektur: Ein historisches Foto oder eine grafische Darstellung, die die Expansion oder die weltweite Verbreitung der Starbucks-Filialen zeigt."
+              }
+            ],
+            "sekunden": 463.6,
+            "status": "geprueft"
+          },
+          {
+            "runde": 2,
+            "art": "korrektur",
+            "plan": {
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 1
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 2
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 3
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 4
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 5
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 6
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "offen": [],
+              "teile": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "schwerpunkt": "bild",
+              "prompt_version": "2026-11-26.1"
+            },
+            "skript_s": 2.7,
+            "bau_s": 509.9,
+            "pruefung_s": 43.0,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 3/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 5: Bild passt nicht zum Sprechtext (4/10): Das Bild zeigt einen eleganten Mann mit Kaffeetasse, jedoch keinen abgetrennten oder weggehenden Howard Schultz im Kontext der Gründer.",
+              "Einstellung 7: Bild passt nicht zum Sprechtext (5/10): Das Bild zeigt einen Mann in einem Café mit Kaffeetasse, was zwar thematisch zu Kaffee passt, aber die spezifische Szene der Investition von Starbucks in Il Giornale wird nicht dargestellt.",
+              "Einstellung 8: Bild passt nicht zum Sprechtext (3/10): Die Szene zeigt zwei geschäftstüchtig wirkende Männer beim Händedruck, was die geschäftliche Übernahme von Starbucks durch Howard Schultz symbolisieren soll. Da es sich jedoch um abstrakte, generierte Personen handelt und der spezifische historische Kauf von 1987 nicht direkt darstellbar ist, reicht",
+              "Einstellung 9: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt einen Kellner mit Kaffee und einer Tür, aber die spezifische Handlung, dass Howard Schultz die Cafés umbenannte, wird nicht direkt dargestellt.",
+              "Einstellung 10: Bild passt nicht zum Sprechtext (5/10): Die gesprochenen Wörter erwähnen die weltgrößte Kaffeehauskette und bitten um Likes und Teilen, aber das Bild zeigt nur einen anonymen Barista beim Kochen von Kaffee ohne jeglichen Bezug zu den Handlungsaufforderungen oder der Kette.",
+              "Offenes Problem (schwer): Das Bild zeigt einen eleganten Mann mit Kaffeetasse, jedoch keinen abgetrennten oder weggehenden Howard Schultz im Kontext der Gründer. Korrektur: Eine historische Illustration oder Darstellung von Howard Schultz, wie er im Jahr 1982 geht.",
+              "Offenes Problem (schwer): Das Bild zeigt einen Mann in einem Café mit Kaffeetasse, was zwar thematisch zu Kaffee passt, aber die spezifische Szene der Investition von Starbucks in Il Giornale wird nicht dargestellt. Korrektur: Eine historische Darstellung oder inszenierte Szene, in der Vertreter von Starbucks Geld oder Dokumente an den Gründer von Il Giornale übergeben.",
+              "Offenes Problem (schwer): Die Szene zeigt zwei geschäftstüchtig wirkende Männer beim Händedruck, was die geschäftliche Übernahme von Starbucks durch Howard Schultz symbolisieren soll. Da es sich jedoch um abstrakte, generierte Personen handelt und der spezifische historische Kauf von 1987 nicht direkt darstellbar ist, reicht der bloße Handschranken- oder Geschäftsübergangszusammenhang hier nicht für eine direkt nützliche historische Visualisierung aus. Korrektur: Eine historische Illustration oder Darstellung des Jahres 1987, die Howard Schultz beim Unterzeichnen von Verträgen oder beim Übernehmen eines frühen Starbucks-Ladens zeigt.",
+              "Offenes Problem (schwer): Das Bild zeigt einen Kellner mit Kaffee und einer Tür, aber die spezifische Handlung, dass Howard Schultz die Cafés umbenannte, wird nicht direkt dargestellt. Korrektur: Ein historisches Bild eines Cafés mit dem umbenannten Starbucks-Schild oder Howard Schultz in einem Café.",
+              "Offenes Problem (schwer): Die gesprochenen Wörter erwähnen die weltgrößte Kaffeehauskette und bitten um Likes und Teilen, aber das Bild zeigt nur einen anonymen Barista beim Kochen von Kaffee ohne jeglichen Bezug zu den Handlungsaufforderungen oder der Kette. Korrektur: Ein modernes Kaffeehaus oder eine Grafik, die das Wachstum von Starbucks darstellt."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 47.6,
+              "zeitmarken": 3.8,
+              "tempo": 1.5,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 2,
+              "stuecke_neu": 10,
+              "bilder_vereinfacht": 3,
+              "clips_und_stuecke": 353.1,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 12,
+                "motive": 11,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 57.3,
+              "gesamt": 508.9,
+              "videolaenge_s": 39.8,
+              "abschnitte_s": [
+                5.58,
+                6.19,
+                5.12,
+                3.94,
+                4.83,
+                5.86,
+                8.3
+              ],
+              "woerter": 103,
+              "clips": {
+                "witz": 2,
+                "archiv": 1
+              }
+            },
+            "kategorien": {
+              "bild_passt": 3
+            },
+            "probleme": [
+              {
+                "zeit": "00:16.89",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 5,
+                "gesprochen": "But the founders didn't want to stray far from beans, so Schultz left. He",
+                "fest": false,
+                "text": "Das Bild zeigt einen eleganten Mann mit Kaffeetasse, jedoch keinen abgetrennten oder weggehenden Howard Schultz im Kontext der Gründer. Korrektur: Eine historische Illustration oder Darstellung von Howard Schultz, wie er im Jahr 1982 geht."
+              },
+              {
+                "zeit": "00:22.88",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 7,
+                "gesprochen": "Its first investor? Starbucks itself.",
+                "fest": false,
+                "text": "Das Bild zeigt einen Mann in einem Café mit Kaffeetasse, was zwar thematisch zu Kaffee passt, aber die spezifische Szene der Investition von Starbucks in Il Giornale wird nicht dargestellt. Korrektur: Eine historische Darstellung oder inszenierte Szene, in der Vertreter von Starbucks Geld oder Dokumente an den Gründer von Il Giornale übergeben."
+              },
+              {
+                "zeit": "00:25.65",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 8,
+                "gesprochen": "In 1987, he bought Starbucks.",
+                "fest": false,
+                "text": "Die Szene zeigt zwei geschäftstüchtig wirkende Männer beim Händedruck, was die geschäftliche Übernahme von Starbucks durch Howard Schultz symbolisieren soll. Da es sich jedoch um abstrakte, generierte Personen handelt und der spezifische historische Kauf von 1987 nicht direkt darstellbar ist, reicht der bloße Handschranken- oder Geschäftsübergangszusammenhang hier nicht für eine direkt nützliche historische Visualisierung aus. Korrektur: Eine historische Illustration oder Darstellung des Jahres 1987, die Howard Schultz beim Unterzeichnen von Verträgen oder beim Übernehmen eines frühen Starbucks-Ladens zeigt."
+              },
+              {
+                "zeit": "00:28.34",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 9,
+                "gesprochen": "His cafés took its name.",
+                "fest": false,
+                "text": "Das Bild zeigt einen Kellner mit Kaffee und einer Tür, aber die spezifische Handlung, dass Howard Schultz die Cafés umbenannte, wird nicht direkt dargestellt. Korrektur: Ein historisches Bild eines Cafés mit dem umbenannten Starbucks-Schild oder Howard Schultz in einem Café."
+              },
+              {
+                "zeit": "00:31.51",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 6,
+                "einstellung": 10,
+                "gesprochen": "That drinkless shop? Now the world's largest coffeehouse chain.",
+                "fest": false,
+                "text": "Die gesprochenen Wörter erwähnen die weltgrößte Kaffeehauskette und bitten um Likes und Teilen, aber das Bild zeigt nur einen anonymen Barista beim Kochen von Kaffee ohne jeglichen Bezug zu den Handlungsaufforderungen oder der Kette. Korrektur: Ein modernes Kaffeehaus oder eine Grafik, die das Wachstum von Starbucks darstellt."
+              }
+            ],
+            "sekunden": 557.8,
+            "status": "geprueft",
+            "lernergebnis": {
+              "id": "52711228743-2",
+              "datum": "2026-12-30",
+              "vorher": null,
+              "nachher": null,
+              "vorher_gesperrt": true,
+              "nachher_gesperrt": true,
+              "sekunden": 557.8,
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 1
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 2
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 3
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 4
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 5
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 6
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "schwerpunkt": "bild",
+              "kategorien_vorher": {
+                "bild_passt": 3
+              },
+              "kategorien_nachher": {
+                "bild_passt": 3
+              },
+              "auswertbar": false,
+              "prompt_version": "2026-11-26.1",
+              "verbessert": false
+            }
+          },
+          {
+            "runde": 3,
+            "art": "korrektur",
+            "plan": {
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 3
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 4
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 5
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 6
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "offen": [],
+              "teile": [
+                3,
+                4,
+                5
+              ],
+              "schwerpunkt": "bild",
+              "prompt_version": "2026-11-26.1"
+            },
+            "skript_s": 6.5,
+            "bau_s": 466.1,
+            "pruefung_s": 19.4,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 7: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt keine Investoren oder eine geschäftliche Beziehung zwischen Starbucks und Il Giornale, sondern nur eine abstrakte Farbkomposition.",
+              "Einstellung 8: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt keinerlei Bezug zum Kauf eines Unternehmens, zu Personen oder einem geschäftlichen Umfeld, sondern wirkt rein dekorativ und abstrakt.",
+              "Einstellung 9: Bild passt nicht zum Sprechtext (4/10): Die Abbildung zeigt ein generisches Treffen zweier Männer in einem Geschäft, was das Erzählen über die Namensgebung von Cafés nicht visuell erklärt oder belegt.",
+              "Einstellung 10: Bild passt nicht zum Sprechtext (5/10): Die gesprochenen Wörter erwähnen die weltgrößte Kaffeehauskette und bitten um Likes und Teilen, aber das Bild zeigt nur einen anonymen Barista beim Kochen von Kaffee ohne jeglichen Bezug zu den Handlungsaufforderungen oder der Kette.",
+              "Offenes Problem (schwer): Das Bild zeigt keine Investoren oder eine geschäftliche Beziehung zwischen Starbucks und Il Giornale, sondern nur eine abstrakte Farbkomposition. Korrektur: Ein historisches Foto oder eine Illustration von Howard Schultz im Gespräch mit den Starbucks-Gründern oder ein Dokument, das die Investition von Starbucks in Il Giornale darstellt.",
+              "Offenes Problem (schwer): Das Bild zeigt keinerlei Bezug zum Kauf eines Unternehmens, zu Personen oder einem geschäftlichen Umfeld, sondern wirkt rein dekorativ und abstrakt. Korrektur: Ein historisches Foto oder eine Illustration, die Howard Schultz zeigt oder den Moment der Übernahme von Starbucks durch seine Firma darstellt.",
+              "Offenes Problem (schwer): Die Abbildung zeigt ein generisches Treffen zweier Männer in einem Geschäft, was das Erzählen über die Namensgebung von Cafés nicht visuell erklärt oder belegt. Korrektur: Ein Bild, das die Umbenennung der Cafés oder das Branding von Il Giornale in Starbucks illustriert.",
+              "Offenes Problem (schwer): Die gesprochenen Wörter erwähnen die weltgrößte Kaffeehauskette und bitten um Likes und Teilen, aber das Bild zeigt nur einen anonymen Barista beim Kochen von Kaffee ohne jeglichen Bezug zu den Handlungsaufforderungen oder der Kette. Korrektur: Ein modernes Kaffeehaus oder eine Grafik, die das Wachstum von Starbucks darstellt."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 46.2,
+              "zeitmarken": 4.3,
+              "tempo": 1.5,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 5,
+              "stuecke_neu": 7,
+              "bilder_vereinfacht": 1,
+              "clips_und_stuecke": 312.3,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 12,
+                "motive": 12,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 61.1,
+              "gesamt": 465.2,
+              "videolaenge_s": 39.8,
+              "abschnitte_s": [
+                5.58,
+                6.19,
+                5.12,
+                3.94,
+                4.83,
+                5.86,
+                8.3
+              ],
+              "woerter": 103,
+              "clips": {
+                "witz": 4,
+                "archiv": 1
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:22.88",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 7,
+                "gesprochen": "Its first investor? Starbucks itself.",
+                "fest": false,
+                "text": "Das Bild zeigt keine Investoren oder eine geschäftliche Beziehung zwischen Starbucks und Il Giornale, sondern nur eine abstrakte Farbkomposition. Korrektur: Ein historisches Foto oder eine Illustration von Howard Schultz im Gespräch mit den Starbucks-Gründern oder ein Dokument, das die Investition von Starbucks in Il Giornale darstellt."
+              },
+              {
+                "zeit": "00:25.65",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 8,
+                "gesprochen": "In 1987, he bought Starbucks.",
+                "fest": false,
+                "text": "Das Bild zeigt keinerlei Bezug zum Kauf eines Unternehmens, zu Personen oder einem geschäftlichen Umfeld, sondern wirkt rein dekorativ und abstrakt. Korrektur: Ein historisches Foto oder eine Illustration, die Howard Schultz zeigt oder den Moment der Übernahme von Starbucks durch seine Firma darstellt."
+              },
+              {
+                "zeit": "00:28.34",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 9,
+                "gesprochen": "His cafés took its name.",
+                "fest": false,
+                "text": "Die Abbildung zeigt ein generisches Treffen zweier Männer in einem Geschäft, was das Erzählen über die Namensgebung von Cafés nicht visuell erklärt oder belegt. Korrektur: Ein Bild, das die Umbenennung der Cafés oder das Branding von Il Giornale in Starbucks illustriert."
+              },
+              {
+                "zeit": "00:31.51",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 6,
+                "einstellung": 10,
+                "gesprochen": "That drinkless shop? Now the world's largest coffeehouse chain.",
+                "fest": false,
+                "text": "Die gesprochenen Wörter erwähnen die weltgrößte Kaffeehauskette und bitten um Likes und Teilen, aber das Bild zeigt nur einen anonymen Barista beim Kochen von Kaffee ohne jeglichen Bezug zu den Handlungsaufforderungen oder der Kette. Korrektur: Ein modernes Kaffeehaus oder eine Grafik, die das Wachstum von Starbucks darstellt."
+              }
+            ],
+            "sekunden": 494.4,
+            "status": "geprueft",
+            "lernergebnis": {
+              "id": "52711228743-3",
+              "datum": "2026-12-30",
+              "vorher": null,
+              "nachher": null,
+              "vorher_gesperrt": true,
+              "nachher_gesperrt": true,
+              "sekunden": 494.4,
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 3
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 4
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 5
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 6
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "schwerpunkt": "bild",
+              "kategorien_vorher": {
+                "bild_passt": 3
+              },
+              "kategorien_nachher": {
+                "bild_passt": 2
+              },
+              "auswertbar": false,
+              "prompt_version": "2026-11-26.1",
+              "verbessert": false
+            }
+          },
+          {
+            "runde": 4,
+            "art": "korrektur",
+            "status": "korrekturgrenze",
+            "sekunden": 0.0
+          }
+        ],
+        "status": "gesendet",
+        "thema_eingabe": "Starbucks",
+        "grund": "",
+        "sekunden": 1607.2,
+        "upload_titel": "STARBUCKS SOLD BEANS, NOT A SINGLE DRINK"
+      },
+      "ki_pruefung": {
+        "note": null,
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "staerken": [],
+        "probleme": [
+          {
+            "zeit": "00:22.88",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 4,
+            "einstellung": 7,
+            "gesprochen": "Its first investor? Starbucks itself.",
+            "fest": false,
+            "text": "Das Bild zeigt keine Investoren oder eine geschäftliche Beziehung zwischen Starbucks und Il Giornale, sondern nur eine abstrakte Farbkomposition. Korrektur: Ein historisches Foto oder eine Illustration von Howard Schultz im Gespräch mit den Starbucks-Gründern oder ein Dokument, das die Investition von Starbucks in Il Giornale darstellt."
+          },
+          {
+            "zeit": "00:25.65",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 5,
+            "einstellung": 8,
+            "gesprochen": "In 1987, he bought Starbucks.",
+            "fest": false,
+            "text": "Das Bild zeigt keinerlei Bezug zum Kauf eines Unternehmens, zu Personen oder einem geschäftlichen Umfeld, sondern wirkt rein dekorativ und abstrakt. Korrektur: Ein historisches Foto oder eine Illustration, die Howard Schultz zeigt oder den Moment der Übernahme von Starbucks durch seine Firma darstellt."
+          },
+          {
+            "zeit": "00:28.34",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 5,
+            "einstellung": 9,
+            "gesprochen": "His cafés took its name.",
+            "fest": false,
+            "text": "Die Abbildung zeigt ein generisches Treffen zweier Männer in einem Geschäft, was das Erzählen über die Namensgebung von Cafés nicht visuell erklärt oder belegt. Korrektur: Ein Bild, das die Umbenennung der Cafés oder das Branding von Il Giornale in Starbucks illustriert."
+          },
+          {
+            "zeit": "00:31.51",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 6,
+            "einstellung": 10,
+            "gesprochen": "That drinkless shop? Now the world's largest coffeehouse chain.",
+            "fest": false,
+            "text": "Die gesprochenen Wörter erwähnen die weltgrößte Kaffeehauskette und bitten um Likes und Teilen, aber das Bild zeigt nur einen anonymen Barista beim Kochen von Kaffee ohne jeglichen Bezug zu den Handlungsaufforderungen oder der Kette. Korrektur: Ein modernes Kaffeehaus oder eine Grafik, die das Wachstum von Starbucks darstellt."
+          }
+        ],
+        "fazit": "Bild-Text-Pruefung nicht bestanden",
+        "technik": {
+          "dauer_s": 39.8,
+          "fps": 30.0,
+          "lufs": -11.1,
+          "befunde": []
+        },
+        "audio_pruefung": {
+          "ok": true,
+          "befunde": [],
+          "treffer": [
+            {
+              "von_s": 35.2,
+              "bis_s": 36.68,
+              "text": "like share and save this video",
+              "mittlere_wortwahrscheinlichkeit": 0.949
+            }
+          ],
+          "fenster": [
+            {
+              "name": "schluss",
+              "von_s": 19.799999999999997,
+              "bis_s": 40.3,
+              "erkannt": true
+            }
+          ],
+          "roh": {
+            "woerter": [
+              {
+                "w": "Starbucks",
+                "s": 0.0,
+                "e": 0.28,
+                "p": 0.8554621338844299
+              },
+              {
+                "w": "spent",
+                "s": 0.28,
+                "e": 0.58,
+                "p": 0.9856343865394592
+              },
+              {
+                "w": "its",
+                "s": 0.58,
+                "e": 0.78,
+                "p": 0.8854396343231201
+              },
+              {
+                "w": "first",
+                "s": 0.78,
+                "e": 0.94,
+                "p": 0.9902093410491943
+              },
+              {
+                "w": "decade",
+                "s": 0.94,
+                "e": 1.2,
+                "p": 0.9881198406219482
+              },
+              {
+                "w": "selling",
+                "s": 1.2,
+                "e": 1.84,
+                "p": 0.9779744148254395
+              },
+              {
+                "w": "no",
+                "s": 1.84,
+                "e": 2.12,
+                "p": 0.9843085408210754
+              },
+              {
+                "w": "drinks.",
+                "s": 2.12,
+                "e": 2.36,
+                "p": 0.990013837814331
+              },
+              {
+                "w": "So",
+                "s": 3.5,
+                "e": 3.78,
+                "p": 0.9688018560409546
+              },
+              {
+                "w": "who",
+                "s": 3.78,
+                "e": 3.92,
+                "p": 0.6616083979606628
+              },
+              {
+                "w": "walked",
+                "s": 3.92,
+                "e": 4.1,
+                "p": 0.9962322115898132
+              },
+              {
+                "w": "out",
+                "s": 4.1,
+                "e": 4.28,
+                "p": 0.986929178237915
+              },
+              {
+                "w": "over",
+                "s": 4.28,
+                "e": 4.64,
+                "p": 0.9888315200805664
+              },
+              {
+                "w": "that?",
+                "s": 4.64,
+                "e": 4.88,
+                "p": 0.9950064420700073
+              },
+              {
+                "w": "Its",
+                "s": 5.84,
+                "e": 6.0,
+                "p": 0.7155238389968872
+              },
+              {
+                "w": "three",
+                "s": 6.0,
+                "e": 6.2,
+                "p": 0.9615316390991211
+              },
+              {
+                "w": "founders",
+                "s": 6.2,
+                "e": 6.56,
+                "p": 0.969154953956604
+              },
+              {
+                "w": "opened",
+                "s": 6.56,
+                "e": 7.02,
+                "p": 0.9899585843086243
+              },
+              {
+                "w": "in",
+                "s": 7.02,
+                "e": 7.3,
+                "p": 0.9966756105422974
+              },
+              {
+                "w": "Seattle",
+                "s": 7.3,
+                "e": 7.62,
+                "p": 0.9934086799621582
+              },
+              {
+                "w": "in",
+                "s": 7.62,
+                "e": 7.96,
+                "p": 0.9767962694168091
+              },
+              {
+                "w": "1971",
+                "s": 7.96,
+                "e": 8.52,
+                "p": 0.9922192096710205
+              },
+              {
+                "w": "to",
+                "s": 8.52,
+                "e": 9.84,
+                "p": 0.9231183528900146
+              },
+              {
+                "w": "sell",
+                "s": 9.84,
+                "e": 10.04,
+                "p": 0.9973172545433044
+              },
+              {
+                "w": "beans",
+                "s": 10.04,
+                "e": 10.32,
+                "p": 0.9964630007743835
+              },
+              {
+                "w": "and",
+                "s": 10.32,
+                "e": 10.76,
+                "p": 0.9927768707275391
+              },
+              {
+                "w": "coffee",
+                "s": 10.76,
+                "e": 11.0,
+                "p": 0.9977256655693054
+              },
+              {
+                "w": "equipment.",
+                "s": 11.0,
+                "e": 11.36,
+                "p": 0.9989508390426636
+              },
+              {
+                "w": "In",
+                "s": 12.08,
+                "e": 12.16,
+                "p": 0.9946432113647461
+              },
+              {
+                "w": "1982,",
+                "s": 12.16,
+                "e": 13.02,
+                "p": 0.9866622090339661
+              },
+              {
+                "w": "they",
+                "s": 13.68,
+                "e": 13.84,
+                "p": 0.9959856867790222
+              },
+              {
+                "w": "hired",
+                "s": 13.84,
+                "e": 14.14,
+                "p": 0.9955911636352539
+              },
+              {
+                "w": "Howard",
+                "s": 14.14,
+                "e": 14.36,
+                "p": 0.9746450185775757
+              },
+              {
+                "w": "Schultz,",
+                "s": 14.36,
+                "e": 14.66,
+                "p": 0.5245307087898254
+              },
+              {
+                "w": "who",
+                "s": 15.08,
+                "e": 15.22,
+                "p": 0.9955641031265259
+              },
+              {
+                "w": "pushed",
+                "s": 15.22,
+                "e": 15.38,
+                "p": 0.9925695061683655
+              },
+              {
+                "w": "them",
+                "s": 15.38,
+                "e": 15.58,
+                "p": 0.99189692735672
+              },
+              {
+                "w": "to",
+                "s": 15.58,
+                "e": 15.68,
+                "p": 0.9972561001777649
+              },
+              {
+                "w": "sell",
+                "s": 15.68,
+                "e": 15.9,
+                "p": 0.9987310767173767
+              },
+              {
+                "w": "brewed",
+                "s": 15.9,
+                "e": 16.12,
+                "p": 0.8813782334327698
+              },
+              {
+                "w": "coffee.",
+                "s": 16.12,
+                "e": 16.5,
+                "p": 0.9972358345985413
+              },
+              {
+                "w": "But",
+                "s": 17.28,
+                "e": 17.46,
+                "p": 0.9861766695976257
+              },
+              {
+                "w": "the",
+                "s": 17.46,
+                "e": 17.52,
+                "p": 0.9909343123435974
+              },
+              {
+                "w": "founders",
+                "s": 17.52,
+                "e": 17.8,
+                "p": 0.9935164451599121
+              },
+              {
+                "w": "didn't",
+                "s": 17.8,
+                "e": 18.26,
+                "p": 0.9930166006088257
+              },
+              {
+                "w": "want",
+                "s": 18.26,
+                "e": 18.36,
+                "p": 0.9643905162811279
+              },
+              {
+                "w": "to",
+                "s": 18.36,
+                "e": 18.44,
+                "p": 0.9202041625976562
+              },
+              {
+                "w": "stray",
+                "s": 18.44,
+                "e": 18.64,
+                "p": 0.9938340187072754
+              },
+              {
+                "w": "far",
+                "s": 18.64,
+                "e": 18.9,
+                "p": 0.9282597303390503
+              },
+              {
+                "w": "from",
+                "s": 18.9,
+                "e": 19.12,
+                "p": 0.9979508519172668
+              },
+              {
+                "w": "beans,",
+                "s": 19.12,
+                "e": 19.28,
+                "p": 0.9934694766998291
+              },
+              {
+                "w": "so",
+                "s": 19.76,
+                "e": 19.9,
+                "p": 0.9970420002937317
+              },
+              {
+                "w": "Schultz",
+                "s": 19.9,
+                "e": 20.06,
+                "p": 0.914349377155304
+              },
+              {
+                "w": "left",
+                "s": 20.06,
+                "e": 20.38,
+                "p": 0.9945749044418335
+              },
+              {
+                "w": "and",
+                "s": 20.38,
+                "e": 20.86,
+                "p": 0.2649748623371124
+              },
+              {
+                "w": "then",
+                "s": 20.86,
+                "e": 20.94,
+                "p": 0.8425300121307373
+              },
+              {
+                "w": "started",
+                "s": 20.94,
+                "e": 21.12,
+                "p": 0.9938240051269531
+              },
+              {
+                "w": "his",
+                "s": 21.12,
+                "e": 21.3,
+                "p": 0.9929940104484558
+              },
+              {
+                "w": "own",
+                "s": 21.3,
+                "e": 21.38,
+                "p": 0.995299220085144
+              },
+              {
+                "w": "cafe,",
+                "s": 21.38,
+                "e": 21.56,
+                "p": 0.5826389193534851
+              },
+              {
+                "w": "Il",
+                "s": 21.96,
+                "e": 22.06,
+                "p": 0.608866274356842
+              },
+              {
+                "w": "Giornil.",
+                "s": 22.06,
+                "e": 22.44,
+                "p": 0.44889990488688153
+              },
+              {
+                "w": "Its",
+                "s": 23.24,
+                "e": 23.38,
+                "p": 0.7883890271186829
+              },
+              {
+                "w": "first",
+                "s": 23.38,
+                "e": 23.62,
+                "p": 0.9975371360778809
+              },
+              {
+                "w": "investor,",
+                "s": 23.62,
+                "e": 24.12,
+                "p": 0.645645022392273
+              },
+              {
+                "w": "Starbucks",
+                "s": 24.74,
+                "e": 24.94,
+                "p": 0.672372043132782
+              },
+              {
+                "w": "itself.",
+                "s": 24.94,
+                "e": 25.24,
+                "p": 0.9383680820465088
+              },
+              {
+                "w": "In",
+                "s": 25.92,
+                "e": 26.08,
+                "p": 0.9939168095588684
+              },
+              {
+                "w": "1987,",
+                "s": 26.08,
+                "e": 26.48,
+                "p": 0.9979242086410522
+              },
+              {
+                "w": "he",
+                "s": 27.62,
+                "e": 27.8,
+                "p": 0.9912990927696228
+              },
+              {
+                "w": "bought",
+                "s": 27.8,
+                "e": 27.98,
+                "p": 0.9752570390701294
+              },
+              {
+                "w": "Starbucks.",
+                "s": 27.98,
+                "e": 28.32,
+                "p": 0.9922086000442505
+              },
+              {
+                "w": "Starbucks.",
+                "s": 28.32,
+                "e": 28.48,
+                "p": 0.7304606437683105
+              },
+              {
+                "w": "His",
+                "s": 29.52,
+                "e": 29.58,
+                "p": 0.9593192338943481
+              },
+              {
+                "w": "cafes",
+                "s": 29.58,
+                "e": 29.8,
+                "p": 0.8016835451126099
+              },
+              {
+                "w": "took",
+                "s": 29.8,
+                "e": 30.4,
+                "p": 0.9827700853347778
+              },
+              {
+                "w": "its",
+                "s": 30.4,
+                "e": 30.58,
+                "p": 0.9011926651000977
+              },
+              {
+                "w": "name.",
+                "s": 30.58,
+                "e": 30.82,
+                "p": 0.9934023022651672
+              },
+              {
+                "w": "Their",
+                "s": 31.56,
+                "e": 31.6,
+                "p": 0.6850186586380005
+              },
+              {
+                "w": "drinkless",
+                "s": 31.6,
+                "e": 31.94,
+                "p": 0.9391262829303741
+              },
+              {
+                "w": "shop,",
+                "s": 31.94,
+                "e": 32.16,
+                "p": 0.9972838163375854
+              },
+              {
+                "w": "now",
+                "s": 32.5,
+                "e": 32.72,
+                "p": 0.9129429459571838
+              },
+              {
+                "w": "the",
+                "s": 32.72,
+                "e": 32.9,
+                "p": 0.9786188006401062
+              },
+              {
+                "w": "world's",
+                "s": 32.9,
+                "e": 33.24,
+                "p": 0.9856693148612976
+              },
+              {
+                "w": "largest",
+                "s": 33.24,
+                "e": 33.66,
+                "p": 0.9957761168479919
+              },
+              {
+                "w": "coffee",
+                "s": 33.66,
+                "e": 33.9,
+                "p": 0.9825775027275085
+              },
+              {
+                "w": "house",
+                "s": 33.9,
+                "e": 34.16,
+                "p": 0.6190535426139832
+              },
+              {
+                "w": "chain.",
+                "s": 34.16,
+                "e": 34.44,
+                "p": 0.9929664134979248
+              },
+              {
+                "w": "Be",
+                "s": 34.86,
+                "e": 34.9,
+                "p": 0.9931038022041321
+              },
+              {
+                "w": "sure",
+                "s": 34.9,
+                "e": 35.08,
+                "p": 0.9987862706184387
+              },
+              {
+                "w": "to",
+                "s": 35.08,
+                "e": 35.2,
+                "p": 0.9936143755912781
+              },
+              {
+                "w": "like,",
+                "s": 35.2,
+                "e": 35.4,
+                "p": 0.962313175201416
+              },
+              {
+                "w": "share",
+                "s": 35.56,
+                "e": 35.78,
+                "p": 0.9984546899795532
+              },
+              {
+                "w": "and",
+                "s": 35.78,
+                "e": 36.02,
+                "p": 0.7687340974807739
+              },
+              {
+                "w": "save",
+                "s": 36.02,
+                "e": 36.22,
+                "p": 0.9843765497207642
+              },
+              {
+                "w": "this",
+                "s": 36.22,
+                "e": 36.42,
+                "p": 0.9827420115470886
+              },
+              {
+                "w": "video.",
+                "s": 36.42,
+                "e": 36.68,
+                "p": 0.9972136616706848
+              },
+              {
+                "w": "Which",
+                "s": 37.1,
+                "e": 37.14,
+                "p": 0.9809226393699646
+              },
+              {
+                "w": "company",
+                "s": 37.14,
+                "e": 37.44,
+                "p": 0.9891768097877502
+              },
+              {
+                "w": "next?",
+                "s": 37.44,
+                "e": 37.78,
+                "p": 0.9416179656982422
+              },
+              {
+                "w": "Comment",
+                "s": 38.3,
+                "e": 38.44,
+                "p": 0.9929196238517761
+              },
+              {
+                "w": "and",
+                "s": 38.44,
+                "e": 38.72,
+                "p": 0.988567590713501
+              },
+              {
+                "w": "follow",
+                "s": 38.72,
+                "e": 38.96,
+                "p": 0.9922329187393188
+              },
+              {
+                "w": "for",
+                "s": 38.96,
+                "e": 39.24,
+                "p": 0.9576928615570068
+              },
+              {
+                "w": "more.",
+                "s": 39.24,
+                "e": 39.42,
+                "p": 0.9986488223075867
+              }
+            ],
+            "dauer_s": 39.808,
+            "sprache": "en"
+          },
+          "roh_key": "3b520616ace4b7d105e4a9cd39a7b6ead888b346f6c1c61d2d9f7ca5c8037415",
+          "wiederverwendet": false,
+          "bibliothek_version": "1.2.1",
+          "erkennungsmodell": "base.en",
+          "einzelpruefungen": [
+            {
+              "modell": "base.en",
+              "ok": true,
+              "befunde": []
+            }
+          ],
+          "version": 1,
+          "video_sha256": "295460822728866f7f5e56bc76f5d4bd9f29e6b326220eba7243303f41ea483d",
+          "einstellungen": {
+            "modell": "base.en",
+            "device": "cpu",
+            "compute_type": "int8",
+            "language": "en",
+            "word_timestamps": true,
+            "vad_filter": true,
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "beam_size": 5
+          },
+          "videoformat": "short",
+          "dauer_s": 39.8,
+          "methode": "Unveraendertes ASR-Rohtranskript der fertigen MP4; keine Skriptangleichung"
+        },
+        "bildpruefung": {
+          "befunde": [],
+          "einstellungen": 12,
+          "motive": 12,
+          "motive_min": 8
+        },
+        "bildbezug": {
+          "version": "2026-10-15.1",
+          "video_sha256": "295460822728866f7f5e56bc76f5d4bd9f29e6b326220eba7243303f41ea483d",
+          "videoformat": "short",
+          "ok": false,
+          "pruefung": [
+            {
+              "index": 0,
+              "gesehen": "Ein illustriertes Bild von Kaffeebohnen, die aus einer Schaufel in eine Holzkiste geschüttet werden, mit Waagen und Kaffeemühlen im Hintergrund.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild illustriert den Verkauf von Kaffeebohnen und Zubehör, was die erzählte Historie von Starbucks als reiner Bohnen- und Ausrüstungsladen passend untermalt.",
+              "erforderliches_bild": "Keines erforderlich."
+            },
+            {
+              "index": 1,
+              "gesehen": "Drei Männer in einer rustikalen Ladenumgebung, die Kaffeebohnen abfüllen und verarbeiten.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die Abbildung zeigt die drei Gründer von Starbucks in ihrer ursprünglichen Umgebung, wie sie Kaffee verarbeiten und verpacken, was den historischen Kontext der Gründung und die Art des ursprünglichen Geschäfts (Verkauf von Bohnen und Ausrüstung) illustriert.",
+              "erforderliches_bild": "Nicht erforderlich."
+            },
+            {
+              "index": 6,
+              "gesehen": "Ein junger Mann steht in einem Café an einer Bar mit Espressomaschine und hält eine Kaffeetasse in der Hand.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die Szene zeigt einen Mann in einem Café, was sehr gut zu der Erwähnung der Eröffnung eines eigenen Cafés passt.",
+              "erforderliches_bild": "Ein Mann in einem Café"
+            },
+            {
+              "index": 7,
+              "gesehen": "Ein abstrakter, gemalter oder digital bearbeiteter Bildausschnitt mit undeutlichen Formen und Farbschichten in Ocker-, Braun- und Rottönen, ohne erkennbare Personen oder Starbucks-Bezug.",
+              "note": 2,
+              "passt": false,
+              "grund": "Das Bild zeigt keine Investoren oder eine geschäftliche Beziehung zwischen Starbucks und Il Giornale, sondern nur eine abstrakte Farbkomposition.",
+              "erforderliches_bild": "Ein historisches Foto oder eine Illustration von Howard Schultz im Gespräch mit den Starbucks-Gründern oder ein Dokument, das die Investition von Starbucks in Il Giornale darstellt."
+            },
+            {
+              "index": 8,
+              "gesehen": "Ein abstraktes, künstlerisch verfremdetes Bild in dunklen Braun- und Schwarztönen, das schemenhaft einen Raum oder eine Struktur zeigt, aber keine konkrete Person oder einen geschäftlichen Vorgang wie einen Firmenverkauf darstellt.",
+              "note": 2,
+              "passt": false,
+              "grund": "Das Bild zeigt keinerlei Bezug zum Kauf eines Unternehmens, zu Personen oder einem geschäftlichen Umfeld, sondern wirkt rein dekorativ und abstrakt.",
+              "erforderliches_bild": "Ein historisches Foto oder eine Illustration, die Howard Schultz zeigt oder den Moment der Übernahme von Starbucks durch seine Firma darstellt."
+            },
+            {
+              "index": 9,
+              "gesehen": "Zwei Männer in Anzügen schütteln sich die Hände in einem Geschäft, im Hintergrund steht eine Frau hinter einer Theke.",
+              "note": 4,
+              "passt": false,
+              "grund": "Die Abbildung zeigt ein generisches Treffen zweier Männer in einem Geschäft, was das Erzählen über die Namensgebung von Cafés nicht visuell erklärt oder belegt.",
+              "erforderliches_bild": "Ein Bild, das die Umbenennung der Cafés oder das Branding von Il Giornale in Starbucks illustriert."
+            },
+            {
+              "index": 10,
+              "gesehen": "Ein gemalter Barista steht in einem Café an einer Espressomaschine.",
+              "note": 5,
+              "passt": false,
+              "grund": "Die gesprochenen Wörter erwähnen die weltgrößte Kaffeehauskette und bitten um Likes und Teilen, aber das Bild zeigt nur einen anonymen Barista beim Kochen von Kaffee ohne jeglichen Bezug zu den Handlungsaufforderungen oder der Kette.",
+              "erforderliches_bild": "Ein modernes Kaffeehaus oder eine Grafik, die das Wachstum von Starbucks darstellt."
+            }
+          ],
+          "befunde": [
+            "Einstellung 7: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt keine Investoren oder eine geschäftliche Beziehung zwischen Starbucks und Il Giornale, sondern nur eine abstrakte Farbkomposition.",
+            "Einstellung 8: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt keinerlei Bezug zum Kauf eines Unternehmens, zu Personen oder einem geschäftlichen Umfeld, sondern wirkt rein dekorativ und abstrakt.",
+            "Einstellung 9: Bild passt nicht zum Sprechtext (4/10): Die Abbildung zeigt ein generisches Treffen zweier Männer in einem Geschäft, was das Erzählen über die Namensgebung von Cafés nicht visuell erklärt oder belegt.",
+            "Einstellung 10: Bild passt nicht zum Sprechtext (5/10): Die gesprochenen Wörter erwähnen die weltgrößte Kaffeehauskette und bitten um Likes und Teilen, aber das Bild zeigt nur einen anonymen Barista beim Kochen von Kaffee ohne jeglichen Bezug zu den Handlungsaufforderungen oder der Kette."
+          ],
+          "modelle": [
+            "gemini-3.1-flash-lite",
+            "gemini-3.1-flash-lite",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-3.1-flash-lite",
+            "gemini-3.1-flash-lite",
+            "gemini-flash-lite-latest"
+          ],
+          "einstellungen": 12,
+          "ausgenommen": [
+            11
+          ],
+          "vorgeprueft": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "zitat_belegt": []
+        },
+        "bildbezug_pflicht": true,
+        "video_sha256": "295460822728866f7f5e56bc76f5d4bd9f29e6b326220eba7243303f41ea483d",
+        "prompt_version": "2026-11-26.1"
+      },
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [],
+        "modell": "gemini-flash-lite-latest",
+        "zweitpruefer_modell": "openai/gpt-oss-120b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

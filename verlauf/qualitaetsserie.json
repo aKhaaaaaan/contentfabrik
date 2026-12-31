@@ -306161,6 +306161,1258 @@
         "zweitpruefer_modell": "openai/gpt-oss-120b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "52930841053.1:business-origin-stories",
+      "run_id": "52930841053",
+      "run_attempt": "1",
+      "kanal": "business-origin-stories",
+      "datum_utc": "2026-12-31T08:57:44.576569+00:00",
+      "ereignis": "workflow_dispatch",
+      "commit": "6a71cde14027d46318f5f23f7503a7590cefc3e7",
+      "produktionsversion": "da40024a0eebcc9ab3dc7467d9431f758821236115c2b61385adb46439dbce74",
+      "videoformat": "short",
+      "thema": "Adidas: the 1945 moment the Dassler shoe factory was nearly destroyed",
+      "titel": [
+        "*ADIDAS* FOUNDER'S",
+        "FACTORY NEARLY *DESTROYED*"
+      ],
+      "status": "gesendet",
+      "video_sha256": "32b3db7aa580b2223a4cf50f141af17f51aa90e30ca95f21f572661beea36113",
+      "video_gebaut": true,
+      "ki_story_note": 8,
+      "ki_video_note": null,
+      "prompt_version": "2026-11-26.1",
+      "sperrgruende": [
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Bewertung hook fehlt oder ist ungueltig",
+        "Video-bild_passt 3/10 unter 7/10",
+        "Video-Bewertung dynamik fehlt oder ist ungueltig",
+        "Video-Bewertung text fehlt oder ist ungueltig",
+        "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+        "Video-Bewertung tempo fehlt oder ist ungueltig",
+        "Video-Bewertung inhalt fehlt oder ist ungueltig",
+        "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+        "Video-Bewertung regeln fehlt oder ist ungueltig",
+        "Video-Bewertung story fehlt oder ist ungueltig",
+        "Einstellung 4: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine stilisierte Darstellung eines Mannes, die zwar Jesse Owens darstellen soll, aber aufgrund des künstlerischen Stils nicht die konkrete historische Szene des Tragens von Spikes im Jahr 1936 belegt.",
+        "Offenes Problem (schwer): Das Bild zeigt eine stilisierte Darstellung eines Mannes, die zwar Jesse Owens darstellen soll, aber aufgrund des künstlerischen Stils nicht die konkrete historische Szene des Tragens von Spikes im Jahr 1936 belegt. Korrektur: Eine historische Aufnahme von Jesse Owens beim Laufen in Sportkleidung oder beim Tragen von Spikes im Jahr 1936."
+      ],
+      "einstellungen": 11,
+      "unterschiedliche_motive": 11,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "52930841053",
+        "kanal": "business-origin-stories",
+        "datum": "2026-12-31",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "bau_fortsetzen",
+            "skript_s": 0.0,
+            "bau_s": 829.6,
+            "pruefung_s": 27.0,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 3: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt zwei Männer in Anzügen im Büro, belegt aber nicht historisch die Parteimitgliedschaft der Dassler-Brüder im Jahr 1933.",
+              "Einstellung 4: Bild passt nicht zum Sprechtext (2/10): Es ist lediglich ein stilisierter Kopf zu sehen, aber keine Darstellung von Jesse Owens, der Turnschuhe trägt oder läuft, wie im Text genannt.",
+              "Einstellung 5: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt eine Gruppe von Personen und einen Sportler, aber es stellt nicht die Rettung der Fabrik durch die Ehefrau dar, sondern wirkt wie eine KI-generierte Illustration ohne direkten Bezug zur konkreten Textpassage über die Rettung der Fabrik.",
+              "Offenes Problem (schwer): Das Bild zeigt zwei Männer in Anzügen im Büro, belegt aber nicht historisch die Parteimitgliedschaft der Dassler-Brüder im Jahr 1933. Korrektur: Eine historische Illustration oder Darstellung der Brüder Adolf und Rudolf Dassler aus den 1930er Jahren in einem Werkstatt- oder Parteikontext.",
+              "Offenes Problem (schwer): Es ist lediglich ein stilisierter Kopf zu sehen, aber keine Darstellung von Jesse Owens, der Turnschuhe trägt oder läuft, wie im Text genannt. Korrektur: Eine historische Illustration oder ein Foto von Jesse Owens beim Laufen in Sportspikes im Jahr 1936.",
+              "Offenes Problem (schwer): Das Bild zeigt eine Gruppe von Personen und einen Sportler, aber es stellt nicht die Rettung der Fabrik durch die Ehefrau dar, sondern wirkt wie eine KI-generierte Illustration ohne direkten Bezug zur konkreten Textpassage über die Rettung der Fabrik. Korrektur: Eine historische Darstellung oder realistische Szene, die zeigt, wie eine Frau (Adolfs Frau) US-Soldaten vor einer Fabrik von der friedlichen Produktion überzeugt."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 37.7,
+              "zeitmarken": 3.2,
+              "tempo": 1.484,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 0,
+              "stuecke_neu": 11,
+              "clips_und_stuecke": 623.5,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 11,
+                "motive": 11,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 38.6,
+              "gesamt": 829.2,
+              "videolaenge_s": 37.7,
+              "abschnitte_s": [
+                6.13,
+                3.75,
+                5.78,
+                6.91,
+                3.54,
+                6.64,
+                5.0
+              ],
+              "woerter": 100,
+              "clips": {
+                "witz": 0,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:09.88",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 2,
+                "einstellung": 3,
+                "gesprochen": "Its owners, Adolf and Rudolf Dassler, had joined the Nazi Party in 1933.",
+                "fest": false,
+                "text": "Das Bild zeigt zwei Männer in Anzügen im Büro, belegt aber nicht historisch die Parteimitgliedschaft der Dassler-Brüder im Jahr 1933. Korrektur: Eine historische Illustration oder Darstellung der Brüder Adolf und Rudolf Dassler aus den 1930er Jahren in einem Werkstatt- oder Parteikontext."
+              },
+              {
+                "zeit": "00:15.66",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 4,
+                "gesprochen": "Back in 1936, Jesse Owens wore Adolf's handmade spikes.",
+                "fest": false,
+                "text": "Es ist lediglich ein stilisierter Kopf zu sehen, aber keine Darstellung von Jesse Owens, der Turnschuhe trägt oder läuft, wie im Text genannt. Korrektur: Eine historische Illustration oder ein Foto von Jesse Owens beim Laufen in Sportspikes im Jahr 1936."
+              },
+              {
+                "zeit": "00:21.02",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 5,
+                "gesprochen": "So what saved the factory?",
+                "fest": false,
+                "text": "Das Bild zeigt eine Gruppe von Personen und einen Sportler, aber es stellt nicht die Rettung der Fabrik durch die Ehefrau dar, sondern wirkt wie eine KI-generierte Illustration ohne direkten Bezug zur konkreten Textpassage über die Rettung der Fabrik. Korrektur: Eine historische Darstellung oder realistische Szene, die zeigt, wie eine Frau (Adolfs Frau) US-Soldaten vor einer Fabrik von der friedlichen Produktion überzeugt."
+              }
+            ],
+            "sekunden": 858.7,
+            "status": "geprueft"
+          },
+          {
+            "runde": 2,
+            "art": "korrektur",
+            "plan": {
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 2
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 3
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "offen": [],
+              "teile": [
+                2,
+                3
+              ],
+              "schwerpunkt": "bild",
+              "prompt_version": "2026-11-26.1"
+            },
+            "skript_s": 2.1,
+            "bau_s": 318.6,
+            "pruefung_s": 19.5,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 4: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine Gruppe von Personen und Schuhe im Stadion, aber das historische Ereignis von Jesse Owens im Jahr 1936 wird nicht als konkrete Handlung dargestellt, sondern es ist nur der Name als Untertitel eingeblendet.",
+              "Einstellung 5: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt eine Sportlerin im Stadion, was thematisch zur Erwähnung von Sportschuhen passt, aber nicht die konkrete historische Fabriksituation oder die im Satz angesprochene Rettung der Fabrik darstellt.",
+              "Offenes Problem (schwer): Das Bild zeigt eine Gruppe von Personen und Schuhe im Stadion, aber das historische Ereignis von Jesse Owens im Jahr 1936 wird nicht als konkrete Handlung dargestellt, sondern es ist nur der Name als Untertitel eingeblendet. Korrektur: Eine historische Illustration oder Fotografie von Jesse Owens auf der Laufbahn, der Sportschuhe trägt.",
+              "Offenes Problem (schwer): Das Bild zeigt eine Sportlerin im Stadion, was thematisch zur Erwähnung von Sportschuhen passt, aber nicht die konkrete historische Fabriksituation oder die im Satz angesprochene Rettung der Fabrik darstellt. Korrektur: Eine historische Illustration oder Darstellung einer Frau in einer Fabrik, die amerikanische Soldaten davon überzeugt, die Produktion zu verschonen."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 36.8,
+              "zeitmarken": 3.0,
+              "tempo": 1.484,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 8,
+              "stuecke_neu": 3,
+              "bilder_vereinfacht": 1,
+              "clips_und_stuecke": 224.6,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 11,
+                "motive": 11,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 38.6,
+              "gesamt": 318.2,
+              "videolaenge_s": 37.7,
+              "abschnitte_s": [
+                6.13,
+                3.75,
+                5.78,
+                6.91,
+                3.54,
+                6.64,
+                5.0
+              ],
+              "woerter": 100,
+              "clips": {
+                "witz": 0,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:15.66",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 4,
+                "gesprochen": "Back in 1936, Jesse Owens wore Adolf's handmade spikes.",
+                "fest": false,
+                "text": "Das Bild zeigt eine Gruppe von Personen und Schuhe im Stadion, aber das historische Ereignis von Jesse Owens im Jahr 1936 wird nicht als konkrete Handlung dargestellt, sondern es ist nur der Name als Untertitel eingeblendet. Korrektur: Eine historische Illustration oder Fotografie von Jesse Owens auf der Laufbahn, der Sportschuhe trägt."
+              },
+              {
+                "zeit": "00:21.02",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 5,
+                "gesprochen": "So what saved the factory?",
+                "fest": false,
+                "text": "Das Bild zeigt eine Sportlerin im Stadion, was thematisch zur Erwähnung von Sportschuhen passt, aber nicht die konkrete historische Fabriksituation oder die im Satz angesprochene Rettung der Fabrik darstellt. Korrektur: Eine historische Illustration oder Darstellung einer Frau in einer Fabrik, die amerikanische Soldaten davon überzeugt, die Produktion zu verschonen."
+              }
+            ],
+            "sekunden": 342.8,
+            "status": "geprueft",
+            "lernergebnis": {
+              "id": "52930841053-2",
+              "datum": "2026-12-31",
+              "vorher": null,
+              "nachher": null,
+              "vorher_gesperrt": true,
+              "nachher_gesperrt": true,
+              "sekunden": 342.8,
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 2
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 3
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "schwerpunkt": "bild",
+              "kategorien_vorher": {
+                "bild_passt": 2
+              },
+              "kategorien_nachher": {
+                "bild_passt": 2
+              },
+              "auswertbar": false,
+              "prompt_version": "2026-11-26.1",
+              "verbessert": false
+            }
+          },
+          {
+            "runde": 3,
+            "art": "korrektur",
+            "plan": {
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 3
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "offen": [],
+              "teile": [
+                3
+              ],
+              "schwerpunkt": "bild",
+              "prompt_version": "2026-11-26.1"
+            },
+            "skript_s": 5.1,
+            "bau_s": 213.3,
+            "pruefung_s": 15.7,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 3/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 4: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine stilisierte Darstellung eines Mannes, die zwar Jesse Owens darstellen soll, aber aufgrund des künstlerischen Stils nicht die konkrete historische Szene des Tragens von Spikes im Jahr 1936 belegt.",
+              "Offenes Problem (schwer): Das Bild zeigt eine stilisierte Darstellung eines Mannes, die zwar Jesse Owens darstellen soll, aber aufgrund des künstlerischen Stils nicht die konkrete historische Szene des Tragens von Spikes im Jahr 1936 belegt. Korrektur: Eine historische Aufnahme von Jesse Owens beim Laufen in Sportkleidung oder beim Tragen von Spikes im Jahr 1936."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 36.8,
+              "zeitmarken": 3.0,
+              "tempo": 1.484,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 9,
+              "stuecke_neu": 2,
+              "clips_und_stuecke": 80.4,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 11,
+                "motive": 11,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 38.6,
+              "gesamt": 213.0,
+              "videolaenge_s": 37.7,
+              "abschnitte_s": [
+                6.13,
+                3.75,
+                5.78,
+                6.91,
+                3.54,
+                6.64,
+                5.0
+              ],
+              "woerter": 100,
+              "clips": {
+                "witz": 0,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 3
+            },
+            "probleme": [
+              {
+                "zeit": "00:15.66",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 4,
+                "gesprochen": "Back in 1936, Jesse Owens wore Adolf's handmade spikes.",
+                "fest": false,
+                "text": "Das Bild zeigt eine stilisierte Darstellung eines Mannes, die zwar Jesse Owens darstellen soll, aber aufgrund des künstlerischen Stils nicht die konkrete historische Szene des Tragens von Spikes im Jahr 1936 belegt. Korrektur: Eine historische Aufnahme von Jesse Owens beim Laufen in Sportkleidung oder beim Tragen von Spikes im Jahr 1936."
+              }
+            ],
+            "sekunden": 236.2,
+            "status": "geprueft",
+            "lernergebnis": {
+              "id": "52930841053-3",
+              "datum": "2026-12-31",
+              "vorher": null,
+              "nachher": null,
+              "vorher_gesperrt": true,
+              "nachher_gesperrt": true,
+              "sekunden": 236.2,
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 3
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "schwerpunkt": "bild",
+              "kategorien_vorher": {
+                "bild_passt": 2
+              },
+              "kategorien_nachher": {
+                "bild_passt": 3
+              },
+              "auswertbar": false,
+              "prompt_version": "2026-11-26.1",
+              "verbessert": false
+            }
+          },
+          {
+            "runde": 4,
+            "art": "korrektur",
+            "status": "korrekturgrenze",
+            "sekunden": 0.0
+          }
+        ],
+        "status": "gesendet",
+        "thema_eingabe": "Adidas",
+        "grund": "",
+        "sekunden": 1513.6,
+        "upload_titel": "ADIDAS FOUNDER'S: FACTORY NEARLY DESTROYED"
+      },
+      "ki_pruefung": {
+        "note": null,
+        "kategorien": {
+          "bild_passt": 3
+        },
+        "staerken": [],
+        "probleme": [
+          {
+            "zeit": "00:15.66",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 3,
+            "einstellung": 4,
+            "gesprochen": "Back in 1936, Jesse Owens wore Adolf's handmade spikes.",
+            "fest": false,
+            "text": "Das Bild zeigt eine stilisierte Darstellung eines Mannes, die zwar Jesse Owens darstellen soll, aber aufgrund des künstlerischen Stils nicht die konkrete historische Szene des Tragens von Spikes im Jahr 1936 belegt. Korrektur: Eine historische Aufnahme von Jesse Owens beim Laufen in Sportkleidung oder beim Tragen von Spikes im Jahr 1936."
+          }
+        ],
+        "fazit": "Bild-Text-Pruefung nicht bestanden",
+        "technik": {
+          "dauer_s": 37.7,
+          "fps": 30.0,
+          "lufs": -11.1,
+          "befunde": []
+        },
+        "audio_pruefung": {
+          "ok": true,
+          "befunde": [],
+          "treffer": [
+            {
+              "von_s": 33.1,
+              "bis_s": 34.58,
+              "text": "like share and save this video",
+              "mittlere_wortwahrscheinlichkeit": 0.965
+            }
+          ],
+          "fenster": [
+            {
+              "name": "schluss",
+              "von_s": 17.700000000000003,
+              "bis_s": 38.2,
+              "erkannt": true
+            }
+          ],
+          "roh": {
+            "woerter": [
+              {
+                "w": "U",
+                "s": 0.0,
+                "e": 0.12,
+                "p": 0.3770236670970917
+              },
+              {
+                "w": ".S.",
+                "s": 0.12,
+                "e": 0.26,
+                "p": 0.9923064112663269
+              },
+              {
+                "w": "troops",
+                "s": 0.52,
+                "e": 0.52,
+                "p": 0.9918728470802307
+              },
+              {
+                "w": "nearly",
+                "s": 0.52,
+                "e": 1.04,
+                "p": 0.9436324834823608
+              },
+              {
+                "w": "destroyed",
+                "s": 1.04,
+                "e": 1.58,
+                "p": 0.992186427116394
+              },
+              {
+                "w": "the",
+                "s": 1.58,
+                "e": 1.7,
+                "p": 0.9951359629631042
+              },
+              {
+                "w": "editor's",
+                "s": 1.7,
+                "e": 2.18,
+                "p": 0.5380533933639526
+              },
+              {
+                "w": "founder's",
+                "s": 2.18,
+                "e": 2.62,
+                "p": 0.7072760611772537
+              },
+              {
+                "w": "factory.",
+                "s": 2.62,
+                "e": 2.8,
+                "p": 0.9968026876449585
+              },
+              {
+                "w": "So",
+                "s": 3.96,
+                "e": 4.32,
+                "p": 0.9906623959541321
+              },
+              {
+                "w": "who",
+                "s": 4.32,
+                "e": 4.48,
+                "p": 0.8762255907058716
+              },
+              {
+                "w": "on",
+                "s": 4.48,
+                "e": 4.64,
+                "p": 0.9928760528564453
+              },
+              {
+                "w": "Earth",
+                "s": 4.64,
+                "e": 4.92,
+                "p": 0.5342252850532532
+              },
+              {
+                "w": "stopped",
+                "s": 4.92,
+                "e": 5.2,
+                "p": 0.9737673997879028
+              },
+              {
+                "w": "them?",
+                "s": 5.2,
+                "e": 5.44,
+                "p": 0.9986339211463928
+              },
+              {
+                "w": "It",
+                "s": 6.02,
+                "e": 6.18,
+                "p": 0.9946029782295227
+              },
+              {
+                "w": "wasn't",
+                "s": 6.18,
+                "e": 6.44,
+                "p": 0.9987933337688446
+              },
+              {
+                "w": "a",
+                "s": 6.44,
+                "e": 6.54,
+                "p": 0.9912346601486206
+              },
+              {
+                "w": "general.",
+                "s": 6.54,
+                "e": 6.74,
+                "p": 0.9691231846809387
+              },
+              {
+                "w": "Inside",
+                "s": 7.36,
+                "e": 7.36,
+                "p": 0.8331136703491211
+              },
+              {
+                "w": "those",
+                "s": 7.36,
+                "e": 7.56,
+                "p": 0.991672694683075
+              },
+              {
+                "w": "walls,",
+                "s": 7.56,
+                "e": 7.78,
+                "p": 0.996225118637085
+              },
+              {
+                "w": "the",
+                "s": 8.06,
+                "e": 8.16,
+                "p": 0.9629501104354858
+              },
+              {
+                "w": "company",
+                "s": 8.16,
+                "e": 8.3,
+                "p": 0.9413554072380066
+              },
+              {
+                "w": "had",
+                "s": 8.3,
+                "e": 8.48,
+                "p": 0.9964280724525452
+              },
+              {
+                "w": "been",
+                "s": 8.48,
+                "e": 8.58,
+                "p": 0.998471200466156
+              },
+              {
+                "w": "making",
+                "s": 8.58,
+                "e": 8.76,
+                "p": 0.999357283115387
+              },
+              {
+                "w": "anti",
+                "s": 8.76,
+                "e": 9.0,
+                "p": 0.9828677177429199
+              },
+              {
+                "w": "-tank",
+                "s": 9.0,
+                "e": 9.18,
+                "p": 0.9942693114280701
+              },
+              {
+                "w": "weapons.",
+                "s": 9.18,
+                "e": 9.42,
+                "p": 0.9997685551643372
+              },
+              {
+                "w": "Its",
+                "s": 10.24,
+                "e": 10.34,
+                "p": 0.8362859487533569
+              },
+              {
+                "w": "owners,",
+                "s": 10.34,
+                "e": 10.52,
+                "p": 0.9895012974739075
+              },
+              {
+                "w": "Adolf",
+                "s": 10.96,
+                "e": 11.04,
+                "p": 0.7319356799125671
+              },
+              {
+                "w": "and",
+                "s": 11.04,
+                "e": 11.42,
+                "p": 0.9474658966064453
+              },
+              {
+                "w": "Rudolf",
+                "s": 11.42,
+                "e": 11.68,
+                "p": 0.8209007084369659
+              },
+              {
+                "w": "Dassler,",
+                "s": 11.68,
+                "e": 12.14,
+                "p": 0.6958556969960531
+              },
+              {
+                "w": "had",
+                "s": 12.44,
+                "e": 12.52,
+                "p": 0.9922961592674255
+              },
+              {
+                "w": "joined",
+                "s": 12.52,
+                "e": 12.76,
+                "p": 0.999523401260376
+              },
+              {
+                "w": "the",
+                "s": 12.76,
+                "e": 12.94,
+                "p": 0.9959356784820557
+              },
+              {
+                "w": "Nazi",
+                "s": 12.94,
+                "e": 13.14,
+                "p": 0.9964529275894165
+              },
+              {
+                "w": "party",
+                "s": 13.14,
+                "e": 13.5,
+                "p": 0.5599198937416077
+              },
+              {
+                "w": "in",
+                "s": 13.5,
+                "e": 13.92,
+                "p": 0.9948639273643494
+              },
+              {
+                "w": "1933.",
+                "s": 13.92,
+                "e": 14.92,
+                "p": 0.9913325905799866
+              },
+              {
+                "w": "Back",
+                "s": 16.0,
+                "e": 16.12,
+                "p": 0.9976556301116943
+              },
+              {
+                "w": "in",
+                "s": 16.12,
+                "e": 16.28,
+                "p": 0.9996963739395142
+              },
+              {
+                "w": "1936,",
+                "s": 16.28,
+                "e": 17.24,
+                "p": 0.9945769309997559
+              },
+              {
+                "w": "Jesse",
+                "s": 17.98,
+                "e": 18.2,
+                "p": 0.9277746677398682
+              },
+              {
+                "w": "Owens",
+                "s": 18.2,
+                "e": 18.54,
+                "p": 0.8695904612541199
+              },
+              {
+                "w": "wore",
+                "s": 18.54,
+                "e": 18.88,
+                "p": 0.9907037615776062
+              },
+              {
+                "w": "Adolf's",
+                "s": 18.88,
+                "e": 19.36,
+                "p": 0.9807061553001404
+              },
+              {
+                "w": "handmade",
+                "s": 19.36,
+                "e": 19.58,
+                "p": 0.8621779680252075
+              },
+              {
+                "w": "spikes.",
+                "s": 19.58,
+                "e": 19.98,
+                "p": 0.9787086844444275
+              },
+              {
+                "w": "So",
+                "s": 21.0,
+                "e": 21.1,
+                "p": 0.9933162331581116
+              },
+              {
+                "w": "what",
+                "s": 21.1,
+                "e": 21.26,
+                "p": 0.9576058387756348
+              },
+              {
+                "w": "saved",
+                "s": 21.26,
+                "e": 21.5,
+                "p": 0.9962198138237
+              },
+              {
+                "w": "the",
+                "s": 21.5,
+                "e": 21.78,
+                "p": 0.9977993369102478
+              },
+              {
+                "w": "factory?",
+                "s": 21.78,
+                "e": 21.96,
+                "p": 0.9990068078041077
+              },
+              {
+                "w": "Adolf's",
+                "s": 22.62,
+                "e": 22.84,
+                "p": 0.9822127521038055
+              },
+              {
+                "w": "wife,",
+                "s": 22.84,
+                "e": 23.0,
+                "p": 0.9995598196983337
+              },
+              {
+                "w": "he",
+                "s": 23.42,
+                "e": 23.48,
+                "p": 0.9879710078239441
+              },
+              {
+                "w": "convinced",
+                "s": 23.48,
+                "e": 23.68,
+                "p": 0.9993332028388977
+              },
+              {
+                "w": "the",
+                "s": 23.68,
+                "e": 23.96,
+                "p": 0.9964924454689026
+              },
+              {
+                "w": "soldiers,",
+                "s": 23.96,
+                "e": 24.18,
+                "p": 0.9896830320358276
+              },
+              {
+                "w": "the",
+                "s": 24.6,
+                "e": 24.62,
+                "p": 0.994045615196228
+              },
+              {
+                "w": "company",
+                "s": 24.62,
+                "e": 24.74,
+                "p": 0.9974441528320312
+              },
+              {
+                "w": "only",
+                "s": 24.74,
+                "e": 24.94,
+                "p": 0.9531775712966919
+              },
+              {
+                "w": "wanted",
+                "s": 24.94,
+                "e": 25.12,
+                "p": 0.9991500377655029
+              },
+              {
+                "w": "to",
+                "s": 25.12,
+                "e": 25.22,
+                "p": 0.9991133809089661
+              },
+              {
+                "w": "make",
+                "s": 25.22,
+                "e": 25.34,
+                "p": 0.9986503720283508
+              },
+              {
+                "w": "sport",
+                "s": 25.34,
+                "e": 25.5,
+                "p": 0.8374049663543701
+              },
+              {
+                "w": "shoes.",
+                "s": 25.5,
+                "e": 25.7,
+                "p": 0.9298854470252991
+              },
+              {
+                "w": "The",
+                "s": 25.7,
+                "e": 26.52,
+                "p": 0.5841014385223389
+              },
+              {
+                "w": "forces",
+                "s": 26.52,
+                "e": 26.82,
+                "p": 0.9757492542266846
+              },
+              {
+                "w": "that",
+                "s": 26.82,
+                "e": 27.28,
+                "p": 0.9847733974456787
+              },
+              {
+                "w": "nearly",
+                "s": 27.28,
+                "e": 27.46,
+                "p": 0.9855136275291443
+              },
+              {
+                "w": "wrecked",
+                "s": 27.46,
+                "e": 27.78,
+                "p": 0.8544676303863525
+              },
+              {
+                "w": "it",
+                "s": 27.78,
+                "e": 27.96,
+                "p": 0.9958178400993347
+              },
+              {
+                "w": "became",
+                "s": 27.96,
+                "e": 28.38,
+                "p": 0.9267899990081787
+              },
+              {
+                "w": "major",
+                "s": 28.38,
+                "e": 28.9,
+                "p": 0.9085348844528198
+              },
+              {
+                "w": "shoe",
+                "s": 28.9,
+                "e": 29.14,
+                "p": 0.7280652523040771
+              },
+              {
+                "w": "buyers.",
+                "s": 29.14,
+                "e": 29.36,
+                "p": 0.9144089221954346
+              },
+              {
+                "w": "Adolph",
+                "s": 30.54,
+                "e": 30.72,
+                "p": 0.5822338834404945
+              },
+              {
+                "w": "later",
+                "s": 30.72,
+                "e": 31.16,
+                "p": 0.9703282713890076
+              },
+              {
+                "w": "formed",
+                "s": 31.16,
+                "e": 31.5,
+                "p": 0.9878461956977844
+              },
+              {
+                "w": "editors.",
+                "s": 31.5,
+                "e": 31.9,
+                "p": 0.26021087169647217
+              },
+              {
+                "w": "Be",
+                "s": 32.78,
+                "e": 32.78,
+                "p": 0.9929853081703186
+              },
+              {
+                "w": "sure",
+                "s": 32.78,
+                "e": 32.98,
+                "p": 0.9992278814315796
+              },
+              {
+                "w": "to",
+                "s": 32.98,
+                "e": 33.1,
+                "p": 0.9929097294807434
+              },
+              {
+                "w": "like,",
+                "s": 33.1,
+                "e": 33.28,
+                "p": 0.9580879211425781
+              },
+              {
+                "w": "share",
+                "s": 33.46,
+                "e": 33.68,
+                "p": 0.9981356859207153
+              },
+              {
+                "w": "and",
+                "s": 33.68,
+                "e": 33.9,
+                "p": 0.8585774898529053
+              },
+              {
+                "w": "save",
+                "s": 33.9,
+                "e": 34.12,
+                "p": 0.9868704676628113
+              },
+              {
+                "w": "this",
+                "s": 34.12,
+                "e": 34.32,
+                "p": 0.989859402179718
+              },
+              {
+                "w": "video,",
+                "s": 34.32,
+                "e": 34.58,
+                "p": 0.9988152980804443
+              },
+              {
+                "w": "which",
+                "s": 34.96,
+                "e": 35.04,
+                "p": 0.9921301007270813
+              },
+              {
+                "w": "company",
+                "s": 35.04,
+                "e": 35.34,
+                "p": 0.9907106757164001
+              },
+              {
+                "w": "next?",
+                "s": 35.34,
+                "e": 35.68,
+                "p": 0.937713086605072
+              },
+              {
+                "w": "Comment",
+                "s": 36.24,
+                "e": 36.34,
+                "p": 0.9928297400474548
+              },
+              {
+                "w": "and",
+                "s": 36.34,
+                "e": 36.66,
+                "p": 0.9928436875343323
+              },
+              {
+                "w": "follow",
+                "s": 36.66,
+                "e": 36.88,
+                "p": 0.9932023882865906
+              },
+              {
+                "w": "for",
+                "s": 36.88,
+                "e": 37.18,
+                "p": 0.9804800748825073
+              },
+              {
+                "w": "more.",
+                "s": 37.18,
+                "e": 37.36,
+                "p": 0.999497652053833
+              }
+            ],
+            "dauer_s": 37.6106875,
+            "sprache": "en"
+          },
+          "roh_key": "d8df8b1eef89f467dbb153af04e6383d3848ad7968037d3a18fe6abe229f3ab6",
+          "wiederverwendet": false,
+          "bibliothek_version": "1.2.1",
+          "erkennungsmodell": "base.en",
+          "einzelpruefungen": [
+            {
+              "modell": "base.en",
+              "ok": true,
+              "befunde": []
+            }
+          ],
+          "version": 1,
+          "video_sha256": "32b3db7aa580b2223a4cf50f141af17f51aa90e30ca95f21f572661beea36113",
+          "einstellungen": {
+            "modell": "base.en",
+            "device": "cpu",
+            "compute_type": "int8",
+            "language": "en",
+            "word_timestamps": true,
+            "vad_filter": true,
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "beam_size": 5
+          },
+          "videoformat": "short",
+          "dauer_s": 37.7,
+          "methode": "Unveraendertes ASR-Rohtranskript der fertigen MP4; keine Skriptangleichung"
+        },
+        "bildpruefung": {
+          "befunde": [],
+          "einstellungen": 11,
+          "motive": 11,
+          "motive_min": 8
+        },
+        "bildbezug": {
+          "version": "2026-10-15.1",
+          "video_sha256": "32b3db7aa580b2223a4cf50f141af17f51aa90e30ca95f21f572661beea36113",
+          "videoformat": "short",
+          "ok": false,
+          "pruefung": [
+            {
+              "index": 0,
+              "gesehen": "In einer gemalten Illustration stehen zwei US-Soldaten in Helmen vor einer alten Fabrik mit roten Backsteinen, in deren Fenstern Schuhleisten zu sehen sind. Im Vordergrund befindet sich eine farbige Texteinblendung.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt US-Soldaten vor einer alten Fabrik, was gut zu der Erzählung passt, dass die Fabrik der Schuhgründer beinahe zerstört wurde.",
+              "erforderliches_bild": "Keines, das Bild passt."
+            },
+            {
+              "index": 1,
+              "gesehen": "In einer Werkstatt mit Nähmaschinen und Schuhleisten liegen im Vordergrund Rohre, die wie Panzerabwehrwaffen aussehen.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die sichtbare Fabrikwerkstatt mit Schuhleisten und Panzerabwehrwaffen passt gut zu der Erzählung über die Dassler-Fabrik, die solche Waffen herstellte.",
+              "erforderliches_bild": "Keines, Bild passt."
+            },
+            {
+              "index": 2,
+              "gesehen": "Gezeigt wird ein historisches Gemälde zweier ernster Männer in einer Werkstatt mit einer Nähmaschine im Hintergrund und Schuhleisten in Regalen.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt die Gründer in einer Werkstatt mit Maschinen, was gut zum Thema der Schuhfabrik und der historischen Szene passt.",
+              "erforderliches_bild": "keines"
+            },
+            {
+              "index": 3,
+              "gesehen": "Zwei Handwerker in einer Werkstatt mit Schürzen stehen zusammen, einer bearbeitet einen Werkstoff oder Gegenstand, der andere hält einen braunen Lederschuh in der Hand.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt die zwei Schuhmacher (Gründer von Adidas, Adolf und Rudolf Dassler) in ihrer Werkstatt mit Schuhen und Werkzeug, was zum historischen Kontext der Fabrikgründer passt.",
+              "erforderliches_bild": "Keine Änderung erforderlich."
+            },
+            {
+              "index": 4,
+              "gesehen": "Ein stilisiertes Porträt eines Schwarzen Mannes mit rasiertem Kopf und weitem Mund, der lächelt, mit einem beschrifteten Balken am unteren Bildrand.",
+              "note": 3,
+              "passt": false,
+              "grund": "Das Bild zeigt eine stilisierte Darstellung eines Mannes, die zwar Jesse Owens darstellen soll, aber aufgrund des künstlerischen Stils nicht die konkrete historische Szene des Tragens von Spikes im Jahr 1936 belegt.",
+              "erforderliches_bild": "Eine historische Aufnahme von Jesse Owens beim Laufen in Sportkleidung oder beim Tragen von Spikes im Jahr 1936."
+            },
+            {
+              "index": 5,
+              "gesehen": "Ein älterer Handwerker in einer Werkstatt und eine Frau daneben, die ein Werkstück in Händen hält.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die rhetorische Frage leitet über und die Szene zeigt plastisch die Werkstatt und die Gründerfigur mit seiner Frau, passend zur Erzählung über die Rettung der Fabrik.",
+              "erforderliches_bild": "keines"
+            },
+            {
+              "index": 6,
+              "gesehen": "Eine Frau in einer braunen Jacke mit weißer Schürze gestikuliert erklärend vor Soldaten in Uniform, die im Hintergrund stehen.",
+              "note": 9,
+              "passt": true,
+              "grund": "Die Darstellung zeigt die Ehefrau des Gründers, wie sie mit Soldaten spricht, was genau zur Erzählung über die Überzeugung der Soldaten passt.",
+              "erforderliches_bild": "Kein Ersatz erforderlich."
+            },
+            {
+              "index": 7,
+              "gesehen": "Drei Männer in einer historischen Straßenszene, wobei ein Mann in Uniform Schuhe betrachtet und die anderen lächeln, umgeben von Oldtimern und Fabrikschornsteinen im Hintergrund.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die historische Illustration zeigt Soldaten oder Männer in Uniform, die sich mit Schuhen befassen, was passend zum Thema Schuhkäufer und Militär in der Nachkriegszeit inszeniert ist.",
+              "erforderliches_bild": "Keines, das Bild passt gut zur historischen Erzählung."
+            },
+            {
+              "index": 8,
+              "gesehen": "Ein Schuhmacher hält stolz einen braunen Lederschuh in die Kamera, während im Hintergrund weitere Arbeiter in einer historischen Werkstatt Schuhe bearbeiten.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die historische Schuhmacher-Werkstatt und die gefertigten Schuhe passen hervorragend zu der Entstehungsgeschichte der Schuhmarke Adidas.",
+              "erforderliches_bild": ""
+            }
+          ],
+          "befunde": [
+            "Einstellung 4: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine stilisierte Darstellung eines Mannes, die zwar Jesse Owens darstellen soll, aber aufgrund des künstlerischen Stils nicht die konkrete historische Szene des Tragens von Spikes im Jahr 1936 belegt."
+          ],
+          "modelle": [
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-3.5-flash-lite",
+            "gemini-3.5-flash-lite",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest"
+          ],
+          "einstellungen": 11,
+          "ausgenommen": [
+            9,
+            10
+          ],
+          "vorgeprueft": [],
+          "zitat_belegt": []
+        },
+        "bildbezug_pflicht": true,
+        "video_sha256": "32b3db7aa580b2223a4cf50f141af17f51aa90e30ca95f21f572661beea36113",
+        "prompt_version": "2026-11-26.1"
+      },
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [
+          "It wasn't a general. - The source does not mention a general; the claim that a general was not involved is unsupported by the provided evidence."
+        ],
+        "modell": "gemini-flash-lite-latest",
+        "zweitpruefer_modell": "openai/gpt-oss-120b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

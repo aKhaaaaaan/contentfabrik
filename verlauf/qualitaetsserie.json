@@ -308208,6 +308208,1377 @@
         "zweitpruefer_modell": "openai/gpt-oss-120b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "53160338568.1:business-origin-stories",
+      "run_id": "53160338568",
+      "run_attempt": "1",
+      "kanal": "business-origin-stories",
+      "datum_utc": "2027-01-01T16:57:00.955966+00:00",
+      "ereignis": "workflow_dispatch",
+      "commit": "c2f3ea46535bb612fc606a37851b2c0e09177f12",
+      "produktionsversion": "da40024a0eebcc9ab3dc7467d9431f758821236115c2b61385adb46439dbce74",
+      "videoformat": "short",
+      "thema": "Toyota",
+      "titel": [
+        "*Toyota* Got *Bailed* *Out*",
+        "Then It Became No. 1"
+      ],
+      "status": "gesendet",
+      "video_sha256": "44e634607de65e2aa902da49613722e5a250a4fc443fb818fab95e8e6a2738e8",
+      "video_gebaut": true,
+      "ki_story_note": 8,
+      "ki_video_note": null,
+      "prompt_version": "2026-11-26.1",
+      "sperrgruende": [
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Bewertung hook fehlt oder ist ungueltig",
+        "Video-bild_passt 3/10 unter 7/10",
+        "Video-Bewertung dynamik fehlt oder ist ungueltig",
+        "Video-Bewertung text fehlt oder ist ungueltig",
+        "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+        "Video-Bewertung tempo fehlt oder ist ungueltig",
+        "Video-Bewertung inhalt fehlt oder ist ungueltig",
+        "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+        "Video-Bewertung regeln fehlt oder ist ungueltig",
+        "Video-Bewertung story fehlt oder ist ungueltig",
+        "Einstellung 2: Bild passt nicht zum Sprechtext (4/10): Die Szene zeigt zwar eine finanzielle Situation mit Geld, aber keine postoktroyierte Nachkriegs-Inflation oder Lkw-Besitzer, die ihre Kredite nicht bedienen können, wie im gesprochenen Text über zahlungsunfähige Lkw-Besitzer erwähnt.",
+        "Einstellung 4: Bild passt nicht zum Sprechtext (4/10): Das Bild zeigt Arbeiter vor einem Tor, aber nicht konkret die Entlassungen oder geschlossene Fabriken wie narrativ beschrieben.",
+        "Einstellung 7: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt Mechaniker und eine Frau an einem Auto in einer Werkstatt, aber keinen spezifischen U.S.-Besuch oder eine Umgestaltung, wie von 'Loom lessons and U.S. visits reshaped Toyota' gefordert.",
+        "Offenes Problem (schwer): Die Szene zeigt zwar eine finanzielle Situation mit Geld, aber keine postoktroyierte Nachkriegs-Inflation oder Lkw-Besitzer, die ihre Kredite nicht bedienen können, wie im gesprochenen Text über zahlungsunfähige Lkw-Besitzer erwähnt. Korrektur: Historische Illustration von Lastwagenbesitzern, die im Nachkriegsjapan vor Banken oder Büros stehen und ihre Kredite nicht bezahlen können.",
+        "Offenes Problem (schwer): Das Bild zeigt Arbeiter vor einem Tor, aber nicht konkret die Entlassungen oder geschlossene Fabriken wie narrativ beschrieben. Korrektur: Eine Darstellung von geschlossenen Fabriktor-Schildern oder verlassenen Werkshallen mit arbeitslosen Arbeitern.",
+        "Offenes Problem (schwer): Das Bild zeigt Mechaniker und eine Frau an einem Auto in einer Werkstatt, aber keinen spezifischen U.S.-Besuch oder eine Umgestaltung, wie von 'Loom lessons and U.S. visits reshaped Toyota' gefordert. Korrektur: Eine historische Illustration oder Fotografie von japanischen Automobilarbeitern bei einem Besuch in einer amerikanischen Fabrik oder bei Schulungen."
+      ],
+      "einstellungen": 10,
+      "unterschiedliche_motive": 10,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "53160338568",
+        "kanal": "business-origin-stories",
+        "datum": "2027-01-01",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "bau_fortsetzen",
+            "skript_s": 0.0,
+            "bau_s": 825.2,
+            "pruefung_s": 24.8,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 3/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 2: Bild passt nicht zum Sprechtext (4/10): Die Szene zeigt zwar eine finanzielle Situation mit Geld, aber keine postoktroyierte Nachkriegs-Inflation oder Lkw-Besitzer, die ihre Kredite nicht bedienen können, wie im gesprochenen Text über zahlungsunfähige Lkw-Besitzer erwähnt.",
+              "Einstellung 4: Bild passt nicht zum Sprechtext (4/10): Das Bild zeigt Arbeiter vor einem Tor, aber nicht konkret die Entlassungen oder geschlossene Fabriken wie narrativ beschrieben.",
+              "Einstellung 7: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt Mechaniker und eine Frau an einem Auto in einer Werkstatt, aber keinen spezifischen U.S.-Besuch oder eine Umgestaltung, wie von 'Loom lessons and U.S. visits reshaped Toyota' gefordert.",
+              "Offenes Problem (schwer): Die Szene zeigt zwar eine finanzielle Situation mit Geld, aber keine postoktroyierte Nachkriegs-Inflation oder Lkw-Besitzer, die ihre Kredite nicht bedienen können, wie im gesprochenen Text über zahlungsunfähige Lkw-Besitzer erwähnt. Korrektur: Historische Illustration von Lastwagenbesitzern, die im Nachkriegsjapan vor Banken oder Büros stehen und ihre Kredite nicht bezahlen können.",
+              "Offenes Problem (schwer): Das Bild zeigt Arbeiter vor einem Tor, aber nicht konkret die Entlassungen oder geschlossene Fabriken wie narrativ beschrieben. Korrektur: Eine Darstellung von geschlossenen Fabriktor-Schildern oder verlassenen Werkshallen mit arbeitslosen Arbeitern.",
+              "Offenes Problem (schwer): Das Bild zeigt Mechaniker und eine Frau an einem Auto in einer Werkstatt, aber keinen spezifischen U.S.-Besuch oder eine Umgestaltung, wie von 'Loom lessons and U.S. visits reshaped Toyota' gefordert. Korrektur: Eine historische Illustration oder Fotografie von japanischen Automobilarbeitern bei einem Besuch in einer amerikanischen Fabrik oder bei Schulungen."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 46.6,
+              "zeitmarken": 4.0,
+              "tempo": 1.5,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 0,
+              "stuecke_neu": 10,
+              "clips_und_stuecke": 627.4,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 10,
+                "motive": 10,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 49.6,
+              "gesamt": 824.7,
+              "videolaenge_s": 37.6,
+              "abschnitte_s": [
+                5.2,
+                3.8,
+                4.68,
+                4.08,
+                5.96,
+                8.92,
+                4.96
+              ],
+              "woerter": 98,
+              "clips": {
+                "witz": 1,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 3
+            },
+            "probleme": [
+              {
+                "zeit": "00:05.20",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 1,
+                "einstellung": 2,
+                "gesprochen": "Postwar inflation controls left carmakers short of cash. Many truck owners defaulted.",
+                "fest": false,
+                "text": "Die Szene zeigt zwar eine finanzielle Situation mit Geld, aber keine postoktroyierte Nachkriegs-Inflation oder Lkw-Besitzer, die ihre Kredite nicht bedienen können, wie im gesprochenen Text über zahlungsunfähige Lkw-Besitzer erwähnt. Korrektur: Historische Illustration von Lastwagenbesitzern, die im Nachkriegsjapan vor Banken oder Büros stehen und ihre Kredite nicht bezahlen können."
+              },
+              {
+                "zeit": "00:13.68",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 4,
+                "gesprochen": "smaller Toyota emerged from the crisis. Factories closed. Workers lost their jobs.",
+                "fest": false,
+                "text": "Das Bild zeigt Arbeiter vor einem Tor, aber nicht konkret die Entlassungen oder geschlossene Fabriken wie narrativ beschrieben. Korrektur: Eine Darstellung von geschlossenen Fabriktor-Schildern oder verlassenen Werkshallen mit arbeitslosen Arbeitern."
+              },
+              {
+                "zeit": "00:26.88",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 7,
+                "gesprochen": "visits reshaped Toyota.",
+                "fest": false,
+                "text": "Das Bild zeigt Mechaniker und eine Frau an einem Auto in einer Werkstatt, aber keinen spezifischen U.S.-Besuch oder eine Umgestaltung, wie von 'Loom lessons and U.S. visits reshaped Toyota' gefordert. Korrektur: Eine historische Illustration oder Fotografie von japanischen Automobilarbeitern bei einem Besuch in einer amerikanischen Fabrik oder bei Schulungen."
+              }
+            ],
+            "sekunden": 851.9,
+            "status": "geprueft"
+          },
+          {
+            "runde": 2,
+            "art": "korrektur",
+            "plan": {
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 1
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 3
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 5
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "offen": [],
+              "teile": [
+                1,
+                3,
+                5
+              ],
+              "schwerpunkt": "bild",
+              "prompt_version": "2026-11-26.1"
+            },
+            "skript_s": 1.2,
+            "bau_s": 551.9,
+            "pruefung_s": 42.8,
+            "note": 5,
+            "sperrgruende": [
+              "Video-Note 5/10 unter 7/10",
+              "Video-hook 6/10 unter 7/10",
+              "Video-bild_passt 4/10 unter 7/10",
+              "Video-dynamik 5/10 unter 7/10",
+              "Video-text 6/10 unter 7/10",
+              "Video-ton_stimme 6/10 unter 7/10",
+              "Video-tempo 5/10 unter 7/10",
+              "Video-inhalt 6/10 unter 7/10",
+              "Video-schluss_loop 6/10 unter 7/10",
+              "Video-regeln 4/10 unter 7/10",
+              "Video-story 6/10 unter 7/10",
+              "Offenes Problem (schwer): Stilbruch durch unpassende Cartoon-Animationen (Elefant/Dompteur) statt historisch stimmigem Bildstil.",
+              "Offenes Problem (mittel): Stark verfremdeter Cartoon-Filter bricht die visuelle Kontinuität des gemalten Stils.",
+              "Offenes Problem (mittel): Der festgelegte Kanal-Moderator tritt erst im Abspann statt zu Beginn und im Verlauf auf; Ziel von 18 Motiven verfehlt."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 46.4,
+              "zeitmarken": 3.9,
+              "tempo": 1.5,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 6,
+              "stuecke_neu": 4,
+              "clips_und_stuecke": 409.3,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 10,
+                "motive": 10,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 52.3,
+              "gesamt": 550.9,
+              "videolaenge_s": 37.6,
+              "abschnitte_s": [
+                5.2,
+                3.8,
+                4.68,
+                4.08,
+                5.96,
+                8.92,
+                4.96
+              ],
+              "woerter": 98,
+              "clips": {
+                "witz": 1,
+                "archiv": 1
+              }
+            },
+            "kategorien": {
+              "hook": 6,
+              "bild_passt": 4,
+              "dynamik": 5,
+              "text": 6,
+              "ton_stimme": 6,
+              "tempo": 5,
+              "inhalt": 6,
+              "schluss_loop": 6,
+              "regeln": 4,
+              "story": 6
+            },
+            "probleme": [
+              {
+                "zeit": "00:05-00:13",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "text": "Stilbruch durch unpassende Cartoon-Animationen (Elefant/Dompteur) statt historisch stimmigem Bildstil."
+              },
+              {
+                "zeit": "00:18-00:23",
+                "art": "bild_passt_nicht",
+                "schwere": "mittel",
+                "text": "Stark verfremdeter Cartoon-Filter bricht die visuelle Kontinuität des gemalten Stils."
+              },
+              {
+                "zeit": "00:00-00:32",
+                "art": "sonstiges",
+                "schwere": "mittel",
+                "text": "Der festgelegte Kanal-Moderator tritt erst im Abspann statt zu Beginn und im Verlauf auf; Ziel von 18 Motiven verfehlt."
+              }
+            ],
+            "sekunden": 598.2,
+            "status": "geprueft",
+            "lernergebnis": {
+              "id": "53160338568-2",
+              "datum": "2027-01-01",
+              "vorher": null,
+              "nachher": 5,
+              "vorher_gesperrt": true,
+              "nachher_gesperrt": true,
+              "sekunden": 598.2,
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 1
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 3
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 5
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "schwerpunkt": "bild",
+              "kategorien_vorher": {
+                "bild_passt": 3
+              },
+              "kategorien_nachher": {
+                "hook": 6,
+                "bild_passt": 4,
+                "dynamik": 5,
+                "text": 6,
+                "ton_stimme": 6,
+                "tempo": 5,
+                "inhalt": 6,
+                "schluss_loop": 6,
+                "regeln": 4,
+                "story": 6
+              },
+              "auswertbar": true,
+              "prompt_version": "2026-11-26.1",
+              "verbessert": true
+            }
+          },
+          {
+            "runde": 3,
+            "art": "korrektur",
+            "plan": {
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 0
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 1
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 2
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 4
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "offen": [],
+              "teile": [
+                0,
+                1,
+                2,
+                4
+              ],
+              "schwerpunkt": "bild",
+              "prompt_version": "2026-11-26.1"
+            },
+            "skript_s": 2.2,
+            "bau_s": 906.4,
+            "pruefung_s": 28.4,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 3/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 2: Bild passt nicht zum Sprechtext (4/10): Die Szene zeigt zwar eine finanzielle Situation mit Geld, aber keine postoktroyierte Nachkriegs-Inflation oder Lkw-Besitzer, die ihre Kredite nicht bedienen können, wie im gesprochenen Text über zahlungsunfähige Lkw-Besitzer erwähnt.",
+              "Einstellung 4: Bild passt nicht zum Sprechtext (3/10): Die gesprochenen Worte erwähnen eine kleinere Toyota-Firma, Fabrikschließungen und den Verlust von Arbeitsplätzen. Im Bild sind Menschen auf einer Straße zu sehen, aber keine geschlossenen Fabriken oder entlassene Arbeiter.",
+              "Einstellung 7: Bild passt nicht zum Sprechtext (6/10): Die historische Illustration zeigt Fabrikarbeiter und Fahrzeuge, aber weder Webstuhl-Lektionen noch USA-Besuche.",
+              "Offenes Problem (schwer): Die Szene zeigt zwar eine finanzielle Situation mit Geld, aber keine postoktroyierte Nachkriegs-Inflation oder Lkw-Besitzer, die ihre Kredite nicht bedienen können, wie im gesprochenen Text über zahlungsunfähige Lkw-Besitzer erwähnt. Korrektur: Historische Illustration von Lastwagenbesitzern, die im Nachkriegsjapan vor Banken oder Büros stehen und ihre Kredite nicht bezahlen können.",
+              "Offenes Problem (schwer): Die gesprochenen Worte erwähnen eine kleinere Toyota-Firma, Fabrikschließungen und den Verlust von Arbeitsplätzen. Im Bild sind Menschen auf einer Straße zu sehen, aber keine geschlossenen Fabriken oder entlassene Arbeiter. Korrektur: Eine Illustration einer verkleinerten Fabrik oder Arbeiter, die ihre Arbeitsplätze verlassen.",
+              "Offenes Problem (schwer): Die historische Illustration zeigt Fabrikarbeiter und Fahrzeuge, aber weder Webstuhl-Lektionen noch USA-Besuche. Korrektur: Eine Illustration, die Japans Delegation bei einem USA-Besuch in einer Fabrik oder an Webstühlen zeigt."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 45.6,
+              "zeitmarken": 3.9,
+              "tempo": 1.5,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 0,
+              "stuecke_neu": 10,
+              "clips_und_stuecke": 770.4,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 10,
+                "motive": 10,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 48.4,
+              "gesamt": 906.0,
+              "videolaenge_s": 37.6,
+              "abschnitte_s": [
+                5.2,
+                3.8,
+                4.68,
+                4.08,
+                5.96,
+                8.92,
+                4.96
+              ],
+              "woerter": 98,
+              "clips": {
+                "witz": 0,
+                "archiv": 0
+              }
+            },
+            "kategorien": {
+              "bild_passt": 3
+            },
+            "probleme": [
+              {
+                "zeit": "00:05.20",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 1,
+                "einstellung": 2,
+                "gesprochen": "Postwar inflation controls left carmakers short of cash. Many truck owners defaulted.",
+                "fest": false,
+                "text": "Die Szene zeigt zwar eine finanzielle Situation mit Geld, aber keine postoktroyierte Nachkriegs-Inflation oder Lkw-Besitzer, die ihre Kredite nicht bedienen können, wie im gesprochenen Text über zahlungsunfähige Lkw-Besitzer erwähnt. Korrektur: Historische Illustration von Lastwagenbesitzern, die im Nachkriegsjapan vor Banken oder Büros stehen und ihre Kredite nicht bezahlen können."
+              },
+              {
+                "zeit": "00:13.68",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 4,
+                "gesprochen": "smaller Toyota emerged from the crisis. Factories closed. Workers lost their jobs.",
+                "fest": false,
+                "text": "Die gesprochenen Worte erwähnen eine kleinere Toyota-Firma, Fabrikschließungen und den Verlust von Arbeitsplätzen. Im Bild sind Menschen auf einer Straße zu sehen, aber keine geschlossenen Fabriken oder entlassene Arbeiter. Korrektur: Eine Illustration einer verkleinerten Fabrik oder Arbeiter, die ihre Arbeitsplätze verlassen."
+              },
+              {
+                "zeit": "00:26.88",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 7,
+                "gesprochen": "visits reshaped Toyota.",
+                "fest": false,
+                "text": "Die historische Illustration zeigt Fabrikarbeiter und Fahrzeuge, aber weder Webstuhl-Lektionen noch USA-Besuche. Korrektur: Eine Illustration, die Japans Delegation bei einem USA-Besuch in einer Fabrik oder an Webstühlen zeigt."
+              }
+            ],
+            "sekunden": 938.9,
+            "status": "geprueft",
+            "lernergebnis": {
+              "id": "53160338568-3",
+              "datum": "2027-01-01",
+              "vorher": 5,
+              "nachher": null,
+              "vorher_gesperrt": true,
+              "nachher_gesperrt": true,
+              "sekunden": 938.9,
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 0
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 1
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 2
+                },
+                {
+                  "art": "bild",
+                  "variante": "illustration",
+                  "index": 4
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "schwerpunkt": "bild",
+              "kategorien_vorher": {
+                "hook": 6,
+                "bild_passt": 4,
+                "dynamik": 5,
+                "text": 6,
+                "ton_stimme": 6,
+                "tempo": 5,
+                "inhalt": 6,
+                "schluss_loop": 6,
+                "regeln": 4,
+                "story": 6
+              },
+              "kategorien_nachher": {
+                "bild_passt": 3
+              },
+              "auswertbar": false,
+              "prompt_version": "2026-11-26.1",
+              "verbessert": false
+            }
+          }
+        ],
+        "status": "gesendet",
+        "thema_eingabe": "Toyota",
+        "grund": "",
+        "sekunden": 2483.4,
+        "upload_titel": "Toyota Got Bailed Out, Then It Became No. 1"
+      },
+      "ki_pruefung": {
+        "note": null,
+        "kategorien": {
+          "bild_passt": 3
+        },
+        "staerken": [],
+        "probleme": [
+          {
+            "zeit": "00:05.20",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 1,
+            "einstellung": 2,
+            "gesprochen": "Postwar inflation controls left carmakers short of cash. Many truck owners defaulted.",
+            "fest": false,
+            "text": "Die Szene zeigt zwar eine finanzielle Situation mit Geld, aber keine postoktroyierte Nachkriegs-Inflation oder Lkw-Besitzer, die ihre Kredite nicht bedienen können, wie im gesprochenen Text über zahlungsunfähige Lkw-Besitzer erwähnt. Korrektur: Historische Illustration von Lastwagenbesitzern, die im Nachkriegsjapan vor Banken oder Büros stehen und ihre Kredite nicht bezahlen können."
+          },
+          {
+            "zeit": "00:13.68",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 3,
+            "einstellung": 4,
+            "gesprochen": "smaller Toyota emerged from the crisis. Factories closed. Workers lost their jobs.",
+            "fest": false,
+            "text": "Das Bild zeigt Arbeiter vor einem Tor, aber nicht konkret die Entlassungen oder geschlossene Fabriken wie narrativ beschrieben. Korrektur: Eine Darstellung von geschlossenen Fabriktor-Schildern oder verlassenen Werkshallen mit arbeitslosen Arbeitern."
+          },
+          {
+            "zeit": "00:26.88",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 5,
+            "einstellung": 7,
+            "gesprochen": "visits reshaped Toyota.",
+            "fest": false,
+            "text": "Das Bild zeigt Mechaniker und eine Frau an einem Auto in einer Werkstatt, aber keinen spezifischen U.S.-Besuch oder eine Umgestaltung, wie von 'Loom lessons and U.S. visits reshaped Toyota' gefordert. Korrektur: Eine historische Illustration oder Fotografie von japanischen Automobilarbeitern bei einem Besuch in einer amerikanischen Fabrik oder bei Schulungen."
+          }
+        ],
+        "fazit": "Bild-Text-Pruefung nicht bestanden",
+        "technik": {
+          "dauer_s": 37.6,
+          "fps": 30.0,
+          "lufs": -11.1,
+          "befunde": []
+        },
+        "audio_pruefung": {
+          "ok": true,
+          "befunde": [],
+          "treffer": [
+            {
+              "von_s": 33.0,
+              "bis_s": 34.5,
+              "text": "like share and save this video",
+              "mittlere_wortwahrscheinlichkeit": 0.96
+            }
+          ],
+          "fenster": [
+            {
+              "name": "schluss",
+              "von_s": 17.6,
+              "bis_s": 38.1,
+              "erkannt": true
+            }
+          ],
+          "roh": {
+            "woerter": [
+              {
+                "w": "Toyota",
+                "s": 0.0,
+                "e": 0.16,
+                "p": 0.6759241223335266
+              },
+              {
+                "w": "once",
+                "s": 0.16,
+                "e": 0.68,
+                "p": 0.9293851256370544
+              },
+              {
+                "w": "had",
+                "s": 0.68,
+                "e": 1.14,
+                "p": 0.9626145362854004
+              },
+              {
+                "w": "to",
+                "s": 1.14,
+                "e": 1.28,
+                "p": 0.9943192601203918
+              },
+              {
+                "w": "be",
+                "s": 1.28,
+                "e": 1.4,
+                "p": 0.9964898228645325
+              },
+              {
+                "w": "bailed",
+                "s": 1.4,
+                "e": 1.56,
+                "p": 0.9698717594146729
+              },
+              {
+                "w": "out.",
+                "s": 1.56,
+                "e": 1.9,
+                "p": 0.9870748519897461
+              },
+              {
+                "w": "So",
+                "s": 3.0,
+                "e": 3.22,
+                "p": 0.9350351691246033
+              },
+              {
+                "w": "how",
+                "s": 3.22,
+                "e": 3.38,
+                "p": 0.8660796880722046
+              },
+              {
+                "w": "did",
+                "s": 3.38,
+                "e": 3.54,
+                "p": 0.9971867203712463
+              },
+              {
+                "w": "it",
+                "s": 3.54,
+                "e": 3.62,
+                "p": 0.9962222576141357
+              },
+              {
+                "w": "reach",
+                "s": 3.62,
+                "e": 3.88,
+                "p": 0.9945464134216309
+              },
+              {
+                "w": "number",
+                "s": 3.88,
+                "e": 4.18,
+                "p": 0.905749499797821
+              },
+              {
+                "w": "one?",
+                "s": 4.18,
+                "e": 4.54,
+                "p": 0.845857560634613
+              },
+              {
+                "w": "Most",
+                "s": 5.18,
+                "e": 5.26,
+                "p": 0.6676442623138428
+              },
+              {
+                "w": "of",
+                "s": 5.26,
+                "e": 5.26,
+                "p": 0.6086106300354004
+              },
+              {
+                "w": "our",
+                "s": 5.26,
+                "e": 5.38,
+                "p": 0.3589932322502136
+              },
+              {
+                "w": "inflation",
+                "s": 5.38,
+                "e": 5.64,
+                "p": 0.9716468453407288
+              },
+              {
+                "w": "controls",
+                "s": 5.64,
+                "e": 6.08,
+                "p": 0.9671059250831604
+              },
+              {
+                "w": "Levkarmik's",
+                "s": 6.08,
+                "e": 6.76,
+                "p": 0.4402508676052094
+              },
+              {
+                "w": "short",
+                "s": 6.76,
+                "e": 6.96,
+                "p": 0.702492356300354
+              },
+              {
+                "w": "of",
+                "s": 6.96,
+                "e": 7.06,
+                "p": 0.8970168232917786
+              },
+              {
+                "w": "cash.",
+                "s": 7.06,
+                "e": 7.22,
+                "p": 0.983329713344574
+              },
+              {
+                "w": "Many",
+                "s": 7.68,
+                "e": 7.7,
+                "p": 0.9688591361045837
+              },
+              {
+                "w": "truck",
+                "s": 7.7,
+                "e": 7.88,
+                "p": 0.9888206124305725
+              },
+              {
+                "w": "owners",
+                "s": 7.88,
+                "e": 8.1,
+                "p": 0.998248815536499
+              },
+              {
+                "w": "defaulted.",
+                "s": 8.1,
+                "e": 8.72,
+                "p": 0.7892956435680389
+              },
+              {
+                "w": "Japan's",
+                "s": 8.98,
+                "e": 9.32,
+                "p": 0.968948245048523
+              },
+              {
+                "w": "central",
+                "s": 9.32,
+                "e": 9.46,
+                "p": 0.6545389294624329
+              },
+              {
+                "w": "bank",
+                "s": 9.46,
+                "e": 9.62,
+                "p": 0.9844878315925598
+              },
+              {
+                "w": "rescued",
+                "s": 9.62,
+                "e": 9.88,
+                "p": 0.6410359740257263
+              },
+              {
+                "w": "Toyota,",
+                "s": 9.88,
+                "e": 10.14,
+                "p": 0.9824554920196533
+              },
+              {
+                "w": "but",
+                "s": 10.58,
+                "e": 10.64,
+                "p": 0.9826750159263611
+              },
+              {
+                "w": "demanded",
+                "s": 10.64,
+                "e": 10.84,
+                "p": 0.9974525570869446
+              },
+              {
+                "w": "reforms.",
+                "s": 10.84,
+                "e": 11.08,
+                "p": 0.9985330104827881
+              },
+              {
+                "w": "What",
+                "s": 12.22,
+                "e": 12.26,
+                "p": 0.9880046248435974
+              },
+              {
+                "w": "did",
+                "s": 12.26,
+                "e": 12.42,
+                "p": 0.9839274287223816
+              },
+              {
+                "w": "survival",
+                "s": 12.42,
+                "e": 12.72,
+                "p": 0.975196361541748
+              },
+              {
+                "w": "look",
+                "s": 12.72,
+                "e": 13.1,
+                "p": 0.9892966151237488
+              },
+              {
+                "w": "like?",
+                "s": 13.1,
+                "e": 13.34,
+                "p": 0.997201681137085
+              },
+              {
+                "w": "Smaller",
+                "s": 13.74,
+                "e": 13.94,
+                "p": 0.9689101576805115
+              },
+              {
+                "w": "Toyota",
+                "s": 13.94,
+                "e": 14.16,
+                "p": 0.9862956404685974
+              },
+              {
+                "w": "emerged",
+                "s": 14.16,
+                "e": 14.62,
+                "p": 0.9702937006950378
+              },
+              {
+                "w": "from",
+                "s": 14.62,
+                "e": 14.88,
+                "p": 0.9970601201057434
+              },
+              {
+                "w": "the",
+                "s": 14.88,
+                "e": 14.9,
+                "p": 0.9162706136703491
+              },
+              {
+                "w": "crisis.",
+                "s": 14.9,
+                "e": 15.1,
+                "p": 0.9954850673675537
+              },
+              {
+                "w": "Factories",
+                "s": 15.56,
+                "e": 15.76,
+                "p": 0.8525890409946442
+              },
+              {
+                "w": "closed,",
+                "s": 15.76,
+                "e": 15.94,
+                "p": 0.991412878036499
+              },
+              {
+                "w": "workers",
+                "s": 16.68,
+                "e": 16.68,
+                "p": 0.9748106002807617
+              },
+              {
+                "w": "lost",
+                "s": 16.68,
+                "e": 16.86,
+                "p": 0.997165858745575
+              },
+              {
+                "w": "their",
+                "s": 16.86,
+                "e": 17.14,
+                "p": 0.9905321598052979
+              },
+              {
+                "w": "jobs.",
+                "s": 17.14,
+                "e": 17.38,
+                "p": 0.9974919557571411
+              },
+              {
+                "w": "Then",
+                "s": 18.32,
+                "e": 18.32,
+                "p": 0.9747865796089172
+              },
+              {
+                "w": "the",
+                "s": 18.32,
+                "e": 18.44,
+                "p": 0.9232301115989685
+              },
+              {
+                "w": "Korean",
+                "s": 18.44,
+                "e": 18.64,
+                "p": 0.9972334504127502
+              },
+              {
+                "w": "War",
+                "s": 18.64,
+                "e": 18.96,
+                "p": 0.788130521774292
+              },
+              {
+                "w": "brought",
+                "s": 18.96,
+                "e": 19.36,
+                "p": 0.9783527851104736
+              },
+              {
+                "w": "a",
+                "s": 19.36,
+                "e": 19.5,
+                "p": 0.9582707285881042
+              },
+              {
+                "w": "1",
+                "s": 19.5,
+                "e": 19.68,
+                "p": 0.2719111740589142
+              },
+              {
+                "w": ",000",
+                "s": 19.68,
+                "e": 20.08,
+                "p": 0.9897985458374023
+              },
+              {
+                "w": "truck",
+                "s": 20.08,
+                "e": 20.26,
+                "p": 0.8314075469970703
+              },
+              {
+                "w": "U",
+                "s": 20.26,
+                "e": 20.5,
+                "p": 0.4159630239009857
+              },
+              {
+                "w": ".S.",
+                "s": 20.5,
+                "e": 21.0,
+                "p": 0.5649990737438202
+              },
+              {
+                "w": "Army",
+                "s": 21.56,
+                "e": 21.56,
+                "p": 0.8421170711517334
+              },
+              {
+                "w": "order,",
+                "s": 21.56,
+                "e": 21.78,
+                "p": 0.5022878050804138
+              },
+              {
+                "w": "business",
+                "s": 22.16,
+                "e": 22.38,
+                "p": 0.9941249489784241
+              },
+              {
+                "w": "rapidly",
+                "s": 22.38,
+                "e": 22.74,
+                "p": 0.9982274174690247
+              },
+              {
+                "w": "improved.",
+                "s": 22.74,
+                "e": 23.26,
+                "p": 0.9978870749473572
+              },
+              {
+                "w": "Bloom",
+                "s": 24.2,
+                "e": 24.2,
+                "p": 0.5761285424232483
+              },
+              {
+                "w": "lessons",
+                "s": 24.2,
+                "e": 24.42,
+                "p": 0.8604736328125
+              },
+              {
+                "w": "and",
+                "s": 24.42,
+                "e": 25.02,
+                "p": 0.750135600566864
+              },
+              {
+                "w": "U",
+                "s": 25.02,
+                "e": 25.2,
+                "p": 0.9795477390289307
+              },
+              {
+                "w": ".S.",
+                "s": 25.2,
+                "e": 25.76,
+                "p": 0.9939783811569214
+              },
+              {
+                "w": "Visits",
+                "s": 26.7,
+                "e": 26.96,
+                "p": 0.8492733538150787
+              },
+              {
+                "w": "reshaped",
+                "s": 26.96,
+                "e": 27.4,
+                "p": 0.9395424723625183
+              },
+              {
+                "w": "Toyota.",
+                "s": 27.4,
+                "e": 27.76,
+                "p": 0.9912351369857788
+              },
+              {
+                "w": "Toyota,",
+                "s": 27.76,
+                "e": 27.92,
+                "p": 0.10612258315086365
+              },
+              {
+                "w": "that",
+                "s": 29.26,
+                "e": 29.26,
+                "p": 0.9159035086631775
+              },
+              {
+                "w": "bailed",
+                "s": 29.26,
+                "e": 29.38,
+                "p": 0.9169209599494934
+              },
+              {
+                "w": "out",
+                "s": 29.38,
+                "e": 29.68,
+                "p": 0.8638508915901184
+              },
+              {
+                "w": "company",
+                "s": 29.68,
+                "e": 29.94,
+                "p": 0.9713935852050781
+              },
+              {
+                "w": "is",
+                "s": 29.94,
+                "e": 30.5,
+                "p": 0.94796222448349
+              },
+              {
+                "w": "now",
+                "s": 30.5,
+                "e": 30.7,
+                "p": 0.9892994165420532
+              },
+              {
+                "w": "the",
+                "s": 30.7,
+                "e": 30.88,
+                "p": 0.9915839433670044
+              },
+              {
+                "w": "world's",
+                "s": 30.88,
+                "e": 31.26,
+                "p": 0.9594269692897797
+              },
+              {
+                "w": "biggest",
+                "s": 31.26,
+                "e": 31.56,
+                "p": 0.9961804151535034
+              },
+              {
+                "w": "car",
+                "s": 31.56,
+                "e": 31.78,
+                "p": 0.6988089084625244
+              },
+              {
+                "w": "maker.",
+                "s": 31.78,
+                "e": 31.94,
+                "p": 0.5484485030174255
+              },
+              {
+                "w": "Be",
+                "s": 32.68,
+                "e": 32.7,
+                "p": 0.99253910779953
+              },
+              {
+                "w": "sure",
+                "s": 32.7,
+                "e": 32.88,
+                "p": 0.9980307221412659
+              },
+              {
+                "w": "to",
+                "s": 32.88,
+                "e": 33.0,
+                "p": 0.9901837706565857
+              },
+              {
+                "w": "like,",
+                "s": 33.0,
+                "e": 33.18,
+                "p": 0.9669870734214783
+              },
+              {
+                "w": "share",
+                "s": 33.36,
+                "e": 33.58,
+                "p": 0.9967617988586426
+              },
+              {
+                "w": "and",
+                "s": 33.58,
+                "e": 33.82,
+                "p": 0.8267143964767456
+              },
+              {
+                "w": "save",
+                "s": 33.82,
+                "e": 34.04,
+                "p": 0.9851769208908081
+              },
+              {
+                "w": "this",
+                "s": 34.04,
+                "e": 34.22,
+                "p": 0.9868354797363281
+              },
+              {
+                "w": "video,",
+                "s": 34.22,
+                "e": 34.5,
+                "p": 0.9974484443664551
+              },
+              {
+                "w": "which",
+                "s": 34.86,
+                "e": 34.94,
+                "p": 0.9892290830612183
+              },
+              {
+                "w": "company",
+                "s": 34.94,
+                "e": 35.26,
+                "p": 0.9916389584541321
+              },
+              {
+                "w": "next,",
+                "s": 35.26,
+                "e": 35.56,
+                "p": 0.9525361657142639
+              },
+              {
+                "w": "comment",
+                "s": 36.08,
+                "e": 36.26,
+                "p": 0.9735571146011353
+              },
+              {
+                "w": "and",
+                "s": 36.26,
+                "e": 36.52,
+                "p": 0.9879226088523865
+              },
+              {
+                "w": "follow",
+                "s": 36.52,
+                "e": 36.76,
+                "p": 0.996968686580658
+              },
+              {
+                "w": "for",
+                "s": 36.76,
+                "e": 37.04,
+                "p": 0.9784356355667114
+              },
+              {
+                "w": "more.",
+                "s": 37.04,
+                "e": 37.22,
+                "p": 0.9989790916442871
+              }
+            ],
+            "dauer_s": 37.6106875,
+            "sprache": "en"
+          },
+          "roh_key": "a9dee62f2c2e3564c6f4b201994ecda466c85aaffaf41958b168c4f4c48075ee",
+          "wiederverwendet": false,
+          "bibliothek_version": "1.2.1",
+          "erkennungsmodell": "base.en",
+          "einzelpruefungen": [
+            {
+              "modell": "base.en",
+              "ok": true,
+              "befunde": []
+            }
+          ],
+          "version": 1,
+          "video_sha256": "44e634607de65e2aa902da49613722e5a250a4fc443fb818fab95e8e6a2738e8",
+          "einstellungen": {
+            "modell": "base.en",
+            "device": "cpu",
+            "compute_type": "int8",
+            "language": "en",
+            "word_timestamps": true,
+            "vad_filter": true,
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "beam_size": 5
+          },
+          "videoformat": "short",
+          "dauer_s": 37.6,
+          "methode": "Unveraendertes ASR-Rohtranskript der fertigen MP4; keine Skriptangleichung"
+        },
+        "bildpruefung": {
+          "befunde": [],
+          "einstellungen": 10,
+          "motive": 10,
+          "motive_min": 8
+        },
+        "bildbezug": {
+          "version": "2026-10-15.1",
+          "video_sha256": "44e634607de65e2aa902da49613722e5a250a4fc443fb818fab95e8e6a2738e8",
+          "videoformat": "short",
+          "ok": false,
+          "pruefung": [
+            {
+              "index": 0,
+              "gesehen": "Ein historischer grüner LKW steht in einer Werkstatthalle, im Vordergrund ist eine geöffnete Metallkiste zu sehen, dazu Textfragmente.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt einen alten LKW in einer Werkstatt, was zum historischen Thema der Rettung von Toyota und dem Fahrzeugbezug passt.",
+              "erforderliches_bild": "Keine Änderung erforderlich."
+            },
+            {
+              "index": 1,
+              "gesehen": "Ein Mann mit Schiebermütze steht traurig vor einem alten LKW und hält eine leere Geldbörse in den Händen.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die rhetorische Übergangsfrage fragt nach dem Weg zum Erfolg trotz Krise, und das Bild zeigt bildlich die finanzielle Notlage und Krisenstimmung nach einer Pleite bzw. einem Rettungsversuch.",
+              "erforderliches_bild": "Ein passendes historisches Bild zum Thema."
+            },
+            {
+              "index": 2,
+              "gesehen": "Ein älterer, streng blickender Geschäftsmann mit Brille in einem Anzug sitzt an einem Holztisch und schiebt eine geöffnete Aktentasche voller Geldbündel einem anderen sitzenden Mann zu, der nach unten blickt.",
+              "note": 4,
+              "passt": false,
+              "grund": "Die Szene zeigt zwar eine finanzielle Situation mit Geld, aber keine postoktroyierte Nachkriegs-Inflation oder Lkw-Besitzer, die ihre Kredite nicht bedienen können, wie im gesprochenen Text über zahlungsunfähige Lkw-Besitzer erwähnt.",
+              "erforderliches_bild": "Historische Illustration von Lastwagenbesitzern, die im Nachkriegsjapan vor Banken oder Büros stehen und ihre Kredite nicht bezahlen können."
+            },
+            {
+              "index": 4,
+              "gesehen": "Mehrere Arbeiter in Arbeitskleidung stehen von hinten vor einem großen, rostigen Eisentor in einer Fabrikhalle.",
+              "note": 4,
+              "passt": false,
+              "grund": "Das Bild zeigt Arbeiter vor einem Tor, aber nicht konkret die Entlassungen oder geschlossene Fabriken wie narrativ beschrieben.",
+              "erforderliches_bild": "Eine Darstellung von geschlossenen Fabriktor-Schildern oder verlassenen Werkshallen mit arbeitslosen Arbeitern."
+            },
+            {
+              "index": 5,
+              "gesehen": "In einer stilisierten, brauntonigen historische Szene steht ein einzelner Panzer oder Militärfahrzeug auf einer Straße vor einer Gruppe stehender Menschen.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die historische Illustration zeigt ein Militärfahrzeug im Kontext von Kriegseinsätzen passend zum US-Armee-Auftrag.",
+              "erforderliches_bild": "Ein historisches Bild einer Lastwagenkolonne der U.S. Armee."
+            },
+            {
+              "index": 6,
+              "gesehen": "Ein Mann mit Hut und Arbeitskleidung steht an einem Webstuhl in einer Werkstatt mit Regalen im Hintergrund.",
+              "note": 9,
+              "passt": true,
+              "grund": "Das Bild zeigt visuell anschaulich Weberlektionen bzw. die historischen handwerklichen Wurzeln von Toyota, die im Text genannt werden.",
+              "erforderliches_bild": "Ein Mann arbeitet an einem historischen Webstuhl."
+            },
+            {
+              "index": 7,
+              "gesehen": "In einem hellen Raum arbeiten zwei Männer in Arbeitskleidung an einem kleinen hellblauen Auto, während eine Frau im Auto sitzt.",
+              "note": 3,
+              "passt": false,
+              "grund": "Das Bild zeigt Mechaniker und eine Frau an einem Auto in einer Werkstatt, aber keinen spezifischen U.S.-Besuch oder eine Umgestaltung, wie von 'Loom lessons and U.S. visits reshaped Toyota' gefordert.",
+              "erforderliches_bild": "Eine historische Illustration oder Fotografie von japanischen Automobilarbeitern bei einem Besuch in einer amerikanischen Fabrik oder bei Schulungen."
+            },
+            {
+              "index": 8,
+              "gesehen": "Eine große moderne Montagehalle mit Roboterarmen im Vordergrund und einer langen Fließbandfertigung von Toyota-Autos im Hintergrund.",
+              "note": 9,
+              "passt": true,
+              "grund": "Das Bild zeigt eine moderne Automobilfabrik von Toyota, was perfekt zu der Aussage passt, dass das einstige Notleiden-Unternehmen heute der größte Autobauer der Welt ist.",
+              "erforderliches_bild": "Nicht erforderlich"
+            }
+          ],
+          "befunde": [
+            "Einstellung 2: Bild passt nicht zum Sprechtext (4/10): Die Szene zeigt zwar eine finanzielle Situation mit Geld, aber keine postoktroyierte Nachkriegs-Inflation oder Lkw-Besitzer, die ihre Kredite nicht bedienen können, wie im gesprochenen Text über zahlungsunfähige Lkw-Besitzer erwähnt.",
+            "Einstellung 4: Bild passt nicht zum Sprechtext (4/10): Das Bild zeigt Arbeiter vor einem Tor, aber nicht konkret die Entlassungen oder geschlossene Fabriken wie narrativ beschrieben.",
+            "Einstellung 7: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt Mechaniker und eine Frau an einem Auto in einer Werkstatt, aber keinen spezifischen U.S.-Besuch oder eine Umgestaltung, wie von 'Loom lessons and U.S. visits reshaped Toyota' gefordert."
+          ],
+          "modelle": [
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest",
+            "gemini-flash-lite-latest"
+          ],
+          "einstellungen": 10,
+          "ausgenommen": [
+            9
+          ],
+          "vorgeprueft": [
+            3
+          ],
+          "zitat_belegt": []
+        },
+        "bildbezug_pflicht": true,
+        "video_sha256": "44e634607de65e2aa902da49613722e5a250a4fc443fb818fab95e8e6a2738e8",
+        "prompt_version": "2026-11-26.1"
+      },
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [],
+        "modell": "gemini-flash-lite-latest",
+        "zweitpruefer_modell": "openai/gpt-oss-120b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

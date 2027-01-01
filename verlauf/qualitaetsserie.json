@@ -309579,6 +309579,1456 @@
         "zweitpruefer_modell": "openai/gpt-oss-120b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "53168455831.1:business-origin-stories",
+      "run_id": "53168455831",
+      "run_attempt": "1",
+      "kanal": "business-origin-stories",
+      "datum_utc": "2027-01-01T18:49:21.888344+00:00",
+      "ereignis": "schedule",
+      "commit": "9e0a0a1d38d870e226e5f89464ef1a0355f5f998",
+      "produktionsversion": "da40024a0eebcc9ab3dc7467d9431f758821236115c2b61385adb46439dbce74",
+      "videoformat": "short",
+      "thema": "Microsoft",
+      "titel": [
+        "DID IT REALLY *WORK?*",
+        "*MICROSOFT'S* BOLD CLAIM"
+      ],
+      "status": "gesendet",
+      "video_sha256": "7dd1675a7cff101e4f3154513756976b8e7e74a867c763f0a66b0177c8996da3",
+      "video_gebaut": true,
+      "ki_story_note": 8,
+      "ki_video_note": null,
+      "prompt_version": "2026-11-26.1",
+      "sperrgruende": [
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Bewertung hook fehlt oder ist ungueltig",
+        "Video-bild_passt 2/10 unter 7/10",
+        "Video-Bewertung dynamik fehlt oder ist ungueltig",
+        "Video-Bewertung text fehlt oder ist ungueltig",
+        "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+        "Video-Bewertung tempo fehlt oder ist ungueltig",
+        "Video-Bewertung inhalt fehlt oder ist ungueltig",
+        "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+        "Video-Bewertung regeln fehlt oder ist ungueltig",
+        "Video-Bewertung story fehlt oder ist ungueltig",
+        "Einstellung 2: Bild passt nicht zum Sprechtext (4/10): Das Bild zeigt einen generischen Mann vor einem Computer, bietet jedoch keine visuelle Bestätigung für das Programmieren eines BASIC-Interpreters oder die spezifische Interaktion mit MITS.",
+        "Einstellung 5: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt lediglich eine generische historische Büroszene mit Technik, aber keine konkrete Demonstration oder den erfolgreichen Ablauf eines Software-Demos (BASIC-Interpreter), wie im Text beschrieben.",
+        "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine Diskette als generisches Symbol für Software, bietet jedoch keinen visuellen Bezug zur Gründung von Microsoft oder dem geschilderten Geschäftskontext.",
+        "Einstellung 9: Bild passt nicht zum Sprechtext (2/10): Die Abbildung zeigt eine generische Diskette, die zwar entfernt mit dem Thema Speichermedien und Software zu tun hat, aber nicht die spezifische Softwareentwicklung, den Markennamen MS-DOS oder den Erwerb/die Umbenennung des Betriebssystems darstellt.",
+        "Offenes Problem (schwer): Das Bild zeigt einen generischen Mann vor einem Computer, bietet jedoch keine visuelle Bestätigung für das Programmieren eines BASIC-Interpreters oder die spezifische Interaktion mit MITS. Korrektur: Ein Bild, das den Quellcode des BASIC-Interpreters oder die Vorbereitung der Demo für MITS zeigt.",
+        "Offenes Problem (schwer): Das Bild zeigt lediglich eine generische historische Büroszene mit Technik, aber keine konkrete Demonstration oder den erfolgreichen Ablauf eines Software-Demos (BASIC-Interpreter), wie im Text beschrieben. Korrektur: Ein Bild, das einen Computerbildschirm mit sichtbarem, funktionierendem BASIC-Code oder eine historische Szene zeigt, die spezifisch den Testlauf des Interpreters auf der Altair-Hardware darstellt.",
+        "Offenes Problem (schwer): Das Bild zeigt lediglich eine Diskette als generisches Symbol für Software, bietet jedoch keinen visuellen Bezug zur Gründung von Microsoft oder dem geschilderten Geschäftskontext. Korrektur: Ein historisches Foto oder eine Darstellung der Microsoft-Gründer oder des frühen Büros im April 1975.",
+        "Offenes Problem (schwer): Die Abbildung zeigt eine generische Diskette, die zwar entfernt mit dem Thema Speichermedien und Software zu tun hat, aber nicht die spezifische Softwareentwicklung, den Markennamen MS-DOS oder den Erwerb/die Umbenennung des Betriebssystems darstellt. Korrektur: Ein historisches Foto der Originaldiskette mit der Aufschrift MS-DOS oder ein Dokument/Bild, das den Kauf von 86-DOS oder die Implementierung auf IBM-Hardware illustriert."
+      ],
+      "einstellungen": 12,
+      "unterschiedliche_motive": 11,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "53168455831",
+        "kanal": "business-origin-stories",
+        "datum": "2027-01-01",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "bau_fortsetzen",
+            "skript_s": 0.0,
+            "bau_s": 566.6,
+            "pruefung_s": 23.0,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 0: Bild passt nicht zum Sprechtext (3/10): Das Bild ist eine generische Illustration, die den emotionalen Ton von 'risky claim' zwar darstellt, aber keinen historischen oder technischen Bezug zur Geschichte von Microsoft, Bill Gates oder der Software-Entwicklung herstellt.",
+              "Einstellung 2: Bild passt nicht zum Sprechtext (2/10): Das Bild ist eine abstrakte oder stark stilisierte Darstellung von zwei Personen in einer technischen Umgebung, zeigt aber keinerlei spezifische Beweise für einen BASIC-Interpreter, die Interaktion mit MITS oder irgendeinen direkten Bezug zum erzählten Inhalt.",
+              "Einstellung 3: Bild passt nicht zum Sprechtext (4/10): The image shows a generic retro computing scene but does not depict an Altair simulator or any specific software development environment for an Altair, which is what the narration describes.",
+              "Einstellung 5: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt eine fiktive, stilisierte Szene eines Mannes, die keinen inhaltlichen Bezug zur Demonstration eines BASIC-Interpreters im Jahr 1975 oder einer geschäftlichen Einigung mit MITS herstellt.",
+              "Einstellung 6: Bild passt nicht zum Sprechtext (3/10): The image shows an generic, unspecific scene of two people walking into an office, which does not depict the act of founding a company or any relevant historical context.",
+              "Einstellung 8: Bild passt nicht zum Sprechtext (3/10): Das gezeigte Objekt ist eine 3,5-Zoll-Diskette, die erst Jahre nach den beschriebenen Ereignissen (1980er Jahre für MS-DOS) populär wurde und in keiner Weise den Kaufvorgang von 86-DOS oder die Interaktion mit IBM zeigt.",
+              "Einstellung 9: Bild passt nicht zum Sprechtext (2/10): Die gezeigte Illustration stellt lediglich einen Mann vor einem Computer dar, während die Erzählung über die Umbenennung von 86-DOS zu MS-DOS und Eigentumsverhältnisse spricht. Es gibt keinen visuellen Bezug zu MS-DOS oder der beschriebenen geschäftlichen Akquisition.",
+              "Offenes Problem (schwer): Das Bild ist eine generische Illustration, die den emotionalen Ton von 'risky claim' zwar darstellt, aber keinen historischen oder technischen Bezug zur Geschichte von Microsoft, Bill Gates oder der Software-Entwicklung herstellt. Korrektur: Ein historisches Foto oder eine Archivaufnahme von Bill Gates und Paul Allen aus der Mitte der 1970er Jahre oder eine zeitgenössische Darstellung des Altair 8800 Computers.",
+              "Offenes Problem (schwer): Das Bild ist eine abstrakte oder stark stilisierte Darstellung von zwei Personen in einer technischen Umgebung, zeigt aber keinerlei spezifische Beweise für einen BASIC-Interpreter, die Interaktion mit MITS oder irgendeinen direkten Bezug zum erzählten Inhalt. Korrektur: Ein historisches Foto oder eine Dokumentation, die Bill Gates, Paul Allen oder die Altair-Hardware zeigt, an der die BASIC-Software demonstriert wurde.",
+              "Offenes Problem (schwer): The image shows a generic retro computing scene but does not depict an Altair simulator or any specific software development environment for an Altair, which is what the narration describes. Korrektur: An image showing the specific Altair 8800 computer or a simulated interface of the Altair environment.",
+              "Offenes Problem (schwer): Das Bild zeigt eine fiktive, stilisierte Szene eines Mannes, die keinen inhaltlichen Bezug zur Demonstration eines BASIC-Interpreters im Jahr 1975 oder einer geschäftlichen Einigung mit MITS herstellt. Korrektur: Ein historisches Foto oder eine Dokumentation, die den Altair-Computer oder das Team bei der Vorführung des BASIC-Interpreters zeigt.",
+              "Offenes Problem (schwer): The image shows an generic, unspecific scene of two people walking into an office, which does not depict the act of founding a company or any relevant historical context. Korrektur: A document depicting the official incorporation papers or a photograph showing the early Microsoft team working in their first office space.",
+              "Offenes Problem (schwer): Das gezeigte Objekt ist eine 3,5-Zoll-Diskette, die erst Jahre nach den beschriebenen Ereignissen (1980er Jahre für MS-DOS) populär wurde und in keiner Weise den Kaufvorgang von 86-DOS oder die Interaktion mit IBM zeigt. Korrektur: Historische Aufnahmen oder eine Darstellung, die den Kauf von 86-DOS oder die Zusammenarbeit von Microsoft und IBM im Kontext von MS-DOS verdeutlicht.",
+              "Offenes Problem (schwer): Die gezeigte Illustration stellt lediglich einen Mann vor einem Computer dar, während die Erzählung über die Umbenennung von 86-DOS zu MS-DOS und Eigentumsverhältnisse spricht. Es gibt keinen visuellen Bezug zu MS-DOS oder der beschriebenen geschäftlichen Akquisition. Korrektur: Ein historisches Foto oder eine Darstellung des IBM PCs, einer MS-DOS-Diskette oder ein Dokument, das die Übernahme von 86-DOS belegt."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 34.5,
+              "zeitmarken": 4.6,
+              "tempo": 1.5,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 0,
+              "stuecke_neu": 12,
+              "bilder_vereinfacht": 4,
+              "clips_und_stuecke": 465.0,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 12,
+                "motive": 12,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 53.0,
+              "gesamt": 565.5,
+              "videolaenge_s": 38.9,
+              "abschnitte_s": [
+                6.68,
+                3.91,
+                4.49,
+                5.29,
+                5.96,
+                6.42,
+                6.2
+              ],
+              "woerter": 101,
+              "clips": {
+                "witz": 2,
+                "archiv": 1
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:00.00",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 0,
+                "einstellung": 0,
+                "gesprochen": "Microsoft began with a brutally risky claim about working software.",
+                "fest": false,
+                "text": "Das Bild ist eine generische Illustration, die den emotionalen Ton von 'risky claim' zwar darstellt, aber keinen historischen oder technischen Bezug zur Geschichte von Microsoft, Bill Gates oder der Software-Entwicklung herstellt. Korrektur: Ein historisches Foto oder eine Archivaufnahme von Bill Gates und Paul Allen aus der Mitte der 1970er Jahre oder eine zeitgenössische Darstellung des Altair 8800 Computers."
+              },
+              {
+                "zeit": "00:06.68",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 1,
+                "einstellung": 2,
+                "gesprochen": "Bill Gates told computer maker MITS he had a working BASIC interpreter. MITS wanted proof.",
+                "fest": false,
+                "text": "Das Bild ist eine abstrakte oder stark stilisierte Darstellung von zwei Personen in einer technischen Umgebung, zeigt aber keinerlei spezifische Beweise für einen BASIC-Interpreter, die Interaktion mit MITS oder irgendeinen direkten Bezug zum erzählten Inhalt. Korrektur: Ein historisches Foto oder eine Dokumentation, die Bill Gates, Paul Allen oder die Altair-Hardware zeigt, an der die BASIC-Software demonstriert wurde."
+              },
+              {
+                "zeit": "00:10.59",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 2,
+                "einstellung": 3,
+                "gesprochen": "Allen worked on an Altair simulator.",
+                "fest": false,
+                "text": "The image shows a generic retro computing scene but does not depict an Altair simulator or any specific software development environment for an Altair, which is what the narration describes. Korrektur: An image showing the specific Altair 8800 computer or a simulated interface of the Altair environment."
+              },
+              {
+                "zeit": "00:15.07",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 5,
+                "gesprochen": "In March 1975, the demo worked flawlessly. MITS agreed to distribute it.",
+                "fest": false,
+                "text": "Das Bild zeigt eine fiktive, stilisierte Szene eines Mannes, die keinen inhaltlichen Bezug zur Demonstration eines BASIC-Interpreters im Jahr 1975 oder einer geschäftlichen Einigung mit MITS herstellt. Korrektur: Ein historisches Foto oder eine Dokumentation, die den Altair-Computer oder das Team bei der Vorführung des BASIC-Interpreters zeigt."
+              },
+              {
+                "zeit": "00:20.36",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 6,
+                "gesprochen": "That April, they founded Microsoft.",
+                "fest": false,
+                "text": "The image shows an generic, unspecific scene of two people walking into an office, which does not depict the act of founding a company or any relevant historical context. Korrektur: A document depicting the official incorporation papers or a photograph showing the early Microsoft team working in their first office space."
+              },
+              {
+                "zeit": "00:26.32",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 8,
+                "gesprochen": "For IBM's PC, Microsoft bought 86-DOS,",
+                "fest": false,
+                "text": "Das gezeigte Objekt ist eine 3,5-Zoll-Diskette, die erst Jahre nach den beschriebenen Ereignissen (1980er Jahre für MS-DOS) populär wurde und in keiner Weise den Kaufvorgang von 86-DOS oder die Interaktion mit IBM zeigt. Korrektur: Historische Aufnahmen oder eine Darstellung, die den Kauf von 86-DOS oder die Zusammenarbeit von Microsoft und IBM im Kontext von MS-DOS verdeutlicht."
+              },
+              {
+                "zeit": "00:29.53",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 9,
+                "gesprochen": "branded it MS-DOS, and kept ownership.",
+                "fest": false,
+                "text": "Die gezeigte Illustration stellt lediglich einen Mann vor einem Computer dar, während die Erzählung über die Umbenennung von 86-DOS zu MS-DOS und Eigentumsverhältnisse spricht. Es gibt keinen visuellen Bezug zu MS-DOS oder der beschriebenen geschäftlichen Akquisition. Korrektur: Ein historisches Foto oder eine Darstellung des IBM PCs, einer MS-DOS-Diskette oder ein Dokument, das die Übernahme von 86-DOS belegt."
+              }
+            ],
+            "sekunden": 590.6,
+            "status": "geprueft"
+          },
+          {
+            "runde": 2,
+            "art": "korrektur",
+            "plan": {
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 0
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 1
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 2
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 3
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 4
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 5
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "offen": [],
+              "teile": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "schwerpunkt": "bild",
+              "prompt_version": "2026-11-26.1"
+            },
+            "skript_s": 2.3,
+            "bau_s": 686.6,
+            "pruefung_s": 22.0,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 2: Bild passt nicht zum Sprechtext (4/10): Das Bild zeigt einen generischen Mann vor einem Computer, bietet jedoch keine visuelle Bestätigung für das Programmieren eines BASIC-Interpreters oder die spezifische Interaktion mit MITS.",
+              "Einstellung 5: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt lediglich eine generische historische Büroszene mit Technik, aber keine konkrete Demonstration oder den erfolgreichen Ablauf eines Software-Demos (BASIC-Interpreter), wie im Text beschrieben.",
+              "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine Diskette als generisches Symbol für Software, bietet jedoch keinen visuellen Bezug zur Gründung von Microsoft oder dem geschilderten Geschäftskontext.",
+              "Einstellung 9: Bild passt nicht zum Sprechtext (2/10): Die Abbildung zeigt eine generische Diskette, die zwar entfernt mit dem Thema Speichermedien und Software zu tun hat, aber nicht die spezifische Softwareentwicklung, den Markennamen MS-DOS oder den Erwerb/die Umbenennung des Betriebssystems darstellt.",
+              "Offenes Problem (schwer): Das Bild zeigt einen generischen Mann vor einem Computer, bietet jedoch keine visuelle Bestätigung für das Programmieren eines BASIC-Interpreters oder die spezifische Interaktion mit MITS. Korrektur: Ein Bild, das den Quellcode des BASIC-Interpreters oder die Vorbereitung der Demo für MITS zeigt.",
+              "Offenes Problem (schwer): Das Bild zeigt lediglich eine generische historische Büroszene mit Technik, aber keine konkrete Demonstration oder den erfolgreichen Ablauf eines Software-Demos (BASIC-Interpreter), wie im Text beschrieben. Korrektur: Ein Bild, das einen Computerbildschirm mit sichtbarem, funktionierendem BASIC-Code oder eine historische Szene zeigt, die spezifisch den Testlauf des Interpreters auf der Altair-Hardware darstellt.",
+              "Offenes Problem (schwer): Das Bild zeigt lediglich eine Diskette als generisches Symbol für Software, bietet jedoch keinen visuellen Bezug zur Gründung von Microsoft oder dem geschilderten Geschäftskontext. Korrektur: Ein historisches Foto oder eine Darstellung der Microsoft-Gründer oder des frühen Büros im April 1975.",
+              "Offenes Problem (schwer): Die Abbildung zeigt eine generische Diskette, die zwar entfernt mit dem Thema Speichermedien und Software zu tun hat, aber nicht die spezifische Softwareentwicklung, den Markennamen MS-DOS oder den Erwerb/die Umbenennung des Betriebssystems darstellt. Korrektur: Ein historisches Foto der Originaldiskette mit der Aufschrift MS-DOS oder ein Dokument/Bild, das den Kauf von 86-DOS oder die Implementierung auf IBM-Hardware illustriert."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 34.3,
+              "zeitmarken": 4.5,
+              "tempo": 1.5,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 5,
+              "stuecke_neu": 7,
+              "bilder_vereinfacht": 3,
+              "clips_und_stuecke": 505.7,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 12,
+                "motive": 11,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 53.2,
+              "gesamt": 686.3,
+              "videolaenge_s": 38.9,
+              "abschnitte_s": [
+                6.68,
+                3.91,
+                4.49,
+                5.29,
+                5.96,
+                6.42,
+                6.2
+              ],
+              "woerter": 101,
+              "clips": {
+                "witz": 3,
+                "archiv": 1
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:06.68",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 1,
+                "einstellung": 2,
+                "gesprochen": "Bill Gates told computer maker MITS he had a working BASIC interpreter. MITS wanted proof.",
+                "fest": false,
+                "text": "Das Bild zeigt einen generischen Mann vor einem Computer, bietet jedoch keine visuelle Bestätigung für das Programmieren eines BASIC-Interpreters oder die spezifische Interaktion mit MITS. Korrektur: Ein Bild, das den Quellcode des BASIC-Interpreters oder die Vorbereitung der Demo für MITS zeigt."
+              },
+              {
+                "zeit": "00:15.07",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 3,
+                "einstellung": 5,
+                "gesprochen": "In March 1975, the demo worked flawlessly. MITS agreed to distribute it.",
+                "fest": false,
+                "text": "Das Bild zeigt lediglich eine generische historische Büroszene mit Technik, aber keine konkrete Demonstration oder den erfolgreichen Ablauf eines Software-Demos (BASIC-Interpreter), wie im Text beschrieben. Korrektur: Ein Bild, das einen Computerbildschirm mit sichtbarem, funktionierendem BASIC-Code oder eine historische Szene zeigt, die spezifisch den Testlauf des Interpreters auf der Altair-Hardware darstellt."
+              },
+              {
+                "zeit": "00:20.36",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 6,
+                "gesprochen": "That April, they founded Microsoft.",
+                "fest": false,
+                "text": "Das Bild zeigt lediglich eine Diskette als generisches Symbol für Software, bietet jedoch keinen visuellen Bezug zur Gründung von Microsoft oder dem geschilderten Geschäftskontext. Korrektur: Ein historisches Foto oder eine Darstellung der Microsoft-Gründer oder des frühen Büros im April 1975."
+              },
+              {
+                "zeit": "00:29.53",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 9,
+                "gesprochen": "branded it MS-DOS, and kept ownership.",
+                "fest": false,
+                "text": "Die Abbildung zeigt eine generische Diskette, die zwar entfernt mit dem Thema Speichermedien und Software zu tun hat, aber nicht die spezifische Softwareentwicklung, den Markennamen MS-DOS oder den Erwerb/die Umbenennung des Betriebssystems darstellt. Korrektur: Ein historisches Foto der Originaldiskette mit der Aufschrift MS-DOS oder ein Dokument/Bild, das den Kauf von 86-DOS oder die Implementierung auf IBM-Hardware illustriert."
+              }
+            ],
+            "sekunden": 711.7,
+            "status": "geprueft",
+            "lernergebnis": {
+              "id": "53168455831-2",
+              "datum": "2027-01-01",
+              "vorher": null,
+              "nachher": null,
+              "vorher_gesperrt": true,
+              "nachher_gesperrt": true,
+              "sekunden": 711.7,
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 0
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 1
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 2
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 3
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 4
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 5
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "schwerpunkt": "bild",
+              "kategorien_vorher": {
+                "bild_passt": 2
+              },
+              "kategorien_nachher": {
+                "bild_passt": 2
+              },
+              "auswertbar": false,
+              "prompt_version": "2026-11-26.1",
+              "verbessert": false
+            }
+          },
+          {
+            "runde": 3,
+            "art": "korrektur",
+            "plan": {
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 1
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 3
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 4
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 5
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "offen": [],
+              "teile": [
+                1,
+                3,
+                4,
+                5
+              ],
+              "schwerpunkt": "bild",
+              "prompt_version": "2026-11-26.1"
+            },
+            "skript_s": 2.3,
+            "bau_s": 412.2,
+            "pruefung_s": 16.9,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Bewertung hook fehlt oder ist ungueltig",
+              "Video-bild_passt 2/10 unter 7/10",
+              "Video-Bewertung dynamik fehlt oder ist ungueltig",
+              "Video-Bewertung text fehlt oder ist ungueltig",
+              "Video-Bewertung ton_stimme fehlt oder ist ungueltig",
+              "Video-Bewertung tempo fehlt oder ist ungueltig",
+              "Video-Bewertung inhalt fehlt oder ist ungueltig",
+              "Video-Bewertung schluss_loop fehlt oder ist ungueltig",
+              "Video-Bewertung regeln fehlt oder ist ungueltig",
+              "Video-Bewertung story fehlt oder ist ungueltig",
+              "Einstellung 2: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt eine historische Büroszene mit Computern, aber keinen spezifischen BASIC-Interpreter oder einen inhaltlichen Bezug zu Bill Gates oder MITS.",
+              "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt zwei Personen in einer allgemeinen Gesprächssituation; es gibt keinen inhaltlichen Bezug zur Gründung von Microsoft oder zu den genannten Betriebssystemen.",
+              "Einstellung 8: Bild passt nicht zum Sprechtext (2/10): Das gezeigte Bild ist eine abstrakte, künstlerische Illustration eines Gebäudes und hat keinen inhaltlichen Bezug zu Microsoft, IBM oder MS-DOS.",
+              "Einstellung 9: Bild passt nicht zum Sprechtext (2/10): The image is an abstract, artistic illustration that does not show IBM PCs, MS-DOS software, branding, or any context related to the history of Microsoft's operating system ownership.",
+              "Offenes Problem (schwer): Das Bild zeigt eine historische Büroszene mit Computern, aber keinen spezifischen BASIC-Interpreter oder einen inhaltlichen Bezug zu Bill Gates oder MITS. Korrektur: Ein Foto von Bill Gates oder Paul Allen während der Entwicklung oder Demonstration des Altair BASIC-Interpreters.",
+              "Offenes Problem (schwer): Das Bild zeigt zwei Personen in einer allgemeinen Gesprächssituation; es gibt keinen inhaltlichen Bezug zur Gründung von Microsoft oder zu den genannten Betriebssystemen. Korrektur: Ein historisches Foto oder eine Illustration, die die Gründung von Microsoft im Jahr 1975 zeigt oder den offiziellen Firmennamen thematisiert.",
+              "Offenes Problem (schwer): Das gezeigte Bild ist eine abstrakte, künstlerische Illustration eines Gebäudes und hat keinen inhaltlichen Bezug zu Microsoft, IBM oder MS-DOS. Korrektur: Ein historisches Foto der IBM-PC-Hardware oder ein Dokument, das den Erwerb von 86-DOS oder die Umbenennung in MS-DOS verdeutlicht.",
+              "Offenes Problem (schwer): The image is an abstract, artistic illustration that does not show IBM PCs, MS-DOS software, branding, or any context related to the history of Microsoft's operating system ownership. Korrektur: A screenshot or historical photograph showing an IBM PC with a screen displaying the MS-DOS command-line interface or a document related to the Microsoft/86-DOS acquisition."
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 34.3,
+              "zeitmarken": 4.4,
+              "tempo": 1.5,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 8,
+              "stuecke_neu": 4,
+              "bilder_vereinfacht": 1,
+              "clips_und_stuecke": 199.3,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 12,
+                "motive": 12,
+                "motive_min": 8
+              },
+              "effekte": 10,
+              "rendern": 54.2,
+              "gesamt": 411.8,
+              "videolaenge_s": 38.9,
+              "abschnitte_s": [
+                6.68,
+                3.91,
+                4.49,
+                5.29,
+                5.96,
+                6.42,
+                6.2
+              ],
+              "woerter": 101,
+              "clips": {
+                "witz": 5,
+                "archiv": 1
+              }
+            },
+            "kategorien": {
+              "bild_passt": 2
+            },
+            "probleme": [
+              {
+                "zeit": "00:06.68",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 1,
+                "einstellung": 2,
+                "gesprochen": "Bill Gates told computer maker MITS he had a working BASIC interpreter. MITS wanted proof.",
+                "fest": false,
+                "text": "Das Bild zeigt eine historische Büroszene mit Computern, aber keinen spezifischen BASIC-Interpreter oder einen inhaltlichen Bezug zu Bill Gates oder MITS. Korrektur: Ein Foto von Bill Gates oder Paul Allen während der Entwicklung oder Demonstration des Altair BASIC-Interpreters."
+              },
+              {
+                "zeit": "00:20.36",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 4,
+                "einstellung": 6,
+                "gesprochen": "That April, they founded Microsoft.",
+                "fest": false,
+                "text": "Das Bild zeigt zwei Personen in einer allgemeinen Gesprächssituation; es gibt keinen inhaltlichen Bezug zur Gründung von Microsoft oder zu den genannten Betriebssystemen. Korrektur: Ein historisches Foto oder eine Illustration, die die Gründung von Microsoft im Jahr 1975 zeigt oder den offiziellen Firmennamen thematisiert."
+              },
+              {
+                "zeit": "00:26.32",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 8,
+                "gesprochen": "For IBM's PC, Microsoft bought 86-DOS,",
+                "fest": false,
+                "text": "Das gezeigte Bild ist eine abstrakte, künstlerische Illustration eines Gebäudes und hat keinen inhaltlichen Bezug zu Microsoft, IBM oder MS-DOS. Korrektur: Ein historisches Foto der IBM-PC-Hardware oder ein Dokument, das den Erwerb von 86-DOS oder die Umbenennung in MS-DOS verdeutlicht."
+              },
+              {
+                "zeit": "00:29.53",
+                "art": "bild_passt_nicht",
+                "schwere": "schwer",
+                "phase": 5,
+                "einstellung": 9,
+                "gesprochen": "branded it MS-DOS, and kept ownership.",
+                "fest": false,
+                "text": "The image is an abstract, artistic illustration that does not show IBM PCs, MS-DOS software, branding, or any context related to the history of Microsoft's operating system ownership. Korrektur: A screenshot or historical photograph showing an IBM PC with a screen displaying the MS-DOS command-line interface or a document related to the Microsoft/86-DOS acquisition."
+              }
+            ],
+            "sekunden": 432.0,
+            "status": "geprueft",
+            "lernergebnis": {
+              "id": "53168455831-3",
+              "datum": "2027-01-01",
+              "vorher": null,
+              "nachher": null,
+              "vorher_gesperrt": true,
+              "nachher_gesperrt": true,
+              "sekunden": 432.0,
+              "aktionen": [
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 1
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 3
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 4
+                },
+                {
+                  "art": "bild",
+                  "variante": "foto",
+                  "index": 5
+                }
+              ],
+              "einstellungen": {
+                "stimme": "bm_george",
+                "tempo": 1.05,
+                "untertitel_profil": "ruhig",
+                "musik_pegel": null,
+                "effekt_pegel": null
+              },
+              "schwerpunkt": "bild",
+              "kategorien_vorher": {
+                "bild_passt": 2
+              },
+              "kategorien_nachher": {
+                "bild_passt": 2
+              },
+              "auswertbar": false,
+              "prompt_version": "2026-11-26.1",
+              "verbessert": false
+            }
+          }
+        ],
+        "status": "gesendet",
+        "thema_eingabe": "Microsoft",
+        "grund": "",
+        "sekunden": 1960.9,
+        "upload_titel": "DID IT REALLY WORK? MICROSOFT'S BOLD CLAIM"
+      },
+      "ki_pruefung": {
+        "note": null,
+        "kategorien": {
+          "bild_passt": 2
+        },
+        "staerken": [],
+        "probleme": [
+          {
+            "zeit": "00:06.68",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 1,
+            "einstellung": 2,
+            "gesprochen": "Bill Gates told computer maker MITS he had a working BASIC interpreter. MITS wanted proof.",
+            "fest": false,
+            "text": "Das Bild zeigt einen generischen Mann vor einem Computer, bietet jedoch keine visuelle Bestätigung für das Programmieren eines BASIC-Interpreters oder die spezifische Interaktion mit MITS. Korrektur: Ein Bild, das den Quellcode des BASIC-Interpreters oder die Vorbereitung der Demo für MITS zeigt."
+          },
+          {
+            "zeit": "00:15.07",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 3,
+            "einstellung": 5,
+            "gesprochen": "In March 1975, the demo worked flawlessly. MITS agreed to distribute it.",
+            "fest": false,
+            "text": "Das Bild zeigt lediglich eine generische historische Büroszene mit Technik, aber keine konkrete Demonstration oder den erfolgreichen Ablauf eines Software-Demos (BASIC-Interpreter), wie im Text beschrieben. Korrektur: Ein Bild, das einen Computerbildschirm mit sichtbarem, funktionierendem BASIC-Code oder eine historische Szene zeigt, die spezifisch den Testlauf des Interpreters auf der Altair-Hardware darstellt."
+          },
+          {
+            "zeit": "00:20.36",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 4,
+            "einstellung": 6,
+            "gesprochen": "That April, they founded Microsoft.",
+            "fest": false,
+            "text": "Das Bild zeigt lediglich eine Diskette als generisches Symbol für Software, bietet jedoch keinen visuellen Bezug zur Gründung von Microsoft oder dem geschilderten Geschäftskontext. Korrektur: Ein historisches Foto oder eine Darstellung der Microsoft-Gründer oder des frühen Büros im April 1975."
+          },
+          {
+            "zeit": "00:29.53",
+            "art": "bild_passt_nicht",
+            "schwere": "schwer",
+            "phase": 5,
+            "einstellung": 9,
+            "gesprochen": "branded it MS-DOS, and kept ownership.",
+            "fest": false,
+            "text": "Die Abbildung zeigt eine generische Diskette, die zwar entfernt mit dem Thema Speichermedien und Software zu tun hat, aber nicht die spezifische Softwareentwicklung, den Markennamen MS-DOS oder den Erwerb/die Umbenennung des Betriebssystems darstellt. Korrektur: Ein historisches Foto der Originaldiskette mit der Aufschrift MS-DOS oder ein Dokument/Bild, das den Kauf von 86-DOS oder die Implementierung auf IBM-Hardware illustriert."
+          }
+        ],
+        "fazit": "Bild-Text-Pruefung nicht bestanden",
+        "technik": {
+          "dauer_s": 38.9,
+          "fps": 29.9,
+          "lufs": -11.1,
+          "befunde": []
+        },
+        "audio_pruefung": {
+          "ok": true,
+          "befunde": [],
+          "treffer": [
+            {
+              "von_s": 34.4,
+              "bis_s": 35.78,
+              "text": "like share and save this video",
+              "mittlere_wortwahrscheinlichkeit": 0.948
+            }
+          ],
+          "fenster": [
+            {
+              "name": "schluss",
+              "von_s": 18.9,
+              "bis_s": 39.4,
+              "erkannt": true
+            }
+          ],
+          "roh": {
+            "woerter": [
+              {
+                "w": "Microsoft",
+                "s": 0.0,
+                "e": 0.44,
+                "p": 0.988825261592865
+              },
+              {
+                "w": "began",
+                "s": 0.44,
+                "e": 0.9,
+                "p": 0.9932330250740051
+              },
+              {
+                "w": "with",
+                "s": 0.9,
+                "e": 1.28,
+                "p": 0.9987265467643738
+              },
+              {
+                "w": "a",
+                "s": 1.28,
+                "e": 1.34,
+                "p": 0.9893800616264343
+              },
+              {
+                "w": "brutally",
+                "s": 1.34,
+                "e": 1.6,
+                "p": 0.9931480288505554
+              },
+              {
+                "w": "risky",
+                "s": 1.6,
+                "e": 1.92,
+                "p": 0.9971925616264343
+              },
+              {
+                "w": "claim",
+                "s": 1.92,
+                "e": 2.34,
+                "p": 0.9979041814804077
+              },
+              {
+                "w": "about",
+                "s": 2.34,
+                "e": 2.72,
+                "p": 0.9938675761222839
+              },
+              {
+                "w": "working",
+                "s": 2.72,
+                "e": 3.06,
+                "p": 0.9962822794914246
+              },
+              {
+                "w": "software.",
+                "s": 3.06,
+                "e": 3.32,
+                "p": 0.9981650710105896
+              },
+              {
+                "w": "One",
+                "s": 4.1,
+                "e": 4.3,
+                "p": 0.9928871989250183
+              },
+              {
+                "w": "phone",
+                "s": 4.3,
+                "e": 4.56,
+                "p": 0.9994440674781799
+              },
+              {
+                "w": "call",
+                "s": 4.56,
+                "e": 4.86,
+                "p": 0.9950862526893616
+              },
+              {
+                "w": "put",
+                "s": 4.86,
+                "e": 5.26,
+                "p": 0.9112445116043091
+              },
+              {
+                "w": "them",
+                "s": 5.26,
+                "e": 5.42,
+                "p": 0.9963648915290833
+              },
+              {
+                "w": "to",
+                "s": 5.42,
+                "e": 5.58,
+                "p": 0.996199905872345
+              },
+              {
+                "w": "the",
+                "s": 5.58,
+                "e": 5.66,
+                "p": 0.9980524778366089
+              },
+              {
+                "w": "test.",
+                "s": 5.66,
+                "e": 5.9,
+                "p": 0.9985874891281128
+              },
+              {
+                "w": "He'll",
+                "s": 6.7,
+                "e": 6.76,
+                "p": 0.42899442464113235
+              },
+              {
+                "w": "get",
+                "s": 6.76,
+                "e": 6.88,
+                "p": 0.7685976624488831
+              },
+              {
+                "w": "told",
+                "s": 6.88,
+                "e": 7.08,
+                "p": 0.9270451068878174
+              },
+              {
+                "w": "computer",
+                "s": 7.08,
+                "e": 7.24,
+                "p": 0.9167302250862122
+              },
+              {
+                "w": "maker",
+                "s": 7.24,
+                "e": 7.58,
+                "p": 0.9551565647125244
+              },
+              {
+                "w": "Mitz,",
+                "s": 7.58,
+                "e": 7.86,
+                "p": 0.5397251397371292
+              },
+              {
+                "w": "he",
+                "s": 8.18,
+                "e": 8.24,
+                "p": 0.993374764919281
+              },
+              {
+                "w": "had",
+                "s": 8.24,
+                "e": 8.3,
+                "p": 0.9973973035812378
+              },
+              {
+                "w": "a",
+                "s": 8.3,
+                "e": 8.34,
+                "p": 0.9947116374969482
+              },
+              {
+                "w": "working",
+                "s": 8.34,
+                "e": 8.52,
+                "p": 0.9952724575996399
+              },
+              {
+                "w": "basic",
+                "s": 8.52,
+                "e": 8.74,
+                "p": 0.9749471545219421
+              },
+              {
+                "w": "interpreter.",
+                "s": 8.74,
+                "e": 9.12,
+                "p": 0.9963213205337524
+              },
+              {
+                "w": "Mitz",
+                "s": 9.64,
+                "e": 9.74,
+                "p": 0.9804664552211761
+              },
+              {
+                "w": "wanted",
+                "s": 9.74,
+                "e": 9.96,
+                "p": 0.9943894743919373
+              },
+              {
+                "w": "proof,",
+                "s": 9.96,
+                "e": 10.14,
+                "p": 0.9885438084602356
+              },
+              {
+                "w": "Alan",
+                "s": 10.64,
+                "e": 10.66,
+                "p": 0.5204063653945923
+              },
+              {
+                "w": "worked",
+                "s": 10.66,
+                "e": 10.88,
+                "p": 0.9976602792739868
+              },
+              {
+                "w": "on",
+                "s": 10.88,
+                "e": 11.16,
+                "p": 0.9985721111297607
+              },
+              {
+                "w": "an",
+                "s": 11.16,
+                "e": 11.26,
+                "p": 0.9910780191421509
+              },
+              {
+                "w": "old",
+                "s": 11.26,
+                "e": 11.4,
+                "p": 0.6580948233604431
+              },
+              {
+                "w": "test",
+                "s": 11.4,
+                "e": 11.56,
+                "p": 0.41288357973098755
+              },
+              {
+                "w": "simulator.",
+                "s": 11.56,
+                "e": 11.8,
+                "p": 0.9558047652244568
+              },
+              {
+                "w": "It's",
+                "s": 12.34,
+                "e": 12.44,
+                "p": 0.7200541943311691
+              },
+              {
+                "w": "developed",
+                "s": 12.44,
+                "e": 12.62,
+                "p": 0.9970382452011108
+              },
+              {
+                "w": "the",
+                "s": 12.62,
+                "e": 12.88,
+                "p": 0.9487320184707642
+              },
+              {
+                "w": "interpreter.",
+                "s": 12.88,
+                "e": 13.14,
+                "p": 0.9966071844100952
+              },
+              {
+                "w": "Would",
+                "s": 14.2,
+                "e": 14.22,
+                "p": 0.9612280130386353
+              },
+              {
+                "w": "it",
+                "s": 14.22,
+                "e": 14.34,
+                "p": 0.9975093603134155
+              },
+              {
+                "w": "run?",
+                "s": 14.34,
+                "e": 14.56,
+                "p": 0.9976309537887573
+              },
+              {
+                "w": "In",
+                "s": 15.44,
+                "e": 15.46,
+                "p": 0.9862494468688965
+              },
+              {
+                "w": "March",
+                "s": 15.46,
+                "e": 15.64,
+                "p": 0.996890127658844
+              },
+              {
+                "w": "1975,",
+                "s": 15.64,
+                "e": 16.7,
+                "p": 0.359862744808197
+              },
+              {
+                "w": "the",
+                "s": 17.46,
+                "e": 17.6,
+                "p": 0.9944256544113159
+              },
+              {
+                "w": "demo",
+                "s": 17.6,
+                "e": 17.82,
+                "p": 0.9968253374099731
+              },
+              {
+                "w": "worked",
+                "s": 17.82,
+                "e": 18.18,
+                "p": 0.9968457818031311
+              },
+              {
+                "w": "flawlessly.",
+                "s": 18.18,
+                "e": 18.6,
+                "p": 0.9941599667072296
+              },
+              {
+                "w": "Mitz",
+                "s": 19.1,
+                "e": 19.14,
+                "p": 0.9716857671737671
+              },
+              {
+                "w": "agreed",
+                "s": 19.14,
+                "e": 19.32,
+                "p": 0.998999297618866
+              },
+              {
+                "w": "to",
+                "s": 19.32,
+                "e": 19.6,
+                "p": 0.998570442199707
+              },
+              {
+                "w": "distribute",
+                "s": 19.6,
+                "e": 19.88,
+                "p": 0.9991421699523926
+              },
+              {
+                "w": "it.",
+                "s": 19.88,
+                "e": 20.06,
+                "p": 0.9973546266555786
+              },
+              {
+                "w": "That",
+                "s": 20.78,
+                "e": 20.94,
+                "p": 0.9550397396087646
+              },
+              {
+                "w": "April,",
+                "s": 20.94,
+                "e": 21.24,
+                "p": 0.992234468460083
+              },
+              {
+                "w": "they",
+                "s": 21.54,
+                "e": 21.66,
+                "p": 0.9980731010437012
+              },
+              {
+                "w": "founded",
+                "s": 21.66,
+                "e": 21.9,
+                "p": 0.9944692850112915
+              },
+              {
+                "w": "Microsoft.",
+                "s": 21.9,
+                "e": 22.42,
+                "p": 0.999125063419342
+              },
+              {
+                "w": "But",
+                "s": 23.6,
+                "e": 23.62,
+                "p": 0.9935340881347656
+              },
+              {
+                "w": "its",
+                "s": 23.62,
+                "e": 23.7,
+                "p": 0.8293877243995667
+              },
+              {
+                "w": "breakout",
+                "s": 23.7,
+                "e": 23.94,
+                "p": 0.9780248403549194
+              },
+              {
+                "w": "operating",
+                "s": 23.94,
+                "e": 24.52,
+                "p": 0.9955442547798157
+              },
+              {
+                "w": "system",
+                "s": 24.52,
+                "e": 24.96,
+                "p": 0.9993997812271118
+              },
+              {
+                "w": "wasn't",
+                "s": 24.96,
+                "e": 25.54,
+                "p": 0.9884991943836212
+              },
+              {
+                "w": "homegrown.",
+                "s": 25.54,
+                "e": 25.74,
+                "p": 0.8716626763343811
+              },
+              {
+                "w": "for",
+                "s": 25.74,
+                "e": 26.32,
+                "p": 0.08391229808330536
+              },
+              {
+                "w": "IBM's",
+                "s": 26.32,
+                "e": 27.36,
+                "p": 0.9591105878353119
+              },
+              {
+                "w": "PC,",
+                "s": 27.36,
+                "e": 27.5,
+                "p": 0.981801450252533
+              },
+              {
+                "w": "Microsoft",
+                "s": 28.22,
+                "e": 28.34,
+                "p": 0.9913210272789001
+              },
+              {
+                "w": "bought",
+                "s": 28.34,
+                "e": 28.72,
+                "p": 0.7519936561584473
+              },
+              {
+                "w": "8060OS,",
+                "s": 28.72,
+                "e": 29.66,
+                "p": 0.625784158706665
+              },
+              {
+                "w": "branded",
+                "s": 30.1,
+                "e": 30.2,
+                "p": 0.9907395839691162
+              },
+              {
+                "w": "it",
+                "s": 30.2,
+                "e": 30.42,
+                "p": 0.8844314813613892
+              },
+              {
+                "w": "MSDOS,",
+                "s": 30.42,
+                "e": 30.96,
+                "p": 0.8291776577631632
+              },
+              {
+                "w": "and",
+                "s": 31.4,
+                "e": 31.5,
+                "p": 0.9980431795120239
+              },
+              {
+                "w": "kept",
+                "s": 31.5,
+                "e": 31.66,
+                "p": 0.9865261912345886
+              },
+              {
+                "w": "ownership.",
+                "s": 31.66,
+                "e": 31.98,
+                "p": 0.9963143467903137
+              },
+              {
+                "w": "So",
+                "s": 32.78,
+                "e": 32.84,
+                "p": 0.992702841758728
+              },
+              {
+                "w": "yes,",
+                "s": 32.84,
+                "e": 33.04,
+                "p": 0.7547833919525146
+              },
+              {
+                "w": "their",
+                "s": 33.36,
+                "e": 33.44,
+                "p": 0.9498854279518127
+              },
+              {
+                "w": "software",
+                "s": 33.44,
+                "e": 33.68,
+                "p": 0.9992444515228271
+              },
+              {
+                "w": "worked,",
+                "s": 33.68,
+                "e": 34.1,
+                "p": 0.9964928030967712
+              },
+              {
+                "w": "like",
+                "s": 34.4,
+                "e": 34.52,
+                "p": 0.9507223963737488
+              },
+              {
+                "w": "share",
+                "s": 34.52,
+                "e": 34.74,
+                "p": 0.8187540173530579
+              },
+              {
+                "w": "and",
+                "s": 34.74,
+                "e": 35.1,
+                "p": 0.9357330203056335
+              },
+              {
+                "w": "save",
+                "s": 35.1,
+                "e": 35.32,
+                "p": 0.9864766597747803
+              },
+              {
+                "w": "this",
+                "s": 35.32,
+                "e": 35.52,
+                "p": 0.9963104128837585
+              },
+              {
+                "w": "video,",
+                "s": 35.52,
+                "e": 35.78,
+                "p": 0.9988547563552856
+              },
+              {
+                "w": "which",
+                "s": 36.16,
+                "e": 36.26,
+                "p": 0.9926629066467285
+              },
+              {
+                "w": "company",
+                "s": 36.26,
+                "e": 36.58,
+                "p": 0.998228132724762
+              },
+              {
+                "w": "next,",
+                "s": 36.58,
+                "e": 36.9,
+                "p": 0.9501214623451233
+              },
+              {
+                "w": "comment",
+                "s": 37.4,
+                "e": 37.58,
+                "p": 0.9896271228790283
+              },
+              {
+                "w": "and",
+                "s": 37.58,
+                "e": 37.84,
+                "p": 0.959221601486206
+              },
+              {
+                "w": "follow",
+                "s": 37.84,
+                "e": 38.08,
+                "p": 0.9979234933853149
+              },
+              {
+                "w": "for",
+                "s": 38.08,
+                "e": 38.38,
+                "p": 0.9823351502418518
+              },
+              {
+                "w": "more.",
+                "s": 38.38,
+                "e": 38.56,
+                "p": 0.9995935559272766
+              }
+            ],
+            "dauer_s": 38.8053125,
+            "sprache": "en"
+          },
+          "roh_key": "868317b8817c20bbd4f6b19a4bee5d1ec16df4d271be8989b86a8ad5b478e6cf",
+          "wiederverwendet": false,
+          "bibliothek_version": "1.2.1",
+          "erkennungsmodell": "base.en",
+          "einzelpruefungen": [
+            {
+              "modell": "base.en",
+              "ok": true,
+              "befunde": []
+            }
+          ],
+          "version": 1,
+          "video_sha256": "7dd1675a7cff101e4f3154513756976b8e7e74a867c763f0a66b0177c8996da3",
+          "einstellungen": {
+            "modell": "base.en",
+            "device": "cpu",
+            "compute_type": "int8",
+            "language": "en",
+            "word_timestamps": true,
+            "vad_filter": true,
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "beam_size": 5
+          },
+          "videoformat": "short",
+          "dauer_s": 38.9,
+          "methode": "Unveraendertes ASR-Rohtranskript der fertigen MP4; keine Skriptangleichung"
+        },
+        "bildpruefung": {
+          "befunde": [],
+          "einstellungen": 12,
+          "motive": 11,
+          "motive_min": 8
+        },
+        "bildbezug": {
+          "version": "2026-10-15.1",
+          "video_sha256": "7dd1675a7cff101e4f3154513756976b8e7e74a867c763f0a66b0177c8996da3",
+          "videoformat": "short",
+          "ok": false,
+          "pruefung": [
+            {
+              "index": 0,
+              "gesehen": "Ein gemaltes Porträt eines Mannes mit weit aufgerissenen Augen, der schockiert oder verängstigt wirkt, mit einem halbtransparenten, rot unterlegten Textfeld über seinem Gesicht.",
+              "note": 8,
+              "passt": true,
+              "grund": "Das Bild zeigt einen Mann mit einem stark schockierten Gesichtsausdruck, was als Reaktion auf die Erzählung über eine 'brutal riskante Behauptung' (risky claim) und den damit verbundenen Druck für Microsoft fungiert.",
+              "erforderliches_bild": "Nicht erforderlich."
+            },
+            {
+              "index": 2,
+              "gesehen": "Ein Mann sitzt an einem Schreibtisch vor einem Computer, der dem Altair 8800 ähnelt, und tippt auf der Tastatur.",
+              "note": 4,
+              "passt": false,
+              "grund": "Das Bild zeigt einen generischen Mann vor einem Computer, bietet jedoch keine visuelle Bestätigung für das Programmieren eines BASIC-Interpreters oder die spezifische Interaktion mit MITS.",
+              "erforderliches_bild": "Ein Bild, das den Quellcode des BASIC-Interpreters oder die Vorbereitung der Demo für MITS zeigt."
+            },
+            {
+              "index": 3,
+              "gesehen": "Das Bild zeigt eine stilisierte Darstellung eines frühen Computersystems, bestehend aus einem großen Schaltschrank mit Schaltern und einer Schreibmaschine/Tastatureinheit auf einem Schreibtisch.",
+              "note": 8,
+              "passt": true,
+              "grund": "Die Darstellung zeigt ein historisches Computersystem, das dem Altair 8800 nachempfunden ist, was den Kontext der Arbeit an einem Altair-Simulator visuell unterstützt.",
+              "erforderliches_bild": "Das Bild ist passend."
+            },
+            {
+              "index": 5,
+              "gesehen": "Ein Mann im weißen Kittel steht in einem Raum voller historischer Computertechnik und berührt eine große Schreibmaschinen-ähnliche Eingabeeinheit.",
+              "note": 3,
+              "passt": false,
+              "grund": "Das Bild zeigt lediglich eine generische historische Büroszene mit Technik, aber keine konkrete Demonstration oder den erfolgreichen Ablauf eines Software-Demos (BASIC-Interpreter), wie im Text beschrieben.",
+              "erforderliches_bild": "Ein Bild, das einen Computerbildschirm mit sichtbarem, funktionierendem BASIC-Code oder eine historische Szene zeigt, die spezifisch den Testlauf des Interpreters auf der Altair-Hardware darstellt."
+            },
+            {
+              "index": 6,
+              "gesehen": "Ein graues Diskettenlaufwerk oder eine Diskette steht auf einem Tisch vor einem unscharfen Bücherregal im Hintergrund.",
+              "note": 2,
+              "passt": false,
+              "grund": "Das Bild zeigt lediglich eine Diskette als generisches Symbol für Software, bietet jedoch keinen visuellen Bezug zur Gründung von Microsoft oder dem geschilderten Geschäftskontext.",
+              "erforderliches_bild": "Ein historisches Foto oder eine Darstellung der Microsoft-Gründer oder des frühen Büros im April 1975."
+            },
+            {
+              "index": 9,
+              "gesehen": "Ein detailreiches Bild einer grauen Diskette im Querformat in einem beleuchteten Raum, vermutlich in einem Büro mit Bücherregalen im Hintergrund.",
+              "note": 2,
+              "passt": false,
+              "grund": "Die Abbildung zeigt eine generische Diskette, die zwar entfernt mit dem Thema Speichermedien und Software zu tun hat, aber nicht die spezifische Softwareentwicklung, den Markennamen MS-DOS oder den Erwerb/die Umbenennung des Betriebssystems darstellt.",
+              "erforderliches_bild": "Ein historisches Foto der Originaldiskette mit der Aufschrift MS-DOS oder ein Dokument/Bild, das den Kauf von 86-DOS oder die Implementierung auf IBM-Hardware illustriert."
+            }
+          ],
+          "befunde": [
+            "Einstellung 2: Bild passt nicht zum Sprechtext (4/10): Das Bild zeigt einen generischen Mann vor einem Computer, bietet jedoch keine visuelle Bestätigung für das Programmieren eines BASIC-Interpreters oder die spezifische Interaktion mit MITS.",
+            "Einstellung 5: Bild passt nicht zum Sprechtext (3/10): Das Bild zeigt lediglich eine generische historische Büroszene mit Technik, aber keine konkrete Demonstration oder den erfolgreichen Ablauf eines Software-Demos (BASIC-Interpreter), wie im Text beschrieben.",
+            "Einstellung 6: Bild passt nicht zum Sprechtext (2/10): Das Bild zeigt lediglich eine Diskette als generisches Symbol für Software, bietet jedoch keinen visuellen Bezug zur Gründung von Microsoft oder dem geschilderten Geschäftskontext.",
+            "Einstellung 9: Bild passt nicht zum Sprechtext (2/10): Die Abbildung zeigt eine generische Diskette, die zwar entfernt mit dem Thema Speichermedien und Software zu tun hat, aber nicht die spezifische Softwareentwicklung, den Markennamen MS-DOS oder den Erwerb/die Umbenennung des Betriebssystems darstellt."
+          ],
+          "modelle": [
+            "gemini-3.1-flash-lite",
+            "gemini-3.1-flash-lite",
+            "gemini-3.1-flash-lite",
+            "gemini-3.1-flash-lite",
+            "gemini-3.1-flash-lite",
+            "gemini-3.1-flash-lite"
+          ],
+          "einstellungen": 12,
+          "ausgenommen": [
+            10,
+            11
+          ],
+          "vorgeprueft": [
+            1,
+            4,
+            7,
+            8
+          ],
+          "zitat_belegt": []
+        },
+        "bildbezug_pflicht": true,
+        "video_sha256": "7dd1675a7cff101e4f3154513756976b8e7e74a867c763f0a66b0177c8996da3",
+        "prompt_version": "2026-11-26.1"
+      },
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [
+          "Microsoft began with a brutally risky claim about working software. - The source states Gates claimed a working BASIC interpreter, but it does not describe the claim as \"brutally risky\"; the adjective is an unsupported exaggeration."
+        ],
+        "modell": "gemini-flash-lite-latest",
+        "zweitpruefer_modell": "openai/gpt-oss-120b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }

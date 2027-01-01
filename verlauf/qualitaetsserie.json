@@ -311029,6 +311029,820 @@
         "zweitpruefer_modell": "openai/gpt-oss-120b",
         "zweitpruefer_anderer_anbieter": true
       }
+    },
+    {
+      "id": "53180549171.1:business-origin-stories",
+      "run_id": "53180549171",
+      "run_attempt": "1",
+      "kanal": "business-origin-stories",
+      "datum_utc": "2027-01-01T19:04:47.253352+00:00",
+      "ereignis": "schedule",
+      "commit": "7a907a416339c4b06d4777a5bce2a2f528038766",
+      "produktionsversion": "da40024a0eebcc9ab3dc7467d9431f758821236115c2b61385adb46439dbce74",
+      "videoformat": "short",
+      "thema": "Uber's U-turn on ordinary drivers with personal cars",
+      "titel": [
+        "*UBER* DOUBTED THIS",
+        "THEN CAME A BIG *U-TURN*"
+      ],
+      "status": "gesperrt",
+      "video_sha256": "78a7410a3428422ff01f25eafe7edf75e9eb38e2450060a740555e3be1e0bb57",
+      "video_gebaut": true,
+      "ki_story_note": 8,
+      "ki_video_note": null,
+      "prompt_version": null,
+      "sperrgruende": [
+        "Video-Note fehlt oder ist ungueltig",
+        "Video-Einzelbewertungen fehlen",
+        "Gesprochenes Liken, Teilen UND Speichern im schluss nicht sicher erkannt",
+        "Unabhaengige Endton-/CTA-Pruefung fehlt oder ist nicht bestanden"
+      ],
+      "einstellungen": 12,
+      "unterschiedliche_motive": 9,
+      "sichtpruefung": null,
+      "bericht": {
+        "id": "53180549171",
+        "kanal": "business-origin-stories",
+        "datum": "2027-01-01",
+        "runden": [
+          {
+            "runde": 1,
+            "art": "produktion",
+            "skript_s": 135.2,
+            "bau_s": 559.9,
+            "pruefung_s": 20.7,
+            "note": null,
+            "sperrgruende": [
+              "Video-Note fehlt oder ist ungueltig",
+              "Video-Einzelbewertungen fehlen",
+              "Gesprochenes Liken, Teilen UND Speichern im schluss nicht sicher erkannt",
+              "Unabhaengige Endton-/CTA-Pruefung fehlt oder ist nicht bestanden"
+            ],
+            "messung": {
+              "stimme_wiederverwendet": false,
+              "erzaehlstimme": "kokoro:bm_george",
+              "stimme": 32.0,
+              "zeitmarken": 4.1,
+              "tempo": 1.5,
+              "stimme_ersatz": false,
+              "stuecke_wiederverwendet": 0,
+              "stuecke_neu": 12,
+              "bilder_vereinfacht": 3,
+              "clips_und_stuecke": 368.6,
+              "bildpruefung": {
+                "befunde": [],
+                "einstellungen": 12,
+                "motive": 9,
+                "motive_min": 7
+              },
+              "effekte": 10,
+              "rendern": 41.6,
+              "gesamt": 559.6,
+              "videolaenge_s": 40.4,
+              "abschnitte_s": [
+                6.52,
+                5.62,
+                3.42,
+                7.75,
+                6.22,
+                5.91,
+                4.98
+              ],
+              "woerter": 102,
+              "clips": {
+                "witz": 2,
+                "archiv": 0
+              }
+            },
+            "kategorien": {},
+            "probleme": [],
+            "sekunden": 716.7,
+            "status": "geprueft"
+          }
+        ],
+        "status": "gesperrt",
+        "trendcheck": "Uber: 7.27 Punkte - YouTube-Ausreisser 9.3x Kanalschnitt, Wikipedia +2 % gegenueber Vormonat, heute in Google News (Uber driver arrested after charging 90-year-old more than $26K for ride home, police say)",
+        "thema_eingabe": "Uber",
+        "grund": "Video-Einzelbewertungen fehlen; Gesprochenes Liken, Teilen UND Speichern im schluss nicht sicher erkannt; Unabhaengige Endton-/CTA-Pruefung fehlt oder ist nicht bestanden; Gesamtbewertung nicht gelaufen (Bildpruefung sperrte vorher)",
+        "sekunden": 760.0,
+        "upload_titel": "UBER DOUBTED THIS, THEN CAME A BIG U-TURN"
+      },
+      "ki_pruefung": {
+        "note": null,
+        "staerken": [],
+        "probleme": [],
+        "fazit": "Technik-/Endton-Pruefung nicht bestanden",
+        "technik": {
+          "dauer_s": 40.4,
+          "fps": 30.0,
+          "lufs": -11.1,
+          "befunde": [
+            "Gesprochenes Liken, Teilen UND Speichern im schluss nicht sicher erkannt"
+          ]
+        },
+        "audio_pruefung": {
+          "ok": false,
+          "befunde": [
+            "Gesprochenes Liken, Teilen UND Speichern im schluss nicht sicher erkannt"
+          ],
+          "treffer": [],
+          "fenster": [
+            {
+              "name": "schluss",
+              "von_s": 20.4,
+              "bis_s": 40.9,
+              "erkannt": false
+            }
+          ],
+          "roh": {
+            "woerter": [
+              {
+                "w": "Uber's",
+                "s": 0.0,
+                "e": 0.32,
+                "p": 0.5990693494677544
+              },
+              {
+                "w": "boss",
+                "s": 0.32,
+                "e": 0.52,
+                "p": 0.8280336260795593
+              },
+              {
+                "w": "once",
+                "s": 0.52,
+                "e": 1.04,
+                "p": 0.9259865880012512
+              },
+              {
+                "w": "doubted",
+                "s": 1.04,
+                "e": 1.32,
+                "p": 0.8924158215522766
+              },
+              {
+                "w": "ordinary",
+                "s": 1.32,
+                "e": 1.8,
+                "p": 0.9781273603439331
+              },
+              {
+                "w": "people",
+                "s": 1.8,
+                "e": 2.2,
+                "p": 0.9966326355934143
+              },
+              {
+                "w": "driving",
+                "s": 2.2,
+                "e": 2.54,
+                "p": 0.9362400770187378
+              },
+              {
+                "w": "ordinary",
+                "s": 2.54,
+                "e": 3.06,
+                "p": 0.9964444041252136
+              },
+              {
+                "w": "cars.",
+                "s": 3.06,
+                "e": 3.46,
+                "p": 0.9989044666290283
+              },
+              {
+                "w": "So",
+                "s": 4.68,
+                "e": 4.84,
+                "p": 0.9728239178657532
+              },
+              {
+                "w": "what",
+                "s": 4.84,
+                "e": 5.0,
+                "p": 0.7974965572357178
+              },
+              {
+                "w": "changed",
+                "s": 5.0,
+                "e": 5.26,
+                "p": 0.9959385395050049
+              },
+              {
+                "w": "the",
+                "s": 5.26,
+                "e": 5.52,
+                "p": 0.3552438020706177
+              },
+              {
+                "w": "course?",
+                "s": 5.52,
+                "e": 5.78,
+                "p": 0.7659245729446411
+              },
+              {
+                "w": "Originally,",
+                "s": 6.76,
+                "e": 7.18,
+                "p": 0.9761295914649963
+              },
+              {
+                "w": "the",
+                "s": 7.5,
+                "e": 7.6,
+                "p": 0.9923321008682251
+              },
+              {
+                "w": "app",
+                "s": 7.6,
+                "e": 7.76,
+                "p": 0.9929476976394653
+              },
+              {
+                "w": "only",
+                "s": 7.76,
+                "e": 8.02,
+                "p": 0.997674286365509
+              },
+              {
+                "w": "hailed",
+                "s": 8.02,
+                "e": 8.3,
+                "p": 0.9702352285385132
+              },
+              {
+                "w": "black",
+                "s": 8.3,
+                "e": 8.58,
+                "p": 0.8498704433441162
+              },
+              {
+                "w": "luxury",
+                "s": 8.58,
+                "e": 8.88,
+                "p": 0.995025098323822
+              },
+              {
+                "w": "cars",
+                "s": 8.88,
+                "e": 9.24,
+                "p": 0.9984087347984314
+              },
+              {
+                "w": "at",
+                "s": 9.24,
+                "e": 9.76,
+                "p": 0.8239333629608154
+              },
+              {
+                "w": "about",
+                "s": 9.76,
+                "e": 9.88,
+                "p": 0.9680242538452148
+              },
+              {
+                "w": "1",
+                "s": 9.88,
+                "e": 10.08,
+                "p": 0.9721102714538574
+              },
+              {
+                "w": ".5",
+                "s": 10.08,
+                "e": 10.68,
+                "p": 0.9967025220394135
+              },
+              {
+                "w": "times",
+                "s": 10.68,
+                "e": 11.04,
+                "p": 0.6845035552978516
+              },
+              {
+                "w": "taxi",
+                "s": 11.04,
+                "e": 11.24,
+                "p": 0.9074889421463013
+              },
+              {
+                "w": "prices.",
+                "s": 11.24,
+                "e": 11.64,
+                "p": 0.9919101595878601
+              },
+              {
+                "w": "Podcasts,",
+                "s": 12.18,
+                "e": 12.7,
+                "p": 0.9439845383167267
+              },
+              {
+                "w": "Travis",
+                "s": 12.8,
+                "e": 12.94,
+                "p": 0.9262644052505493
+              },
+              {
+                "w": "Kalenik",
+                "s": 12.94,
+                "e": 13.22,
+                "p": 0.40634391208489734
+              },
+              {
+                "w": "said",
+                "s": 13.22,
+                "e": 13.36,
+                "p": 0.9911547899246216
+              },
+              {
+                "w": "rideshare",
+                "s": 13.36,
+                "e": 13.66,
+                "p": 0.613932192325592
+              },
+              {
+                "w": "Pioneer",
+                "s": 13.66,
+                "e": 13.86,
+                "p": 0.7168363332748413
+              },
+              {
+                "w": "Wings",
+                "s": 13.86,
+                "e": 14.14,
+                "p": 0.8313595056533813
+              },
+              {
+                "w": "was",
+                "s": 14.14,
+                "e": 14.48,
+                "p": 0.9544686079025269
+              },
+              {
+                "w": "legal",
+                "s": 14.48,
+                "e": 14.66,
+                "p": 0.7704164385795593
+              },
+              {
+                "w": "and",
+                "s": 14.66,
+                "e": 14.92,
+                "p": 0.9806540608406067
+              },
+              {
+                "w": "wouldn't",
+                "s": 14.92,
+                "e": 15.12,
+                "p": 0.9805325567722321
+              },
+              {
+                "w": "work.",
+                "s": 15.12,
+                "e": 15.28,
+                "p": 0.9970851540565491
+              },
+              {
+                "w": "But",
+                "s": 16.04,
+                "e": 16.14,
+                "p": 0.9895357489585876
+              },
+              {
+                "w": "Wings,",
+                "s": 16.14,
+                "e": 16.32,
+                "p": 0.690392255783081
+              },
+              {
+                "w": "Lyft",
+                "s": 16.86,
+                "e": 16.9,
+                "p": 0.9206203818321228
+              },
+              {
+                "w": "and",
+                "s": 16.9,
+                "e": 17.22,
+                "p": 0.7088068127632141
+              },
+              {
+                "w": "Sidecar",
+                "s": 17.22,
+                "e": 17.64,
+                "p": 0.9022523760795593
+              },
+              {
+                "w": "obtained",
+                "s": 17.64,
+                "e": 17.98,
+                "p": 0.9278202056884766
+              },
+              {
+                "w": "licenses",
+                "s": 17.98,
+                "e": 18.56,
+                "p": 0.9131644368171692
+              },
+              {
+                "w": "to",
+                "s": 18.56,
+                "e": 19.06,
+                "p": 0.9974563717842102
+              },
+              {
+                "w": "legally",
+                "s": 19.06,
+                "e": 19.24,
+                "p": 0.995853066444397
+              },
+              {
+                "w": "operate",
+                "s": 19.24,
+                "e": 19.7,
+                "p": 0.9991379976272583
+              },
+              {
+                "w": "as",
+                "s": 19.7,
+                "e": 20.04,
+                "p": 0.9962337613105774
+              },
+              {
+                "w": "rideshare",
+                "s": 20.04,
+                "e": 20.46,
+                "p": 0.9717988073825836
+              },
+              {
+                "w": "companies.",
+                "s": 20.46,
+                "e": 20.66,
+                "p": 0.9987576007843018
+              },
+              {
+                "w": "So",
+                "s": 21.72,
+                "e": 21.86,
+                "p": 0.9934964179992676
+              },
+              {
+                "w": "what",
+                "s": 21.86,
+                "e": 22.1,
+                "p": 0.9614707231521606
+              },
+              {
+                "w": "did",
+                "s": 22.1,
+                "e": 22.28,
+                "p": 0.9986757636070251
+              },
+              {
+                "w": "Uber",
+                "s": 22.28,
+                "e": 22.6,
+                "p": 0.9849305152893066
+              },
+              {
+                "w": "do?",
+                "s": 22.6,
+                "e": 22.92,
+                "p": 0.997857391834259
+              },
+              {
+                "w": "In",
+                "s": 23.68,
+                "e": 23.72,
+                "p": 0.9946458339691162
+              },
+              {
+                "w": "April",
+                "s": 23.72,
+                "e": 23.92,
+                "p": 0.9994637370109558
+              },
+              {
+                "w": "2013,",
+                "s": 23.92,
+                "e": 24.66,
+                "p": 0.9424266219139099
+              },
+              {
+                "w": "Uber",
+                "s": 25.54,
+                "e": 25.76,
+                "p": 0.9973810315132141
+              },
+              {
+                "w": "announced",
+                "s": 25.76,
+                "e": 26.1,
+                "p": 0.9483352899551392
+              },
+              {
+                "w": "vetted",
+                "s": 26.1,
+                "e": 26.38,
+                "p": 0.782342255115509
+              },
+              {
+                "w": "drivers",
+                "s": 26.38,
+                "e": 26.74,
+                "p": 0.9899819493293762
+              },
+              {
+                "w": "could",
+                "s": 26.74,
+                "e": 27.28,
+                "p": 0.9901339411735535
+              },
+              {
+                "w": "join",
+                "s": 27.28,
+                "e": 27.48,
+                "p": 0.9941253662109375
+              },
+              {
+                "w": "UberX",
+                "s": 27.48,
+                "e": 28.1,
+                "p": 0.8349072635173798
+              },
+              {
+                "w": "with",
+                "s": 28.1,
+                "e": 28.46,
+                "p": 0.9914632439613342
+              },
+              {
+                "w": "personal",
+                "s": 28.46,
+                "e": 28.66,
+                "p": 0.9897456169128418
+              },
+              {
+                "w": "cars.",
+                "s": 28.66,
+                "e": 29.12,
+                "p": 0.9977391958236694
+              },
+              {
+                "w": "cars.",
+                "s": 29.12,
+                "e": 29.18,
+                "p": 0.2684459686279297
+              },
+              {
+                "w": "Once",
+                "s": 29.8,
+                "e": 30.04,
+                "p": 0.9640757441520691
+              },
+              {
+                "w": "black",
+                "s": 30.04,
+                "e": 30.22,
+                "p": 0.5430539846420288
+              },
+              {
+                "w": "cars",
+                "s": 30.22,
+                "e": 30.5,
+                "p": 0.9885051846504211
+              },
+              {
+                "w": "only,",
+                "s": 30.5,
+                "e": 30.9,
+                "p": 0.9655642509460449
+              },
+              {
+                "w": "Uber",
+                "s": 31.38,
+                "e": 31.42,
+                "p": 0.5727960467338562
+              },
+              {
+                "w": "has",
+                "s": 31.42,
+                "e": 31.68,
+                "p": 0.9857015609741211
+              },
+              {
+                "w": "now",
+                "s": 31.68,
+                "e": 31.86,
+                "p": 0.9934129118919373
+              },
+              {
+                "w": "coordinated",
+                "s": 31.86,
+                "e": 32.2,
+                "p": 0.9667415618896484
+              },
+              {
+                "w": "72",
+                "s": 32.2,
+                "e": 32.96,
+                "p": 0.9744164347648621
+              },
+              {
+                "w": "billion",
+                "s": 32.96,
+                "e": 33.34,
+                "p": 0.9334725141525269
+              },
+              {
+                "w": "trips",
+                "s": 33.34,
+                "e": 33.72,
+                "p": 0.9886265397071838
+              },
+              {
+                "w": "and",
+                "s": 33.72,
+                "e": 34.22,
+                "p": 0.9614356756210327
+              },
+              {
+                "w": "delivery",
+                "s": 34.22,
+                "e": 34.42,
+                "p": 0.9952231049537659
+              },
+              {
+                "w": "orders.",
+                "s": 34.42,
+                "e": 34.84,
+                "p": 0.9977205395698547
+              },
+              {
+                "w": "Be",
+                "s": 35.44,
+                "e": 35.5,
+                "p": 0.9927506446838379
+              },
+              {
+                "w": "sure",
+                "s": 35.5,
+                "e": 35.68,
+                "p": 0.9992828965187073
+              },
+              {
+                "w": "to",
+                "s": 35.68,
+                "e": 35.78,
+                "p": 0.9917625188827515
+              },
+              {
+                "w": "like,",
+                "s": 35.78,
+                "e": 35.96,
+                "p": 0.9706262350082397
+              },
+              {
+                "w": "share",
+                "s": 36.12,
+                "e": 36.34,
+                "p": 0.9974373579025269
+              },
+              {
+                "w": "and",
+                "s": 36.34,
+                "e": 36.56,
+                "p": 0.8484029769897461
+              },
+              {
+                "w": "save",
+                "s": 36.56,
+                "e": 36.78,
+                "p": 0.9931403994560242
+              },
+              {
+                "w": "this",
+                "s": 36.78,
+                "e": 36.98,
+                "p": 0.9289110898971558
+              },
+              {
+                "w": "U",
+                "s": 36.98,
+                "e": 37.1,
+                "p": 0.762786865234375
+              },
+              {
+                "w": "-turn.",
+                "s": 37.1,
+                "e": 37.3,
+                "p": 0.9500069618225098
+              },
+              {
+                "w": "Which",
+                "s": 37.72,
+                "e": 37.74,
+                "p": 0.9680666327476501
+              },
+              {
+                "w": "company",
+                "s": 37.74,
+                "e": 38.06,
+                "p": 0.9893566966056824
+              },
+              {
+                "w": "next?",
+                "s": 38.06,
+                "e": 38.4,
+                "p": 0.9263595342636108
+              },
+              {
+                "w": "Comment",
+                "s": 38.92,
+                "e": 39.06,
+                "p": 0.9941430687904358
+              },
+              {
+                "w": "and",
+                "s": 39.06,
+                "e": 39.34,
+                "p": 0.991214394569397
+              },
+              {
+                "w": "follow",
+                "s": 39.34,
+                "e": 39.56,
+                "p": 0.9877365827560425
+              },
+              {
+                "w": "for",
+                "s": 39.56,
+                "e": 39.86,
+                "p": 0.9907727241516113
+              },
+              {
+                "w": "more.",
+                "s": 39.86,
+                "e": 40.04,
+                "p": 0.9993743300437927
+              }
+            ],
+            "dauer_s": 40.2986875,
+            "sprache": "en"
+          },
+          "roh_key": "b7661cb5c70147721cb1c329e55258de5ee59755f005bb4fb9ea505b199b2bfc",
+          "wiederverwendet": false,
+          "bibliothek_version": "1.2.1",
+          "erkennungsmodell": "base.en",
+          "einzelpruefungen": [
+            {
+              "modell": "base.en",
+              "ok": false,
+              "befunde": [
+                "Gesprochenes Liken, Teilen UND Speichern im schluss nicht sicher erkannt"
+              ]
+            },
+            {
+              "modell": "small.en",
+              "ok": false,
+              "befunde": [
+                "Gesprochenes Liken, Teilen UND Speichern im schluss nicht sicher erkannt"
+              ]
+            }
+          ],
+          "version": 1,
+          "video_sha256": "78a7410a3428422ff01f25eafe7edf75e9eb38e2450060a740555e3be1e0bb57",
+          "einstellungen": {
+            "modell": "base.en",
+            "device": "cpu",
+            "compute_type": "int8",
+            "language": "en",
+            "word_timestamps": true,
+            "vad_filter": true,
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "beam_size": 5
+          },
+          "videoformat": "short",
+          "dauer_s": 40.4,
+          "methode": "Unveraendertes ASR-Rohtranskript der fertigen MP4; keine Skriptangleichung"
+        },
+        "bildpruefung": {
+          "befunde": [],
+          "einstellungen": 12,
+          "motive": 9,
+          "motive_min": 7
+        },
+        "video_sha256": "78a7410a3428422ff01f25eafe7edf75e9eb38e2450060a740555e3be1e0bb57"
+      },
+      "faktenpruefung": {
+        "ok": true,
+        "probleme": [],
+        "leicht": [],
+        "modell": "gemini-3.1-flash-lite",
+        "zweitpruefer_modell": "openai/gpt-oss-120b",
+        "zweitpruefer_anderer_anbieter": true
+      }
     }
   ]
 }
